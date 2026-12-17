@@ -1,0 +1,48 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyright/
+.coverage
+htmlcov/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+auth.json
+credentials.json
+.codex/auth.json
+.codex/config.local.toml
+
+# JavaScript
+node_modules/
+
+# Large local artifacts
+/data/raw/
+/data/processed/
+/models/
+/artifacts/
+/outputs/
+/downloads/
+*.gguf
+*.safetensors
+*.mp4
+*.mkv
+*.wav
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
