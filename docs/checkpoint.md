@@ -47,6 +47,6 @@ dependencies, acceptance criteria and the next task.
 
 ## Competition build
 
-[Windows playback](windows.md), [mandatory Strands evidence](evaluation/aws-execution.md) and [one provisional Jollof trial](evaluation/report.md) verified. Keep the blind freeze at 595e761. Never rerun the held-out inference. The technical view and both lessons use the recorded outputs. From a clean checkout run `make setup`, `make sources`, `make archive`, then `make view` or `make view-windows`. The local archive is read-only. [Owner review](decisions/0005-owner-review.md) and real earlier/selected frame inspection passed. Comparison uses the immediately preceding, distinct frame only. No real edits. The separate new-recording route must keep the frozen catalog unchanged.
+[Windows playback](windows.md), [mandatory Strands evidence](evaluation/aws-execution.md) and [one provisional Jollof trial](evaluation/report.md) verified. Keep the blind freeze at 595e761. Never rerun the held-out inference. The technical view and both lessons use the recorded outputs. From a clean checkout run `make setup`, `make sources`, `make archive`, then `make view` or `make view-windows`. The local archive is read-only. [Owner corrections](decisions/0005-owner-review.md), real earlier/selected inspection and [private intake](private.md) verified. The extra trial stays out of the submission. Private files and logs remain ignored. 179 Python, 22 UI, 12 Chromium tests passed. No hosted CI, push, upload or submission.
 
-**Next task** — p2-intake. See [registry](tasks.json).
+**Next task** — p3-rc. See [registry](tasks.json).

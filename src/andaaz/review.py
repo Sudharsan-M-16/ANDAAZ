@@ -15,6 +15,7 @@ from pydantic import Field, field_validator
 
 from andaaz.contracts import Digest, Record, Spoken
 from andaaz.evidence import MAX_CUES, Result
+from andaaz.local import LocalLesson
 
 Note = Annotated[
     str,
@@ -70,8 +71,8 @@ def _hash(record: Record) -> str:
 class Journal:
     """One local, access-controlled JSON-lines file per canonical result."""
 
-    def __init__(self, result: Result, folder: Path) -> None:
-        self.result = Result.model_validate_json(result.model_dump_json())
+    def __init__(self, result: Result | LocalLesson, folder: Path) -> None:
+        self.result = type(result).model_validate_json(result.model_dump_json())
         self.identity = _hash(self.result)
         self.path = folder / f"{self.identity}.jsonl"
 

@@ -1,0 +1,5 @@
+.venv/bin/python scripts/ingest.py smoke
+1366 px · local file · playback, transcript, 4 cue controls · zero HTTP requests
+360 px · local file · playback, transcript, 4 cue controls · zero HTTP requests
+Altered embedded video rejected
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 14 lines · 4 cues · 4 invocations · 15418 ms in SDK

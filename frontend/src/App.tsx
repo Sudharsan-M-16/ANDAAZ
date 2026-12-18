@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Brand, Icon } from './Icons';
 import { amountUnknown, clock, earlierFrame, folderOf, heading, leadIn, MissingLesson, openLesson, selectedFrame } from './lesson';
-import type { Frame, Lesson, Line, Moment, Playback } from './lesson';
+import type { Frame, Lesson, Line, Moment, PersonalLesson, Playback } from './lesson';
 import { Archive, Evidence } from './Archive';
 import './style.css';
 import './archive.css';
@@ -168,14 +168,18 @@ function Details({ moment, line, image, seek, offset, evaluation }: {
   </section>;
 }
 
-export function Player({ lesson, video: clip, captions, image }: Playback) {
+function isPrivate(lesson: Lesson | PersonalLesson): lesson is PersonalLesson {
+  return lesson.source.role === 'private';
+}
+
+export function Player({ lesson, video: clip, captions, image }: Playback<Lesson | PersonalLesson>) {
   const { source, moments } = lesson;
   const offset = source.start_ms;
   const lines = lesson.transcript.utterances;
   const video = useRef<HTMLVideoElement>(null);
   const [position, setPosition] = useState(offset);
   const script = useRef<HTMLDivElement>(null);
-  const [tab, setTab] = useState<'cues' | 'transcript'>('cues');
+  const [tab, setTab] = useState<'cues' | 'transcript'>(moments.length ? 'cues' : 'transcript');
   const [error, setError] = useState('');
   const [started, setStarted] = useState(false);
   const [pinned, setPinned] = useState<number>();
@@ -185,7 +189,7 @@ export function Player({ lesson, video: clip, captions, image }: Playback) {
   const index = pinned ?? autoIndex;
   const current = moments[index];
   const spoken = lines.findIndex(line => position >= line.start_ms && position < line.end_ms);
-  const evaluation = folderOf(lesson) === 'held-out';
+  const evaluation = source.role === 'evaluation';
   const length = source.end_ms - offset;
 
   useEffect(() => {
@@ -234,7 +238,8 @@ export function Player({ lesson, video: clip, captions, image }: Playback) {
     }
   }
   return <>
-    <Header lesson={lesson} />
+    {isPrivate(lesson) ? <header><div className="wrap masthead"><Brand /><b>Private lesson</b></div></header>
+      : <Header lesson={lesson} />}
     <main className="wrap">
       <div className="intro">
         <div>
@@ -243,8 +248,10 @@ export function Player({ lesson, video: clip, captions, image }: Playback) {
         </div>
         <div className="byline">
           <span><Icon name="clock" size={16} />{clock(length)} excerpt</span>
-          <span>Video by <a href={source.original_url} target="_blank" rel="noreferrer">{source.creator}</a></span>
-          <a href={source.license.url} target="_blank" rel="noreferrer">CC BY 3.0</a>
+          {isPrivate(lesson) ? <span>Local use only</span> : <>
+            <span>Video by <a href={lesson.source.original_url} target="_blank" rel="noreferrer">{lesson.source.creator}</a></span>
+            <a href={lesson.source.license.url} target="_blank" rel="noreferrer">CC BY 3.0</a>
+          </>}
         </div>
       </div>
       <div className="workspace">
@@ -253,8 +260,9 @@ export function Player({ lesson, video: clip, captions, image }: Playback) {
             <video ref={video} controls playsInline preload="auto" aria-label={source.dish + ' cooking excerpt'}
               src={clip} onTimeUpdate={clockChanged} onSeeked={clockChanged}
               onPlay={() => { setStarted(true); setError(''); }}
-              onError={() => setError('Video unavailable. Rebuild the local lessons with make archive.')}>
-              <track kind="captions" src={captions ?? '/' + folderOf(lesson) + '/captions.vtt'} label="English (automatic)" srcLang="en" />
+              onError={() => setError(isPrivate(lesson) ? 'Recording unavailable. Rebuild with make local-viewer.'
+                : 'Video unavailable. Rebuild the local lessons with make archive.')}>
+              <track kind="captions" src={captions ?? (isPrivate(lesson) ? undefined : '/' + folderOf(lesson) + '/captions.vtt')} label="English (automatic)" srcLang="en" />
             </video>
             {!started && !error && <button className="heroPlay" aria-label="Play recording"
               onClick={() => seek(offset, true, 0)}><Icon name="play" size={26} /></button>}
@@ -275,7 +283,7 @@ export function Player({ lesson, video: clip, captions, image }: Playback) {
         </div>
         <aside aria-label="Navigate the recording">
           <div className="switch" role="group" aria-label="Browse by">
-            <button aria-pressed={tab === 'cues'} onClick={() => setTab('cues')}>
+            <button disabled={!moments.length} aria-pressed={tab === 'cues'} onClick={() => setTab('cues')}>
               <Icon name="cue" />Moments <span>{moments.length}</span>
             </button>
             <button aria-pressed={tab === 'transcript'} onClick={() => setTab('transcript')}>
@@ -313,6 +321,13 @@ export function Player({ lesson, video: clip, captions, image }: Playback) {
           </div>}
         </aside>
       </div>
+      {isPrivate(lesson) && <section className="privateNote">
+        <h3>Source and processing</h3>
+        <p>{lesson.source.credit}</p>
+        <p>Timed English transcript by {lesson.transcript.provenance.engine}. {moments.length > 0 &&
+          <>Visual selections by {lesson.provider.model} through {lesson.provider.route}. </>}
+          Check automatic labels against the recording. Pictures cannot confirm quantities or doneness.</p>
+      </section>}
     </main>
   </>;
 }

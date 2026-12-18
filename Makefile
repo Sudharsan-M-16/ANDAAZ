@@ -87,6 +87,16 @@ sources: source
 replay-eval:
 > $(PY) scripts/benchmark.py replay
 archive: aws-check replay replay-eval
-.PHONY: review review-edit review-jollof review-edit-jollof
-review review-edit review-jollof review-edit-jollof:
-> $(PY) scripts/owner.py $(if $(findstring jollof,$@),--lesson jollof) $(if $(findstring edit,$@),--edit)
+.PHONY: review review-edit review-jollof review-edit-jollof review-private review-edit-private
+review review-edit review-jollof review-edit-jollof review-private review-edit-private:
+> $(PY) scripts/owner.py $(if $(findstring jollof,$@),--lesson jollof) $(if $(findstring private,$@),--lesson private) $(if $(findstring edit,$@),--edit)
+.PHONY: local-check local-process local-viewer
+local-check:
+> $(PY) scripts/ingest.py check
+local-process:
+> HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 30m $(PY) scripts/ingest.py process
+local-viewer: frontend-ready
+> $(PY) scripts/ingest.py viewer
+.PHONY: local-smoke
+local-smoke: frontend-ready
+> $(PY) scripts/ingest.py smoke

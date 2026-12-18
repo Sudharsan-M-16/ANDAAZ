@@ -5,9 +5,11 @@ import sys
 from pathlib import Path
 from uuid import uuid4
 
+from ingest import existing
 from pydantic import ValidationError
 
 from andaaz.evidence import Result
+from andaaz.local import LocalLesson
 from andaaz.pipeline import SNAPSHOT
 from andaaz.review import Edit, Journal, Measurement
 
@@ -40,11 +42,15 @@ def collect(revision: int) -> Edit:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--lesson", choices=tuple(SOURCES), default="mugu")
+    parser.add_argument("--lesson", choices=(*SOURCES, "private"), default="mugu")
     parser.add_argument("--edit", action="store_true", help="prompt locally, then ask to append")
     args = parser.parse_args()
     try:
-        result = Result.model_validate_json(SOURCES[args.lesson].read_bytes())
+        result = (
+            LocalLesson.model_validate_json((existing() / "result.json").read_bytes())
+            if args.lesson == "private"
+            else Result.model_validate_json(SOURCES[args.lesson].read_bytes())
+        )
         journal = Journal(result, Path("data/jobs/reviews"))
         revision = len(journal.history())
         print(journal.describe())

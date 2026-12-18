@@ -160,6 +160,8 @@ th:last-child,td:last-child { color:var(--clay); font-weight:600; }
 .pair button img { display:block; width:100%; border-radius:10px; }
 .pair button span { display:flex; align-items:center; justify-content:space-between; min-height:44px; font-size:16px; }
 .pair button:hover span { color:var(--clay); text-decoration:underline; }
+.privateNote { margin:32px 0; padding:20px 0; border-top:1px solid var(--line); overflow-wrap:anywhere; }
+.privateNote p { max-width:85ch; margin:8px 0; line-height:1.6; color:var(--muted); }
 @media(max-width:660px) {
   .pair { grid-template-columns:1fr; gap:6px; }
   .pairMode button { font-size:14px; }

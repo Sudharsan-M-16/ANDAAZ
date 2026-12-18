@@ -31,6 +31,13 @@ export type Lesson = {
   moments: Moment[];
 };
 
+export type PersonalLesson = Omit<Lesson, 'source'> & {
+  source: {
+    role: 'private'; description: 'Private recording'; dish: string;
+    credit: string; sha256: string; start_ms: 0; end_ms: number;
+  }
+};
+
 const headings = {
   fry: 'Fry', hydrate: 'Add water', soften: 'Boil until soft', stir: 'Stir in',
   mix: 'Mix', thicken: 'Watch for thickening', season: 'Add the spices',
@@ -81,7 +88,7 @@ export type Folder = keyof typeof checksums;
 export function folderOf(lesson: Lesson): Folder {
   return lesson.source.role === 'evaluation' ? 'held-out' : 'lesson';
 }
-export type Playback = { lesson: Lesson; video: string; captions?: string; image: (frame: Frame) => string };
+export type Playback<T = Lesson> = { lesson: T; video: string; captions?: string; image: (frame: Frame) => string };
 
 export function leadIn(moment: Moment, line: Line, start: number) {
   return Math.max(start, (selectedFrame(moment)?.at_ms ?? line.start_ms) - 2000);
@@ -176,13 +183,33 @@ function supportedAmounts(amounts: Amount[], text: string) {
 // values here too. Use only catalog URLs and numeric, in-clip frame paths.
 export function readLesson(input: unknown): Lesson {
   const lesson = input as Lesson;
-  const { transcript, moments, provider } = lesson;
+  const { transcript } = lesson;
   const source = lesson.source.role === 'evaluation' ? evaluation : development;
-  check(lesson.schema_version === 1 && isDigest(lesson.video_sha256)
+  check(lesson.source.role === source.role
     && lesson.source.sha256 === source.sha256
     && lesson.source.start_ms === source.start_ms && lesson.source.end_ms === source.end_ms
     && lesson.source.license.id === source.license.id && lesson.source.license.status === 'verified'
-    && lesson.source.creator === source.creator && transcript.source_sha256 === source.sha256
+    && lesson.source.creator === source.creator && transcript.source_sha256 === source.sha256);
+  validateContent(lesson);
+  return { ...lesson, source };
+}
+
+export function readPersonal(input: unknown): PersonalLesson {
+  const lesson = input as PersonalLesson;
+  const { source } = lesson;
+  check(source.role === 'private' && source.description === 'Private recording'
+    && source.start_ms === 0 && Number.isInteger(source.end_ms)
+    && source.end_ms >= 30000 && source.end_ms <= 180000
+    && isDigest(source.sha256) && [source.credit, source.dish].every(value =>
+      typeof value === 'string' && value.length <= 400 && value.trim().length > 0));
+  validateContent(lesson);
+  return lesson;
+}
+
+function validateContent(lesson: Lesson | PersonalLesson) {
+  const { transcript, moments, provider, source } = lesson;
+  check(lesson.schema_version === 1 && isDigest(lesson.video_sha256)
+    && transcript.source_sha256 === source.sha256
     && transcript.provenance.kind === 'asr' && transcript.provenance.engine === 'faster-whisper'
     && provider.model === 'qwen3-vl:4b-instruct' && provider.route === 'strands-agents 1.70.0 / Ollama'
     && provider.digest === '84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318');
@@ -195,7 +222,7 @@ export function readLesson(input: unknown): Lesson {
       && typeof line.text === 'string' && !!line.text.trim() && line.text.length <= 500);
     end = line.end_ms;
   }
-  check(Array.isArray(moments) && moments.length > 0 && moments.length <= 9);
+  check(Array.isArray(moments) && (moments.length > 0 || source.role === 'private') && moments.length <= 9);
   let previous = -1;
   for (const moment of moments) {
     const index = moment.utterance_index;
@@ -220,5 +247,4 @@ export function readLesson(input: unknown): Lesson {
         (answer.kind === 'unavailable' && ['timeout', 'invalid_response', 'provider_error'].includes(answer.reason)));
     }
   }
-  return { ...lesson, source };
 }

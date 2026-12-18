@@ -2,7 +2,7 @@ import { expect, test } from 'vitest';
 import { renderToStaticMarkup } from 'react-dom/server';
 import recorded from '../../docs/evaluation/phase1-result.json';
 import { App, Player } from './App';
-import { amountUnknown, clock, earlierFrame, heading, leadIn, readLesson, selectedFrame } from './lesson';
+import { amountUnknown, clock, earlierFrame, heading, leadIn, readLesson, readPersonal, selectedFrame } from './lesson';
 import fieldTest from '../../evals/results/result.json';
 import type { Lesson } from './lesson';
 
@@ -87,4 +87,22 @@ test.each(invalid)('refuses %s', (_, change) => {
   const edited = structuredClone(readLesson(recorded));
   change(edited);
   expect(() => readLesson(edited)).toThrow();
+});
+
+test('private files keep rights, typed text and no public routes even with no detected cue', () => {
+  const lesson = readLesson(recorded);
+  const local = {
+    ...lesson, moments: [], source: {
+      role: 'private', description: 'Private recording', credit: 'Owner <script>invalid()</script>',
+      sha256: lesson.source.sha256, start_ms: 0, end_ms: 64000, dish: 'Sample',
+    }
+  };
+  expect(() => readLesson(local)).toThrow();
+  expect(() => readPersonal(lesson)).toThrow();
+  const html = renderToStaticMarkup(<Player lesson={readPersonal(local)} video="blob:private"
+    image={() => 'blob:private'} captions="blob:cc" />);
+  expect(html).toContain('Private lesson');
+  expect(html).toContain('No visual cues');
+  expect(html).toContain('&lt;script&gt;');
+  expect(html).not.toMatch(/<a |<script>|CC BY|href=|\/lesson\//);
 });

@@ -1,0 +1,58 @@
+{
+  "additionalProperties": false,
+  "description": "A separate local record. The operator is responsible for verifying authority.",
+  "properties": {
+    "authority": {
+      "enum": [
+        "owner",
+        "licensed"
+      ],
+      "title": "Authority",
+      "type": "string"
+    },
+    "local_processing": {
+      "const": true,
+      "title": "Local Processing",
+      "type": "boolean"
+    },
+    "public_use": {
+      "const": false,
+      "title": "Public Use",
+      "type": "boolean"
+    },
+    "permission_ref": {
+      "maxLength": 400,
+      "pattern": "^[^\\p{C}\\p{Zl}\\p{Zp}\\s][^\\p{C}\\p{Zl}\\p{Zp}]*$",
+      "title": "Permission Ref",
+      "type": "string"
+    },
+    "sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Sha256",
+      "type": "string"
+    },
+    "dish": {
+      "maxLength": 400,
+      "pattern": "^[^\\p{C}\\p{Zl}\\p{Zp}\\s][^\\p{C}\\p{Zl}\\p{Zp}]*$",
+      "title": "Dish",
+      "type": "string"
+    },
+    "credit": {
+      "maxLength": 400,
+      "pattern": "^[^\\p{C}\\p{Zl}\\p{Zp}\\s][^\\p{C}\\p{Zl}\\p{Zp}]*$",
+      "title": "Credit",
+      "type": "string"
+    }
+  },
+  "required": [
+    "authority",
+    "local_processing",
+    "public_use",
+    "permission_ref",
+    "sha256",
+    "dish",
+    "credit"
+  ],
+  "title": "Permit",
+  "type": "object"
+}
