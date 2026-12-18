@@ -1,2 +1,6 @@
 import { defineConfig } from '@playwright/test';
-export default defineConfig({ testDir: './e2e', use: { baseURL: 'http://127.0.0.1:4173' }, webServer: { command: 'npm run dev -- --port 4173 --strictPort', url: 'http://127.0.0.1:4173', reuseExistingServer: false } });
+export default defineConfig({
+  testDir: './e2e',
+  use: { baseURL: 'http://127.0.0.1:4172' },
+  globalSetup: './e2e/start.ts',
+});

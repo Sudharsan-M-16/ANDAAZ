@@ -28,7 +28,7 @@ test('malformed data cannot render an unverified lesson', async ({ page }) => {
 });
 
 if (existsSync('public/lesson/result.json')) {
-  for (const asset of ['clip.webm', 'frame-*.jpg']) {
+  for (const asset of ['clip.webm', 'frame-*.jpg', 'captions.vtt', 'frame-17750.jpg']) {
     test('withholds the lesson on a checksum mismatch in ' + asset, async ({ page }) => {
       await page.route('**/lesson/' + asset, route => route.fulfill({ body: 'incorrect bytes' }));
       const errors = await open(page);
@@ -40,6 +40,7 @@ if (existsSync('public/lesson/result.json')) {
 
   test('plays the real clip and seeks every cue and selected frame', async ({ page }) => {
     const errors = await open(page);
+    await page.getByRole('button', { name: 'Open Mugu Bondibai' }).click();
     const lesson = readLesson(await (await page.request.get('/lesson/result.json')).json());
     const video = page.locator('video');
     await expect(video).toBeVisible();
@@ -72,6 +73,10 @@ if (existsSync('public/lesson/result.json')) {
       await buttons.nth(i).click();
       await expect(page.locator('blockquote')).toHaveText('“' + line.text + '”');
       await expect(buttons.nth(i)).toHaveAttribute('aria-current', 'true');
+      const first = Math.max(0, (selectedFrame(moment)?.at_ms ?? line.start_ms) - lesson.source.start_ms - 2000);
+      await expect.poll(() => video.evaluate((v: HTMLVideoElement, ms) =>
+        v.paused && !v.seeking && Math.abs(v.currentTime * 1000 - ms) < 2, first)).toBe(true);
+      await page.getByRole('button', { name: 'Play utterance at ' + clock(line.start_ms, true) }).click();
       await expect.poll(() => video.evaluate((v: HTMLVideoElement, ms) =>
         !v.paused && !v.seeking && v.currentTime * 1000 >= ms - 5 && v.currentTime * 1000 < ms + 1600,
         line.start_ms - lesson.source.start_ms)).toBe(true);
@@ -111,6 +116,7 @@ if (existsSync('public/lesson/result.json')) {
   test('phone navigation returns to the video without horizontal overflow', async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     const errors = await open(page);
+    await page.getByRole('button', { name: 'Open Mugu Bondibai' }).click();
     await page.getByRole('list', { name: 'Cooking moments' }).getByRole('button').last().click();
     await expect(page.locator('video')).toBeInViewport({ ratio: 0.99 });
     await expect(page.locator('.measures')).toContainText('Amount unknown');

@@ -2,7 +2,7 @@
 
 From the WSL workspace, run `make view-windows`. Keep that terminal running.
 Open **http://127.0.0.1:5174/** in Windows Edge. Press Ctrl+C to stop.
-If needed, prepare the recording with `make source && make replay` first.
+For both recordings, run `make sources && make archive` first.
 This builds the static viewer and uses Windows Node.js on the same machine.
 No account, proxy changes, administrator privileges or firewall changes.
 

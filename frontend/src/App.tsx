@@ -1,8 +1,10 @@
 import { useEffect, useRef, useState } from 'react';
 import { Brand, Icon } from './Icons';
-import { clock, heading, readLesson, selectedFrame, verifyMedia } from './lesson';
-import type { Lesson, Line, Moment, Playback } from './lesson';
+import { amountUnknown, clock, folderOf, heading, leadIn, MissingLesson, openLesson, selectedFrame } from './lesson';
+import type { Frame, Lesson, Line, Moment, Playback } from './lesson';
+import { Archive, Evidence } from './Archive';
 import './style.css';
+import './archive.css';
 
 function Credits({ lesson }: { lesson: Lesson }) {
   const dialog = useRef<HTMLDialogElement>(null);
@@ -23,94 +25,169 @@ function Credits({ lesson }: { lesson: Lesson }) {
       <p><a href={source.commons_url}>Wikimedia Commons</a> · <a href={source.license.evidence_url}>License review</a></p>
       <hr />
       <p className="label">How the lesson was made</p>
-      <p>{transcript.provenance.engine} transcribed the English audio. The words and times may contain errors. Quantities are taken from those words, including approximations.</p>
+      <p>{transcript.provenance.engine} transcribed the English audio. The words and times may contain errors. The app keeps recognized measures as spoken. Unknowns refer only to the highlighted line.</p>
       <p>{provider.model} selected stills and visual descriptions using {provider.route}. A still cannot confirm taste, texture or doneness.</p>
-      <p><a href="/lesson/result.json" download>Download evidence JSON</a></p>
+      <p><a href={'/' + folderOf(lesson) + '/result.json'} download>Download evidence JSON</a></p>
     </dialog>
   </>;
 }
 
-function CueButton({ moment, line, active, image, onSeek }: {
-  moment: Moment; line: Line; active: boolean; image: Playback['image']; onSeek: () => void;
+
+export function Header({ lesson, evidence = false }: { lesson?: Lesson; evidence?: boolean }) {
+  return <header><div className="wrap masthead">
+    <a className="home" href="#cookbook" aria-label="ANDAAZ cookbook"><Brand /></a>
+    <nav aria-label="Main">
+      <a href="#cookbook" aria-current={!lesson && !evidence ? 'page' : undefined}>
+        <Icon name="source" />Cookbook
+      </a>
+      <a href="#evidence" aria-current={evidence ? 'page' : undefined}>
+        <Icon name="eye" />Evidence
+      </a>
+    </nav>
+    {lesson && <Credits lesson={lesson} />}
+  </div></header>;
+}
+
+function CueButton({ moment, line, active, image, onSeek, offset }: {
+  moment: Moment; line: Line; active: boolean; image: Playback['image']; onSeek: () => void; offset: number;
 }) {
   const frame = selectedFrame(moment);
   return <button className="cueButton" aria-current={active ? 'true' : undefined} onClick={onSeek}>
     {frame ? <img className="thumbnail" src={image(frame)} alt="" /> :
       <span className="thumbnail speechOnly"><Icon name="speech" size={28} /></span>}
     <span className="cueText">
-      <span className="cueTime">{clock(line.start_ms)}{!frame && <span>Speech only</span>}</span>
+      <span className="cueTime">{clock((frame?.at_ms ?? line.start_ms) - offset)}
+        {!frame && <span>Speech only</span>}
+      </span>
       <strong>{heading(moment, line.text)}</strong>
     </span>
     <span className="pointer"><Icon name={active ? 'play' : 'forward'} size={active ? 14 : 16} /></span>
   </button>;
 }
 
-function Details({ moment, line, image, seek }: {
+function Inspection({ moment, offset, image, seek }: {
+  moment: Moment; offset: number; image: Playback['image']; seek: (ms: number, play: boolean) => void;
+}) {
+  const dialog = useRef<HTMLDialogElement>(null);
+  const selected = selectedFrame(moment);
+  const [view, setView] = useState<Frame>(selected ?? moment.candidates[0]);
+  const stamp = (f: Frame) => clock(f.at_ms - offset, true);
+  return <>
+    <button className="compare" onClick={() => {
+      document.querySelector('video')?.pause();
+      dialog.current?.showModal();
+    }}>
+      <Icon name="eye" size={17} />Compare {moment.candidates.length} frames<Icon name="forward" size={15} />
+    </button>
+    <dialog className="inspector" ref={dialog} aria-labelledby="compare-title">
+      <div className="dialogTitle"><h2 id="compare-title">Compare frames</h2>
+        <button aria-label="Close comparison" onClick={() => dialog.current?.close()}><Icon name="close" /></button>
+      </div>
+      <p>{selected ? 'The model chose ' + selected.frame_id + '. Compare it with the other two pictures.'
+        : 'The model made no selection. Inspect any picture without changing the result.'}</p>
+      <figure>
+        <img src={image(view)} alt={'Frame ' + view.frame_id + ' from the recording at ' + stamp(view)} />
+        <figcaption><b>{view.frame_id} · {stamp(view)}</b>
+          {selected === view ? 'Model selection' : 'Candidate'}
+        </figcaption>
+      </figure>
+      <div className="strip" role="group" aria-label="Candidate frames">
+        {moment.candidates.map(f => <button key={f.frame_id} aria-pressed={view === f} onClick={() => setView(f)}
+          aria-label={'Inspect ' + f.frame_id + ' · ' + stamp(f) + (selected === f ? ', model selection' : '')}>
+          <img src={image(f)} alt="" /><span>{f.frame_id} · {stamp(f)}</span>
+        </button>)}
+      </div>
+      <button className="jump" onClick={() => { dialog.current?.close(); seek(view.at_ms, false); }}>
+        Show {view.frame_id} in the video <Icon name="forward" />
+      </button>
+    </dialog>
+  </>;
+}
+
+function Details({ moment, line, image, seek, offset, evaluation }: {
   moment: Moment; line: Line; image: Playback['image']; seek: (ms: number, play: boolean) => void;
+  offset: number; evaluation: boolean;
 }) {
   const { alignment, amounts } = moment;
   const frame = selectedFrame(moment);
   const measures = amounts.flatMap(a => a.kind === 'stated' ? [a.quote] : []);
+  const unknown = amountUnknown(moment);
   return <section className="details" aria-label="Cue evidence">
     <div className="evidenceHeader">
       <h3 className="label"><Icon name="speech" />Original speech</h3>
       <span className="auto">Auto-transcribed</span>
-      <button className="stamp" aria-label={'Play utterance at ' + clock(line.start_ms, true)} onClick={() => seek(line.start_ms, true)}>
-        <Icon name="play" size={11} /> Play cue · {clock(line.start_ms)}
+      <button className="stamp" aria-label={'Play cue · ' + clock(line.start_ms - offset) + ' · Play utterance at ' + clock(line.start_ms - offset, true)}
+        onClick={() => seek(line.start_ms, true)}>
+        <Icon name="play" size={11} /> Play cue · {clock(line.start_ms - offset)}
       </button>
     </div>
     <blockquote>“{line.text}”</blockquote>
     <div className="measures">
-      <Icon name="spoon" size={16} />
-      {measures.length ? <span>Spoken {measures.length > 1 ? 'measures' : 'measure'} <b>{measures.join(' · ')}</b></span>
-        : <span>Amount unknown <span className="muted">· No measure identified in this line</span></span>}
+      {!!measures.length && <span><Icon name="spoon" size={16} /> Spoken {measures.length > 1 ? 'measures' : 'measure'} <b>{measures.join(' · ')}</b></span>}
+      {unknown && <span className="unknown"><Icon name="spoon" size={16} /> Amount unknown</span>}
+      {unknown && !measures.length && <span className="muted">No single ingredient amount identified here</span>}
     </div>
-    <div className="observation">
+    <div className={'observation' + (evaluation ? ' caution' : '')}>
       <div>
-        <h3 className="label"><Icon name="eye" />AI observation</h3>
-        <p>{alignment.kind === 'visual' ? alignment.observation :
-          alignment.kind === 'abstain' ? 'No clear visual match. Listen to the original speech.' : 'Visual analysis unavailable.'}</p>
+        <h3 className="label"><Icon name="eye" />{evaluation ? 'Test result · check the picture' : 'AI observation'}</h3>
+        {evaluation && alignment.kind === 'visual' ?
+          <details><summary>Unverified AI description</summary>
+            <p>“{alignment.observation}”</p><small>Descriptions can be wrong. Use the original video.</small>
+          </details>
+          : <p>{alignment.kind === 'visual' ? alignment.observation :
+            alignment.kind === 'abstain' ? 'No clear visual match. Listen to the original speech.' : 'Visual analysis unavailable.'}</p>}
       </div>
       {frame && <button className="frameLink" onClick={() => seek(frame.at_ms, false)}
-        title={'Pause at ' + clock(frame.at_ms, true)} aria-label={'Pause on selected frame at ' + clock(frame.at_ms, true)}>
-        <img alt="" src={image(frame)} /><span>View frame <b>{clock(frame.at_ms)}</b></span>
+        title={'Pause at ' + clock(frame.at_ms - offset, true)}
+        aria-label={'View frame ' + clock(frame.at_ms - offset, true) + ' · Pause on selected frame at ' + clock(frame.at_ms - offset, true)}>
+        <img alt="" src={image(frame)} /><span>View frame <b>{clock(frame.at_ms - offset, true)}</b></span>
       </button>}
     </div>
+    <Inspection moment={moment} offset={offset} image={image} seek={seek} />
   </section>;
 }
 
-export function Player({ lesson, video: clip, image }: Playback) {
+export function Player({ lesson, video: clip, captions, image }: Playback) {
   const { source, moments } = lesson;
+  const offset = source.start_ms;
   const lines = lesson.transcript.utterances;
   const video = useRef<HTMLVideoElement>(null);
-  const [position, setPosition] = useState(source.start_ms);
+  const [position, setPosition] = useState(offset);
   const script = useRef<HTMLDivElement>(null);
   const [tab, setTab] = useState<'cues' | 'transcript'>('cues');
   const [error, setError] = useState('');
   const [started, setStarted] = useState(false);
-  const index = moments.reduce((n, m, i) => lines[m.utterance_index].start_ms <= position ? i : n, 0);
+  const [pinned, setPinned] = useState<number>();
+  const [announcement, announce] = useState('');
+  const [unknownOnly, filterUnknown] = useState(false);
+  const autoIndex = moments.reduce((n, m, i) => lines[m.utterance_index].start_ms <= position ? i : n, 0);
+  const index = pinned ?? autoIndex;
   const current = moments[index];
-
   const spoken = lines.findIndex(line => position >= line.start_ms && position < line.end_ms);
+  const evaluation = folderOf(lesson) === 'held-out';
+  const length = source.end_ms - offset;
+
   useEffect(() => {
     const panel = script.current;
     const row = panel?.querySelector<HTMLElement>('[aria-current="true"]');
     if (!panel || !row) return;
     const { top, bottom } = row.getBoundingClientRect();
     const bounds = panel.getBoundingClientRect();
-    if (top < bounds.top || bottom > bounds.bottom) {
-      panel.scrollTop += top - bounds.top - panel.clientHeight / 3;
-    }
+    if (top < bounds.top || bottom > bounds.bottom) panel.scrollTop += top - bounds.top - panel.clientHeight / 3;
   }, [spoken, tab]);
 
-  function seek(ms: number, play: boolean) {
+  function seek(ms: number, play: boolean, pin = index) {
     const node = video.current;
     if (!node) return;
     setStarted(true);
-    if (node.getBoundingClientRect().top < 0) node.scrollIntoView({ block: 'start' });
+    setPinned(pin);
+    const { top, bottom } = node.getBoundingClientRect();
+    if (top < 0 || bottom > window.innerHeight) node.scrollIntoView({ block: 'start' });
     if (!play) node.pause();
-    node.currentTime = (ms - source.start_ms) / 1000;
+    node.currentTime = (ms - offset) / 1000;
     setPosition(ms);
+    announce((play ? 'Playing ' : 'Paused ') + 'at ' + clock(ms - offset, true) + '. ' +
+      (pin >= 0 && moments[pin] ? 'Moment ' + (pin + 1) + ' evidence shown.' : ''));
     if (play) {
       void node.play().catch((e: unknown) => {
         if (!(e instanceof DOMException && e.name === 'AbortError')) {
@@ -120,23 +197,31 @@ export function Player({ lesson, video: clip, image }: Playback) {
     }
   }
 
-  function clockChanged() {
-    if (video.current) setPosition(source.start_ms + Math.round(video.current.currentTime * 1000));
+  function jump(i: number) {
+    const moment = moments[i];
+    seek(leadIn(moment, lines[moment.utterance_index], offset), false, i);
   }
 
+  function clockChanged() {
+    const node = video.current;
+    if (!node) return;
+    const now = offset + Math.round(node.currentTime * 1000);
+    setPosition(now);
+    if (pinned !== undefined && current) {
+      const line = lines[current.utterance_index];
+      if (now < Math.min(line.start_ms, leadIn(current, line, offset)) - 10 || now >= line.end_ms) setPinned(undefined);
+    }
+  }
   return <>
-    <header><div className="wrap masthead">
-      <Brand /><p>Learn the moment, not just the recipe.</p>
-      <Credits lesson={lesson} />
-    </div></header>
+    <Header lesson={lesson} />
     <main className="wrap">
       <div className="intro">
         <div>
-          <p className="label origin">{source.description}</p>
+          <p className="label origin">{source.description}{evaluation && ' · Field test'}</p>
           <h2>{source.dish}</h2>
         </div>
         <div className="byline">
-          <span><Icon name="clock" size={16} />{clock(source.end_ms - source.start_ms)} excerpt</span>
+          <span><Icon name="clock" size={16} />{clock(length)} excerpt</span>
           <span>Video by <a href={source.original_url} target="_blank" rel="noreferrer">{source.creator}</a></span>
           <a href={source.license.url} target="_blank" rel="noreferrer">CC BY 3.0</a>
         </div>
@@ -147,14 +232,25 @@ export function Player({ lesson, video: clip, image }: Playback) {
             <video ref={video} controls playsInline preload="auto" aria-label={source.dish + ' cooking excerpt'}
               src={clip} onTimeUpdate={clockChanged} onSeeked={clockChanged}
               onPlay={() => { setStarted(true); setError(''); }}
-              onError={() => setError('Video unavailable. Rebuild the local lesson with make replay.')}>
-              <track kind="captions" src="/lesson/captions.vtt" label="English (automatic)" srcLang="en" />
+              onError={() => setError('Video unavailable. Rebuild the local lessons with make archive.')}>
+              <track kind="captions" src={captions ?? '/' + folderOf(lesson) + '/captions.vtt'} label="English (automatic)" srcLang="en" />
             </video>
             {!started && !error && <button className="heroPlay" aria-label="Play recording"
-              onClick={() => seek(source.start_ms, true)}><Icon name="play" size={26} /></button>}
+              onClick={() => seek(offset, true, 0)}><Icon name="play" size={26} /></button>}
           </div>
           {error && <p role="alert">{error}</p>}
-          <Details moment={current} line={lines[current.utterance_index]} image={image} seek={seek} />
+          <span aria-live="polite" className="sr">{announcement}</span>
+          <div className="timeline" role="group" aria-label="Moment timeline">
+            {moments.map((m, i) => {
+              const ms = (selectedFrame(m)?.at_ms ?? lines[m.utterance_index].start_ms) - offset;
+              return <button key={i} className="tick" title={clock(ms, true)}
+                aria-label={'Moment ' + (i + 1) + ' at ' + clock(ms, true)} aria-current={index === i ? 'true' : undefined}
+                onClick={() => jump(i)}>{i+1}</button>;
+            })}
+          </div>
+          {current ? <Details key={index} moment={current} line={lines[current.utterance_index]} image={image}
+            seek={seek} offset={offset} evaluation={evaluation} /> :
+            <p>No visual cues found. Read the timed transcript.</p>}
         </div>
         <aside aria-label="Navigate the recording">
           <div className="switch" role="group" aria-label="Browse by">
@@ -165,21 +261,31 @@ export function Player({ lesson, video: clip, image }: Playback) {
               <Icon name="transcript" />Transcript
             </button>
           </div>
-          {tab === 'cues' ? <ol className="cues" aria-label="Cooking moments">
-            {moments.map((moment, i) => {
-              const line = lines[moment.utterance_index];
-              return <li key={line.start_ms}>
-                <CueButton moment={moment} line={line} active={i === index} image={image}
-                  onSeek={() => seek(line.start_ms, true)} />
-              </li>;
-            })}
-          </ol> : <div className="transcript" ref={script}>
+          {tab === 'cues' ? <>
+            <div className="toolbar">
+              <span>Pause before a cue</span>
+              <button aria-pressed={unknownOnly} onClick={() => filterUnknown(!unknownOnly)}>
+                {unknownOnly ? 'Show all' : 'Unknown amounts · ' + moments.filter(amountUnknown).length}
+              </button>
+            </div>
+            <ol className="cues" aria-label="Cooking moments">
+              {moments.map((moment, i) => {
+                if (unknownOnly && !amountUnknown(moment)) return null;
+                const line = lines[moment.utterance_index];
+                return <li key={line.start_ms}>
+                  <CueButton moment={moment} line={line} active={i === index} image={image}
+                    offset={offset} onSeek={() => jump(i)} />
+                </li>;
+              })}
+            </ol>
+            {evaluation && <p className="fieldNote">Some instructions have no card. Browse the full transcript or <a href="#evidence">see the comparison</a>.</p>}
+          </> : <div className="transcript" ref={script}>
             <p>Original speech · Automatic transcript</p>
             <ol aria-label="Timed transcript">
               {lines.map((line, i) => <li key={line.start_ms}>
-                <button onClick={() => seek(line.start_ms, true)}
+                <button onClick={() => { seek(line.start_ms, true); setPinned(undefined); }}
                   aria-current={spoken === i ? 'true' : undefined}>
-                  <span>{clock(line.start_ms)}</span>{line.text}
+                  <span>{clock(line.start_ms - offset)}</span>{line.text}
                 </button>
               </li>)}
             </ol>
@@ -190,27 +296,37 @@ export function Player({ lesson, video: clip, image }: Playback) {
   </>;
 }
 
+function readPage() { return window.location.hash.slice(1); }
+
 export function App() {
   const [playback, setPlayback] = useState<Playback>();
+  const [second, setSecond] = useState<Playback>();
   const [message, setMessage] = useState('Opening the local recording…');
+  const [issue, setIssue] = useState('');
+  const [page, setPage] = useState(typeof window === 'undefined' ? '' : readPage);
   useEffect(() => {
     const controller = new AbortController();
+    function go() {
+      setPage(readPage());
+      window.scrollTo(0,0);
+    }
+    window.addEventListener('hashchange', go);
+    const error = (e: unknown) => e instanceof MissingLesson ?
+      'Local playback is not configured. Run make sources and make archive, then reload.' :
+      'The lesson could not be verified. Run make archive to rebuild it.';
     async function load() {
-      try {
-        const response = await fetch('/lesson/result.json', { signal: controller.signal, cache: 'no-store' });
-        if (response.status === 404 || response.headers.get('Content-Type')?.includes('text/html')) {
-          setMessage('Local playback is not configured. Run make source and make replay, then reload.');
-          return;
-        }
-        if (!response.ok) throw new Error('Missing result');
-        setPlayback(await verifyMedia(readLesson(await response.json()), controller.signal));
-      } catch {
-        if (!controller.signal.aborted) setMessage('The lesson could not be verified. Run make replay to rebuild it.');
-      }
+      try { setPlayback(await openLesson('lesson', controller.signal)); }
+      catch (e) { if (!controller.signal.aborted) setMessage(error(e)); return; }
+      try { setSecond(await openLesson('held-out', controller.signal)); }
+      catch (e) { if (!controller.signal.aborted) setIssue(error(e)); }
     }
     void load();
-    return () => controller.abort();
+    return () => { controller.abort(); window.removeEventListener('hashchange', go); };
   }, []);
-  if (playback) return <Player {...playback} />;
-  return <main className="wrap empty"><Brand /><p role="status">{message}</p></main>;
+  if (!playback) return <main className="wrap empty"><Brand /><p role="status">{message}</p>
+    {!message.startsWith('Opening') && <a href="./">Retry after setup</a>}</main>;
+  if (page === 'lesson') return <Player key="lesson" {...playback} />;
+  if (page === 'held-out' && second) return <Player key="held-out" {...second} />;
+  if (page === 'evidence') return <><Header evidence /><Evidence first={playback} second={second} /></>;
+  return <><Header /><Archive first={playback} second={second} issue={issue} /></>;
 }

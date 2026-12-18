@@ -10,7 +10,7 @@ const types = {
   html: 'text/html', css: 'text/css', js: 'text/javascript', json: 'application/json',
   jpg: 'image/jpeg', webm: 'video/webm', vtt: 'text/vtt', txt: 'text/plain',
 };
-const asset = /^\/(index\.html|assets\/[-\w]+\.(css|js)|lesson\/(clip\.webm|captions\.vtt|CREDITS\.txt|result\.json|frame-\d+\.jpg))$/;
+const asset = /^\/(index\.html|assets\/[-\w]+\.(css|js)|(?:lesson|held-out)\/(clip\.webm|captions\.vtt|CREDITS\.txt|result\.json|frame-\d+\.jpg))$/;
 
 function checked(path) {
   let location = root;

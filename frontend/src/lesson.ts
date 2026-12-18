@@ -1,9 +1,11 @@
-import source from '../../data/sources/mugu-bondibai.json' with { type: 'json' };
+import development from '../../data/sources/mugu-bondibai.json' with { type: 'json' };
+import evaluation from '../../data/sources/jollof.json' with { type: 'json' };
+import checksums from '../../data/playback.json' with { type: 'json' };
 import observations from '../../data/visual-observations.json' with { type: 'json' };
 import patterns from '../../data/measure-patterns.json' with { type: 'json' };
 
 export type Line = { start_ms: number; end_ms: number; text: string };
-type Frame = { frame_id: string; at_ms: number; source_sha256: string; sha256: string };
+export type Frame = { frame_id: string; at_ms: number; source_sha256: string; sha256: string };
 type Amount = { kind: 'stated'; quote: string } | { kind: 'unknown' };
 type Alignment = { kind: 'visual'; frame_id: string; observation: string }
   | { kind: 'abstain' | 'unavailable'; reason: string };
@@ -18,14 +20,14 @@ export type Moment = {
 
 export type Lesson = {
   schema_version: 1;
-  source: typeof source;
+  source: typeof development;
   video_sha256: string;
   transcript: {
     source_sha256: string;
     provenance: { kind: 'asr'; engine: string; version: string };
     utterances: Line[];
   };
-  provider: { route: string; model: string };
+  provider: { route: string; model: string; digest: string };
   moments: Moment[];
 };
 
@@ -36,6 +38,10 @@ const headings = {
 };
 
 export function heading(moment: Moment, text: string) {
+  if (moment.cue === 'action' || (moment.cue === 'fry' && !/^.*\bfry the \w+/i.test(text))) {
+    const part = text.split(/[.!?]|\s+and\s+(stir|saut[eé]|mix)\b/i)[0].trim();
+    return part.length <= 52 ? part : part.slice(0, 48).trimEnd() + '…';
+  }
   const phrase = text.match(/\b(fry the \w+|stir in the \w+)\b/i)?.[0];
   if (phrase && phrase.toLowerCase().startsWith(moment.cue)) {
     return phrase[0].toUpperCase() + phrase.slice(1);
@@ -60,30 +66,65 @@ export function selectedFrame(moment: Moment) {
     ? moment.candidates.find(frame => frame.frame_id === answer.frame_id) : undefined;
 }
 
-export type Playback = { lesson: Lesson; video: string; image: (frame: Frame) => string };
+export type Folder = keyof typeof checksums;
+export function folderOf(lesson: Lesson): Folder {
+  return lesson.source.role === 'evaluation' ? 'held-out' : 'lesson';
+}
+export type Playback = { lesson: Lesson; video: string; captions?: string; image: (frame: Frame) => string };
+
+export function leadIn(moment: Moment, line: Line, start: number) {
+  return Math.max(start, (selectedFrame(moment)?.at_ms ?? line.start_ms) - 2000);
+}
+
+export function amountUnknown(moment: Moment) {
+  return moment.amounts.every(a => a.kind === 'unknown' || /\b(minutes?|seconds?|hours?|degrees?)\b/i.test(a.quote));
+}
+
+function integrity(digest: string) {
+  const bytes = Array.from({ length: 32 }, (_, i) => parseInt(digest.slice(2 * i, 2 * i + 2), 16));
+  return 'sha256-' + btoa(String.fromCharCode(...bytes));
+}
+
+export class MissingLesson extends Error {}
+
+export async function openLesson(folder: Folder, signal: AbortSignal) {
+  const response = await fetch('/' + folder + '/result.json', { signal, cache: 'no-store', redirect: 'error' });
+  if (response.status === 404 || response.headers.get('Content-Type')?.includes('text/html')) throw new MissingLesson();
+  check(response.ok);
+  const bytes = await response.arrayBuffer();
+  check(bytes.byteLength < 1000000);
+  const hash = await crypto.subtle.digest('SHA-256', bytes);
+  check('sha256-' + btoa(String.fromCharCode(...new Uint8Array(hash))) === integrity(checksums[folder]['result.json']));
+  const lesson = readLesson(JSON.parse(new TextDecoder().decode(bytes)));
+  check(folderOf(lesson) === folder);
+  return verifyMedia(lesson, signal);
+}
 
 // Use the exact bytes checked by Fetch. A stale or partially copied lesson must
 // never pair a valid observation with the wrong photograph or recording.
 export async function verifyMedia(lesson: Lesson, signal: AbortSignal): Promise<Playback> {
+  const folder = folderOf(lesson);
   async function checked(path: string, digest: string) {
-    const bytes = Array.from({ length: 32 }, (_, i) => parseInt(digest.slice(2 * i, 2 * i + 2), 16));
-    const response = await fetch('/lesson/' + path, {
-      integrity: 'sha256-' + btoa(String.fromCharCode(...bytes)),
+    const response = await fetch('/' + folder + '/' + path, {
+      integrity: integrity(digest),
       cache: 'no-store', redirect: 'error', signal,
     });
     check(response.ok);
     return response.blob();
   }
-  const frames = lesson.moments.flatMap(moment => selectedFrame(moment) ?? []);
-  const [clip, ...stills] = await Promise.all([
+  const frames = lesson.moments.flatMap(moment => moment.candidates);
+  const [clip, track, ...stills] = await Promise.all([
     checked('clip.webm', lesson.video_sha256),
+    checked('captions.vtt', checksums[folder]['captions.vtt']),
     ...frames.map(frame => checked('frame-' + frame.at_ms + '.jpg', frame.sha256)),
   ]);
   signal.throwIfAborted();
   const video = URL.createObjectURL(clip);
+  const captions = URL.createObjectURL(track);
   const images = new Map(frames.map((frame, i) => [frame, URL.createObjectURL(stills[i])]));
   signal.addEventListener('abort', () => {
     URL.revokeObjectURL(video);
+    URL.revokeObjectURL(captions);
     images.forEach(url => URL.revokeObjectURL(url));
   }, { once: true });
   function image(frame: Frame) {
@@ -91,7 +132,7 @@ export async function verifyMedia(lesson: Lesson, signal: AbortSignal): Promise<
     if (!url) throw new Error('Missing verified frame');
     return url;
   }
-  return { lesson, video, image };
+  return { lesson, video, captions, image };
 }
 
 function check(condition: boolean) {
@@ -125,13 +166,15 @@ function supportedAmounts(amounts: Amount[], text: string) {
 export function readLesson(input: unknown): Lesson {
   const lesson = input as Lesson;
   const { transcript, moments, provider } = lesson;
+  const source = lesson.source.role === 'evaluation' ? evaluation : development;
   check(lesson.schema_version === 1 && isDigest(lesson.video_sha256)
     && lesson.source.sha256 === source.sha256
     && lesson.source.start_ms === source.start_ms && lesson.source.end_ms === source.end_ms
     && lesson.source.license.id === source.license.id && lesson.source.license.status === 'verified'
     && lesson.source.creator === source.creator && transcript.source_sha256 === source.sha256
     && transcript.provenance.kind === 'asr' && transcript.provenance.engine === 'faster-whisper'
-    && typeof provider.model === 'string' && typeof provider.route === 'string');
+    && provider.model === 'qwen3-vl:4b-instruct' && provider.route === 'strands-agents 1.70.0 / Ollama'
+    && provider.digest === '84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318');
   const lines = transcript.utterances;
   check(Array.isArray(lines) && lines.length > 0 && lines.length <= 200);
   let end = source.start_ms;

@@ -2,7 +2,8 @@ import { expect, test } from 'vitest';
 import { renderToStaticMarkup } from 'react-dom/server';
 import recorded from '../../docs/evaluation/phase1-result.json';
 import { App, Player } from './App';
-import { clock, heading, readLesson, selectedFrame } from './lesson';
+import { amountUnknown, clock, heading, leadIn, readLesson, selectedFrame } from './lesson';
+import fieldTest from '../../evals/results/result.json';
 import type { Lesson } from './lesson';
 
 test('does not imply readiness or show controls before loading a lesson', () => {
@@ -32,9 +33,30 @@ test('renders the actual validated lesson and preserves approximations', () => {
   expect(heading(lesson.moments[1], 'Add water.')).toBe('Add water');
 });
 
+test('distinguishes a measured duration from a missing ingredient amount', () => {
+  const lesson = readLesson(recorded);
+  expect(lesson.moments.filter(amountUnknown)).toHaveLength(5);
+  expect(lesson.moments[4].amounts).toEqual([{ kind: 'stated', quote: 'a minute' }]);
+  expect(leadIn(lesson.moments[4], lesson.transcript.utterances[8], 0)).toBe(42300);
+  expect(leadIn(lesson.moments[1], lesson.transcript.utterances[5], 0)).toBe(28750);
+});
+
+test('renders the second licensed excerpt with the correct source and an explicit warning', () => {
+  const lesson = readLesson(fieldTest);
+  expect(lesson.source.start_ms).toBe(119000);
+  const html = renderToStaticMarkup(<Player lesson={lesson} video="/held-out/clip.webm"
+    image={frame => '/held-out/frame-' + frame.at_ms + '.jpg'} />);
+  expect(html).toContain('africaricecenter');
+  expect(html).toContain('Unverified AI description');
+  expect(html).toContain('/held-out/captions.vtt');
+  expect(html).toContain('0:06.750');
+});
+
 const invalid: [string, (lesson: Lesson) => void][] = [
   ['source mismatch', x => { x.source.sha256 = '0'.repeat(64); }],
   ['unverified license', x => { x.source.license.status = 'pending'; }],
+  ['mislabeled SDK', x => { x.provider.route = 'some other SDK'; }],
+  ['wrong model', x => { x.provider.digest = '1'.repeat(64); }],
   ['fabricated frame', x => { x.moments[0].alignment = { kind: 'visual', frame_id: 'D', observation: 'Bubbles cover the surface.' }; }],
   ['wrong time', x => { x.moments[1].candidates[1].at_ms = -1; }],
   ['time inside utterance but off sampled grid', x => { x.moments[1].candidates[1].at_ms += 1; }],

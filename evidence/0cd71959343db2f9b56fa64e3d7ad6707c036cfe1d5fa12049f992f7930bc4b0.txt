@@ -1,0 +1,30 @@
+cd frontend && npm run smoke
+
+> andaaz-ui@0.1.0 smoke
+> playwright test
+
+
+Running 12 tests using 2 workers
+
+  ✓   1 e2e/smoke.spec.ts:13:1 › a checkout without a local lesson exposes honest readiness and no media controls (319ms)
+  ✓   3 e2e/smoke.spec.ts:24:1 › malformed data cannot render an unverified lesson (143ms)
+  ✓   4 e2e/smoke.spec.ts:39:5 › withholds the lesson on a checksum mismatch in clip.webm (155ms)
+  ✓   5 e2e/smoke.spec.ts:39:5 › withholds the lesson on a checksum mismatch in frame-*.jpg (222ms)
+  ✓   6 e2e/smoke.spec.ts:39:5 › withholds the lesson on a checksum mismatch in captions.vtt (149ms)
+  ✓   7 e2e/smoke.spec.ts:39:5 › withholds the lesson on a checksum mismatch in frame-17750.jpg (232ms)
+  ✓   2 e2e/archive.spec.ts:20:5 › keyboard archive, evidence and candidate navigation at 360 (2.7s)
+  ✓   8 e2e/smoke.spec.ts:51:3 › plays the real clip and seeks every cue and selected frame (3.5s)
+  ✓   9 e2e/archive.spec.ts:20:5 › keyboard archive, evidence and candidate navigation at 1380 (2.5s)
+  ✓  10 e2e/smoke.spec.ts:143:3 › phone navigation returns to the video without horizontal overflow (709ms)
+  ✓  11 e2e/archive.spec.ts:99:3 › field test keeps the 119 s source offset out of clip-local controls (2.4s)
+  ✓  12 e2e/archive.spec.ts:142:3 › a damaged optional excerpt never renders or takes away the original (607ms)
+
+  12 passed (9.0s)
+(node:99140) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:99141) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:99141) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:99140) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)

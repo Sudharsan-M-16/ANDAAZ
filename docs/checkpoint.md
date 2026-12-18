@@ -47,6 +47,6 @@ dependencies, acceptance criteria and the next task.
 
 ## Competition build
 
-Windows and the mandatory AWS gate passed. [One Jollof trial](evaluation/report.md) completed from 595e761, labels and outputs sealed. No second trial. Use make score locally or make study-check for the saved run. Keep every failure visible, especially the incorrect grains description. Next implement the two-recording player, recorded trace, owner review, accessibility and browser checks.
+[Windows playback](windows.md), [mandatory Strands evidence](evaluation/aws-execution.md) and [one provisional Jollof trial](evaluation/report.md) verified. Keep the blind freeze at 595e761. Never rerun the held-out inference. The technical view and both lessons use the recorded outputs. From a clean checkout run `make setup`, `make sources`, `make archive`, then `make view` or `make view-windows`. The local archive is read-only. Owner review remains in progress.
 
 **Next task** — p2-player. See [registry](tasks.json).

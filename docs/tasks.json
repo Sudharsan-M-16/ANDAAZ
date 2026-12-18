@@ -110,7 +110,8 @@
       ],
       "requirement": "Make the archive, evidence player and corrections usable on desktop and mobile",
       "acceptance": "Real Playwright flows, keyboard, frame inspection, 2 s lead-in, amounts, attribution and local review history",
-      "evidence": "frontend/"
+      "evidence": "frontend/e2e/, evidence/0cd71959343db2f9b56fa64e3d7ad6707c036cfe1d5fa12049f992f7930bc4b0.txt, evidence/5f2bf16429f42a5dbd7801ceeb4d28edf89fd2095198fa7bbadf55474186c1d0.txt",
+      "result": "12 Chromium passes after fixing the loopback startup race, native Windows Edge confirms playback. Axe labels corrected. 20 local PNGs include mobile, desktop, comparison and execution proof. Private owner review still pending."
     },
     {
       "id": "p2-trace",
