@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' file:; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>ANDAAZ · Winter Hacks screening</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--paper:#faf8f1;--ink:#203e33;--accent:#973f28;--line:#d8d4c7}
+body{background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif;margin:0 auto;padding:0 clamp(18px,4vw,64px);max-width:1500px}
+h1,h2,p,figure{margin:0}
+h1,h2,.brand{font:normal clamp(1.65rem,3vw,2.5rem)/1.12 Georgia,serif;letter-spacing:-.025em;text-wrap:balance}
+header,footer{display:flex;justify-content:space-between;gap:14px;align-items:center;flex-wrap:wrap;padding:22px 0}
+header{border-bottom:1px solid var(--line)}
+.brand{font-size:1.6rem;letter-spacing:.09em;font-weight:bold}
+.kicker{font-size:.76rem;text-transform:uppercase;letter-spacing:.11em;font-weight:680;color:var(--accent)}
+main{padding:28px 0 0}
+.watch{display:grid;grid-template-columns:minmax(0,2.35fr) minmax(300px,1fr);align-items:start;gap:clamp(24px,3vw,48px)}
+figure{position:sticky;top:12px}
+video{display:block;width:100%;aspect-ratio:16/9;background:#203e33;border-radius:8px}
+figcaption{display:flex;flex-wrap:wrap;gap:4px 22px;padding-top:12px;font-size:.9rem}
+button,a{color:var(--accent);font:inherit}
+a{text-underline-offset:.23em}
+a:hover,button:hover{color:#62220f}
+button:focus-visible,a:focus-visible,video:focus-visible{outline:3px solid #385b82;outline-offset:3px}
+button{display:flex;gap:12px;width:100%;align-items:center;background:none;border:0;border-bottom:1px solid var(--line);min-height:48px;cursor:pointer;padding:8px;text-align:left;color:var(--ink)}
+button[aria-current]{background:#e6ecdf;font-weight:650}
+button:hover{background:#f2e5d8}
+time{display:inline-block;min-width:3rem;font-size:.86rem;font-variant-numeric:tabular-nums;color:var(--accent)}
+h1{margin:8px 0 18px}
+h2{font-size:1.52rem;margin:6px 0 12px}
+p,footer{color:#514e46}
+.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;padding:26px 0;margin-top:32px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+nav{display:flex;flex-wrap:wrap;gap:0 18px;margin-top:10px}
+nav a,figcaption a{display:inline-flex;align-items:center;min-height:44px}
+footer{font-size:.92rem;align-items:baseline}
+code{overflow-wrap:anywhere;color:#254d3d;font-size:.93em}
+#error{color:var(--accent);font-weight:600}
+@media(max-width:920px){
+ .watch,.tools{display:block}figure{position:static}.tools section+section{margin-top:24px}
+ .chapters{margin-top:10px}h1{font-size:1.9rem}header{padding:15px 0;gap:6px}
+ main{padding-top:18px}figcaption{gap:0 16px;font-size:.87rem;padding-top:2px}
+}
+</style>
+</head>
+<body>
+<header><span class="brand">ANDAAZ</span><span class="kicker">Winter Hacks 2026 · Local screening</span></header>
+<main>
+<div class="watch">
+<figure>
+<video poster="thumbnail.jpg" controls playsinline preload="metadata" aria-label="ANDAAZ competition film with English captions" src="ANDAAZ.mp4"></video>
+<figcaption>
+<a href="ANDAAZ.mp4">Open MP4 · 2:53</a>
+<a href="ANDAAZ.en.srt" download>English captions</a>
+<a href="thumbnail.jpg" download>Thumbnail</a>
+</figcaption>
+<p hidden id="error" role="alert">This browser could not play the film. Open ANDAAZ.mp4 in an H.264 player and use the times alongside it.</p>
+</figure>
+<section class="chapters" aria-labelledby="heading">
+<span class="kicker">The film · 02:53.2</span>
+<h1 id="heading">Learn the moment, not just the recipe.</h1>
+<button data-t="0" aria-current="true"><time>0:00</time>What does “thicken” look like?</button>
+<button data-t="20.8"><time>0:20</time>A winter gathering</button>
+<button data-t="38"><time>0:38</time>Replay the water pour</button>
+<button data-t="63.96"><time>1:04</time>Compare two frames</button>
+<button data-t="72.6"><time>1:13</time>What the cook leaves open</button>
+<button data-t="96.48"><time>1:36</time>Watch AWS Strands run</button>
+<button data-t="125"><time>2:05</time>Check the baselines</button>
+<button data-t="138.08"><time>2:18</time>Where the model went wrong</button>
+<button data-t="150"><time>2:30</time>Pass on the moment</button>
+<button data-t="164.4"><time>2:44</time>Sources and credits</button>
+</section>
+</div>
+<div class="tools">
+<section>
+<span class="kicker">01 · Try it</span>
+<h2>The two lessons</h2>
+<p>Extract the player. Run <code>node play.mjs</code> with Node 24 and open <code>http://127.0.0.1:5174/</code>. Choose Mugu Bondibai, then <em>Add lentils and water</em>.</p>
+<nav aria-label="Local packages"><a download href="ANDAAZ-player.zip">Player ZIP</a><a download href="ANDAAZ-source.zip">Source ZIP</a></nav>
+</section>
+<section>
+<span class="kicker">02 · Inspect</span>
+<h2>The same pour, twice</h2>
+<p>Strands sent the quote and pictures to local Qwen3-VL through Ollama. C, then A in reverse order. Both point to 30.750 s. The player replays a separate saved run.</p>
+<nav aria-label="Inference evidence"><a href="strands-output.txt">Command</a><a href="film-proof.json">Trace</a><a href="architecture.svg">Diagram</a><a href="summary.json">Study</a><a href="per_case.csv" download>All cases</a></nav>
+</section>
+<section>
+<span class="kicker">03 · Prepare</span>
+<h2>Submission materials</h2>
+<p>Review <code>docs/submission/README.md</code> in the source ZIP. Confirm eligibility and check the public repository and YouTube video signed out before submitting.</p>
+<nav aria-label="Submission materials"><a href="writeup.md">Writeup</a><a href="youtube.txt">YouTube copy</a><a href="judging.json">Criteria</a><a href="THIRD_PARTY_NOTICES.md">Credits</a></nav>
+</section>
+</div>
+</main>
+<footer>
+<span>Footage by Shaai Sattar and africaricecenter · Adapted under CC BY 3.0</span>
+<nav aria-label="Archive metadata"><a href="release.json">Revision</a><a download href="SHA256SUMS">Checksums</a><a download href="ANDAAZ-production.zip">Production captures</a></nav>
+</footer>
+<script>
+const player = document.querySelector('video');
+const chapters = [...document.querySelectorAll('button[data-t]')];
+const error = document.getElementById('error');
+function mark() {
+  const active = chapters.findLast(el => Number(el.dataset.t) <= player.currentTime);
+  chapters.forEach(el => {
+    if (el === active) el.setAttribute('aria-current','true');
+    else el.removeAttribute('aria-current');
+  });
+}
+player.addEventListener('timeupdate',mark);
+player.addEventListener('error',()=>{ error.hidden=false; });
+if (player.error) error.hidden=false;
+chapters.forEach(button => button.addEventListener('click', async () => {
+  player.currentTime=Number(button.dataset.t);
+  if (!matchMedia('(min-width:921px)').matches) player.scrollIntoView({block:'nearest'});
+  try { await player.play(); } catch (err) { if (err.name !== 'AbortError') error.hidden=false; }
+}));
+</script>
+</body>
+</html>

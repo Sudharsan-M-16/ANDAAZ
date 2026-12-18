@@ -1,0 +1,20 @@
+# Evidence and remaining gaps
+
+The [five judging criteria](README.md) govern the entry. This engineering review has no points or implied competition scores.
+
+| Dimension | What the evidence supports | Remaining gap |
+| --- | --- | --- |
+| Architecture and maintenance | [Diagram](architecture.svg) and [typed contracts](../../src/andaaz/contracts.py) separate source selection, SDK inference, validation and playback. | Local processing expects a specific toolchain and model digest. |
+| AI reliability | [Validator](../../src/andaaz/alignment.py) admits a closed decision, checks image membership and limits attempts. 18/18 held-out candidate references checked. | The red paste example shows why a valid reference alone cannot verify an interpretation. |
+| Originality | [Organizer inspiration and credits](credits.md) disclosed. A learner can inspect the actual alternatives and distinguish a visible pour from a stated measure. | No claim to invent video recipes or demonstrate learning gains. |
+| AWS use | [Fresh film probe](../release/film-proof.json) and [production route](../evaluation/aws-execution.md) establish local Strands orchestration. | Local evidence has no third-party attestation. Eligibility rests with the organizers. |
+| Functionality | Two genuine lessons, [private intake](../private.md) and [revision-bound corrections](../decisions/0005-owner-review.md). | English speech only. Corrections remain private. No OCR, translation, public processing or complete recipe claim. |
+| Design and accessibility | [Playwright](../../frontend/e2e/archive.spec.ts) checks focus, keyboard use, 360 px layout, captions, comparison and serious or critical axe violations. [Edge](../windows.md) played the selected frame. | No independent usability test or general accessibility certification. |
+| Independent evaluation | [One pre-frozen trial](../evaluation/report.md) reports 6/14 instructions and all misses. Three same-input comparisons include the stronger nearest-time result. | AI-assisted labels lack independent acceptance. Frame relevance and ASR word error are unmeasured. |
+| Security and privacy | [Release review](../release/README.md), offline scans, file allowlists, isolated local viewer and separate [network audits](../../evidence/0e95cea3ba9d619cda9bf74016a7cdc7432e7ff9b95429767f9bcea509528766.txt). | Audits are time-specific. The local application is unpublished to PyPI and skipped. Review original Git history for local paths before publication. |
+| Reproducibility | [Rebuild](../../evidence/0a0ce3e2b0c83d9875524ae9729c1cf7d3191afe74d6a06b10a0239dd70578de.txt) regenerated all 50 files byte for byte from licensed originals and retained model decisions. | Requires the recorded encoder version. Fresh model decisions can vary. Private labels are needed for a new label-based score. |
+| Performance and resources | [Held-out run](../../evals/results/run.json) took 37.516 s including the text control. Python peak RSS was 870,224 KiB. | One cached proxy. No cold-start, GPU memory, separate server or population timing claim. |
+| Cultural and festive relevance | A winter host learns a Maldivian pudding by replaying the original cook. Both creators and source intervals are identified. | Existing licensed recordings. No claimed family connection or seasonal origin. |
+| Demonstration | [Master](../release/film.md) verified at 173.2 s, 1080p, stereo, with a fresh SDK command, explicit saved run and model error. | Check the actual YouTube transcode signed out after upload. |
+| Submission | [Writeup](writeup.md), [video metadata](youtube.txt), [credits](credits.md), [reproducible kit](packaging.md) and [checklist](README.md) prepared. | Owner eligibility, public links, hosted checks for this exact revision and form confirmation remain external. |
+| Additional spend | Local-only inference and media production. $0 in incremental service charges incurred by these runs. | Existing hardware, connectivity, subscriptions and electricity are outside the measurement. No account balance or cloud invoice checked. |

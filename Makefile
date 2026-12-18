@@ -42,6 +42,10 @@ smoke: frontend-ready
 verify: lint format-check typecheck test architecture security aws-check study-check build
 > @echo "OFFLINE VERIFICATION PASSED; network audits and browser smoke are separate"
 check: verify
+.PHONY: submission-check
+verify: submission-check
+submission-check:
+> $(PY) scripts/submission.py
 eval:
 > $(PY) scripts/harness.py eval
 release: aws-check study-check
@@ -126,3 +130,12 @@ film-render: freeze-check
 > node scripts/film/art.mjs --extract
 > node scripts/film/render.mjs
 > $(PY) scripts/check_film.py --with-captures
+
+# Local handoff only. The candidate and verified footage are both mandatory.
+.PHONY: kit kit-check kit-movie
+kit: candidate film-captures
+> $(PY) scripts/build_kit.py
+kit-check:
+> $(PY) scripts/build_kit.py --check
+kit-movie:
+> timeout 80s node.exe "$$(wslpath -w "$$PWD/scripts/kit-smoke.mjs")" "$$(wslpath -w "$$PWD/artifacts/submission/ANDAAZ-Winter-Hacks-$$(git rev-parse --verify HEAD | cut -c1-12)")" --movie

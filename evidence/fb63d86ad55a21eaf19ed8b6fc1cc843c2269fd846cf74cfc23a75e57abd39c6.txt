@@ -1,0 +1,3 @@
+.venv/bin/python scripts/submission.py
+All five judging criteria match the film timeline, verified tasks and local evidence.
+Local documents and source credits checked. Owner eligibility and public links are separate.

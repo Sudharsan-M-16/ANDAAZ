@@ -1,0 +1,110 @@
+[
+  {
+    "criterion": "Idea and impact",
+    "demonstration": "A first-time host can replay the pour and see what the spoken instruction leaves out.",
+    "scenes": {
+      "opening": 0,
+      "graphic": 12.6,
+      "dinner": 20.8,
+      "endpaper": 157.28
+    },
+    "tasks": [
+      "p2-player"
+    ],
+    "evidence": [
+      "docs/submission/writeup.md",
+      "data/sources/mugu-bondibai.json",
+      "THIRD_PARTY_NOTICES.md"
+    ]
+  },
+  {
+    "criterion": "Built on AWS",
+    "demonstration": "Watch two real Strands turns choose C then A for the same 30.750 s image. The next screen identifies the earlier saved run.",
+    "scenes": {
+      "path": 90.48,
+      "call": 96.48,
+      "selected": 106.28,
+      "reverse": 109.88,
+      "success": 114.28,
+      "saved": 118.64
+    },
+    "tasks": [
+      "p2-trace",
+      "p4-film"
+    ],
+    "evidence": [
+      "src/andaaz/strands_local.py",
+      "src/andaaz/alignment.py",
+      "docs/evaluation/aws-execution.md",
+      "docs/release/film-proof.json",
+      "evidence/52676bc575f23df3e340cff4a941af677b4b68287d78ec15341e479f03bb1625.txt"
+    ]
+  },
+  {
+    "criterion": "Design and usability",
+    "demonstration": "Open the cookbook on a phone, choose a step, replay it and compare the two adjacent pictures.",
+    "scenes": {
+      "cookbook": 27.2,
+      "portable": 32.4,
+      "moments": 38,
+      "inspection": 55.4,
+      "pair": 63.96,
+      "return": 69.24
+    },
+    "tasks": [
+      "p2-access",
+      "p2-player",
+      "p2-compare"
+    ],
+    "evidence": [
+      "frontend/e2e/archive.spec.ts",
+      "docs/windows.md",
+      "docs/release/candidate.json"
+    ]
+  },
+  {
+    "criterion": "The execution",
+    "demonstration": "Watch the actual seek and abstention. Check one held-out comparison and a description that gets the food wrong.",
+    "scenes": {
+      "moments": 38,
+      "quantity": 72.6,
+      "voice": 81.28,
+      "study": 125,
+      "hits": 131.48,
+      "error": 138.08,
+      "speed": 144.8
+    },
+    "tasks": [
+      "p3-freeze",
+      "p3-eval",
+      "p3-rc"
+    ],
+    "evidence": [
+      "docs/evaluation/report.md",
+      "evals/results/summary.json",
+      "evals/results/per_case.csv",
+      "docs/release/README.md"
+    ]
+  },
+  {
+    "criterion": "The demo video",
+    "demonstration": "Follow one learner from the source recording to the working player, the local AWS execution, the error and the credits.",
+    "scenes": {
+      "opening": 0,
+      "moments": 38,
+      "call": 96.48,
+      "error": 138.08,
+      "texture": 150,
+      "credits": 164.4
+    },
+    "tasks": [
+      "p4-film"
+    ],
+    "evidence": [
+      "docs/release/film.json",
+      "docs/release/film.md",
+      "docs/submission/ANDAAZ.en.srt",
+      "docs/submission/youtube.txt"
+    ]
+  }
+]

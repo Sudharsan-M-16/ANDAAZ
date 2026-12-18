@@ -178,11 +178,11 @@
       "id": "p5-review",
       "status": "active",
       "depends_on": [
-        "p4-film"
+        "p5-map"
       ],
       "requirement": "Audit official criteria and produce a private submission kit",
       "acceptance": "Five criteria mapped to real timecodes, local release verified, required owner steps explicit",
-      "evidence": "docs/"
+      "evidence": "docs/submission/, docs/release/"
     },
     {
       "id": "p2-compare",
@@ -206,6 +206,17 @@
       "acceptance": "Intake denial without authority, real local Strands route, working private playback, no public export or holdout rerun",
       "evidence": "docs/decisions/0006-private-recordings.md, evidence/0eabb6ed011fb7588c90839ae73103efb445c40793691abb315223661c94e9f0.txt",
       "result": "Private 110.375 s playback, 2649 decoded frames, 14 timed lines, four confirmed Strands invocations. No semantic score. Browser 360 + 1366 px, no HTTP, damaged media rejected. Second process verified cache with zero calls."
+    },
+    {
+      "id": "p5-map",
+      "status": "verified",
+      "depends_on": [
+        "p4-film"
+      ],
+      "requirement": "Check the five official criteria, video evidence, attribution and remaining human steps.",
+      "acceptance": "Each criterion is bound to verified tasks, actual scene times and a local artifact. Both SDK invocations are visible in the final file.",
+      "evidence": "docs/submission/README.md, docs/submission/judging.json, evidence/e1d0daee184098e06b899ea06e1f7e7a90d1562c17940b13b9434a03b303eb8d.txt, evidence/fb63d86ad55a21eaf19ed8b6fc1cc843c2269fd846cf74cfc23a75e57abd39c6.txt",
+      "result": "Five criteria verified against the edit and source. Four actual command images compared to the master. Personal eligibility, public repository and upload require owner review."
     }
   ]
 }

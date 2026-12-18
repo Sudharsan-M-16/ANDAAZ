@@ -1,0 +1,21 @@
+.venv/bin/python scripts/vision_check.py --offline
+Recorded Strands proof verified offline. No inference made by this check.
+strands-agents 1.70.0 / Ollama qwen3-vl:4b-instruct 84f7ed8042fa
+Forward 30750 ms · reversed 30750 ms · trace 9061dac54b135c72a443a52aca7a234cd313f16180d7464738e5efb57c1c60e4
+.venv/bin/python scripts/benchmark.py check
+Verified 6 multimodal + text comparisons against frozen source and recorded result.
+.venv/bin/python scripts/candidate.py
+Local candidate · 50 files · 2 verified lessons · exact credits, audio/video, VTT, JPEGs, results and SDK proof.
+Manifest digest f0b5788706abd0f8262fb484508ceeae7c5d911f235cbc3fe77854b1dc4ecb9a
+Local checks only. No deployment, external CI, registration verification or submission.
+.venv/bin/python scripts/freeze_candidate.py
+Frozen player and inference sources match 3757d7a4b056c287fd01bc181eb74f601c170e53
+.venv/bin/python scripts/check_film.py --with-captures
+Filmed Strands command verified against both SDK turns, JPEG order and source times.
+1920x1080 · 25 fps · H.264 + AAC stereo · 173.2 s · 4330 frames
+Full decode passed · -19.7 LUFS · -2.2 dB true peak · 1280x720 cover and SRT verified
+Recorded command · start at 99.4s · mean absolute luma difference 1.788/255
+Recorded command · first at 107.8s · mean absolute luma difference 0.656/255
+Recorded command · reverse at 111.1s · mean absolute luma difference 1.872/255
+Recorded command · exit at 115.3s · mean absolute luma difference 0.805/255
+Verified reviewed cut 94873928ee868ee8b55ccd196639a4adf771b0d6bead89de22c667e612c2b670

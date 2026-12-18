@@ -11,6 +11,15 @@ Mugu Bondibai is the featured lesson. Jollof rice is the held-out field test.
 The winter story is the learner's gathering. The recordings are credited
 works by independent creators and the excerpts omit parts of the recipes.
 
+**Winter Hacks review** · [What the judges see](docs/submission/README.md) · [2:53 film and capture evidence](docs/release/film.md) · [Strands run](docs/evaluation/aws-execution.md) · [Evaluation](docs/evaluation/report.md)
+
+The local film shows a fresh Strands command at **1:36**. Reversing the three
+inputs changed the answer from C to A while preserving the same water pour.
+[Inspect the original command output](evidence/52676bc575f23df3e340cff4a941af677b4b68287d78ec15341e479f03bb1625.txt)
+or run `make film-receipts` after setup. The site replays an earlier run.
+The code repository contains the scripts and hashes. The full film and
+playable archive are separate local artifacts.
+
 ## Try it
 
 With the **playable archive**, extract the zip, run `node play.mjs` from
@@ -64,23 +73,7 @@ Open **http://127.0.0.1:5173/**. In Windows Edge on WSL use
 
 ## Where AWS runs
 
-```mermaid
-flowchart LR
-  A[Authorized local recording] --> B[FFmpeg proxy and speech]
-  B --> C[faster-whisper English ASR]
-  C --> D[Cue rules and quoted measures]
-  B --> E[Three timestamped JPEGs per cue]
-  D --> E
-  E --> F[AWS Strands Agents 1.70.0]
-  D -->|Exact quote| F
-  F -->|OllamaModel on loopback| G[Qwen3-VL 4B]
-  G -->|Stream and usage| F
-  F --> H[Closed decision and time checks]
-  H --> I[Selected frame or abstention]
-  I --> J[Read-only evidence player]
-  D --> J
-  I --> K[Private owner review ledger]
-```
+![A quote and three stills go to a local Strands agent. Ollama serves Qwen3-VL. ANDAAZ checks the decision, then the learner can replay the source.](docs/submission/architecture.svg)
 
 **AWS Strands Agents** is the AWS open-source component. The
 [adapter](src/andaaz/strands_local.py) creates a new tool-free agent for
@@ -151,7 +144,9 @@ built candidate, `make clean-check` makes a temporary local clone and
 compares every regenerated file. No model cache is copied. The original
 `make eval` and `make release` gates remain blocked without an independently
 approved acceptance set. The provisional study and local candidate are
-separate. No hosted CI result or publication is claimed.
+separate. The [release log](docs/release/README.md) records a previous hosted workflow.
+Check the exact revision before relying on it. [Packaging](docs/submission/packaging.md)
+describes the offline handoff, signed-out checks and remaining owner steps.
 
 ## Credits and provenance
 

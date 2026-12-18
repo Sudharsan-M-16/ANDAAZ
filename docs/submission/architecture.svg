@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 776" width="1200" height="776" role="img" aria-labelledby="title description">
+<title id="title">ANDAAZ, from a spoken cue to a replayable moment</title>
+<desc id="description">Local FFmpeg and faster-whisper supply a quote and three frames. AWS Strands Agents invokes Qwen3-VL through local Ollama. ANDAAZ checks the decision and links the result to a read-only lesson. An optional private owner journal stays separate.</desc>
+<defs>
+  <marker id="arrow" markerWidth="7" markerHeight="7" orient="auto-start-reverse" refX="6" refY="3.5"><path d="M0 0 L7 3.5 L0 7Z" fill="#96422c"/></marker>
+  <style>
+    text { font-family: 'DejaVu Sans',sans-serif; font-size:19px; fill:#392f25 }
+    .display,.heading { font-family:'DejaVu Serif',serif; fill:#2b261e }
+    .display { font-size:38px } .heading { font-size:26px }
+    .small { font-size:15px; letter-spacing:1.4px; font-weight:bold; fill:#954027 }
+    .light { fill:#fff9ef } .peach { fill:#ffdaa7 }
+    .panel { fill:#fffdfa; stroke:#e0d3be; stroke-width:1.5 }
+    .line { fill:none; stroke:#96422c; stroke-width:2.6; marker-end:url(#arrow) }
+  </style>
+</defs>
+<rect width="1200" height="776" fill="#faf5e9"/>
+<text x="46" y="44" class="small">ANDAAZ  /  LOCAL INFERENCE</text>
+<text x="46" y="98" class="display">How a spoken cue becomes a replayable moment</text>
+<path d="M46 125H1154" stroke="#bcaa90"/>
+<g transform="translate(46,153)">
+  <rect width="316" height="233" rx="14" class="panel"/>
+  <text x="22" y="35" class="small">01  /  PREPARE</text>
+  <text x="22" y="81" class="heading">The recording</text>
+  <text x="22" y="121">FFmpeg decodes the clip.</text>
+  <text x="22" y="152">faster-whisper timestamps</text>
+  <text x="22" y="178">the speech. Rules choose</text>
+  <text x="22" y="204">a cue and three frames.</text>
+</g>
+<path d="M367 269H407" class="line"/>
+<g transform="translate(414,153)">
+  <rect width="368" height="233" rx="14" fill="#264b40"/>
+  <text x="24" y="35" class="small peach">02  /  ORCHESTRATE</text>
+  <text x="24" y="81" class="heading light">AWS Strands Agents</text>
+  <text x="24" y="121" class="light">One tool-free SDK 1.70.0 turn</text>
+  <text x="24" y="152" class="light">sends the quote and JPEGs</text>
+  <text x="24" y="178" class="light">through OllamaModel, reads</text>
+  <text x="24" y="204" class="light">the stream and records usage.</text>
+</g>
+<path d="M787 245H829 M829 293H787" class="line"/>
+<g transform="translate(836,153)">
+  <rect width="318" height="233" rx="14" class="panel"/>
+  <text x="22" y="35" class="small">03  /  INFER</text>
+  <text x="22" y="81" class="heading">Qwen3-VL 4B</text>
+  <text x="22" y="121">Ollama runs on loopback.</text>
+  <text x="22" y="152">The model can choose</text>
+  <text x="22" y="178">A, B or C with a bounded</text>
+  <text x="22" y="204">description, or abstain.</text>
+</g>
+<path d="M598 391V440" class="line"/>
+<path d="M205 391V417H439V440" class="line"/>
+<text x="224" y="410" style="font-size:16px">Source spans and times</text>
+<g transform="translate(46,447)">
+  <rect width="316" height="191" rx="14" fill="none" stroke="#967f62" stroke-dasharray="6 5" stroke-width="1.5"/>
+  <text x="22" y="34" class="small">PRIVATE  /  OPTIONAL</text>
+  <text x="22" y="76" class="heading">Owner journal</text>
+  <text x="22" y="114">Corrections bind to a cue</text>
+  <text x="22" y="140">and revision. They stay</text>
+  <text x="22" y="166">outside the shared lesson.</text>
+</g>
+<path d="M409 543H368" class="line" stroke-dasharray="5 4"/>
+<g transform="translate(414,447)">
+  <rect width="368" height="191" rx="14" class="panel"/>
+  <text x="24" y="34" class="small">04  /  VALIDATE</text>
+  <text x="24" y="76" class="heading">ANDAAZ checks</text>
+  <text x="24" y="114">Map a valid letter to its time.</text>
+  <text x="24" y="140">Only speech supplies measures.</text>
+  <text x="24" y="166">Keep unsupported amounts open.</text>
+</g>
+<path d="M787 543H829" class="line"/>
+<g transform="translate(836,447)">
+  <rect width="318" height="191" rx="14" class="panel"/>
+  <text x="22" y="34" class="small">05  /  REPLAY</text>
+  <text x="22" y="76" class="heading">Read-only player</text>
+  <text x="22" y="114">Review the words, inspect</text>
+  <text x="22" y="140">a still and replay the clip.</text>
+  <text x="22" y="166">No new inference runs.</text>
+</g>
+<path d="M46 671H1154" stroke="#bcaa90"/>
+<text x="46" y="709" class="small">FILMED DEVELOPMENT CHECK</text>
+<text x="46" y="745">C in the first order and A in reverse both point to 30.750 s. The selected picture shows water entering the pot.</text>
+</svg>

@@ -1,0 +1,20 @@
+ANDAAZ
+Learn the moment, not just the recipe.
+
+1. Extract the entire player ZIP. Open a terminal beside play.mjs.
+2. With Node.js 24 installed, run  node play.mjs
+3. Open http://127.0.0.1:5174/ in Chrome or Edge. Press Ctrl+C to stop.
+
+Choose Mugu Bondibai, then Add lentils and water. View frame lands on the
+water pour at 30.750 s. Compare 3 frames shows both the earlier lentils
+and the water. Try Stir in the sugar for an unspoken amount, then Mix for
+a minute for an abstention.
+
+Evidence shows two real AWS Strands Agents turns with the images reversed.
+The viewer reads recorded decisions. It makes no model calls and needs no
+account, cloud resources, npm install or connection to the internet.
+
+These are partial English-language lessons from Shaai Sattar and
+africaricecenter. Keep both lesson credits and THIRD_PARTY_NOTICES.md with
+the files. The Jollof comparison uses provisional AI-assisted labels.
+A right timestamp can accompany a wrong description. Check the recording.
