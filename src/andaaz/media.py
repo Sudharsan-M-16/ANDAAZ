@@ -6,6 +6,7 @@ import subprocess
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
+from andaaz.cache import fingerprint
 from andaaz.contracts import Digest, Record, Sample, Source, Utterance
 from andaaz.evidence import sample_times
 from andaaz.inputs import digest, recording
@@ -49,11 +50,6 @@ class Media(Record):
     audio_sha256: Digest
     config_sha256: Digest
     ffmpeg: str
-
-
-def fingerprint(*parts: object) -> str:
-    encoded = json.dumps(parts, sort_keys=True, allow_nan=False, separators=(",", ":"))
-    return hashlib.sha256(encoded.encode()).hexdigest()
 
 
 def probe(path: Path, expected_ms: int, *, excerpt_end: int | None = None) -> None:

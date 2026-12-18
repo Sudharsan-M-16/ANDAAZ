@@ -55,3 +55,6 @@ frontend/playwright-report/
 .harness/verification-stale
 
 /.harness/precompact.json
+
+# Generated local lesson (licensed clip, stills, captions and metadata)
+/frontend/public/lesson/

@@ -6,7 +6,7 @@ PY := $(BIN)/python
 sync:
 > UV_CACHE_DIR=/tmp/andaaz-uv uv sync --locked
 setup: sync
-> cd frontend && npm ci --cache /tmp/andaaz-npm
+> cd frontend && npm ci --ignore-scripts --no-fund --no-audit --cache /tmp/andaaz-npm
 doctor:
 > $(PY) scripts/harness.py doctor
 frontend-ready:
@@ -46,3 +46,17 @@ eval:
 > $(PY) scripts/harness.py eval
 release:
 > $(PY) scripts/harness.py release
+
+# Explicit product workflows. Only source/acquire download data. Only process runs models.
+.PHONY: source acquire process replay view
+source acquire:
+> $(BIN)/andaaz $@
+process:
+> HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true timeout 30m $(BIN)/andaaz process
+replay:
+> $(BIN)/andaaz replay
+view: frontend-ready
+> cd frontend && npm run dev
+.PHONY: vision-check
+vision-check:
+> OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true timeout 180s $(PY) scripts/vision_check.py

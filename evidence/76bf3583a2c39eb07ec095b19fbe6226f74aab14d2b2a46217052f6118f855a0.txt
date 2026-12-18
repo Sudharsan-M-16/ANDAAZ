@@ -1,0 +1,6 @@
+{"route":"strands-agents 1.70.0 / Ollama","model":"qwen3-vl:4b-instruct","digest":"84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318","prompt_version":"visible-state-v1","config_sha256":"3775c5cfe06b1333a2d1ceb7671159816239a30fd436f44a62d136d5da4f6e10"}
+{"start_ms":23860,"end_ms":32240,"text":"Then set aside the onions and the extra butter and add the one cup of washed lentils with two and a half cups of water."}
+A/B/C timestamps=[26625, 29375, 30750] answer={"kind":"visual","frame_id":"C","observation":"A stream of liquid enters the pot."}
+Selected source ms 30750
+A/B/C timestamps=[30750, 29375, 26625] answer={"kind":"visual","frame_id":"A","observation":"A stream of liquid enters the pot."}
+Selected source ms 30750

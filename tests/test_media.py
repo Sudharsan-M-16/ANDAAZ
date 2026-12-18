@@ -72,7 +72,7 @@ def test_whisper_offline_and_cache(tmp_path: Path, monkeypatch: pytest.MonkeyPat
     )
     model.transcribe.assert_called_once()
     assert model.transcribe.call_args.kwargs["word_timestamps"]
-    cache = next(tmp_path.glob("transcript-*.json"))
+    cache = next(tmp_path.glob("asr-*.json"))
     cache.write_text(cache.read_text().replace(source.sha256, "1" * 64))
     with pytest.raises(ValueError, match="mismatch"):
         speech.transcribe(tmp_path, source)

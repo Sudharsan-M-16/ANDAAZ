@@ -1,0 +1,2 @@
+.venv/bin/andaaz replay
+lesson=frontend/public/lesson/result.json sha256=505b99bdafa526e8453c78a6466c0fca1ba866324fd4e8f5e32f1a4e1a8871c2

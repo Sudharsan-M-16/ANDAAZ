@@ -18,6 +18,9 @@ avoiding the PyAV 19 metadata_errors issue. There are 11 utterances,
 7 cues and 21 candidates in data/processed/425d94fa… .
 The focused 71 tests passed (7d1d33f68fee).
 
-Strands 1.70.0 Agent.invoke_async with OllamaModel accepted images and
-returned JSON. First run, six choices and one abstention. Next work covers
-provider integration tests, validated export, the viewer and final checks.
+Media and evidence committed as 682b6fa. Strands 1.70.0 Agent.invoke_async
+and OllamaModel accepted image blocks and constrained JSON. make process
+produced six visual selections and one abstention. The candidate-order
+check preserved the source time. Cached processing and make replay
+matched the recorded result. See docs/evaluation/development.md.
+Next task is the player using frontend/public/lesson/ and final gates.

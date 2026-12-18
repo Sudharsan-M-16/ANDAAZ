@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "baseline": "0215117",
-  "next_task": "alignment",
+  "next_task": "viewer",
   "tasks": [
     {
       "id": "harness",
@@ -47,24 +47,24 @@
     },
     {
       "id": "alignment",
-      "status": "active",
+      "status": "verified",
       "depends_on": [
         "processing"
       ],
       "requirement": "Select frames via local Qwen3-VL with AWS Strands",
       "acceptance": "Exercise image input and bounded structured output with cached provenance",
-      "evidence": "artifacts/review/strands-smoke.log",
-      "result": "Initial local Strands calls completed, 6 visual choices and 1 abstention. CLI export and cache verification in progress."
+      "evidence": "docs/evaluation/development.md, docs/evaluation/phase1-result.json, evidence/22363179c6a7ddfe0f6e664c9ad040d774f1ec3ac3994a37a59985eef44ad9cb.txt",
+      "result": "7 Strands calls, 6 valid visual choices, 1 abstention. Order reversal preserved the source time. Replay matched all 25 files."
     },
     {
       "id": "viewer",
-      "status": "ready",
+      "status": "active",
       "depends_on": [
         "alignment"
       ],
       "requirement": "Play and seek source evidence with honest uncertainty",
       "acceptance": "Browser verifies speech, visual evidence, unknowns, attribution and navigation",
-      "evidence": "frontend/"
+      "evidence": "frontend/public/lesson/ (local)"
     },
     {
       "id": "phase1-check",

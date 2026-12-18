@@ -10,9 +10,10 @@ from typing import Protocol
 import numpy as np
 from numpy.typing import NDArray
 
+from andaaz.cache import fingerprint, load, store
 from andaaz.contracts import Asr, Source, Transcript, Utterance
 from andaaz.inputs import ASR_REVISION, digest, speech_model
-from andaaz.media import AUDIO, fingerprint
+from andaaz.media import AUDIO
 
 
 class Segment(Protocol):
@@ -94,9 +95,10 @@ def transcribe(folder: Path, source: Source) -> Transcript:
         config_sha256=config,
     )
     key = fingerprint(source.sha256, asr.model_dump())
-    cache = folder / f"transcript-{key}.json"
-    if cache.is_file():
-        saved = Transcript.model_validate_json(cache.read_bytes())
+    cache = folder / f"asr-{key}.json"
+    raw = load(cache)
+    if raw is not None:
+        saved = Transcript.model_validate_json(raw)
         if saved.provenance != asr or saved.source_sha256 != source.sha256:
             raise ValueError("transcript cache mismatch")
         return saved
@@ -104,5 +106,5 @@ def transcribe(folder: Path, source: Source) -> Transcript:
     transcript = Transcript(
         source_sha256=source.sha256, provenance=asr, utterances=lines(segments, source)
     )
-    cache.write_text(transcript.model_dump_json(indent=2) + "\n")
+    store(cache, transcript.model_dump_json())
     return transcript
