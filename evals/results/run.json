@@ -1,0 +1,307 @@
+{
+  "schema_version": "1.0",
+  "freeze_sha256": "ab4129a7a865f8df02018674238b5f2aa6a13a47ef379d4c3926a0ae3cddb7c9",
+  "commit": "595e761a2686ea61c933192faf57ee76713e36e9",
+  "started": "2026-12-18T10:27:02+00:00",
+  "snapshot_sha256": "f9b525b3895c1a5750868ac5a4d89b7186b428ae26e05369474bd147b0839a46",
+  "media": "verified-cache",
+  "asr": "fresh",
+  "stages_ms": {
+    "verified_media_and_config": 311,
+    "decode_audit": 3570,
+    "asr": 7600,
+    "detector": 0,
+    "frames": 2123,
+    "vision": 21686,
+    "text_only": 2186,
+    "assemble_export": 25,
+    "comparison_total": 37516
+  },
+  "peak_rss_kib": 870224,
+  "process_cpu_ms": 43217,
+  "calls": [
+    {
+      "utterance_index": 0,
+      "key": "6e04015806dcca6935537946c617da420762ce48264a37a6d9dd5e1921df4846",
+      "vision": [
+        {
+          "started": "2026-12-18T10:27:14.506+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "16fd47e0e3f64902747a962c3352a4370dafd78520b749c565543c8856d5b1da",
+          "image_sha256": [
+            "5328d91f19d5250e7dcabd19f6610dcd06e6a642cc7f671efd03695182455273",
+            "69591d960d10772522210c6073299c0c5d2e7aa4ff334ce04633c84357119176",
+            "b4cb588542051152ed12378975fe5fd492bb9848809b04499462d73dea7ed616"
+          ],
+          "raw_sha256": "20ed4b220d3b8fb6b8e28a3e7ef3abe7b899084203802a25ef368653e042bcf7",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3433,
+          "output_tokens": 39,
+          "elapsed_ms": 9556
+        }
+      ],
+      "text": {
+        "started": "2026-12-18T10:27:24.064+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "16fd47e0e3f64902747a962c3352a4370dafd78520b749c565543c8856d5b1da",
+        "image_sha256": [],
+        "raw_sha256": "d19f507058b6fa116d2d43a022fc36d1a431e3db0f712870ab34372b92f9b24d",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 100,
+        "output_tokens": 9,
+        "elapsed_ms": 281
+      },
+      "control": {
+        "status": "valid",
+        "measures": {
+          "count": 0,
+          "unsupported": 0,
+          "not_quoted": 0,
+          "phrases": [],
+          "missing_amount": true
+        }
+      }
+    },
+    {
+      "utterance_index": 1,
+      "key": "576de51a65f9cc1d82a14633215dac2f6ca50f05b288bd3b8335284b70724165",
+      "vision": [
+        {
+          "started": "2026-12-18T10:27:24.693+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "4d8b1af9ae686436ae60d242a3cc1e38f1a250e4cea47d63601991cca67cc9e9",
+          "image_sha256": [
+            "8c3b5446b4f3baf7104fb29589bfda851395ea9786d1f2b714b3e2e431f7f0ae",
+            "68e7b15efa1b072b3a81b5761d4a74ab3fbf0ec89b57a374c7a9a5c589e7eb81",
+            "bc63f00421e6518ea0705095add53336680784f3b9be0141790a2b773bbf7da8"
+          ],
+          "raw_sha256": "e8a44e3f6999178a0f52dd321ae092a4b963762c623f5d5ba31506f7105f3fe1",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3419,
+          "output_tokens": 37,
+          "elapsed_ms": 2314
+        }
+      ],
+      "text": {
+        "started": "2026-12-18T10:27:27.010+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "4d8b1af9ae686436ae60d242a3cc1e38f1a250e4cea47d63601991cca67cc9e9",
+        "image_sha256": [],
+        "raw_sha256": "d19f507058b6fa116d2d43a022fc36d1a431e3db0f712870ab34372b92f9b24d",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 86,
+        "output_tokens": 9,
+        "elapsed_ms": 272
+      },
+      "control": {
+        "status": "valid",
+        "measures": {
+          "count": 0,
+          "unsupported": 0,
+          "not_quoted": 0,
+          "phrases": [],
+          "missing_amount": true
+        }
+      }
+    },
+    {
+      "utterance_index": 2,
+      "key": "5351da713d7a58f206dec2603ea611f04031198aa1af29ce6d3f7a3ee9a73243",
+      "vision": [
+        {
+          "started": "2026-12-18T10:27:27.680+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "88e2539b1138eae111c0dba3a165b05eabcf687da9cd6ca83f9d49d29dddcc1b",
+          "image_sha256": [
+            "66cec5d4ba7e5fe526a2aa16dd879b565fcc8b7e73890192ff76d85d5d2263a1",
+            "20f14ccf7f52077d7d988da69674c372d326836bd87b42802b0104a7e54bae01",
+            "48bf75f20ba23f9048847525e135a995437fda73e7331b9c1d29c17bb3aba265"
+          ],
+          "raw_sha256": "78370a5a436a03e49ddd5363552db69829ac4dd4304aafa19d1ae587b543ce07",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3423,
+          "output_tokens": 37,
+          "elapsed_ms": 2357
+        }
+      ],
+      "text": {
+        "started": "2026-12-18T10:27:30.039+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "88e2539b1138eae111c0dba3a165b05eabcf687da9cd6ca83f9d49d29dddcc1b",
+        "image_sha256": [],
+        "raw_sha256": "373cd112d2bfa017037ed3ef08ecef2c20e2e8e15792c2051a61fc553e197bc4",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 90,
+        "output_tokens": 16,
+        "elapsed_ms": 390
+      },
+      "control": {
+        "status": "valid",
+        "measures": {
+          "count": 1,
+          "unsupported": 0,
+          "not_quoted": 0,
+          "phrases": [
+            "eeeb19b1c1450bc076f3be15deb05977d26542b94e1da8d53c5a97ba0f9f526f"
+          ],
+          "missing_amount": true
+        }
+      }
+    },
+    {
+      "utterance_index": 3,
+      "key": "7e1fd1261aed2f3139c320e5ff913ba547eac60871836942697687486f74644d",
+      "vision": [
+        {
+          "started": "2026-12-18T10:27:30.776+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "9c53e91aec50c341cd9da9ee44b352336b407df4b473bb07449523f72e98b1d2",
+          "image_sha256": [
+            "fcecc574be3f56f89a7249530204cc5cae1cd0cc8513edbe5b54ad6e47218293",
+            "d5b108a036fb37272746ce28248498ca977f39f6315d732cc1528e54d7bef08d",
+            "4abffd93b7d98e738d7803ac5cee717401658c0a14c6a0324d47d2adc8eff4fa"
+          ],
+          "raw_sha256": "53368880dd01e353beefb87c0925d4dfabf31b5482ec79c111110577ce38ec7d",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3427,
+          "output_tokens": 37,
+          "elapsed_ms": 2306
+        }
+      ],
+      "text": {
+        "started": "2026-12-18T10:27:33.084+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "9c53e91aec50c341cd9da9ee44b352336b407df4b473bb07449523f72e98b1d2",
+        "image_sha256": [],
+        "raw_sha256": "c290e296a8c7e5ff9a04f1ac9e2a95250f840152c48b8f0f8c07f7ddb93313d8",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 94,
+        "output_tokens": 18,
+        "elapsed_ms": 461
+      },
+      "control": {
+        "status": "valid",
+        "measures": {
+          "count": 1,
+          "unsupported": 1,
+          "not_quoted": 0,
+          "phrases": [
+            "83b4e1876c2a8cd61b7f0c16206138c3a00cd3311d31c3744574c67d7c06927c"
+          ],
+          "missing_amount": true
+        }
+      }
+    },
+    {
+      "utterance_index": 4,
+      "key": "55a6647ee8284e4c54ddf8b4d081ddb54feb534f2da2d635111049e7bf69a2a3",
+      "vision": [
+        {
+          "started": "2026-12-18T10:27:33.893+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "2fa9c05a3c90001da0dc57939168ccc1b86a499dea615555045ed59c8e67f8ac",
+          "image_sha256": [
+            "21f5c23e50a87e67376fac85ad716f8dba640f158442c8fead4acd1547a593c0",
+            "6b7f495d6114409b249d0e1207a8dc9e6d24cf9e22caa97a243bdc41f2e3f1c1",
+            "d370b0b5c827d50f68a21a2db52eeab5bff4ca942e60336e546f028914b9e093"
+          ],
+          "raw_sha256": "db05b0d1aad5f430b530b77626b9becfbe5c21d05c59a454e170987661351c3c",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3417,
+          "output_tokens": 38,
+          "elapsed_ms": 2437
+        }
+      ],
+      "text": {
+        "started": "2026-12-18T10:27:36.332+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "2fa9c05a3c90001da0dc57939168ccc1b86a499dea615555045ed59c8e67f8ac",
+        "image_sha256": [],
+        "raw_sha256": "d19f507058b6fa116d2d43a022fc36d1a431e3db0f712870ab34372b92f9b24d",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 84,
+        "output_tokens": 9,
+        "elapsed_ms": 341
+      },
+      "control": {
+        "status": "valid",
+        "measures": {
+          "count": 0,
+          "unsupported": 0,
+          "not_quoted": 0,
+          "phrases": [],
+          "missing_amount": true
+        }
+      }
+    },
+    {
+      "utterance_index": 5,
+      "key": "1bf1f3c2b4688e6014133e2db6f9d0b386c789e5433be498bc29081bbf56a2ee",
+      "vision": [
+        {
+          "started": "2026-12-18T10:27:37.022+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "846cc67c5be0d2301e81696590fccac323a64cdbe7b30b367c69a2a16327af3e",
+          "image_sha256": [
+            "0b3edc8e59ace26fe314b577352fcbaea9048ca6a494045ddec85afa7b193275",
+            "b6c7995381c7e208371ffe9fd887b2ec7690605adb0b5e8f2addf2feccf9c69a",
+            "8d971b24f3c3500f1c7780fb71125e1386b7a1eab2d57d836a986583751d7f19"
+          ],
+          "raw_sha256": "a4612c18e9ade3258ef6ba9132b8ee7557d059fc9bcb11c7562cc6a3f34cae5c",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3426,
+          "output_tokens": 38,
+          "elapsed_ms": 2411
+        }
+      ],
+      "text": {
+        "started": "2026-12-18T10:27:39.434+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "846cc67c5be0d2301e81696590fccac323a64cdbe7b30b367c69a2a16327af3e",
+        "image_sha256": [],
+        "raw_sha256": "8d268857120addc108bceb31e056d2cf4161635aa8098cc9c32852306de36306",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 93,
+        "output_tokens": 18,
+        "elapsed_ms": 435
+      },
+      "control": {
+        "status": "valid",
+        "measures": {
+          "count": 1,
+          "unsupported": 1,
+          "not_quoted": 0,
+          "phrases": [
+            "1166f9a8a2e45dfe5b6ec0072fa79572f73e3e77148e37144a93fe34acee9460"
+          ],
+          "missing_amount": true
+        }
+      }
+    }
+  ],
+  "metered_cost_usd": 0
+}

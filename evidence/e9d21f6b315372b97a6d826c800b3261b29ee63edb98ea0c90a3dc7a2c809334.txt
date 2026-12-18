@@ -1,0 +1,3 @@
+.venv/bin/python scripts/benchmark.py replay
+lesson=frontend/public/held-out/result.json sha256=f9b525b3895c1a5750868ac5a4d89b7186b428ae26e05369474bd147b0839a46
+Reassembled from recorded output. Zero model calls.

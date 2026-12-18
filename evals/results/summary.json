@@ -1,0 +1,123 @@
+{
+  "cue_precision": {
+    "count": 6,
+    "total": 6
+  },
+  "cue_recall": {
+    "count": 6,
+    "total": 14
+  },
+  "f1": 0.6,
+  "missed": 8,
+  "unmatched": 0,
+  "candidate_recall": {
+    "count": 3,
+    "total": 6
+  },
+  "candidates_within_2s": {
+    "count": 6,
+    "total": 6
+  },
+  "text_only": {
+    "selected": null,
+    "timing_hits": null,
+    "within_2s": null,
+    "precision": null,
+    "median_error_ms": null,
+    "correct_abstentions": null,
+    "abstentions": null,
+    "unknown_recovery": {
+      "count": 5,
+      "total": 11
+    },
+    "unsupported_measures": {
+      "count": 2,
+      "total": 3
+    },
+    "unquoted_measures": {
+      "count": 0,
+      "total": 3
+    },
+    "reference_measures": {
+      "count": 0,
+      "total": 4
+    },
+    "provider_failures": 0
+  },
+  "nearest": {
+    "selected": 6,
+    "timing_hits": {
+      "count": 3,
+      "total": 6
+    },
+    "within_2s": {
+      "count": 4,
+      "total": 6
+    },
+    "precision": {
+      "count": 3,
+      "total": 6
+    },
+    "median_error_ms": 637.5,
+    "correct_abstentions": {
+      "count": 0,
+      "total": 1
+    },
+    "abstentions": 0,
+    "unknown_recovery": {
+      "count": 5,
+      "total": 11
+    },
+    "unsupported_measures": {
+      "count": 0,
+      "total": 1
+    },
+    "unquoted_measures": {
+      "count": 0,
+      "total": 1
+    },
+    "reference_measures": {
+      "count": 0,
+      "total": 4
+    },
+    "provider_failures": 0
+  },
+  "andaaz": {
+    "selected": 6,
+    "timing_hits": {
+      "count": 2,
+      "total": 6
+    },
+    "within_2s": {
+      "count": 4,
+      "total": 6
+    },
+    "precision": {
+      "count": 2,
+      "total": 6
+    },
+    "median_error_ms": 288.5,
+    "correct_abstentions": {
+      "count": 0,
+      "total": 1
+    },
+    "abstentions": 0,
+    "unknown_recovery": {
+      "count": 5,
+      "total": 11
+    },
+    "unsupported_measures": {
+      "count": 0,
+      "total": 1
+    },
+    "unquoted_measures": {
+      "count": 0,
+      "total": 1
+    },
+    "reference_measures": {
+      "count": 0,
+      "total": 4
+    },
+    "provider_failures": 0
+  }
+}

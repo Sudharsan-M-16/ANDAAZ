@@ -1,0 +1,5 @@
+.venv/bin/python scripts/benchmark.py score
+evals/results/summary.json sha256=82d38f540a5da24605226e18bfdba48a1b39bc4aa72ea327a4fd1efd98a1f1b4
+Cases deaa657b040371b901fca123b0e793d45d47b8cd03aab554ceb1882f0ff5c9d8
+One held-out recording · provisional-ai · coverage 6/14
+Result 82d38f540a5da24605226e18bfdba48a1b39bc4aa72ea327a4fd1efd98a1f1b4. No inference made.

@@ -1,0 +1,20 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true timeout 30m .venv/bin/python scripts/benchmark.py run
+Holdout frozen at 595e761a2686ea61c933192faf57ee76713e36e9, lock ab4129a7a865f8df02018674238b5f2aa6a13a47ef379d4c3926a0ae3cddb7c9
+ASR fresh · 8 utterances · 6 cues · 0 truncated
+data/jobs/ab4129a7a865f8df02018674238b5f2aa6a13a47ef379d4c3926a0ae3cddb7c9/cue-0.json sha256=35b010a97bd02ff84390df965686ba9b26eae0018c1cb74320bdcbd67c6eeaac
+Cue 1 · 1 Strands vision turn(s) · visual · text valid
+data/jobs/ab4129a7a865f8df02018674238b5f2aa6a13a47ef379d4c3926a0ae3cddb7c9/cue-1.json sha256=4138b384d026dd3e22a7390294a321b077d44620e86f801653c275a90a1f695c
+Cue 2 · 1 Strands vision turn(s) · visual · text valid
+data/jobs/ab4129a7a865f8df02018674238b5f2aa6a13a47ef379d4c3926a0ae3cddb7c9/cue-2.json sha256=b913faebec7cef88a6f4d950a272d7ef888f1160990bf3e5da7575f94ff906ff
+Cue 3 · 1 Strands vision turn(s) · visual · text valid
+data/jobs/ab4129a7a865f8df02018674238b5f2aa6a13a47ef379d4c3926a0ae3cddb7c9/cue-3.json sha256=8e20d9810504e6f403ebe3035ace9073fb14d44f7aa5f08c28784c430f09018b
+Cue 4 · 1 Strands vision turn(s) · visual · text valid
+data/jobs/ab4129a7a865f8df02018674238b5f2aa6a13a47ef379d4c3926a0ae3cddb7c9/cue-4.json sha256=862c1cc2aac08687d3b42d655e31258815713803fc929ddf5e547f187be47284
+Cue 5 · 1 Strands vision turn(s) · visual · text valid
+data/jobs/ab4129a7a865f8df02018674238b5f2aa6a13a47ef379d4c3926a0ae3cddb7c9/cue-5.json sha256=8463bf5ee25c846516e09fa421eb5669ab609cafbf6c02d16e51addb6f29374c
+Cue 6 · 1 Strands vision turn(s) · visual · text valid
+lesson=frontend/public/held-out/result.json sha256=f9b525b3895c1a5750868ac5a4d89b7186b428ae26e05369474bd147b0839a46
+data/jobs/ab4129a7a865f8df02018674238b5f2aa6a13a47ef379d4c3926a0ae3cddb7c9/run.json sha256=65d1107b1c0a2d1f467fba51655e32013242fe2c7c13f3132dd940ed60e61f3e
+evals/results/result.json sha256=f9b525b3895c1a5750868ac5a4d89b7186b428ae26e05369474bd147b0839a46
+evals/results/run.json sha256=65d1107b1c0a2d1f467fba51655e32013242fe2c7c13f3132dd940ed60e61f3e
+wall=37516 ms · 12 actual SDK turns · 870224 KiB max RSS (Python only)

@@ -47,6 +47,6 @@ dependencies, acceptance criteria and the next task.
 
 ## Competition build
 
-Windows access and the offline Strands gate passed. Jollof 119–239 s fixed at 68bf0d1. Labels derived from original sound and pictures without any ASR or predictions, provisional AI only. Independent human acceptance unverified. Frozen manifest ab4129a7a865. Run make run-holdout exactly once, then make score. Check data/jobs for the reservation and evals/results before resuming. No tuning or label changes.
+Windows and the mandatory AWS gate passed. [One Jollof trial](evaluation/report.md) completed from 595e761, labels and outputs sealed. No second trial. Use make score locally or make study-check for the saved run. Keep every failure visible, especially the incorrect grains description. Next implement the two-recording player, recorded trace, owner review, accessibility and browser checks.
 
-**Next task** — p3-eval. See [registry](tasks.json).
+**Next task** — p2-player. See [registry](tasks.json).

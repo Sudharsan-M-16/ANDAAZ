@@ -1,0 +1,15 @@
+reference,cue,matched,visible_target,missing_amount,outcome,candidate_error_ms,nearest_ms,nearest_error_ms,selected_ms,selected_error_ms,amount_left_unknown,text_left_unknown,text_failures,text_outside_grammar,text_unquoted
+2,,0,1,1,miss,,,,,,,,,,
+8,,0,0,0,miss,,,,,,,,,,
+9,,0,1,1,miss,,,,,,,,,,
+10,,0,1,1,miss,,,,,,,,,,
+11,,0,1,1,miss,,,,,,,,,,
+12,,0,1,1,miss,,,,,,,,,,
+13,,0,1,1,miss,,,,,,,,,,
+14,,0,1,0,miss,,,,,,,,,,
+1,1,1,1,1,visual,1126,5375,3876,6750,5251,1,1,0,0,0
+3,2,1,1,0,visual,900,11625,1275,10875,2025,1,1,0,0,0
+4,3,1,1,1,visual,0,20750,0,19625,0,1,1,0,0,0
+5,4,1,1,1,visual,0,31625,0,32500,1,1,1,0,1,0
+6,5,1,1,1,visual,0,42750,0,42000,0,1,1,0,0,0
+7,6,1,1,1,visual,576,58125,4326,54375,576,1,1,0,1,0

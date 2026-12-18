@@ -1,0 +1,2 @@
+.venv/bin/python scripts/benchmark.py check
+Verified 6 multimodal + text comparisons against frozen source and recorded result.

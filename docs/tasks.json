@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "baseline": "0215117",
-  "next_task": "p3-eval",
+  "next_task": "p2-player",
   "tasks": [
     {
       "id": "harness",
@@ -104,7 +104,7 @@
     },
     {
       "id": "p2-player",
-      "status": "ready",
+      "status": "active",
       "depends_on": [
         "phase1-check"
       ],
@@ -136,15 +136,15 @@
     },
     {
       "id": "p3-eval",
-      "status": "active",
+      "status": "verified",
       "depends_on": [
         "p3-freeze",
         "p2-trace"
       ],
       "requirement": "Compare text-only, nearest and multimodal systems",
       "acceptance": "Report all cases and limits, including failures, resource measures and N/A denominators",
-      "evidence": "docs/evaluation/",
-      "result": "First authorized, local-only comparison pending. Keep the reservation and all outcomes."
+      "evidence": "docs/evaluation/report.md, evals/results/, evidence/67b469dd370656565730829caab5c1e5cc2b6357de8ed9a178036a9d1e0b6f78.txt",
+      "result": "Frozen at 595e761. One 37.516 s trial, 6 vision and 6 text turns. Matched 6/14 provisional instructions. Nearest 3/6, ANDAAZ 2/6 inside, both 4/6 with slack. All misses retained. No independent human assessment."
     },
     {
       "id": "p3-rc",
