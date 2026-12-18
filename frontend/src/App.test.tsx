@@ -68,6 +68,7 @@ test('pairs only an earlier, distinct, same-source candidate with a real selecti
 const invalid: [string, (lesson: Lesson) => void][] = [
   ['source mismatch', x => { x.source.sha256 = '0'.repeat(64); }],
   ['unverified license', x => { x.source.license.status = 'pending'; }],
+  ['substituted source link', x => { x.source.original_url = 'https://example.invalid'; }],
   ['mislabeled SDK', x => { x.provider.route = 'some other SDK'; }],
   ['wrong model', x => { x.provider.digest = '1'.repeat(64); }],
   ['fabricated frame', x => { x.moments[0].alignment = { kind: 'visual', frame_id: 'D', observation: 'Bubbles cover the surface.' }; }],

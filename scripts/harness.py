@@ -49,6 +49,32 @@ def secrets(text: str) -> bool:
 
 
 def tracked() -> list[Path]:
+    # An extracted source kit has no .git directory. Never scan a parent repository.
+    if not (ROOT / ".git").exists():
+        ignored = {
+            ".venv",
+            "node_modules",
+            ".harness",
+            ".pytest_cache",
+            "__pycache__",
+            ".ruff_cache",
+            "dist",
+            "build",
+            "artifacts",
+            "models",
+            "public",
+            "test-results",
+        }
+        private = {"data/raw", "data/processed", "data/jobs", "evals/annotations"}
+        files: list[Path] = []
+        for root, folders, names in ROOT.walk():
+            folders[:] = [
+                f
+                for f in folders
+                if f not in ignored and str((root / f).relative_to(ROOT)) not in private
+            ]
+            files.extend(root / n for n in names if n != ".coverage")
+        return files
     output = subprocess.check_output(
         ["git", "ls-files", "-co", "--exclude-standard", "-z"], cwd=ROOT
     )
@@ -81,7 +107,7 @@ def main() -> int:
         findings = [
             str(p.relative_to(ROOT))
             for p in tracked()
-            if p.is_file() and secrets(p.read_text(errors="replace"))
+            if p.is_symlink() or (p.is_file() and secrets(p.read_text(errors="replace")))
         ]
         print(
             "Potential secrets: " + ", ".join(findings)
@@ -105,8 +131,8 @@ def main() -> int:
                 {
                     "missing": missing,
                     "python": sys.version.split()[0],
-                    "aws": "unverified; no operations invoked",
-                    "inference": "unverified; no model invoked",
+                    "aws": "run make aws-check for the retained local Strands proof",
+                    "inference": "doctor invokes no model",
                 }
             )
         )
@@ -115,7 +141,8 @@ def main() -> int:
         print(
             f"BLOCKED {command}: independent evaluation requires an approved acceptance dataset, "
             "licensed provenance and measured results. Development evidence alone is insufficient. "
-            "Release also requires completed verification and current network audits."
+            "Release also requires completed verification and current network audits. "
+            "Use make study-check for provisional results and make candidate for local validation."
         )
         return 2
     raise ValueError(command)

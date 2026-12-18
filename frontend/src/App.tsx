@@ -172,13 +172,14 @@ function isPrivate(lesson: Lesson | PersonalLesson): lesson is PersonalLesson {
   return lesson.source.role === 'private';
 }
 
-export function Player({ lesson, video: clip, captions, image }: Playback<Lesson | PersonalLesson>) {
+export function Player({ lesson, video: clip, captions, image, initialCue }: Playback<Lesson | PersonalLesson> & {initialCue?:number}) {
   const { source, moments } = lesson;
   const offset = source.start_ms;
   const lines = lesson.transcript.utterances;
   const video = useRef<HTMLVideoElement>(null);
   const [position, setPosition] = useState(offset);
   const script = useRef<HTMLDivElement>(null);
+  const opened = useRef(false);
   const [tab, setTab] = useState<'cues' | 'transcript'>(moments.length ? 'cues' : 'transcript');
   const [error, setError] = useState('');
   const [started, setStarted] = useState(false);
@@ -199,7 +200,7 @@ export function Player({ lesson, video: clip, captions, image }: Playback<Lesson
     const { top, bottom } = row.getBoundingClientRect();
     const bounds = panel.getBoundingClientRect();
     if (top < bounds.top || bottom > bounds.bottom) panel.scrollTop += top - bounds.top - panel.clientHeight / 3;
-  }, [spoken, tab]);
+  }, [spoken, tab, index]);
 
   function seek(ms: number, play: boolean, pin = index) {
     const node = video.current;
@@ -258,6 +259,10 @@ export function Player({ lesson, video: clip, captions, image }: Playback<Lesson
         <div className="watch">
           <div className="screen">
             <video ref={video} controls playsInline preload="auto" aria-label={source.dish + ' cooking excerpt'}
+              onLoadedMetadata={() => {
+                if (!opened.current && initialCue && moments[initialCue-1]) jump(initialCue-1);
+                opened.current=true;
+              }}
               src={clip} onTimeUpdate={clockChanged} onSeeked={clockChanged}
               onPlay={() => { setStarted(true); setError(''); }}
               onError={() => setError(isPrivate(lesson) ? 'Recording unavailable. Rebuild with make local-viewer.'
@@ -361,8 +366,12 @@ export function App() {
   }, []);
   if (!playback) return <main className="wrap empty"><Brand /><p role="status">{message}</p>
     {!message.startsWith('Opening') && <a href="./">Retry after setup</a>}</main>;
-  if (page === 'lesson') return <Player key="lesson" {...playback} />;
-  if (page === 'held-out' && second) return <Player key="held-out" {...second} />;
+  const match = /^(lesson|held-out)(?:\/([1-9]))?$/.exec(page);
+  if (match) {
+    const current=match[1]==='lesson'?playback:second;
+    if (current) return <Player key={page} {...current} initialCue={Number(match[2])} />;
+    if (!issue) return <main className="wrap empty"><Brand /><p role="status">Verifying the second recording…</p></main>;
+  }
   if (page === 'evidence') return <><Header evidence /><Evidence first={playback} second={second} /></>;
   return <><Header /><Archive first={playback} second={second} issue={issue} /></>;
 }

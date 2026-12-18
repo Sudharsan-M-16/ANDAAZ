@@ -186,7 +186,9 @@ export function readLesson(input: unknown): Lesson {
   const { transcript } = lesson;
   const source = lesson.source.role === 'evaluation' ? evaluation : development;
   check(lesson.source.role === source.role
-    && lesson.source.sha256 === source.sha256
+    && lesson.source.sha256 === source.sha256 && lesson.source.license.url === source.license.url
+    && lesson.source.original_url === source.original_url && lesson.source.title === source.title
+    && lesson.source.commons_url === source.commons_url && lesson.source.license.evidence_url === source.license.evidence_url
     && lesson.source.start_ms === source.start_ms && lesson.source.end_ms === source.end_ms
     && lesson.source.license.id === source.license.id && lesson.source.license.status === 'verified'
     && lesson.source.creator === source.creator && transcript.source_sha256 === source.sha256);

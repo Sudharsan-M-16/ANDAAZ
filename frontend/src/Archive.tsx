@@ -135,6 +135,7 @@ export function Evidence({ first, second }: Collection) {
   const { provider, moments } = first.lesson;
   const visual = moments.filter(m => m.alignment.kind === 'visual').length;
   const abstentions = moments.filter(m => m.alignment.kind === 'abstain').length;
+  const index = moments.findIndex(m => m.cue === 'hydrate');
   return <main className="wrap evidencePage">
     <p className="label origin">Recorded execution · Local inference</p>
     <h2>How the frames were chosen</h2>
@@ -154,13 +155,23 @@ export function Evidence({ first, second }: Collection) {
       <details className="runtime"><summary>Inspect the execution record</summary>
         <p>Recorded {proof.forward.turn.started.slice(0,10)} · Strands SDK agent · {proof.forward.turn.agent}
           {' · '}{proof.forward.turn.adapter} · {provider.model} · {provider.digest.slice(0,12)}</p>
+        {index >= 0 && <blockquote>“{first.lesson.transcript.utterances[moments[index].utterance_index].text}”</blockquote>}
+        <div className="responsePair">
+          {[proof.forward, proof.reversed].map((probe,i) =>
+            <div key={probe.turn.raw_sha256}>
+              <b>{i ? 'Reversed' : 'Original'} · saved response</b>
+              <pre>{probe.response.trim()}</pre>
+              <small>Response SHA-256 · {probe.turn.raw_sha256.slice(0,16)}…</small>
+            </div>)}
+        </div>
         <p>Prompt {proof.provider.prompt_version} · input {proof.forward.turn.quote_sha256.slice(0,12)} · commit {proof.commit.slice(0,12)}.
           Local check <code>make aws-check</code>. New live probe <code>make vision-check</code>.</p>
         <p>Original recording run · {moments.length} cues · {moments.flatMap(m => m.candidates).length} candidates · {visual} selections · {abstentions} abstention · {moments.length-visual-abstentions} failures.
           The separate order check above covers one cue. Timings are for each SDK invocation.</p>
       </details>
+      {index >= 0 && <a className="returnToCue" href={'#lesson/' + (index + 1)}>Replay the water pour <Icon name="forward" size={18}/></a>}
     </section>
     <Comparison />
-    <footer><a href="#lesson">Open Mugu Bondibai</a>{second && <a href="#held-out">Open Jollof rice</a>}<a href="#cookbook">Back to cookbook</a></footer>
+    <footer><a href="#lesson">Open Mugu Bondibai</a>{second && <a href="#held-out">Open Jollof rice</a>}{second && <a href="#held-out/5">Check the tomato paste cue</a>}<a href="#cookbook">Back to cookbook</a></footer>
   </main>;
 }

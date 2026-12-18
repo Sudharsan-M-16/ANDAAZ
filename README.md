@@ -1,98 +1,164 @@
 # ANDAAZ
 
-**Learn the moment, not just the recipe.** Play a cooking cue, hear the original
-narration, and pause on a selected frame. A timed transcript, spoken measures,
-unknown amounts and AI observations stay separate.
+**Learn the moment, not just the recipe.**
 
-The Phase 1 lesson uses 00:00–01:04 of
-[Shaai Sattar's Easy Maldivian Dessert Recipe – Maldives Traditional Food](https://www.youtube.com/watch?v=XDcVASDh8WI)
-under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
-The excerpt was resized, transcoded and annotated with automatic captions,
-stills and AI observations. It ends after the spice cue, before the original
-picture track ends. Keep the credit, links and changes with copies.
-[License review and reserved recording](docs/evaluation/source-review.md) ·
-[Source manifest](data/sources/mugu-bondibai.json)
+A first-time cook preparing a winter gathering hears “stir in the sugar.”
+What did that look like? How much sugar? ANDAAZ lets the learner replay the
+pour and see why that spoken line leaves the amount unknown.
 
-## Play locally
+This local, read-only cookbook contains two licensed teaching excerpts.
+Mugu Bondibai is the featured lesson. Jollof rice is the held-out field test.
+The winter story is the learner's gathering. The recordings are credited
+works by independent creators and the excerpts omit parts of the recipes.
 
-From a prepared workspace, run `make view` and open the loopback URL printed
-by Vite (usually <http://127.0.0.1:5173>). Select a moment to play its narration,
-**View frame** to pause on the chosen still, or **Transcript** to seek by line.
-**Source & credits** includes the evidence download. All playback is local.
+## Try it
 
-For a clean checkout, use Python 3.12 with uv, Node 24 with npm, curl, FFmpeg
-and ffprobe. This run used Ubuntu 24.04, FFmpeg 6.1.1 with libvpx-vp9 and
-libopus, uv 0.13.17 and Node 24.24.0. Run from the repository root.
+With the **playable archive**, extract the zip, run `node play.mjs` from
+the extracted folder and open **http://127.0.0.1:5174/**. Node 24 is
+sufficient. No accounts, models, credentials or network downloads are
+needed for this route. With the **source**, follow the setup section below.
+
+1. Open Mugu Bondibai. Select **Add lentils and water**. A card pauses
+   two seconds before the selected picture. **Play cue** starts at the words.
+2. Choose **View frame** to pause at 30.750 s. Compare the three candidates.
+   **Earlier and selected** puts the lentils beside the water pour.
+3. Choose **Stir in the sugar**. A visible pour supplies no measurement.
+   On **Mix for a minute**, the model abstained. The words remain available.
+4. Open **Evidence**. Inspect the two actual Strands responses, then replay
+   the water pour. Compare the field test with both baselines and inspect
+   the tomato paste error in the Jollof footage.
+
+Cards, transcript, numbered markers and dialogs work with the keyboard.
+The browser verifies short clips, captions and stills in full before use.
+Source times in the result are absolute. The player subtracts 119 seconds
+for Jollof. The words are a fallible English ASR transcript. A still can
+show a stream of liquid but cannot establish taste, doneness or safe handling.
+
+## Build both lessons from source
+
+Tested in Ubuntu 24.04 on WSL2 with Python 3.12.16, uv 0.13.17, Node
+24.24.0, npm, Git, Make, curl and FFmpeg/FFprobe 6.1.1-3ubuntu5. The build
+needs libvpx-vp9, libopus and libx264. Use the repository root.
 
 ```sh
 make setup
-make source
-make replay
+make sources
+make archive
 make view
 ```
 
-Setup installs locked dependencies with npm lifecycle scripts disabled.
-`make source` gets the reviewed original from Wikimedia Commons if missing
-and checks size, SHA-256 and Commons SHA-1. `make replay` uses that file and
-the [retained model run](docs/evaluation/phase1-result.json) offline. It
-checks the excerpt, audio and every candidate against the recorded hashes.
-Different encoder builds can change bytes. On a mismatch, use the matching
-build or run fresh local processing. A checkout without a generated lesson
-shows setup instructions.
+Open **http://127.0.0.1:5173/**. In Windows Edge on WSL use
+`make view-windows` instead of the last command and open port 5174.
+[Windows troubleshooting](docs/windows.md). Ctrl+C stops the local viewer.
 
-## Process the recording again
+- Setup installs the locked dependencies with npm lifecycle scripts disabled.
+  `make sources` downloads the two originals from Commons if missing and
+  checks size, SHA-256 and Commons SHA-1. Allow about 343 MB for these files.
+- `make archive` uses the [recorded development result](docs/evaluation/phase1-result.json)
+  and [held-out result](evals/results/result.json). FFmpeg regenerates media.
+  No inference runs. Other encoder builds can produce different bytes.
+  On mismatch use the recorded FFmpeg build or the verified playable archive.
+  Never replace checksums to make a changed lesson pass.
+- A checkout without playback media displays setup instructions.
+  `make aws-check` and `make study-check` work without those media after setup.
 
-For fresh inference, have an unauthenticated **local** Ollama instance at
-`http://localhost:11434` with `qwen3-vl:4b-instruct` already available.
+## Where AWS runs
 
-```sh
-make acquire
-make process
-make vision-check
+```mermaid
+flowchart LR
+  A[Authorized local recording] --> B[FFmpeg proxy and speech]
+  B --> C[faster-whisper English ASR]
+  C --> D[Cue rules and quoted measures]
+  B --> E[Three timestamped JPEGs per cue]
+  D --> E
+  E --> F[AWS Strands Agents 1.70.0]
+  D -->|Exact quote| F
+  F -->|OllamaModel on loopback| G[Qwen3-VL 4B]
+  G -->|Stream and usage| F
+  F --> H[Closed decision and time checks]
+  H --> I[Selected frame or abstention]
+  I --> J[Read-only evidence player]
+  D --> J
+  I --> K[Private owner review ledger]
 ```
 
-- `make acquire` adds the pinned faster-whisper small.en files from Hugging Face.
-  Downloads are explicit and hash-checked. No cloud account or API key is needed.
-- `make process` extracts 16 kHz speech, normalizes video and transcribes on CPU.
-  Conservative English rules identify cues. Per cue, a tool-free AWS Strands
-  agent sends three local images and one quote to Qwen3-VL through Ollama.
-  A strict schema admits a candidate and a visual description, or abstention.
-  A provider failure is recorded separately and makes the command fail.
-- Cached runs reuse validated outputs in `data/processed/`. The optional
-  `make vision-check` explicitly runs two live turns with reversed image order.
-  Neither workflow invokes Bedrock. [Architecture](docs/decisions/0003-local-evidence.md)
-- `frontend/public/lesson/` contains the clip, stills, WebVTT captions,
-  `result.json` and `CREDITS.txt`. The browser verifies the clip and selected
-  images before showing them. Raw media, generated playback assets, weights
-  and review screenshots stay out of Git.
+**AWS Strands Agents** is the AWS open-source component. The
+[adapter](src/andaaz/strands_local.py) creates a new tool-free agent for
+each turn. Strands dispatches the text and three images through
+`OllamaModel`, streams the response, limits execution and returns usage.
+[Validation](src/andaaz/alignment.py) admits a candidate letter and bounded
+visible description or abstention. The application resolves the timestamp.
+No AWS cloud services, credit consumption or paid APIs are required.
+[SDK role, raw receipts and reproducible proof](docs/evaluation/aws-execution.md).
 
-The [development check](docs/evaluation/development.md) recorded eleven
-utterances, seven cues, six visual selections and one abstention. The
-transcript retains Whisper's spelling of the dish. The heading follows the
-title card. A still cannot confirm softness or doneness. No subtitles or
-human corrections were substituted. Codex assisted with implementation,
-testing and review. Independent evaluation is pending.
+### Explicit live inference
 
-## Verify
+Use an unauthenticated local Ollama instance on `http://localhost:11434`
+with [qwen3-vl:4b-instruct](https://ollama.com/library/qwen3-vl:4b-instruct),
+digest beginning `84f7ed8042fa`. The recording environment used Ollama
+0.40.23 and an RTX 4070. The exact [provider contract](docs/evaluation/strands-proof.json)
+must match. Keep credentials out of this environment.
 
-- `make doctor` reports local harness prerequisites. `make verify` (also
-  `make check`) runs Python and frontend lint, formatting, strict types, tests,
-  architecture, offline secret patterns and the production build. It runs no
-  live inference. `make coverage` enforces the 90% Python gate. `uv build`
-  checks Python packaging.
-- `make smoke` runs Playwright Chromium separately. If the browser is missing,
-  install it with `cd frontend && npx --no-install playwright install chromium`.
-  Without a local lesson the tests cover readiness and rejection. Prepare the
-  lesson first to exercise playback, captions, integrity, navigation and credits.
-- `make security` scans tracked and nonignored candidate files for selected
-  patterns. It cannot detect every secret. `make security-audit` explicitly
-  contacts the Python and npm vulnerability services. These are separate
-  checks. `make eval` and `make release` remain blocked pending approved
-  acceptance data and evaluation.
-- Run `.venv/bin/python scripts/record.py COMMAND ...` sequentially for real
-  outputs in `evidence/` and the [hash-linked ledger](docs/execution-ledger.jsonl).
-  Never record credentials. Receipts are unsigned. Only the architecture
-  check caches successful verification by source and checker content.
+- `make acquire` downloads and verifies the pinned small.en weights and
+  development source. `make process` runs or reuses the development pipeline.
+  It writes local playback assets. Restore the pinned version with
+  `make archive` before packaging. New model choices can vary.
+- `make vision-check` on the restored archive deliberately sends two
+  fresh local turns with reversed frame order and writes a new private
+  trace. The offline gate verifies the preserved calls without rerunning them.
+- [Process another authorized recording](docs/private.md) into a private,
+  self-contained HTML lesson. No public upload interface exists.
+  [Record a correction](docs/decisions/0005-owner-review.md) with a named
+  reviewer and a revision check. History is separate from speech and the site.
 
-[Current checkpoint](docs/checkpoint.md) · [Task registry](docs/tasks.json) ·
-[Harness decisions](docs/decisions/0001-harness.md) · [Hooks review](docs/hooks-review.md)
+## Where it failed
+
+On a single 120-second held-out excerpt, ANDAAZ found **6 of 14** provisional
+instructions. One of the three candidate images was inside the target for
+3 of those 6. The nearest-time baseline hit 3/6, ANDAAZ 2/6. Both hit 4/6
+with two seconds of tolerance. The text-only control received no frames.
+The model described grains in a picture of tomato paste. A valid reference
+does not guarantee a correct description.
+
+The references are AI-assisted, frozen before inference and lack independent
+human review. The report covers all misses, controls, timing, quantities and
+resource limits. [Report](docs/evaluation/report.md) · [Protocol](docs/evaluation/protocol.md)
+· [Per-case data](evals/results/per_case.csv) · [Run](evals/results/run.json).
+Do not rerun the held-out trial. `make score` needs the original private
+labels. `make worksheet` can prepare an unmarked worksheet for a new reviewer.
+
+## Verification
+
+```sh
+make verify
+make coverage
+(cd frontend && npx --no-install playwright install chromium)
+make candidate
+make security-audit
+uv build --offline
+```
+
+The browser installation is only needed when missing. `make verify` runs
+lint, formatting, strict types, tests, architecture, a secret pattern scan,
+the mandatory Strands proof, saved study check and production build.
+`make candidate` also requires the two real lessons, browser flows, coverage
+and the exact approved asset inventory. `make screenshots` captures both
+desktop and phone layouts. `make edge-check` uses local Windows Node and Edge.
+`make security-audit` queries current advisory databases separately.
+
+On a Git checkout with warm dependency caches, verified originals and a
+built candidate, `make clean-check` makes a temporary local clone and
+compares every regenerated file. No model cache is copied. The original
+`make eval` and `make release` gates remain blocked without an independently
+approved acceptance set. The provisional study and local candidate are
+separate. No hosted CI result or publication is claimed.
+
+## Credits and provenance
+
+[Third-party notices](THIRD_PARTY_NOTICES.md) include both source recordings
+and the organizer's *Andaaz Se* prompt. ChatGPT helped with pre-event planning.
+OpenAI Codex assisted implementation, testing, provisional annotation, review,
+documentation and demo production. The runtime uses local open models.
+The [checkpoint](docs/checkpoint.md) links to exact local execution receipts.
+The [competition overview](https://www.wemakedevs.org/aws/winter) and
+[rules](https://www.wemakedevs.org/aws/winter/rules) govern participation.

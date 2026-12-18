@@ -82,8 +82,17 @@ if (full) {
       await expect(page.locator('tbody tr').first().locator('td')).toHaveText(['N/A','3/6','2/6']);
       await page.getByText('Inspect the execution record').click();
       await expect(page.locator('.challenge')).toContainText('strands.models.ollama.OllamaModel');
+      await expect(page.locator('.responsePair pre').first()).toContainText('"frame_id": "C"');
+      await expect(page.locator('.responsePair pre').last()).toContainText('"frame_id": "A"');
+      await expect(page.locator('.challenge blockquote')).toContainText('one cup of washed lentils');
       await audit(page,'evidence');
       expect(await page.evaluate(()=>document.body.scrollWidth)).toBeLessThanOrEqual(width);
+      await page.getByRole('link',{name:'Replay the water pour'}).click();
+      await pausedAt(page,28750);
+      await expect(page.locator('.frameLink')).toContainText('0:30.750');
+      await page.goto('/#held-out/5');
+      await pausedAt(page,40000);
+      await expect(page.locator('blockquote')).toContainText('tomato paste');
     });
   }
 

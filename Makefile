@@ -39,12 +39,12 @@ build: frontend-ready
 > cd frontend && npm run build
 smoke: frontend-ready
 > cd frontend && npm run smoke
-verify: lint format-check typecheck test architecture security aws-check build
+verify: lint format-check typecheck test architecture security aws-check study-check build
 > @echo "OFFLINE VERIFICATION PASSED; network audits and browser smoke are separate"
 check: verify
 eval:
 > $(PY) scripts/harness.py eval
-release: aws-check
+release: aws-check study-check
 > $(PY) scripts/harness.py release
 
 # Explicit product workflows. Offline verification never runs models or fetches recordings.
@@ -100,3 +100,10 @@ local-viewer: frontend-ready
 .PHONY: local-smoke
 local-smoke: frontend-ready
 > $(PY) scripts/ingest.py smoke
+.PHONY: candidate assets-check
+assets-check:
+> $(PY) scripts/candidate.py
+candidate: verify coverage smoke assets-check
+.PHONY: clean-check
+clean-check:
+> bash scripts/clean-check.sh
