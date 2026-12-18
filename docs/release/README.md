@@ -30,5 +30,35 @@ against the product commit. A source zip uses the byte checks.
   the release gallery and evaluation dataset. The [study](../evaluation/report.md)
   uses provisional pre-frozen references. Independent acceptance is pending.
 
-This is a local candidate. The hosted CI workflow was not triggered.
-No assets were uploaded, no accounts changed and no paid service was used.
+## Subsequent release verification
+
+Hosted GitHub Actions CI passed after installing the required FFmpeg
+system dependencies in the runner.
+
+Successful workflow:
+https://github.com/Sudharsan-M-16/ANDAAZ/actions/runs/50299872087
+
+Subsequent local quality gates passed 186 Python tests and 23 frontend
+tests. The hosted workflow also completed coverage, package building,
+browser smoke testing and dependency vulnerability auditing.
+
+## Security and licensing
+
+- Historical Gitleaks scanning covered 27 commits.
+- All 22 reported findings were reviewed: 20 matched local inference
+  cache identifiers and two matched model integrity checksums.
+- The historical rescan passed using the reviewed private baseline.
+- All 22 current-source findings matched previously reviewed findings.
+- No unresolved findings remained in these scans.
+- Dependency audits reported no known vulnerabilities in audited
+  Python packages and zero npm vulnerabilities.
+- The unpublished ANDAAZ package was not audited by pip-audit.
+- Original project source code is licensed under Apache 2.0.
+- Third-party media and dependencies retain their respective licenses.
+
+Original evidence receipts are preserved to maintain cryptographic
+integrity. Scanner reports remain private.
+
+These checks do not constitute a guarantee of complete security.
+The frozen evaluation remains unchanged, with independent reference
+acceptance pending.
