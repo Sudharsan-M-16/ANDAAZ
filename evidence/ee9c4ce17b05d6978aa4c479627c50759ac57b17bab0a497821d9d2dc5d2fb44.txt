@@ -1,0 +1,15 @@
+.venv/bin/python scripts/vision_check.py --offline
+Recorded Strands proof verified offline. No inference made by this check.
+strands-agents 1.70.0 / Ollama qwen3-vl:4b-instruct 84f7ed8042fa
+Forward 30750 ms · reversed 30750 ms · trace 9061dac54b135c72a443a52aca7a234cd313f16180d7464738e5efb57c1c60e4
+.venv/bin/python scripts/benchmark.py check
+Verified 6 multimodal + text comparisons against frozen source and recorded result.
+.venv/bin/python scripts/check_film.py --receipts
+Filmed Strands command verified against both SDK turns, JPEG order and source times.
+Checked the film record and captions. Media checks run separately.
+.venv/bin/python scripts/submission.py
+All five judging criteria match the film timeline, verified tasks and local evidence.
+Local documents and source credits checked. Owner eligibility and public links are separate.
+.venv/bin/python scripts/harness.py release
+BLOCKED release: independent evaluation requires an approved acceptance dataset, licensed provenance and measured results. Development evidence alone is insufficient. Release also requires completed verification and current network audits. Use make study-check for provisional results and make candidate for local validation.
+make: *** [Makefile:52: release] Error 2

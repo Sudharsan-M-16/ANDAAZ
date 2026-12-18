@@ -1,6 +1,6 @@
 # ANDAAZ · Winter Hacks handoff
 
-**Local release candidate.** The film, two read-only lessons and a short writeup are prepared for owner review. Only a signed-out public repository and a working YouTube link can complete the submission. No entry confirmation is recorded here.
+**Local release candidate.** The film, two read-only lessons and a short writeup are prepared for owner review. Publication, signed-out checks and the entry form still require owner action. No entry confirmation is recorded here.
 
 [Short writeup](writeup.md) · [YouTube title and description](youtube.txt) · [English captions](ANDAAZ.en.srt) · [Architecture](architecture.svg) · [Credits and AI assistance](credits.md) · [Quality review](quality.md)
 
@@ -42,13 +42,14 @@ Only after authorizing publication and reviewing the history. Run from the origi
 
 ```sh
 git status --short --branch
-sha=$(git rev-parse --verify HEAD)
+sha=$(git rev-parse --verify 'winter-hacks-2026-rc1^{commit}')
 printf '%s\n' "$sha"
 git log -5 --oneline
 git diff --stat origin/main..HEAD
+sha256sum "artifacts/submission/ANDAAZ-Winter-Hacks-${sha:0:12}.zip"
 ```
 
-To update the existing remote after approval, run the following in that shell.
+To update the existing remote after approval, run the following in that same Bash shell.
 
 ```sh
 test -z "$(git status --porcelain)" && test "$sha" = "$(git rev-parse HEAD)" && git push origin "$sha:refs/heads/main"

@@ -62,3 +62,32 @@ integrity. Scanner reports remain private.
 These checks do not constitute a guarantee of complete security.
 The frozen evaluation remains unchanged, with independent reference
 acceptance pending.
+
+## Competition handoff verification
+
+On 18 December the original checkout contained a record of the hosted run
+above. An anonymous request to the workflow and repository returned HTTP 404.
+There is no hosted check for the final local revision in these results.
+
+| Command and checkout | Observed result |
+| --- | --- |
+| [make clean-check at 7b9d2b2](../../evidence/870e5104666007588dc8138541fe67107ce70833e20dd076d44868ea765a45ae.txt) | Locked offline installation, package builds and replay from two approved originals. All 50 output files matched and 12 browser checks passed. |
+| [make kit-check at 0823445](../../evidence/ba4dad4fe4f52397015cfc48ee63d2d235cda50213f81315c0a29eab84c5e3df.txt) | From the extracted ZIP, 211 Python and 23 frontend tests, exact player rebuild, command comparisons, 17 local links and both lesson flows passed. |
+| [make kit-movie](../../evidence/fc94bd9ad90ea895ea50dfefdd9ee1a254f68aeb1f7786dce1ad5b086cd1fa73.txt) | All ten chapters played in isolated Windows Edge at 360 and 1366 px. |
+| [make edge-check](../../evidence/96e4e8b8834a9a9c2a6188c560e7ac09c075251c2fd895a47dda3fd0c69d43c7.txt) | Host, path, method and range checks passed. Edge cancelled three blob requests around seeking, then decoded the exact frame and continued with no page errors. |
+| [make security-audit](../../evidence/0e95cea3ba9d619cda9bf74016a7cdc7432e7ff9b95429767f9bcea509528766.txt) | No advisories reported in audited dependencies. pip-audit skipped the local app. |
+| [make release](../../evidence/ee9c4ce17b05d6978aa4c479627c50759ac57b17bab0a497821d9d2dc5d2fb44.txt) | Exit 2. AWS evidence, study, film receipt and submission guide checks passed. Independent acceptance data remains unavailable. |
+
+The first local package attempt ran alongside the clean clone and encountered
+a port 4172 collision. Running the checks sequentially resolved it. A separate
+playback test originally expected the sugar frame immediately on card click.
+The corrected test checks the 40.125 s lead-in, then uses View frame and
+checks the 42.125 s selection. The frozen application did not change.
+
+The [handoff guide](../submission/README.md) describes the owner decisions.
+The release ZIP names its own source SHA in `release.json`. The source commit
+includes receipts for the preceding verification revision. The final archive
+digest belongs in the local annotated release tag so the commit never needs
+to contain its own digest. Use `git show --no-patch winter-hacks-2026-rc1`
+in the original checkout to inspect the tag. The local tag conveys neither
+organizer acceptance nor authorization to publish.

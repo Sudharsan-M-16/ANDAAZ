@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "baseline": "0215117",
-  "next_task": "p5-review",
+  "next_task": "p5-owner",
   "tasks": [
     {
       "id": "harness",
@@ -176,14 +176,14 @@
     },
     {
       "id": "p5-review",
-      "status": "active",
+      "status": "verified",
       "depends_on": [
         "p5-map"
       ],
       "requirement": "Audit official criteria and produce a private submission kit",
       "acceptance": "Five criteria mapped to real timecodes, local release verified, required owner steps explicit",
-      "evidence": "docs/submission/, docs/release/, evidence/870e5104666007588dc8138541fe67107ce70833e20dd076d44868ea765a45ae.txt, evidence/c15b71be04f4376528c0ffb06a7288697e528de596c4cc548b1bdce763d39bd5.txt",
-      "result": "At 7b9d2b2 all 50 files reproduced from a clean checkout. First concurrent kit check collided with the clone on port 4172. Run sequentially. An isolated test confused the two-second lead-in with the sugar frame. Updated test verifies both 40.125 and 42.125 s. Full kit unpacking pending."
+      "evidence": "docs/submission/README.md, docs/release/README.md, evidence/870e5104666007588dc8138541fe67107ce70833e20dd076d44868ea765a45ae.txt, evidence/ba4dad4fe4f52397015cfc48ee63d2d235cda50213f81315c0a29eab84c5e3df.txt, evidence/fc94bd9ad90ea895ea50dfefdd9ee1a254f68aeb1f7786dce1ad5b086cd1fa73.txt, evidence/96e4e8b8834a9a9c2a6188c560e7ac09c075251c2fd895a47dda3fd0c69d43c7.txt",
+      "result": "Local review at 0823445. The actual ZIP installed and verified offline, rebuilt the player byte-identically and passed both lessons at 360 and 1366 px. Ten Edge chapter checks at each size. The SDK gate verifies actual invocation and on-screen output. No new Gitleaks findings beyond the 22 reviewed identities. No external release or independent evaluation claimed."
     },
     {
       "id": "p2-compare",
@@ -218,6 +218,17 @@
       "acceptance": "Each criterion is bound to verified tasks, actual scene times and a local artifact. Both SDK invocations are visible in the final file.",
       "evidence": "docs/submission/README.md, docs/submission/judging.json, evidence/e1d0daee184098e06b899ea06e1f7e7a90d1562c17940b13b9434a03b303eb8d.txt, evidence/fb63d86ad55a21eaf19ed8b6fc1cc843c2269fd846cf74cfc23a75e57abd39c6.txt",
       "result": "Five criteria verified against the edit and source. Four actual command images compared to the master. Personal eligibility, public repository and upload require owner review."
+    },
+    {
+      "id": "p5-owner",
+      "status": "blocked",
+      "depends_on": [
+        "p5-review"
+      ],
+      "requirement": "Owner checks personal eligibility, history and public visibility and submits once.",
+      "acceptance": "Private student and registration evidence, public repository at the intended SHA, signed-out YouTube playback and actual form confirmation.",
+      "evidence": "docs/submission/README.md, docs/submission/writeup.md, docs/submission/youtube.txt",
+      "blockers": "Account checks, publication and submission are owner actions. Earlier hosted CI is recorded in ccaeddf. Public repository and run links returned 404 while signed out. No final hosted run or submission confirmed."
     }
   ]
 }

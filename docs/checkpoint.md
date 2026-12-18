@@ -53,8 +53,8 @@ dependencies, acceptance criteria and the next task.
 
 **Demo master** `artifacts/submission/ANDAAZ.mp4` is a 173.2 s local film. [Film proof](release/film.md) includes two fresh development calls, confirmed visible in the master. Complete decode, 37 captions, thumbnail and Windows Edge playback passed. A second render matched the movie, captions and thumbnail byte for byte. The 186 Python and 23 frontend tests passed with the new media gates. Keep captures and media outside Git. Public URL checks, owner eligibility and submission remain pending.
 
-**Handoff** The [rubric and owner checklist](submission/README.md) distinguish the local AWS gate from eligibility. Commit `ccaeddf` records the earlier hosted run and security review. Unauthenticated requests to the repository and CI link returned 404. Keep existing archives intact, redact user paths only in exported copies, and independently test the new kit before claiming readiness.
+**Handoff** The [judging map and owner checklist](submission/README.md) cover all five criteria. [Release receipts](release/README.md) include the clean rebuild and extraction test at `0823445`. Source paths were removed only in derivative ZIP logs. The final local tag `winter-hacks-2026-rc1` identifies the handoff SHA and archive digest. Run `make kit`, `make kit-check`, then `make kit-movie` on Windows with WSL. Run `make clean-check` separately because browser suites share port 4172. The strict independent acceptance gate still returns 2. No cloud calls, uploads or submissions are part of these commands.
 
-[Clean rebuild at 7b9d2b2](../evidence/870e5104666007588dc8138541fe67107ce70833e20dd076d44868ea765a45ae.txt) matched the frozen site. Run `make kit`, `make kit-check` and then `make kit-movie` from the clean handoff revision. Do not overlap browser suites on port 4172.
+Commit `ccaeddf` records an earlier hosted run. The public repository and workflow returned 404 while signed out. Confirm the final SHA, review original history for local paths and obtain owner authorization before any public action. No signed-in actions or submissions were performed by this review.
 
-**Next task** — p5-review. See [registry](tasks.json).
+**Next task** — p5-owner. See [registry](tasks.json).

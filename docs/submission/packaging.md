@@ -2,7 +2,7 @@
 
 ## Start from the owner kit
 
-Extract the full Winter Hacks ZIP into an empty folder. Open `index.html` in a local browser, or open `ANDAAZ.mp4` directly. The review page has chapter buttons for the real cut. Its links open files in the kit. No installation, account or third-party website is needed to watch the movie. The original source, speaker and film credits are in `THIRD_PARTY_NOTICES.md` and `youtube.txt`.
+Extract the full Winter Hacks ZIP into an empty folder. Open `index.html` in a local browser, or open `ANDAAZ.mp4` directly. The review page has chapter buttons for the real cut. Its links open files in the kit. No installation, account or third-party website is needed to watch the movie. The file in `docs/submission/` is the template. Its relative media links resolve from the extracted owner kit. The original source, speaker and film credits are in `THIRD_PARTY_NOTICES.md` and `youtube.txt`.
 
 - **Try the app**. Extract `ANDAAZ-player.zip`, run `node play.mjs` from the directory containing the launcher, and open `http://127.0.0.1:5174/`. Tested with Node 24. Ctrl+C stops it. No dependency install or live model is needed.
 - **Check integrity**. In the directory containing `release.json`, run `sha256sum --check SHA256SUMS`. Each sum describes an exact local file. Compare the archive hash and release commit to a trusted record separately. Hashes alone do not authenticate a publisher.
