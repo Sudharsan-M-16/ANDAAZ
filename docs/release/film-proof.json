@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "execution": "fresh",
+  "commit": "c991e67914ae6fb7d516a5cd5a847c9f6616b63b",
+  "snapshot_sha256": "505b99bdafa526e8453c78a6466c0fca1ba866324fd4e8f5e32f1a4e1a8871c2",
+  "provider": {
+    "route": "strands-agents 1.70.0 / Ollama",
+    "model": "qwen3-vl:4b-instruct",
+    "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+    "prompt_version": "visible-state-v1",
+    "config_sha256": "3775c5cfe06b1333a2d1ceb7671159816239a30fd436f44a62d136d5da4f6e10"
+  },
+  "forward": {
+    "turn": {
+      "started": "2026-12-18T12:06:50.554+00:00",
+      "agent": "strands.agent.agent.Agent",
+      "adapter": "strands.models.ollama.OllamaModel",
+      "quote_sha256": "6570c78f9de6ec3c3449a2c1c15d852e0f0925f4e8ff8d93371b9a47f58033fe",
+      "image_sha256": [
+        "9a0f20069d0c62936334010f929f490e2e025793f55441dd281932579b84f393",
+        "19b86e7dbcb6f2f40d2efa5ee246bae15b38a42b69d8e27a3fa910202b8239b5",
+        "ea7b126f2d769e4787685a85eda89c8e36617528faf07bc73b96e92c2134b986"
+      ],
+      "raw_sha256": "8c516f821a0756223950413ba312f7f7a810f3067c2c2260cc22bd4fb4746180",
+      "stop": "end_turn",
+      "cycles": 1,
+      "input_tokens": 3439,
+      "output_tokens": 38,
+      "elapsed_ms": 10184
+    },
+    "response": "{\n  \"choice\": {\n    \"kind\": \"visual\",\n    \"frame_id\": \"C\",\n    \"observation\": \"A stream of liquid enters the pot.\"\n  }\n}\n",
+    "selected_ms": 30750
+  },
+  "reversed": {
+    "turn": {
+      "started": "2026-12-18T12:07:00.740+00:00",
+      "agent": "strands.agent.agent.Agent",
+      "adapter": "strands.models.ollama.OllamaModel",
+      "quote_sha256": "6570c78f9de6ec3c3449a2c1c15d852e0f0925f4e8ff8d93371b9a47f58033fe",
+      "image_sha256": [
+        "ea7b126f2d769e4787685a85eda89c8e36617528faf07bc73b96e92c2134b986",
+        "19b86e7dbcb6f2f40d2efa5ee246bae15b38a42b69d8e27a3fa910202b8239b5",
+        "9a0f20069d0c62936334010f929f490e2e025793f55441dd281932579b84f393"
+      ],
+      "raw_sha256": "e2c5709125c8b4ec2b3bf8d702fd5dd36dc4e28e3e320f3ff206ad6b25309f23",
+      "stop": "end_turn",
+      "cycles": 1,
+      "input_tokens": 3439,
+      "output_tokens": 38,
+      "elapsed_ms": 2459
+    },
+    "response": "{\n  \"choice\": {\n    \"kind\": \"visual\",\n    \"frame_id\": \"A\",\n    \"observation\": \"A stream of liquid enters the pot.\"\n  }\n}\n",
+    "selected_ms": 30750
+  }
+}

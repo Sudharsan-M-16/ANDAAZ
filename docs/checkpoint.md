@@ -51,4 +51,6 @@ dependencies, acceptance criteria and the next task.
 
 **Product freeze** `3757d7a4b056c287fd01bc181eb74f601c170e53`. [Manifest](release/candidate.json) covers the SDK proof, 50 source inputs and all 50 site files. [Clean-checkout receipt](../evidence/0a0ce3e2b0c83d9875524ae9729c1cf7d3191afe74d6a06b10a0239dd70578de.txt) confirms identical bytes. Only verified media, documentation and submission packaging follow. Keep the development recording probe separate from the held-out trial.
 
-**Next task** — p4-film. See [registry](tasks.json).
+**Demo master** `artifacts/submission/ANDAAZ.mp4` is a 173.2 s local film. [Film proof](release/film.md) includes two fresh development calls, confirmed visible in the master. Complete decode, 37 captions, thumbnail and Windows Edge playback passed. A second render matched the movie, captions and thumbnail byte for byte. The 186 Python and 23 frontend tests passed with the new media gates. Keep captures and media outside Git. Public URL checks, owner eligibility and submission remain pending.
+
+**Next task** — p5-review. See [registry](tasks.json).

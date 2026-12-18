@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "baseline": "0215117",
-  "next_task": "p4-film",
+  "next_task": "p5-review",
   "tasks": [
     {
       "id": "harness",
@@ -165,17 +165,18 @@
     },
     {
       "id": "p4-film",
-      "status": "active",
+      "status": "verified",
       "depends_on": [
         "p3-rc"
       ],
       "requirement": "Record a 165–175 second private competition video with visible Strands use",
       "acceptance": "1920x1080 MP4, timed captions, genuine playback, inspected claims, evidence and credits",
-      "evidence": "artifacts/"
+      "evidence": "docs/release/film.md, docs/release/film.json, docs/release/film-proof.json, docs/submission/ANDAAZ.en.srt, evidence/52676bc575f23df3e340cff4a941af677b4b68287d78ec15341e479f03bb1625.txt, evidence/1938529ccbfbb1337efd5a5a7c19e7df6fba5f5df506be75936b69e91a477112.txt, evidence/ceb58d1d240f8a4a0620172a28fa78e42cb9a1483961cdd88a40cab56c75c657.txt, evidence/4a8b5b79e9377de46569e5760d47eb6021397567d66160b3b7e7b14d816dd0ac.txt",
+      "result": "173.2 s H.264 1920x1080 AAC. Two SDK calls with C then A at 30.750 s. Four screen comparisons, full decode, 37 captions and Windows Edge offline playback passed. Same hashes after rerender. No uploads."
     },
     {
       "id": "p5-review",
-      "status": "pending",
+      "status": "active",
       "depends_on": [
         "p4-film"
       ],

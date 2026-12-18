@@ -1,0 +1,62 @@
+{
+  "checkpoints_seconds": {
+    "exit": 115.3,
+    "first": 107.8,
+    "reverse": 111.1,
+    "start": 99.4
+  },
+  "command_sha256": "52676bc575f23df3e340cff4a941af677b4b68287d78ec15341e479f03bb1625",
+  "media": {
+    "ANDAAZ.en.srt": "b7e0edbce797d2c61b551158ce2c10b03499c5843b99c5b8909d9d01230675a7",
+    "ANDAAZ.mp4": "94873928ee868ee8b55ccd196639a4adf771b0d6bead89de22c667e612c2b670",
+    "thumbnail.jpg": "05888c81240379dec711c93e7560af091cc3ed132b41b6cdac30fefe27e55107"
+  },
+  "recordings": {
+    "capture.json": "ba55d95ea99cf2b1b618b80506c4efbab66db5f0f6d29391962c1bef7c5944d6",
+    "interaction.webm": "41b6dfdcc7776fc5bacaf16cd641105193c5116ec121ff97b625dffe13126544",
+    "probe/both.png": "e71a76edb0fc6271255b7104a2aba5488cf1d9a169dd83dbc21f8bbb27370e6b",
+    "probe/command.txt": "52676bc575f23df3e340cff4a941af677b4b68287d78ec15341e479f03bb1625",
+    "probe/command.webm": "e3a86f17909f082d8f76d7abd1f56dc6ccb77857926835ce523c31d5390acbfd",
+    "probe/exit.png": "043d37b5693bd9a351277a786079695fd00ff50133a2b8edcd63eafef1715583",
+    "probe/first.png": "e1850bcb768e262d0593c8e73e2fb414538dfe35c106a3cf39d96aab6667bc05",
+    "probe/proof.json": "9395029549355d24042cabe55d7b032fa8c1b916caac710938fe2b37ca99845d",
+    "probe/reverse.png": "f28a24de2871908f2d0a71fe9f2e2f933a3b91586e7a23cfe3959c6a969aa754",
+    "probe/start.png": "ddad37e7cf8d114aca0d005cd0a3aa32b584f5bcb165eb69868fe2e57b3d32c9",
+    "probe/timestamps.json": "4f7a2c19716f9818fb43e5528f41a0d924db2f6b12b492ae1d6359d2e2468d07",
+    "screen/abstain.png": "87f1800d0b864883e8549859afeb7b8055e025567215728b1d02cf8905d86b96",
+    "screen/archive.png": "553f01fe0d2f95c8813303989fcf440b1392049116dc6aebc622bf2bd3fe3af3",
+    "screen/comparison.png": "cecb1b961a46e1dd671991c621d15efe9d681e296d09ea7a21e1451343168baf",
+    "screen/ingredient.png": "47bfbc47b5e8edf408cd3beae97bf8dbfe5686f203465d25c8adf8b8d89d3c7b",
+    "screen/mobile.png": "39718e19626b290626b3e73bf772b5eb88b967434b6b489907a62052f94d666a",
+    "screen/ordered.png": "f09be1720850e0de8d783fce0e8eef174b9e2a6e8ba15b8761c612aff673367d",
+    "screen/pair.png": "853f31844ba553ec520d4443d8463c73b1875a6195952d9f461d6950ab139b68",
+    "screen/path.png": "78eefea348957ca3974cd073c308815f624161ee170d6c990d8bbf67965b4b73",
+    "screen/performance.png": "8f79f45b1c773049744c9e81fe55194e41925034966c72fe5aaded3a6d182587",
+    "screen/phone.png": "2f6436559517bb212290462d52446fce038de5c85dbc840f303fe2f7c7d99b33",
+    "screen/phonepair.png": "9c9ea7685d659494892535042789c1034e136c0c21d4ddbe74c12379e5f7693e",
+    "screen/player.png": "0a6dc933e913da095750df4079c56b7d8e44c65d120629e7da900785a018e61e",
+    "screen/record.png": "421648fa77aa446e2cd86a695f0da7df360a88b18dcb32f1673e68243a68a735",
+    "screen/responses.png": "317fa95e242d55acdaf3cd6d3941b65160c360783f9c0e4d6e7450a85c6aec61",
+    "screen/route.png": "3c9bf5c12fb1c748e36c67382b5a55a4747a02a136edf85ee1e3df340d3420b8",
+    "screen/source.png": "a17f3c168f0dab9b72087811af32eadd1e72270cb2bb71c6413fdbfbe8f1be82",
+    "screen/speech.png": "3f9c0c9e4891545da153291e2acb17876b007c9530ed5729ca8cf6085dedb3fa",
+    "screen/sugar.png": "a1b1ddd53a411b94967e756ebf0f6158a4e6470662c3e3f4a716f3676c060d5a",
+    "screen/thicken.png": "0d0f3c16ff2d23cbb0b1a9979c2d3de94bcad73c32b639135dbd01c380bd50b3",
+    "screen/tomato.png": "59489a2a5a3fd9a2f2c9bb9107298d2fe1b4b0cd64ae7786ed57531b606ff4ae",
+    "screen/wrong.png": "2ac3a6e74744f1a1ab58707414fc1914b475c7e368ed1d0e4923353e60f3bd7f"
+  },
+  "sources": {
+    "docs/release/candidate.json": "e60b7ccc8fbd71da26bd821835157164ee3fbc859c49f206324ad6f196d16b96",
+    "docs/release/film-proof.json": "9395029549355d24042cabe55d7b032fa8c1b916caac710938fe2b37ca99845d",
+    "docs/submission/ANDAAZ.en.srt": "b7e0edbce797d2c61b551158ce2c10b03499c5843b99c5b8909d9d01230675a7",
+    "scripts/film/art.mjs": "f10b18fe4fdbe81ae5f4a7ac7eda67b900153883374edeca016810bea79b1717",
+    "scripts/film/capture.mjs": "63fbd6479a8c38c1c92a65ebf44726cb9c10e81ef15ba3bc7de30be152e6089a",
+    "scripts/film/common.mjs": "01319a9410d141e1f47b203bd77837070f21f5d59759a813a10b8741fd474b20",
+    "scripts/film/edit.json": "7524277a7c398e1ff24a19b8b5b0c69802074bd60a95ce2e970a243d5bcb5307",
+    "scripts/film/film.css": "c95fa077d2d68c9a0edeee9af18eabcbc2499ea8025ed6c50e83855e9c20f304",
+    "scripts/film/playback.mjs": "e2ac7a386edfe96bf1061a0575f958680bef8d235d6525c44880341f71f30877",
+    "scripts/film/probe.mjs": "1faf5da7b4a84897db66d9094d18bfa4590d14dccd0cde6a2b93234082249576",
+    "scripts/film/render.mjs": "be37939d7bab8b600ef24aa9db72f139f1284e5b4ee7126d821d0517f828ef63",
+    "scripts/film/sound.mjs": "672056cd7231de35b9c4e7859424328907ff827bbf0ad8e9982f977735a4d076"
+  }
+}

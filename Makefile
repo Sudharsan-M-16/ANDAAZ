@@ -110,3 +110,19 @@ clean-check:
 .PHONY: freeze-check
 freeze-check: aws-check study-check assets-check
 > $(PY) scripts/freeze_candidate.py
+
+# These checks never run models. Only the explicit vision-check target does new inference.
+.PHONY: film-receipts film-check film-captures film-playback film-render
+verify: film-receipts
+film-receipts:
+> $(PY) scripts/check_film.py --receipts
+film-check: freeze-check
+> $(PY) scripts/check_film.py
+film-captures: freeze-check
+> $(PY) scripts/check_film.py --with-captures
+film-playback:
+> timeout 55s node.exe "$$(wslpath -w "$$PWD/scripts/film/playback.mjs")"
+film-render: freeze-check
+> node scripts/film/art.mjs --extract
+> node scripts/film/render.mjs
+> $(PY) scripts/check_film.py --with-captures

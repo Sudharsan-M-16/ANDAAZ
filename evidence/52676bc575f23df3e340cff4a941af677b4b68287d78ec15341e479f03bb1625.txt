@@ -1,0 +1,9 @@
+OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true timeout 180s .venv/bin/python scripts/vision_check.py
+{"route":"strands-agents 1.70.0 / Ollama","model":"qwen3-vl:4b-instruct","digest":"84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318","prompt_version":"visible-state-v1","config_sha256":"3775c5cfe06b1333a2d1ceb7671159816239a30fd436f44a62d136d5da4f6e10"}
+FRESH · Strands Agent.invoke_async · 1 quote + 3 JPEGs · [26625, 29375, 30750] ms
+{"kind":"visual","frame_id":"C","observation":"A stream of liquid enters the pot."}
+Selected source ms 30750 · 10184 ms · 3439 in / 38 out · end_turn
+FRESH · Strands Agent.invoke_async · 1 quote + 3 JPEGs · [30750, 29375, 26625] ms
+{"kind":"visual","frame_id":"A","observation":"A stream of liquid enters the pot."}
+Selected source ms 30750 · 2459 ms · 3439 in / 38 out · end_turn
+Trace artifacts/probes/3a1058f25ded4343a5a6bed3b8560c4f/strands-proof.json sha256=9395029549355d24042cabe55d7b032fa8c1b916caac710938fe2b37ca99845d
