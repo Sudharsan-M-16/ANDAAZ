@@ -1,0 +1,58 @@
+.venv/bin/ruff check .
+All checks passed!
+cd frontend && npm run lint
+
+> andaaz-ui@0.1.0 lint
+> eslint .
+
+.venv/bin/ruff format --check .
+57 files already formatted
+.venv/bin/pyright
+0 errors, 0 warnings, 0 informations
+cd frontend && npm run typecheck
+
+> andaaz-ui@0.1.0 typecheck
+> tsc --noEmit
+
+.venv/bin/pytest -q
+........................................................................ [ 43%]
+........................................................................ [ 86%]
+......................                                                   [100%]
+166 passed in 1.20s
+cd frontend && npm test
+
+> andaaz-ui@0.1.0 test
+> vitest run
+
+
+ RUN  v4.1.12 /home/sudharsan/projects/andaaz/frontend
+
+
+ Test Files  1 passed (1)
+      Tests  20 passed (20)
+   Start at  10:59:00
+   Duration  226ms (transform 94ms, setup 0ms, import 128ms, tests 21ms, environment 0ms)
+
+.venv/bin/python scripts/harness.py architecture
+Architecture PASS (content cache eda243b4eabf)
+.venv/bin/python scripts/harness.py security
+Offline secret scan PASS (pattern-based; not a vulnerability audit)
+.venv/bin/python scripts/vision_check.py --offline
+Recorded Strands proof verified offline. No inference made by this check.
+strands-agents 1.70.0 / Ollama qwen3-vl:4b-instruct 84f7ed8042fa
+Forward 30750 ms · reversed 30750 ms · trace 9061dac54b135c72a443a52aca7a234cd313f16180d7464738e5efb57c1c60e4
+cd frontend && npm run build
+
+> andaaz-ui@0.1.0 build
+> tsc --noEmit && vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 41 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.45 kB │ gzip:  0.30 kB
+dist/assets/index-BZtmSLuf.css   17.23 kB │ gzip:  4.88 kB
+dist/assets/index-BQuP0ZWf.js   234.64 kB │ gzip: 75.84 kB
+✓ built in 511ms
+OFFLINE VERIFICATION PASSED; network audits and browser smoke are separate

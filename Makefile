@@ -87,3 +87,6 @@ sources: source
 replay-eval:
 > $(PY) scripts/benchmark.py replay
 archive: aws-check replay replay-eval
+.PHONY: review review-edit review-jollof review-edit-jollof
+review review-edit review-jollof review-edit-jollof:
+> $(PY) scripts/owner.py $(if $(findstring jollof,$@),--lesson jollof) $(if $(findstring edit,$@),--edit)

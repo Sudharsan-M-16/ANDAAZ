@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "baseline": "0215117",
-  "next_task": "p2-player",
+  "next_task": "p2-compare",
   "tasks": [
     {
       "id": "harness",
@@ -104,14 +104,14 @@
     },
     {
       "id": "p2-player",
-      "status": "active",
+      "status": "verified",
       "depends_on": [
         "phase1-check"
       ],
       "requirement": "Make the archive, evidence player and corrections usable on desktop and mobile",
       "acceptance": "Real Playwright flows, keyboard, frame inspection, 2 s lead-in, amounts, attribution and local review history",
-      "evidence": "frontend/e2e/, evidence/0cd71959343db2f9b56fa64e3d7ad6707c036cfe1d5fa12049f992f7930bc4b0.txt, evidence/5f2bf16429f42a5dbd7801ceeb4d28edf89fd2095198fa7bbadf55474186c1d0.txt",
-      "result": "12 Chromium passes after fixing the loopback startup race, native Windows Edge confirms playback. Axe labels corrected. 20 local PNGs include mobile, desktop, comparison and execution proof. Private owner review still pending."
+      "evidence": "frontend/e2e/, evidence/0cd71959343db2f9b56fa64e3d7ad6707c036cfe1d5fa12049f992f7930bc4b0.txt, evidence/5f2bf16429f42a5dbd7801ceeb4d28edf89fd2095198fa7bbadf55474186c1d0.txt, docs/decisions/0005-owner-review.md, evidence/daeeeae4bf8d68b762163d903b7ff852a3427aabd71376a6286207fc2514bc75.txt, evidence/8357d3d93f2f2c717157971b53f58278c729c7c7087ccb5699e2431ee688ef1f.txt",
+      "result": "12 Chromium passes after fixing the loopback startup race, native Windows Edge confirms playback. Axe labels corrected. 20 local PNGs include mobile, desktop, comparison and execution proof. 13 isolated owner checks passed including concurrent revision, quote, mode and idempotency checks. No edits to the real lessons."
     },
     {
       "id": "p2-trace",
@@ -179,6 +179,16 @@
       "requirement": "Audit official criteria and produce a private submission kit",
       "acceptance": "Five criteria mapped to real timecodes, local release verified, required owner steps explicit",
       "evidence": "docs/"
+    },
+    {
+      "id": "p2-compare",
+      "status": "active",
+      "depends_on": [
+        "p2-player"
+      ],
+      "requirement": "Inspect an earlier frame beside the selected moment using the same verified candidates",
+      "acceptance": "Show source timestamps and actual earlier content, withhold on abstention or invalid ordering, desktop and mobile verification",
+      "evidence": "frontend/e2e/archive.spec.ts"
     }
   ]
 }
