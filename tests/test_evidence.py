@@ -1,6 +1,7 @@
 import ast
 import json
 from pathlib import Path
+from typing import get_args
 
 import pytest
 from hypothesis import given, settings
@@ -11,6 +12,7 @@ from andaaz.contracts import (
     Correction,
     Decision,
     Moment,
+    Observation,
     ProviderInfo,
     Sample,
     Spoken,
@@ -22,6 +24,11 @@ from andaaz.contracts import (
 )
 from andaaz.evidence import Result, amounts, detect, sample_times
 from andaaz.inputs import development_source
+
+
+def test_browser_and_model_share_the_same_observation_vocabulary() -> None:
+    phrases = json.loads(Path("data/visual-observations.json").read_bytes())
+    assert tuple(phrases) == get_args(Observation)
 
 
 def transcript_for(*phrases: str) -> Transcript:

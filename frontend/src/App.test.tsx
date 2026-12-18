@@ -1,9 +1,52 @@
 import { expect, test } from 'vitest';
 import { renderToStaticMarkup } from 'react-dom/server';
-import { App } from './App';
-test('exposes honest readiness without generation controls', () => {
+import recorded from '../../docs/evaluation/phase1-result.json';
+import { App, Player } from './App';
+import { clock, heading, readLesson, selectedFrame } from './lesson';
+import type { Lesson } from './lesson';
+
+test('does not imply readiness or show controls before loading a lesson', () => {
   const html = renderToStaticMarkup(<App />);
   expect(html).toContain('ANDAAZ');
-  expect(html).toContain('not configured');
+  expect(html).toContain('Opening the local recording');
   expect(html).not.toContain('<button');
+  expect(html).not.toContain('<video');
+});
+
+test('renders the actual validated lesson and preserves approximations', () => {
+  const lesson = readLesson(recorded);
+  const html = renderToStaticMarkup(<Player lesson={lesson} video="/lesson/clip.webm"
+    image={frame => '/lesson/frame-' + frame.at_ms + '.jpg'} />);
+  expect(html).toContain(lesson.source.dish);
+  expect(html).toContain('about a tablespoon');
+  expect(html).toContain('Speech only');
+  expect(html).toContain('Original speech');
+  expect(html).toContain('AI observation');
+  expect(html).toContain('Auto-transcribed');
+  expect(html).toContain(lesson.source.creator);
+  expect(html).toContain(lesson.source.license.url);
+  expect(html).toContain('/lesson/captions.vtt');
+  expect(clock(30750, true)).toBe('0:30.750');
+  expect(clock(64000)).toBe('1:04');
+  expect(selectedFrame(lesson.moments[1])?.at_ms).toBe(30750);
+  expect(heading(lesson.moments[1], 'Add water.')).toBe('Add water');
+});
+
+const invalid: [string, (lesson: Lesson) => void][] = [
+  ['source mismatch', x => { x.source.sha256 = '0'.repeat(64); }],
+  ['unverified license', x => { x.source.license.status = 'pending'; }],
+  ['fabricated frame', x => { x.moments[0].alignment = { kind: 'visual', frame_id: 'D', observation: 'Bubbles cover the surface.' }; }],
+  ['wrong time', x => { x.moments[1].candidates[1].at_ms = -1; }],
+  ['time inside utterance but off sampled grid', x => { x.moments[1].candidates[1].at_ms += 1; }],
+  ['invalid clip digest', x => { x.video_sha256 = 'unverified'; }],
+  ['wrong utterance', x => { x.moments[0].utterance_index = 500; }],
+  ['extra quantity', x => { x.moments[0].amounts = [{ kind: 'stated', quote: 'five cups' }]; }],
+  ['quantity in visual text', x => { x.moments[0].alignment = { kind: 'visual', frame_id: 'A', observation: 'Cook for 20 minutes.' }; }],
+  ['duration in words in visual text', x => { x.moments[0].alignment = { kind: 'visual', frame_id: 'A', observation: 'Cook for two minutes.' }; }],
+  ['bad timestamp order', x => { x.transcript.utterances[3].end_ms = 1; }],
+];
+test.each(invalid)('refuses %s', (_, change) => {
+  const edited = structuredClone(readLesson(recorded));
+  change(edited);
+  expect(() => readLesson(edited)).toThrow();
 });
