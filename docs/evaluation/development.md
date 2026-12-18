@@ -61,3 +61,34 @@ The raw local responses are in data/processed/425d94fa…/answer-*.json.
   respectively. Check the clip and use the narrator's cues for texture.
   No amounts were taken from on-screen ingredient cards. No acceptance
   benchmark, generalization estimate or family provenance is claimed.
+
+## Playback and reproducibility
+
+The bounded [local inventory check](../../evidence/76beda94165fdb47e1ad030b2b69bbbe6488e699d9893052b7f6bd27cba1eb1b.txt)
+used GET /api/tags at http://localhost:11434 with a 5 s socket timeout, a
+64 KiB response limit and an 8 s outer timeout. The advertised vision
+model digest matched the retained run.
+
+On a fresh archive of 31b7d11, an offline-only installation initially lacked
+the locked Pyright wheel. The normal setup with public dependency downloads
+and disabled npm install scripts succeeded. With no media or models, the
+offline gates and three Chromium readiness checks passed. A copy of the
+verified source was then added under data/raw. Running make source, make
+replay and make build produced 25 identical lesson files in both the public
+directory and the production build. See local artifacts/review/fresh-checkout.log.
+This result is specific to the encoder build on this host.
+
+The [mobile and desktop smoke run](../../evidence/9238a238eabf25c7310708e4a9797fe1d583e8c487f4cd64ed4b3e617f48b945.txt)
+at 4b535c8 exercised the real lesson and its timed captions. Replacing either
+the clip or a selected still with invalid bytes prevented display. In a
+separate production preview on Chromium 141.0.7390.37, the presentation
+times reported by requestVideoFrameCallback matched all six selections
+exactly at 19.125, 30.750, 34.250, 42.125, 52.000 and 60.250 s. The mixing
+cue remained speech-only. See local artifacts/review/production-frames.log.
+The browser suite now checks these times against the generated evidence.
+
+The [final browser run](../../evidence/8b6f3c432ca3699a8e83937b8e70b609effbbe669419410300f66929c82c103b.txt)
+passed all six tests with the presentation timestamp assertion enabled.
+Once dependencies were cached, a separate offline reinstall and verification
+also matched the full workstation build byte for byte on the same host
+(local artifacts/review/locked-reinstall.log).

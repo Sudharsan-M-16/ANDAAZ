@@ -1,0 +1,7 @@
+.venv/bin/pip-audit --local
+Name   Skip Reason
+------ ---------------------------------------------------------------------
+andaaz Dependency not found on PyPI and could not be audited: andaaz (0.1.0)
+cd frontend && npm audit --audit-level=low
+found 0 vulnerabilities
+No known vulnerabilities found

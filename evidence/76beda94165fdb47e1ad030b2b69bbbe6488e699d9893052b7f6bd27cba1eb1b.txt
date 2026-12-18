@@ -1,0 +1,1 @@
+{"route":"strands-agents 1.70.0 / Ollama","model":"qwen3-vl:4b-instruct","digest":"84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318","prompt_version":"visible-state-v1","config_sha256":"3775c5cfe06b1333a2d1ceb7671159816239a30fd436f44a62d136d5da4f6e10"}

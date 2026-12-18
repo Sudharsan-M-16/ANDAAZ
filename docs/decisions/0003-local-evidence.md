@@ -33,3 +33,11 @@ The frontend consumes a local static lesson, so no API server, cloud
 deployment, or media in Git is necessary. Offline replay uses the actual
 recorded decisions and requires matching source, media, and candidate bytes.
 UI assets and model files remain ignored. Ordinary checks run no inference.
+
+In the viewer, check the exported source and frame references before
+resolving any URLs. Keep English measure patterns and the visual vocabulary
+in data/ synchronized with the Python domain through parity tests. Use
+Fetch integrity for the clip and selected stills, then play those verified
+bytes via local object URLs. This loads the whole short clip before playback,
+which is appropriate for this 14 MB local lesson. Captions are compared with
+the utterances in browser tests. No signing or remote streaming is assumed.

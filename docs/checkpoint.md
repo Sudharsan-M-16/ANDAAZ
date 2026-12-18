@@ -1,26 +1,53 @@
-# ANDAAZ checkpoint · 2026-12-18
+# ANDAAZ checkpoint · 2026-12-18 UTC
 
-Phase 1 started from clean 0215117. The retained harness receipt f6c5347e40d8
-matches its SHA-256. Python 3.12.16, uv 0.13.17, Node 24.24.0, FFmpeg 6.1.1,
-RTX 4070. Bounded GET /api/tags at localhost:11434 succeeded after resuming.
-Ollama 0.40.23 lists qwen3-vl:4b-instruct, digest 84f7ed8042fa, with vision.
+**Phase 1 verified locally.** Started at clean 0215117. Code through b62e8c4.
+Codex assisted with implementation, testing and review. No new spend, cloud
+inference, push, publication or deployment. Hosted CI and Bedrock unverified.
 
-Selected Shaai Sattar's Mugu Bondibai (0–64 s) and reserved africaricecenter's
-Jollof rice. Both CC BY 3.0, SHA-1 checked against Commons. Review and
-provenance in docs/evaluation/source-review.md and data/sources. SHA-256
-receipt 2749d7fd98d4 includes ASR weights. Media and models stay local.
-No billable API, cloud access, publication or deployment. Hosted CI unverified.
+## Resume
 
-Intake commit 820a322. The first 81 s trial exposed an audio-only tail.
-Original video ends at 67.949 s. The 64 s excerpt has 1,536 VP9 frames
-(2958a3ea4715). Local faster-whisper 1.2.1 uses FFmpeg mono PCM samples,
-avoiding the PyAV 19 metadata_errors issue. There are 11 utterances,
-7 cues and 21 candidates in data/processed/425d94fa… .
-The focused 71 tests passed (7d1d33f68fee).
+Run `make view` from this workspace. The lesson is in `frontend/public/lesson/`.
+A fresh checkout needs `make setup`, `make source`, `make replay`, then
+`make view`. Replay uses the [recorded result](evaluation/phase1-result.json)
+and rechecks hashes without models. [README](../README.md) covers live runs.
+Keep the original, model weights and generated lesson local.
 
-Media and evidence committed as 682b6fa. Strands 1.70.0 Agent.invoke_async
-and OllamaModel accepted image blocks and constrained JSON. make process
-produced six visual selections and one abstention. The candidate-order
-check preserved the source time. Cached processing and make replay
-matched the recorded result. See docs/evaluation/development.md.
-Next task is the player using frontend/public/lesson/ and final gates.
+- [Shaai Sattar's Mugu Bondibai](../data/sources/mugu-bondibai.json), CC BY 3.0.
+  We used 0–64 seconds because the video ends at 67.949 s and audio continues
+  to 86.601 s. The excerpt omits the finish. No imported subtitles or human
+  changes. The heading follows the title card. The automatic transcript retains
+  its own spelling. See [rights and source checks](evaluation/source-review.md).
+- FFmpeg 6.1.1, Python 3.12.16, uv 0.13.17, Node 24.24.0, RTX 4070.
+  Local faster-whisper 1.2.1 produced 11 utterances. Seven cue cards reference
+  21 candidates. Four cues have no identified measure. Six have a visual
+  match. The model abstained on mixing. Boiling and thickening stills show
+  objects but cannot establish texture.
+- AWS Strands Agents 1.70.0 sent the image and text blocks through Ollama
+  0.40.23 to qwen3-vl:4b-instruct, digest 84f7ed8042fa. Bounded read-only
+  GET /api/tags on localhost:11434 matched that digest after resuming.
+  [Development evidence](evaluation/development.md) includes the reversed
+  image check, cache and clean replay. All 25 lesson files matched locally.
+
+## Verification
+
+Prefixes identify raw files in [evidence](../evidence/) and the commands
+in the [ledger](execution-ledger.jsonl). [Task registry](tasks.json) records
+dependencies, acceptance criteria and the next task.
+
+| Check | Observed result | Receipt |
+| --- | --- | --- |
+| Local inventory | Vision available, 8 s outer bound | 76beda94165f |
+| make process | 7 live Strands calls, no provider failures | 22363179c6a7 |
+| make replay | Result SHA-256 starts 505b99bdafa5 | 687cf24599bd |
+| make verify | 119 Python and 16 frontend tests passed, all offline gates passed | 90a0edf4885d |
+| make coverage | 99.01% including branches | afe88297a8c7 |
+| make smoke | 6 Chromium tests passed, all 6 frame presentation times matched | 8b6f3c432ca3 |
+| uv build --offline | Wheel and source distribution built | d6dd1ff89598 |
+| make security-audit | No known findings for audited packages, local andaaz skipped by pip-audit | 471de1346f36 |
+
+**Next task** — define independent acceptance criteria and obtain human
+labels for the [reserved Jollof recording](../data/sources/jollof.json)
+before evaluation. The recording remains outside development inference.
+The development run supports no general accuracy claim. Evaluation and
+release gates remain blocked. Bedrock account verification is pending
+according to the project brief. No paid calls are authorized.

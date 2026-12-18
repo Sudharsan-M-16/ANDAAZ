@@ -1,0 +1,53 @@
+.venv/bin/ruff check .
+All checks passed!
+cd frontend && npm run lint
+
+> andaaz-ui@0.1.0 lint
+> eslint .
+
+.venv/bin/ruff format --check .
+39 files already formatted
+.venv/bin/pyright
+0 errors, 0 warnings, 0 informations
+cd frontend && npm run typecheck
+
+> andaaz-ui@0.1.0 typecheck
+> tsc --noEmit
+
+.venv/bin/pytest -q
+........................................................................ [ 60%]
+...............................................                          [100%]
+119 passed in 1.05s
+cd frontend && npm test
+
+> andaaz-ui@0.1.0 test
+> vitest run
+
+
+ RUN  v4.1.12 /home/sudharsan/projects/andaaz/frontend
+
+
+ Test Files  1 passed (1)
+      Tests  16 passed (16)
+   Start at  09:35:16
+   Duration  234ms (transform 90ms, setup 0ms, import 131ms, tests 17ms, environment 0ms)
+
+.venv/bin/python scripts/harness.py architecture
+Architecture PASS (content cache fb7e22980a2e)
+.venv/bin/python scripts/harness.py security
+Offline secret scan PASS (pattern-based; not a vulnerability audit)
+cd frontend && npm run build
+
+> andaaz-ui@0.1.0 build
+> tsc --noEmit && vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 34 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.45 kB │ gzip:  0.30 kB
+dist/assets/index-DCFtca6P.css    8.39 kB │ gzip:  2.83 kB
+dist/assets/index-BeVlAUvN.js   208.83 kB │ gzip: 66.98 kB
+✓ built in 503ms
+OFFLINE VERIFICATION PASSED; network audits and browser smoke are separate
