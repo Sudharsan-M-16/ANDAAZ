@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blind cue annotation · ANDAAZ</title>
+<style>
+body{margin:auto;max-width:1000px;background:#fbf7ef;color:#20362c;font:16px/1.5 system-ui;padding:1rem}
+h1{font:34px Georgia;margin:0} main{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem}
+video{width:100%;border-radius:8px;background:black} label{display:block} input,select,button,textarea{padding:8px;font:inherit;box-sizing:border-box;border:1px solid #a5998d;border-radius:6px;width:100%}
+form{display:grid;gap:.8rem}fieldset{display:grid;grid-template-columns:1fr 1fr;gap:8px;border:0;padding:0;margin:0}
+button{background:#204c3b;color:white;cursor:pointer}.mark{background:#853c21} ol button{width:auto;margin-left:12px} small{display:block}
+@media(max-width:680px){main{display:block}}
+</style>
+<h1>Jollof rice · Blind annotation</h1>
+<p>Watch once without consulting any machine output. Then record each actionable cooking instruction, including ones you cannot see. Keep unfamiliar words as heard or mark them uncertain. Save only after reviewing all rows. No names or personal data.</p>
+<main>
+<section>
+<video controls preload="metadata" src="clip.webm"></video>
+<p>Paused time <output id="time"></output> · All times are in excerpt seconds.</p>
+<p>For a visible action, mark a brief interval that best shows what the cook refers to. For a hidden action, leave both picture times blank. Do the same for speech that needs no picture. Record quantities only when stated. Leave a missing or vague quantity unfilled.</p>
+<small>AfricaRice Recipes -- Jollof rice by africaricecenter · <a href="https://www.youtube.com/watch?v=hqjQBRiLnhU">Original</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a> · Resized 119–239 s excerpt for private review.</small>
+<h2>Saved in this tab</h2>
+<ol></ol><button type="button" id="download" disabled>Download private labels</button>
+</section>
+<form>
+<label>Instruction as spoken<textarea id="quote" required maxlength="500"></textarea></label>
+<fieldset>
+<label>Speech begins<input id="start" type="number" min="0" max="120" step=".001" required></label>
+<label>Speech ends<input id="end" type="number" min="0" max="120" step=".001" required></label>
+<button class="mark" type="button" data-for="start">Set start to now</button>
+<button class="mark" type="button" data-for="end">Set end to now</button>
+</fieldset>
+<label>What can you verify?<select id="visible"><option value="clear">Visible action or state</option><option value="partial">Partly visible</option><option value="none">Action is out of view</option><option value="speech">Speech only</option></select></label>
+<fieldset>
+<label>Picture begins<input id="left" type="number" min="0" max="120" step=".001"></label>
+<label>Picture ends<input id="right" type="number" min="0" max="120" step=".001"></label>
+<button class="mark" type="button" data-for="left">Set start to now</button>
+<button class="mark" type="button" data-for="right">Set end to now</button>
+</fieldset>
+<label>Exact spoken measures, one per line, including hedges or timing<textarea id="measures" maxlength="400"></textarea></label>
+<label><input type="checkbox" id="unknown" style="width:auto"> A relevant amount is missing or vague</label>
+<p role="alert"></p>
+<button>Add instruction</button></form>
+</main>
+<script>
+const manifest = /*MANIFEST*/;
+const one = s => document.querySelector(s);
+const player=one('video'), form=one('form'), rows=[];
+function stamp(){return Math.min(120, player.currentTime).toFixed(3)}
+player.ontimeupdate=()=>one('#time').textContent=stamp();
+document.querySelectorAll('[data-for]').forEach(b=>b.onclick=()=>{player.pause();one('#'+b.dataset.for).value=stamp()});
+function render(){
+ const list=one('ol');list.replaceChildren();
+ rows.forEach((r,i)=>{
+  const li=document.createElement('li'),btn=document.createElement('button');
+  li.textContent=(r.start/1000)+' s · '+r.quote;
+  btn.textContent='Remove';btn.onclick=()=>{rows.splice(i,1);render()};li.appendChild(btn);list.appendChild(li);
+ });
+ one('#download').disabled=!rows.length;
+}
+function ms(name){return Math.round(Number(one('#'+name).value)*1000)}
+form.onsubmit=e=>{
+ e.preventDefault();
+ const start=ms('start'),end=ms('end'),left=ms('left'),right=ms('right'),visible=one('#visible').value;
+ const seen=['clear','partial'].includes(visible);
+ const quote=one('#quote').value.trim(),measures=one('#measures').value.split('\n').map(s=>s.trim()).filter(Boolean);
+ const err=one('[role=alert]');
+ if (!quote || !(end>start) || (seen && (!one('#left').value || right<=left)) || measures.some(m=>!quote.includes(m))){
+  err.textContent='Check the quote, time ranges and exact wording of measures.';return;
+ }
+ rows.push({quote,start,end,visible,targets:seen?[[left,right]]:[],measures,unknown:one('#unknown').checked});
+ rows.sort((a,b)=>a.start-b.start);err.textContent='';form.reset();render();
+};
+one('#download').onclick=()=>{
+ const a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob([JSON.stringify({manifest,origin:'human',rows},null,2)],{type:'application/json'}));
+ a.download='jollof-labels.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+</script></html>

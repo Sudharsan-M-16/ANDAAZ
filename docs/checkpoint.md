@@ -47,6 +47,6 @@ dependencies, acceptance criteria and the next task.
 
 ## Competition build
 
-Baseline 18ca06e verified. Organizer lists Strands as an eligible local tool. No cloud or publication. Windows Edge verified on 127.0.0.1:5174 using make view-windows (6be72cbccb42). Holdout remains untouched by inference. Prepare blind annotation while working through the product and trace gates.
+Windows fallback verified in Edge (dc83f59). Jollof 119–239 s blind worksheet verified (d9c7eebe). No inference or scoring on this source yet. Lock config and annotations before any holdout run. See [protocol](evaluation/protocol.md).
 
-**Next task** — p3-freeze. See [registry](tasks.json).
+**Next task** — p2-trace. See [registry](tasks.json).

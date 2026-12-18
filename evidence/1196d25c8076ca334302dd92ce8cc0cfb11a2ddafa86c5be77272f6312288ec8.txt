@@ -1,0 +1,13 @@
+.venv/bin/python scripts/worksheet.py
+Traceback (most recent call last):
+  File "/home/sudharsan/projects/andaaz/scripts/worksheet.py", line 35, in <module>
+    main()
+  File "/home/sudharsan/projects/andaaz/scripts/worksheet.py", line 14, in main
+    folder, media = prepare(source, evaluation=True)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sudharsan/projects/andaaz/src/andaaz/media.py", line 150, in prepare
+    probe(tmp / VIDEO, source.length_ms)
+  File "/home/sudharsan/projects/andaaz/src/andaaz/media.py", line 93, in probe
+    raise ValueError("incomplete normalized video")
+ValueError: incomplete normalized video
+make: *** [Makefile:71: worksheet] Error 1

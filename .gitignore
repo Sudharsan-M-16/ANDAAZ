@@ -58,3 +58,9 @@ frontend/playwright-report/
 
 # Generated local lesson (licensed clip, stills, captions and metadata)
 /frontend/public/lesson/
+/frontend/public/held-out/
+/frontend/public/owner/
+/data/jobs/
+/evals/annotations/
+/demo/
+/release/

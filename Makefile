@@ -66,3 +66,6 @@ edge-check: build
 .PHONY: vision-check
 vision-check:
 > OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true timeout 180s $(PY) scripts/vision_check.py
+.PHONY: worksheet
+worksheet:
+> $(PY) scripts/worksheet.py

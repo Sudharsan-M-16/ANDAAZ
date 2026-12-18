@@ -149,3 +149,11 @@ def test_invalid_or_oversized_frames(tmp_path: Path, content: bytes) -> None:
     path.write_bytes(content)
     with pytest.raises(ValueError):
         media.read_image(path)
+
+
+def test_nonzero_excerpt_preserves_audio_origin_and_first_picture() -> None:
+    # The first decoded picture on the Jollof cut rounds to frame 1.
+    # Without start_time, FFmpeg emits 23 pictures for the first second.
+    args = media.video_args(119000)
+    assert "fps=24:start_time=0," in args[args.index("-vf") + 1]
+    assert args != media.video_args(0)

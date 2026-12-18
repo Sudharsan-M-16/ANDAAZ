@@ -24,6 +24,13 @@ def development_source() -> Source:
     return source
 
 
+def held_out_source() -> Source:
+    source = Source.model_validate_json(Path("data/sources/jollof.json").read_bytes())
+    if source.role != "evaluation" or source.sha256 == development_source().sha256:
+        raise ValueError("not an independent evaluation source")
+    return source
+
+
 def digest(path: Path) -> str:
     with path.open("rb") as stream:
         return hashlib.file_digest(stream, "sha256").hexdigest()
@@ -71,9 +78,9 @@ def _file(path: Path, url: str, sha256: str, size_limit: int, *, download: bool)
     return path
 
 
-def recording(source: Source, *, download: bool = False) -> Path:
-    if source != development_source():
-        raise ValueError("not the reviewed development recording")
+def recording(source: Source, *, download: bool = False, evaluation: bool = False) -> Path:
+    if source != (held_out_source() if evaluation else development_source()):
+        raise ValueError("not the reviewed recording for this role")
     path = _file(
         Path("data/raw") / f"{source.sha256}.webm",
         source.download_url,

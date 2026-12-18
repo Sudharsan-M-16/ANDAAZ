@@ -1,0 +1,3 @@
+.venv/bin/python scripts/worksheet.py
+Blind worksheet · artifacts/blind/index.html
+{"end": 239000, "source": "90cd08ca732662e6e9a52f1679aca04c0852fa4fa71a61f0b5f60196b9b11367", "start": 119000, "video": "952aac51bdfd99d904183715b992bd5efa8b8d47f2bb12912fb5bb52a539777f"}

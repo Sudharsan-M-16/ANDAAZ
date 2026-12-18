@@ -44,6 +44,13 @@ _FRAME_ARGS = ("-frames:v", "1", "-vf", "scale=480:270:flags=lanczos", "-q:v", "
 MAX_FRAME_BYTES = 200_000
 
 
+def video_args(start_ms: int) -> tuple[str, ...]:
+    # A cut between frames may otherwise start at PTS 1 while audio starts at 0.
+    if start_ms:
+        return tuple(arg.replace("fps=24,", "fps=24:start_time=0,") for arg in _VIDEO_ARGS)
+    return _VIDEO_ARGS
+
+
 class Media(Record):
     source_sha256: Digest
     video_sha256: Digest
@@ -117,8 +124,8 @@ def transcode(path: Path, out: Path, start: int, *args: str) -> None:
     )
 
 
-def prepare(source: Source) -> tuple[Path, Media]:
-    path = recording(source)
+def prepare(source: Source, *, evaluation: bool = False) -> tuple[Path, Media]:
+    path = recording(source, evaluation=True) if evaluation else recording(source)
     probe(path, source.duration_ms, excerpt_end=source.end_ms)
     version = subprocess.check_output(["ffmpeg", "-version"], timeout=5, text=True).splitlines()[0]
     key = fingerprint(
@@ -126,7 +133,7 @@ def prepare(source: Source) -> tuple[Path, Media]:
         source.start_ms,
         source.end_ms,
         version,
-        _VIDEO_ARGS,
+        video_args(source.start_ms),
         _AUDIO_ARGS,
         _FRAME_ARGS,
     )
@@ -145,7 +152,7 @@ def prepare(source: Source) -> tuple[Path, Media]:
     folder.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=folder) as scratch:
         tmp = Path(scratch)
-        for name, args in [(AUDIO, _AUDIO_ARGS), (VIDEO, _VIDEO_ARGS)]:
+        for name, args in [(AUDIO, _AUDIO_ARGS), (VIDEO, video_args(source.start_ms))]:
             transcode(path, tmp / name, source.start_ms, "-t", f"{source.length_ms}ms", *args)
         probe(tmp / VIDEO, source.length_ms)
         media = Media(

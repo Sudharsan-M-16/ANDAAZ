@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "baseline": "0215117",
-  "next_task": "p3-freeze",
+  "next_task": "p2-trace",
   "tasks": [
     {
       "id": "harness",
@@ -114,7 +114,7 @@
     },
     {
       "id": "p2-trace",
-      "status": "ready",
+      "status": "active",
       "depends_on": [
         "phase1-check"
       ],
@@ -130,7 +130,8 @@
       ],
       "requirement": "Pre-register a blinded Jollof comparison and lock inputs and inference code",
       "acceptance": "Immutable local source and label hashes before prediction, eligible provenance, frozen scoring protocol",
-      "evidence": "data/sources/jollof.json"
+      "evidence": "docs/evaluation/protocol.md, scripts/worksheet.py, evidence/d9c7eebeaad49df6e374a246d4518214688a8ad629241d5b8902c01c4771bade.txt",
+      "result": "119–239 s fixed. First preparation failed (1196d25c8076) with a one-frame start shift. FFprobe now shows first picture at 0 and 2880 video packets. Blank, offline annotation page and time controls checked in Chromium. Asked once about independent labels. No holdout predictions."
     },
     {
       "id": "p3-eval",

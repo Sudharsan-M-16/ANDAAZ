@@ -16,8 +16,25 @@ def test_reviewed_split() -> None:
     assert dev.length_ms == 64_000
     assert held.sha256 != dev.sha256 and held.creator != dev.creator
     assert held.role == "evaluation"
+    assert held == inputs.held_out_source()
     with pytest.raises(ValueError, match="reviewed"):
         inputs.recording(held)
+    with pytest.raises(ValueError, match="reviewed"):
+        inputs.recording(dev, evaluation=True)
+
+
+def test_evaluation_role_and_source_are_separate(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    dev = inputs.development_source()
+    monkeypatch.chdir(tmp_path)
+    folder = Path("data/sources")
+    folder.mkdir(parents=True)
+    (folder / "mugu-bondibai.json").write_text(dev.model_dump_json())
+    for copy in (dev, dev.model_copy(update={"role": "evaluation"})):
+        (folder / "jollof.json").write_text(copy.model_dump_json())
+        with pytest.raises(ValueError, match="independent"):
+            inputs.held_out_source()
 
 
 @pytest.mark.parametrize(
