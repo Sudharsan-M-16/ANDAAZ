@@ -45,9 +45,8 @@ dependencies, acceptance criteria and the next task.
 | uv build --offline | Wheel and source distribution built | d6dd1ff89598 |
 | make security-audit | No known findings for audited packages, local andaaz skipped by pip-audit | 471de1346f36 |
 
-**Next task** — define independent acceptance criteria and obtain human
-labels for the [reserved Jollof recording](../data/sources/jollof.json)
-before evaluation. The recording remains outside development inference.
-The development run supports no general accuracy claim. Evaluation and
-release gates remain blocked. Bedrock account verification is pending
-according to the project brief. No paid calls are authorized.
+## Competition build
+
+Baseline 18ca06e verified. Organizer lists Strands as an eligible local tool. No cloud or publication. Windows Edge verified on 127.0.0.1:5174 using make view-windows (6be72cbccb42). Holdout remains untouched by inference. Prepare blind annotation while working through the product and trace gates.
+
+**Next task** — p3-freeze. See [registry](tasks.json).

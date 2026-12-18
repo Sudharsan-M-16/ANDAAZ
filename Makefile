@@ -56,7 +56,13 @@ process:
 replay:
 > $(BIN)/andaaz replay
 view: frontend-ready
-> cd frontend && npm run dev
+> cd frontend && npm run dev -- --port 5173 --strictPort
+.PHONY: view-windows edge-check
+view-windows: build
+> node.exe "$$(wslpath -w "$$PWD/play.mjs")"
+edge-check: build
+> mkdir -p artifacts/review
+> timeout 45s node.exe "$$(wslpath -w "$$PWD/scripts/edge-check.mjs")"
 .PHONY: vision-check
 vision-check:
 > OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true timeout 180s $(PY) scripts/vision_check.py
