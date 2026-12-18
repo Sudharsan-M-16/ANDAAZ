@@ -120,7 +120,8 @@
       ],
       "requirement": "Prove meaningful Strands orchestration with no cloud use",
       "acceptance": "Bounded actual invocation recorded, offline integrity checks, reject cached-as-live proof",
-      "evidence": "src/andaaz/strands_local.py"
+      "evidence": "src/andaaz/strands_local.py",
+      "result": "75 focused checks passed including transport, error, source, and cache controls. Original live request keys rederived. New uncached permutation probe ready."
     },
     {
       "id": "p3-freeze",

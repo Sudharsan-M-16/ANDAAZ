@@ -168,6 +168,8 @@ def test_strands_sends_image_bytes_without_tools(
                 "message": {"role": "assistant", "content": ANSWER},
                 "done_reason": finish,
                 "done": True,
+                "prompt_eval_count": 384,
+                "eval_count": 21,
             }
         )
 
@@ -181,6 +183,14 @@ def test_strands_sends_image_bytes_without_tools(
             asyncio.run(provider.choose(LINE, images))
     else:
         assert parse_answer(asyncio.run(provider.choose(LINE, images))) == parse_answer(ANSWER)
+        (turn,) = provider.turns
+        assert turn.agent == "strands.agent.agent.Agent"
+        assert turn.adapter == "strands.models.ollama.OllamaModel"
+        assert turn.input_tokens == 384 and turn.output_tokens == 21
+        assert turn.cycles == 1
+        assert turn.stop == "end_turn" and len(turn.image_sha256) == 3
+        assert turn.raw_sha256 is not None
+        assert LINE.text not in turn.model_dump_json() and "Bubbles" not in turn.model_dump_json()
     client.assert_called_once_with(
         "http://localhost:11434", timeout=65, trust_env=False, follow_redirects=False
     )
@@ -200,6 +210,35 @@ def test_strands_sends_image_bytes_without_tools(
     assert inventory.call_count == 1
 
 
+def test_no_image_leak_to_text_baseline(inventory: Mock, monkeypatch: pytest.MonkeyPatch) -> None:
+    from ollama import ChatResponse
+
+    async def response() -> AsyncIterator[ChatResponse]:
+        yield ChatResponse.model_validate(
+            {
+                "message": {"role": "assistant", "content": '{"measures":[]}'},
+                "done": True,
+                "done_reason": "stop",
+            }
+        )
+
+    client = Mock()
+    client.return_value.chat = AsyncMock(return_value=response())
+    monkeypatch.setattr("ollama.AsyncClient", client)
+    provider = strands_local.StrandsLocal()
+    with pytest.raises(ValueError, match="all three"):
+        asyncio.run(provider.choose(LINE, ()))
+    raw = asyncio.run(provider.text_only(LINE))
+    assert strands_local.TextAnswer.model_validate_json(raw).measures == ()
+    assert client.return_value.chat.await_args is not None
+    request = client.return_value.chat.await_args.kwargs
+    assert all("images" not in block for block in request["messages"])
+    assert request["tools"] == []
+    assert request["format"] == strands_local.TextAnswer.model_json_schema()
+    assert provider.turns[0].image_sha256 == ()
+    assert inventory.call_count == 1
+
+
 @pytest.mark.parametrize("event", ["http_error", "timeout"])
 def test_strands_transport_failures_are_bounded(
     inventory: Mock, monkeypatch: pytest.MonkeyPatch, event: str
@@ -215,5 +254,8 @@ def test_strands_transport_failures_are_bounded(
     provider = strands_local.StrandsLocal()
     with pytest.raises(TimeoutError if event == "timeout" else OSError):
         asyncio.run(provider.choose(LINE, (b"A", b"B", b"C")))
+    (turn,) = provider.turns
+    assert turn.stop == ("timeout" if event == "timeout" else "error")
+    assert turn.raw_sha256 is None
     client.return_value.chat.assert_awaited_once()
     assert inventory.call_count == 1

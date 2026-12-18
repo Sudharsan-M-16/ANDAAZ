@@ -47,6 +47,6 @@ dependencies, acceptance criteria and the next task.
 
 ## Competition build
 
-Windows fallback verified in Edge (dc83f59). Jollof 119–239 s blind worksheet verified (d9c7eebe). No inference or scoring on this source yet. Lock config and annotations before any holdout run. See [protocol](evaluation/protocol.md).
+Windows fallback and blind worksheet verified (dc83f59 and 55c8666). Holdout remains sealed. Original ASR/vision result and seven recorded keys match. Added SDK metrics, closed text-only control, generic action rule and an instrumented probe. Run make vision-check locally, preserve the genuine capture and test the mandatory offline AWS gate before freezing evaluation.
 
 **Next task** — p2-trace. See [registry](tasks.json).

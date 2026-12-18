@@ -132,7 +132,9 @@ class Correction(Record):
 
 
 Amount = Annotated[Spoken | Unknown | Correction, Field(discriminator="kind")]
-Cue = Literal["fry", "hydrate", "soften", "stir", "mix", "thicken", "season", "pour", "set"]
+Cue = Literal[
+    "fry", "hydrate", "soften", "stir", "mix", "thicken", "season", "pour", "set", "action"
+]
 FrameId = Literal["A", "B", "C"]
 
 

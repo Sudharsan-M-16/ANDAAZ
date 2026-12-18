@@ -33,6 +33,13 @@ _RULES: tuple[tuple[Cue, str], ...] = (
     ("season", r"\badd\b.*\b(?:cardamom|cinnamon|spices)\b"),
     ("pour", r"\bpour\b.*\binto\b"),
     ("set", r"\bcool and set\b"),
+    (
+        "action",
+        r"(?:^|[.,;:]\s+|\b(?:then|now|first|next|finally|we|you|and|let it)\s+)"
+        r"(?:add|mix|stir|chop|cut|slice|dice|boil|peel|wash|rinse|cover|uncover|heat|pour|"
+        r"fold|blend|simmer|drain|put|bring|turn|brown|cook|soak|remove|reduce|season|serve|"
+        r"steam|bake|knead|roll|roast|whisk|beat|spread|sprinkle|melt|toast|grind|strain)\b",
+    ),
 )
 MEASURE = re.compile(
     r"\b(?:(?:about|roughly|approximately) )?"
@@ -54,12 +61,18 @@ AMBIGUOUS_SUFFIX = re.compile(
     re.IGNORECASE,
 )
 _NEGATED = re.compile(r"\b(?:not|never|no|avoid|skip|without|\w+n['\u2019]t)\b", re.IGNORECASE)
+UNSAFE_CONTEXT = re.compile(
+    r"\b(?:if|unless|maybe|might|could|ignore|disregard|instructions?|assistant|prompt|system)\b",
+    re.IGNORECASE,
+)
 _FRAME_IDS: tuple[FrameId, ...] = ("A", "B", "C")
 MAX_CUES = 9
 
 
 def amounts(text: str) -> tuple[Amount, ...]:
     # Preserve the entire matching phrase, including hedges. Never convert units.
+    if _NEGATED.search(text) or UNSAFE_CONTEXT.search(text):
+        return (Unknown(kind="unknown"),)
     found = tuple(
         Spoken(kind="stated", quote=m[0])
         for m in MEASURE.finditer(text)
@@ -79,7 +92,7 @@ def detect(transcript: Transcript, corrections: tuple[Correction, ...] = ()) -> 
     for index, line in enumerate(transcript.utterances):
         if not 1_000 <= line.end_ms - line.start_ms <= 12_000:
             continue
-        if _NEGATED.search(line.text):
+        if _NEGATED.search(line.text) or UNSAFE_CONTEXT.search(line.text):
             continue
         for cue, pattern in _RULES:
             if re.search(pattern, line.text, re.IGNORECASE):

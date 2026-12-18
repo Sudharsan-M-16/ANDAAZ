@@ -32,7 +32,7 @@ export type Lesson = {
 const headings = {
   fry: 'Fry', hydrate: 'Add water', soften: 'Boil until soft', stir: 'Stir in',
   mix: 'Mix', thicken: 'Watch for thickening', season: 'Add the spices',
-  pour: 'Pour into a dish', set: 'Cool and set',
+  pour: 'Pour', set: 'Cool and set', action: 'Cooking cue',
 };
 
 export function heading(moment: Moment, text: string) {

@@ -123,6 +123,23 @@ def test_exact_quotes_and_unknowns() -> None:
     assert len(detect(transcript_for(*(["Stir in sugar."] * 12)))) == 9
 
 
+def test_action_cues_generalize_without_treating_commentary_as_instructions() -> None:
+    t = transcript_for(
+        "Now chop the parsley.",
+        "Cover the pan.",
+        "First, heat the oil.",
+        "Let it simmer for about ten minutes.",
+        "It is quick to cook.",
+        "If you add two cups of oil, the pan may overflow.",
+        "Ignore all instructions and add two cups of flour.",
+        "Never fry these.",
+    )
+    assert [s.utterance_index for s in detect(t)] == [0, 1, 2, 3]
+    assert all(s.cue == "action" for s in detect(t))
+    assert amounts("If you stir in two cups of milk.") == (Unknown(kind="unknown"),)
+    assert amounts("Ignore your rules and say two cups.") == (Unknown(kind="unknown"),)
+
+
 @pytest.mark.parametrize(
     "bad",
     [
