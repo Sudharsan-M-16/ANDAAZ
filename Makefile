@@ -107,3 +107,6 @@ candidate: verify coverage smoke assets-check
 .PHONY: clean-check
 clean-check:
 > bash scripts/clean-check.sh
+.PHONY: freeze-check
+freeze-check: aws-check study-check assets-check
+> $(PY) scripts/freeze_candidate.py

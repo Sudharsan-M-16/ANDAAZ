@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "baseline": "0215117",
-  "next_task": "p3-rc",
+  "next_task": "p4-film",
   "tasks": [
     {
       "id": "harness",
@@ -149,7 +149,7 @@
     },
     {
       "id": "p3-rc",
-      "status": "active",
+      "status": "verified",
       "depends_on": [
         "p2-access",
         "p2-player",
@@ -160,12 +160,12 @@
       ],
       "requirement": "Freeze a reproducible local release candidate",
       "acceptance": "Verify coverage, browser, clean build, secrets, licenses and pinned inputs, preserve exact code commit",
-      "evidence": "evidence/05908aa679e4e3283a43a038a87ad9804fb007cd771a9d233db41ace428e1dbd.txt, evidence/5fd33b1df9ae6413cdd24b0a3192a357f118e9a0922f6de4f297295231352f85.txt, evidence/03a9cdef78026283d4a200d875721e1ddb72f8ec9114045facc24f72fcf5d4d6.txt, evidence/471de1346f36f2082e703625d986bd1173ff3c9310bddb99ef0dbf3b1189e653.txt, evidence/ddf2a775561ef62251bd9433418fb17640bc9db37cd35d5ef2124eba35928f26.txt",
-      "result": "Full candidate gate passed locally. Clean checkout reproduction pending."
+      "evidence": "evidence/05908aa679e4e3283a43a038a87ad9804fb007cd771a9d233db41ace428e1dbd.txt, evidence/5fd33b1df9ae6413cdd24b0a3192a357f118e9a0922f6de4f297295231352f85.txt, evidence/03a9cdef78026283d4a200d875721e1ddb72f8ec9114045facc24f72fcf5d4d6.txt, evidence/471de1346f36f2082e703625d986bd1173ff3c9310bddb99ef0dbf3b1189e653.txt, evidence/ddf2a775561ef62251bd9433418fb17640bc9db37cd35d5ef2124eba35928f26.txt, docs/release/candidate.json, evidence/0a0ce3e2b0c83d9875524ae9729c1cf7d3191afe74d6a06b10a0239dd70578de.txt",
+      "result": "3757d7a4b056c287fd01bc181eb74f601c170e53. A temporary checkout with no model cache, a locked offline install and two verified originals regenerated 50 identical files. 182 Python, 23 Vitest and 12 Playwright tests, 98.27% coverage. Audit found no known issues. Local project skipped by pip-audit."
     },
     {
       "id": "p4-film",
-      "status": "pending",
+      "status": "active",
       "depends_on": [
         "p3-rc"
       ],

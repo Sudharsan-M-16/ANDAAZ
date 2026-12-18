@@ -35,7 +35,7 @@ for source in mugu-bondibai jollof; do
     hash=$(.venv/bin/python -c 'import json,sys; print(json.load(open(sys.argv[1]))["sha256"])' "data/sources/$source.json")
     [[ $hash =~ ^[a-f0-9]{64}$ ]]
     test -f "$original/data/raw/$hash.webm" && test ! -L "$original/data/raw/$hash.webm"
-    cp -- "$original/data/raw/$hash.webm" data/raw/
+    ln -- "$original/data/raw/$hash.webm" data/raw/ 2>/dev/null || cp -- "$original/data/raw/$hash.webm" data/raw/
 done
 check_step make sources
 printf 'Originals verified. Regenerating clips and all stills with no model caches.\n'
