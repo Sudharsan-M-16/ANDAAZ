@@ -52,6 +52,13 @@ jobs:
           npm --version
           npm ci --prefix frontend --ignore-scripts --no-audit --no-fund
 
+      - name: Install system media dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          ffmpeg -version
+          ffprobe -version
+
       - name: Run quality gates
         run: make check
 
