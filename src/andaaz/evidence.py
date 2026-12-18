@@ -44,9 +44,16 @@ _MEASURE = re.compile(
 # phrase such as "10 minutes" extracted from "5 to 10 minutes" changes the instruction.
 _AMBIGUOUS_PREFIX = re.compile(
     r"(?:[\d.,/\u2044\u2013\u2014+-]|\b(?:and|or|than|to|over|under|least|most|nearly|around|"
+    r"of|almost|between|above|below|plus|minus|roughly|approximately|about|"
     r"half|quarter|hundred|thousand|\w+ty|one|two|three|four|five|six|seven|eight|nine))\s*$",
     re.IGNORECASE,
 )
+_AMBIGUOUS_SUFFIX = re.compile(
+    r"^\s*,?\s*(?:[+/\u2013\u2014-]|(?:or|to|plus|minus|maximum|minimum|"
+    r"and\s+(?:a\s+)?(?:half|quarter|third|[0-9]+))\b)",
+    re.IGNORECASE,
+)
+_NEGATED = re.compile(r"\b(?:not|never|no|avoid|skip|without|\w+n['\u2019]t)\b", re.IGNORECASE)
 _FRAME_IDS: tuple[FrameId, ...] = ("A", "B", "C")
 MAX_CUES = 9
 
@@ -57,6 +64,7 @@ def amounts(text: str) -> tuple[Amount, ...]:
         Spoken(kind="stated", quote=m[0])
         for m in _MEASURE.finditer(text)
         if not _AMBIGUOUS_PREFIX.search(text[: m.start()])
+        and not _AMBIGUOUS_SUFFIX.match(text[m.end() :])
     )
     return found or (Unknown(kind="unknown"),)
 
@@ -71,7 +79,7 @@ def detect(transcript: Transcript, corrections: tuple[Correction, ...] = ()) -> 
     for index, line in enumerate(transcript.utterances):
         if not 1_000 <= line.end_ms - line.start_ms <= 12_000:
             continue
-        if re.search(r"\b(?:not|never|don't|avoid|skip)\b", line.text, re.IGNORECASE):
+        if _NEGATED.search(line.text):
             continue
         for cue, pattern in _RULES:
             if re.search(pattern, line.text, re.IGNORECASE):

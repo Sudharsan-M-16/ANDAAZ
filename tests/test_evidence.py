@@ -226,6 +226,16 @@ def test_domain_cannot_invoke_inference_or_filesystem() -> None:
         "Fry in half a cup of oil.",
         "Add 1 1/2 cups of milk.",
         "Less than two teaspoons.",
+        "Add a third of a cup of sugar.",
+        "Fry in half of a tablespoon.",
+        "Use almost 5 cups of milk.",
+        "Add a cup and a half of flour.",
+        "Add a cup or two of sugar.",
+        "Cook at 300 degrees or higher.",
+        "Mix for five minutes, or less.",
+        "Bake at 325 degrees F to 350 degrees F.",
+        "Boil for 3 minutes maximum.",
+        "Stir for 10 minutes plus 5 minutes.",
     ],
 )
 def test_never_promote_a_fragment_to_an_amount(phrase: str) -> None:
@@ -237,3 +247,16 @@ def test_measure_preserves_duration_and_temperature_separately() -> None:
         Spoken(kind="stated", quote="350 degrees"),
         Spoken(kind="stated", quote="about 30 minutes"),
     )
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "Don\u2019t fry the onions.",
+        "There is no need to fry.",
+        "Serve without boiling or frying. Do not stir in the sugar.",
+        "It won't thicken.",
+    ],
+)
+def test_negated_cues_are_not_instructions(text: str) -> None:
+    assert detect(transcript_for(text)) == ()
