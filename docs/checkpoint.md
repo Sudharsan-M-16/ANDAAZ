@@ -1,56 +1,18 @@
-# ANDAAZ — Current checkpoint
+# ANDAAZ checkpoint · 2026-12-18
 
-Date: 2026-12-18
-Baseline: 403b81a
-State: Full-stack harness implemented and locally verified.
-Changes remain uncommitted.
+Phase 1 started from clean 0215117. The retained harness receipt f6c5347e40d8
+matches its SHA-256. Python 3.12.16, uv 0.13.17, Node 24.24.0, FFmpeg 6.1.1,
+RTX 4070. Bounded GET /api/tags at localhost:11434 succeeded after resuming.
+Ollama 0.40.23 lists qwen3-vl:4b-instruct, digest 84f7ed8042fa, with vision.
 
-## Observed verification results
+Selected Shaai Sattar's Mugu Bondibai (0–81 s) and reserved africaricecenter's
+Jollof rice. Both CC BY 3.0, SHA-1 checked against Commons. Review and
+provenance in docs/evaluation/source-review.md and data/sources. SHA-256
+receipt 2749d7fd98d4 includes ASR weights. Media and models stay local.
+No billable API, cloud access, publication or deployment. Hosted CI unverified.
 
-- Python tests: 18 passed.
-- Vitest: 1 passed.
-- Playwright Chromium smoke: 1 passed.
-- Python coverage: 100% of current 8 statements.
-- Pyright: 0 errors, 0 warnings.
-- TypeScript, Ruff and ESLint: passed.
-- Vite production build: passed.
-- Architecture and offline secret checks: passed.
-- npm audit: 0 reported vulnerabilities.
-- pip-audit: no known vulnerabilities among audited packages.
-- Local unpublished ANDAAZ package excluded from PyPI audit.
-- Both dependency lockfiles generated.
-
-These results were observed in terminal execution logs.
-Historical execution receipts remain unchanged.
-
-## Engineering environment
-
-- Ubuntu 24.04 WSL2.
-- Python 3.12.16, Node 24.24.0, npm 11.21.3.
-- Codex CLI 0.178.0.
-- Hardened ANDAAZ permission profile.
-- RTK integration and eight global skills.
-- Four project-local skills.
-- Five lifecycle hooks configured.
-- New hook standalone tests passed.
-- New hook live delivery and trust approval pending.
-- Manual review of five flagged skills completed.
-- Original third-party scanner findings remain unverified.
-
-## Known limitations
-
-- Playwright initial localhost probe takes approximately two minutes.
-- Hosted CI has not run.
-- ESLint deprecation remains a maintenance item.
-- No verified AWS account permissions or Bedrock inference.
-- No verified local multimodal inference.
-- Product implementation and acceptance evaluation have not begun.
-- No release-readiness claim.
-
-## Next task
-
-Finalize harness evidence and CI configuration.
-Review staged files before creating an authorized local commit.
-Then verify hosted CI and configure AWS and local inference.
-
-Additional expenditure reported: zero.
+Installed locked faster-whisper 1.2.1 and strands-agents 1.70.0 with Ollama.
+Intake and contract tests passed (23). Whisper's decoder conflicts with PyAV
+19 on metadata_errors. Local transcription of FFmpeg mono PCM samples
+succeeded through the supported NumPy input path. Next work covers strict
+evidence contracts, the actual pipeline and the player.

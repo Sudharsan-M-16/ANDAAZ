@@ -1,0 +1,25 @@
+{
+  "role": "evaluation",
+  "dish": "Jollof rice",
+  "description": "West African rice dish",
+  "title": "AfricaRice Recipes -- Jollof rice",
+  "creator": "africaricecenter",
+  "original_url": "https://www.youtube.com/watch?v=hqjQBRiLnhU",
+  "commons_url": "https://commons.wikimedia.org/wiki/File:AfricaRice_Recipes_--_Jollof_rice.webm",
+  "download_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/AfricaRice_Recipes_--_Jollof_rice.webm",
+  "license": {
+    "id": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "status": "verified",
+    "reviewer": "Daphne Lantier",
+    "reviewed_on": "2017-04-24",
+    "evidence_url": "https://commons.wikimedia.org/w/index.php?title=File:AfricaRice_Recipes_--_Jollof_rice.webm&oldid=1039472945"
+  },
+  "bytes": 194451216,
+  "commons_sha1": "38f19c1fd104ecaa8518a535e7e0bdfcd8247309",
+  "sha256": "90cd08ca732662e6e9a52f1679aca04c0852fa4fa71a61f0b5f60196b9b11367",
+  "duration_ms": 430786,
+  "start_ms": 119000,
+  "end_ms": 239000,
+  "transformations": "Reserved excerpt. Only local source inspection and thumbnail sampling so far."
+}

@@ -1,61 +1,77 @@
 {
-  "schema_version": 1,
-  "baseline": "403b81a",
-  "next_task": "finalize-harness",
+  "schema_version": 2,
+  "baseline": "0215117",
+  "next_task": "evidence",
   "tasks": [
     {
-      "id": "contracts",
+      "id": "harness",
       "status": "verified",
-      "description": "Pydantic strict/frozen request and deterministic Hypothesis boundary tests",
-      "acceptance": "Full Pytest and Pyright passed"
+      "depends_on": [],
+      "requirement": "Check repository against retained receipts",
+      "acceptance": "Clean 0215117, prior receipt hash checked, installed tools present",
+      "evidence": "docs/execution-ledger.jsonl"
     },
     {
-      "id": "frontend",
-      "status": "partial",
-      "description": "React/Vite, TypeScript, ESLint, Vitest and Playwright scaffold",
-      "acceptance": "Lint, types, unit test, build and browser smoke passed; clean CI install pending"
-    },
-    {
-      "id": "architecture",
+      "id": "intake",
       "status": "verified",
-      "description": "Contract import allowlist and content cache",
-      "acceptance": "Architecture checks and negative controls passed"
-    },
-    {
-      "id": "security",
-      "status": "verified",
-      "description": "Offline patterns and explicit network audit target",
-      "acceptance": "Offline secret scan and both dependency audits passed"
-    },
-    {
-      "id": "workflow",
-      "status": "partial",
-      "description": "Make targets and expanded existing CI",
-      "acceptance": "Local verification passed; hosted CI pending"
+      "depends_on": [
+        "harness"
+      ],
+      "requirement": "Acquire an attributable 30–180 s clip and reserve a different source",
+      "acceptance": "Match Commons file hash and audio/video, record creator, terms, changes, excerpt",
+      "evidence": "docs/evaluation/source-review.md, data/sources/, evidence/2749d7fd98d4f02b64d2d9565e7babc7752b8d0a0806023f66ea200b1fe73244.txt",
+      "result": "Both SHA-1 comparisons matched. 23 intake and contract tests passed."
     },
     {
       "id": "evidence",
-      "status": "verified",
-      "description": "Hash-addressed outputs, append-only hash-linked receipts and checkpoint",
-      "acceptance": "Receipt integrity tests passed"
+      "status": "active",
+      "depends_on": [
+        "intake"
+      ],
+      "requirement": "Enforce source, time, candidate and amount invariants",
+      "acceptance": "Strict models reject invented or cross-linked evidence and false licenses",
+      "evidence": "tests/"
     },
     {
-      "id": "hooks",
-      "status": "partial",
-      "description": "Inactive five-event proposal; active RTK and hooks preserved",
-      "acceptance": "Five hooks configured; standalone checks passed; new live delivery pending"
+      "id": "processing",
+      "status": "ready",
+      "depends_on": [
+        "intake",
+        "evidence"
+      ],
+      "requirement": "Normalize footage, transcribe locally, extract candidates",
+      "acceptance": "Genuine timed faster-whisper output and indexed frames match source clip",
+      "evidence": "data/processed/"
     },
     {
-      "id": "lock-and-verify",
-      "status": "verified",
-      "description": "Next task: finish dependency resolution and verify harness",
-      "acceptance": "Both lockfiles generated; dependencies installed and local verification passed"
+      "id": "alignment",
+      "status": "ready",
+      "depends_on": [
+        "processing"
+      ],
+      "requirement": "Select frames via local Qwen3-VL with AWS Strands",
+      "acceptance": "Exercise image input and bounded structured output with cached provenance",
+      "evidence": "artifacts/"
     },
     {
-      "id": "finalize-harness",
-      "status": "partial",
-      "description": "Finalize the verified engineering harness",
-      "acceptance": "Review evidence, CI configuration and staged files; create an authorized local commit"
+      "id": "viewer",
+      "status": "ready",
+      "depends_on": [
+        "alignment"
+      ],
+      "requirement": "Play and seek source evidence with honest uncertainty",
+      "acceptance": "Browser verifies speech, visual evidence, unknowns, attribution and navigation",
+      "evidence": "frontend/"
+    },
+    {
+      "id": "phase1-check",
+      "status": "ready",
+      "depends_on": [
+        "viewer"
+      ],
+      "requirement": "Verify Phase 1 with separate offline and live receipts",
+      "acceptance": "Record quality gates and blockers, review local commits and update checkpoint",
+      "evidence": "docs/execution-ledger.jsonl"
     }
   ]
 }
