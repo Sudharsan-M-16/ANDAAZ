@@ -172,6 +172,37 @@ def frame_path(folder: Path, at_ms: int) -> Path:
     return folder / f"frame-{at_ms}.jpg"
 
 
+def decoded_times(path: Path, length_ms: int) -> frozenset[int]:
+    """Verify the eighth-second sampling grid against decoded presentation times."""
+    data = subprocess.check_output(
+        [
+            "ffprobe",
+            "-v",
+            "error",
+            "-protocol_whitelist",
+            "file",
+            "-select_streams",
+            "v:0",
+            "-show_frames",
+            "-show_entries",
+            "frame=best_effort_timestamp_time",
+            "-of",
+            "json",
+            str(path.resolve()),
+        ],
+        timeout=90,
+    )
+    times = [
+        round(float(frame["best_effort_timestamp_time"]) * 1000)
+        for frame in json.loads(data)["frames"]
+    ]
+    if len(times) != round(length_ms * 24 / 1000) or any(
+        abs(t - index * 1000 / 24) > 0.51 for index, t in enumerate(times)
+    ):
+        raise ValueError("decoded times do not match the normalized 24 fps timeline")
+    return frozenset(times)
+
+
 def read_image(path: Path) -> bytes:
     if not path.is_file() or not 0 < path.stat().st_size <= MAX_FRAME_BYTES or path.is_symlink():
         raise ValueError("unsafe or oversized frame")

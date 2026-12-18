@@ -47,7 +47,7 @@ eval:
 release: aws-check
 > $(PY) scripts/harness.py release
 
-# Explicit product workflows. Only source/acquire download data. Only process/vision-check run models.
+# Explicit product workflows. Offline verification never runs models or fetches recordings.
 .PHONY: source acquire process replay view
 source acquire:
 > $(BIN)/andaaz $@
@@ -71,3 +71,17 @@ aws-check:
 .PHONY: worksheet
 worksheet:
 > $(PY) scripts/worksheet.py
+.PHONY: freeze-holdout run-holdout score study-check replay-eval sources archive
+freeze-holdout:
+> $(PY) scripts/benchmark.py freeze
+run-holdout:
+> HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true timeout 30m $(PY) scripts/benchmark.py run
+score:
+> $(PY) scripts/benchmark.py score
+study-check:
+> $(PY) scripts/benchmark.py check
+sources: source
+> $(PY) scripts/benchmark.py source
+replay-eval:
+> $(PY) scripts/benchmark.py replay
+archive: aws-check replay replay-eval

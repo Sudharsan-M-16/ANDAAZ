@@ -1,0 +1,736 @@
+{
+  "$defs": {
+    "Abstain": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "abstain",
+          "title": "Kind",
+          "type": "string"
+        },
+        "reason": {
+          "const": "unclear",
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "reason"
+      ],
+      "title": "Abstain",
+      "type": "object"
+    },
+    "Asr": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "asr",
+          "title": "Kind",
+          "type": "string"
+        },
+        "engine": {
+          "const": "faster-whisper",
+          "title": "Engine",
+          "type": "string"
+        },
+        "version": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Version",
+          "type": "string"
+        },
+        "model": {
+          "const": "Systran/faster-whisper-small.en",
+          "title": "Model",
+          "type": "string"
+        },
+        "revision": {
+          "pattern": "^[a-f0-9]{40}$",
+          "title": "Revision",
+          "type": "string"
+        },
+        "audio_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Audio Sha256",
+          "type": "string"
+        },
+        "config_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Config Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "engine",
+        "version",
+        "model",
+        "revision",
+        "audio_sha256",
+        "config_sha256"
+      ],
+      "title": "Asr",
+      "type": "object"
+    },
+    "Correction": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "human",
+          "title": "Kind",
+          "type": "string"
+        },
+        "source_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Source Sha256",
+          "type": "string"
+        },
+        "utterance_index": {
+          "exclusiveMaximum": 200,
+          "minimum": 0,
+          "title": "Utterance Index",
+          "type": "integer"
+        },
+        "amount": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Amount",
+          "type": "string"
+        },
+        "reviewer": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Reviewer",
+          "type": "string"
+        },
+        "confirmed_at": {
+          "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\dZ$",
+          "title": "Confirmed At",
+          "type": "string"
+        },
+        "reason": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "source_sha256",
+        "utterance_index",
+        "amount",
+        "reviewer",
+        "confirmed_at",
+        "reason"
+      ],
+      "title": "Correction",
+      "type": "object"
+    },
+    "License": {
+      "additionalProperties": false,
+      "description": "Only license terms reviewed for this slice are accepted.",
+      "properties": {
+        "id": {
+          "const": "CC-BY-3.0",
+          "title": "Id",
+          "type": "string"
+        },
+        "url": {
+          "const": "https://creativecommons.org/licenses/by/3.0/",
+          "title": "Url",
+          "type": "string"
+        },
+        "status": {
+          "const": "verified",
+          "title": "Status",
+          "type": "string"
+        },
+        "reviewer": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Reviewer",
+          "type": "string"
+        },
+        "reviewed_on": {
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "title": "Reviewed On",
+          "type": "string"
+        },
+        "evidence_url": {
+          "pattern": "^https://commons\\.wikimedia\\.org/w/index\\.php\\?title=File:[\\w.-]+&oldid=\\d+$",
+          "title": "Evidence Url",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "url",
+        "status",
+        "reviewer",
+        "reviewed_on",
+        "evidence_url"
+      ],
+      "title": "License",
+      "type": "object"
+    },
+    "Moment": {
+      "additionalProperties": false,
+      "properties": {
+        "cue": {
+          "enum": [
+            "fry",
+            "hydrate",
+            "soften",
+            "stir",
+            "mix",
+            "thicken",
+            "season",
+            "pour",
+            "set",
+            "action"
+          ],
+          "title": "Cue",
+          "type": "string"
+        },
+        "utterance_index": {
+          "exclusiveMaximum": 200,
+          "minimum": 0,
+          "title": "Utterance Index",
+          "type": "integer"
+        },
+        "amounts": {
+          "items": {
+            "discriminator": {
+              "mapping": {
+                "human": "#/$defs/Correction",
+                "stated": "#/$defs/Spoken",
+                "unknown": "#/$defs/Unknown"
+              },
+              "propertyName": "kind"
+            },
+            "oneOf": [
+              {
+                "$ref": "#/$defs/Spoken"
+              },
+              {
+                "$ref": "#/$defs/Unknown"
+              },
+              {
+                "$ref": "#/$defs/Correction"
+              }
+            ]
+          },
+          "maxItems": 10,
+          "minItems": 1,
+          "title": "Amounts",
+          "type": "array"
+        },
+        "candidates": {
+          "items": {
+            "$ref": "#/$defs/Sample"
+          },
+          "maxItems": 3,
+          "minItems": 1,
+          "title": "Candidates",
+          "type": "array"
+        },
+        "alignment": {
+          "discriminator": {
+            "mapping": {
+              "abstain": "#/$defs/Abstain",
+              "unavailable": "#/$defs/Unavailable",
+              "visual": "#/$defs/Visual"
+            },
+            "propertyName": "kind"
+          },
+          "oneOf": [
+            {
+              "$ref": "#/$defs/Visual"
+            },
+            {
+              "$ref": "#/$defs/Abstain"
+            },
+            {
+              "$ref": "#/$defs/Unavailable"
+            }
+          ],
+          "title": "Alignment"
+        }
+      },
+      "required": [
+        "cue",
+        "utterance_index",
+        "amounts",
+        "candidates",
+        "alignment"
+      ],
+      "title": "Moment",
+      "type": "object"
+    },
+    "ProviderInfo": {
+      "additionalProperties": false,
+      "properties": {
+        "route": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Route",
+          "type": "string"
+        },
+        "model": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Model",
+          "type": "string"
+        },
+        "digest": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Digest",
+          "type": "string"
+        },
+        "prompt_version": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Prompt Version",
+          "type": "string"
+        },
+        "config_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Config Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "route",
+        "model",
+        "digest",
+        "prompt_version",
+        "config_sha256"
+      ],
+      "title": "ProviderInfo",
+      "type": "object"
+    },
+    "Sample": {
+      "additionalProperties": false,
+      "properties": {
+        "frame_id": {
+          "enum": [
+            "A",
+            "B",
+            "C"
+          ],
+          "title": "Frame Id",
+          "type": "string"
+        },
+        "source_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Source Sha256",
+          "type": "string"
+        },
+        "at_ms": {
+          "maximum": 3600000,
+          "minimum": 0,
+          "title": "At Ms",
+          "type": "integer"
+        },
+        "sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "frame_id",
+        "source_sha256",
+        "at_ms",
+        "sha256"
+      ],
+      "title": "Sample",
+      "type": "object"
+    },
+    "Source": {
+      "additionalProperties": false,
+      "properties": {
+        "role": {
+          "enum": [
+            "development",
+            "evaluation"
+          ],
+          "title": "Role",
+          "type": "string"
+        },
+        "dish": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Dish",
+          "type": "string"
+        },
+        "description": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Description",
+          "type": "string"
+        },
+        "title": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Title",
+          "type": "string"
+        },
+        "creator": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Creator",
+          "type": "string"
+        },
+        "original_url": {
+          "pattern": "^https://www\\.youtube\\.com/watch\\?v=[\\w-]{11}$",
+          "title": "Original Url",
+          "type": "string"
+        },
+        "commons_url": {
+          "pattern": "^https://commons\\.wikimedia\\.org/wiki/File:[\\w.-]+\\.webm$",
+          "title": "Commons Url",
+          "type": "string"
+        },
+        "download_url": {
+          "pattern": "^https://upload\\.wikimedia\\.org/wikipedia/commons/[a-f0-9]/[a-f0-9]{2}/[\\w.-]+\\.webm$",
+          "title": "Download Url",
+          "type": "string"
+        },
+        "license": {
+          "$ref": "#/$defs/License"
+        },
+        "bytes": {
+          "exclusiveMinimum": 0,
+          "maximum": 250000000,
+          "title": "Bytes",
+          "type": "integer"
+        },
+        "commons_sha1": {
+          "pattern": "^[a-f0-9]{40}$",
+          "title": "Commons Sha1",
+          "type": "string"
+        },
+        "sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        },
+        "duration_ms": {
+          "maximum": 3600000,
+          "minimum": 0,
+          "title": "Duration Ms",
+          "type": "integer"
+        },
+        "start_ms": {
+          "maximum": 3600000,
+          "minimum": 0,
+          "title": "Start Ms",
+          "type": "integer"
+        },
+        "end_ms": {
+          "maximum": 3600000,
+          "minimum": 0,
+          "title": "End Ms",
+          "type": "integer"
+        },
+        "transformations": {
+          "maxLength": 400,
+          "pattern": "\\S",
+          "title": "Transformations",
+          "type": "string"
+        }
+      },
+      "required": [
+        "role",
+        "dish",
+        "description",
+        "title",
+        "creator",
+        "original_url",
+        "commons_url",
+        "download_url",
+        "license",
+        "bytes",
+        "commons_sha1",
+        "sha256",
+        "duration_ms",
+        "start_ms",
+        "end_ms",
+        "transformations"
+      ],
+      "title": "Source",
+      "type": "object"
+    },
+    "Spoken": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "stated",
+          "title": "Kind",
+          "type": "string"
+        },
+        "quote": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "quote"
+      ],
+      "title": "Spoken",
+      "type": "object"
+    },
+    "Subtitles": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "subtitles",
+          "title": "Kind",
+          "type": "string"
+        },
+        "file_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "File Sha256",
+          "type": "string"
+        },
+        "language": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Language",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "file_sha256",
+        "language"
+      ],
+      "title": "Subtitles",
+      "type": "object"
+    },
+    "Transcript": {
+      "additionalProperties": false,
+      "properties": {
+        "source_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Source Sha256",
+          "type": "string"
+        },
+        "provenance": {
+          "discriminator": {
+            "mapping": {
+              "asr": "#/$defs/Asr",
+              "subtitles": "#/$defs/Subtitles"
+            },
+            "propertyName": "kind"
+          },
+          "oneOf": [
+            {
+              "$ref": "#/$defs/Asr"
+            },
+            {
+              "$ref": "#/$defs/Subtitles"
+            }
+          ],
+          "title": "Provenance"
+        },
+        "utterances": {
+          "items": {
+            "$ref": "#/$defs/Utterance"
+          },
+          "maxItems": 200,
+          "minItems": 1,
+          "title": "Utterances",
+          "type": "array"
+        }
+      },
+      "required": [
+        "source_sha256",
+        "provenance",
+        "utterances"
+      ],
+      "title": "Transcript",
+      "type": "object"
+    },
+    "Unavailable": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "unavailable",
+          "title": "Kind",
+          "type": "string"
+        },
+        "reason": {
+          "enum": [
+            "invalid_response",
+            "timeout",
+            "provider_error"
+          ],
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "reason"
+      ],
+      "title": "Unavailable",
+      "type": "object"
+    },
+    "Unknown": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "unknown",
+          "title": "Kind",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind"
+      ],
+      "title": "Unknown",
+      "type": "object"
+    },
+    "Utterance": {
+      "additionalProperties": false,
+      "properties": {
+        "start_ms": {
+          "maximum": 3600000,
+          "minimum": 0,
+          "title": "Start Ms",
+          "type": "integer"
+        },
+        "end_ms": {
+          "maximum": 3600000,
+          "minimum": 0,
+          "title": "End Ms",
+          "type": "integer"
+        },
+        "text": {
+          "maxLength": 500,
+          "pattern": "\\S",
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "start_ms",
+        "end_ms",
+        "text"
+      ],
+      "title": "Utterance",
+      "type": "object"
+    },
+    "Visual": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "visual",
+          "title": "Kind",
+          "type": "string"
+        },
+        "frame_id": {
+          "enum": [
+            "A",
+            "B",
+            "C"
+          ],
+          "title": "Frame Id",
+          "type": "string"
+        },
+        "observation": {
+          "enum": [
+            "Bubbles surround small pieces in the pan.",
+            "Browned pieces are visible in the pan.",
+            "Dark pieces fall into the pot.",
+            "A container is held over the pot.",
+            "Foam gathers around the grains.",
+            "Orange lentils are visible in a pot.",
+            "A stream of liquid enters the pot.",
+            "Grains sit in a pool of liquid.",
+            "A spoon holds a mound of grains.",
+            "White granules fall into the pot.",
+            "A spoon is in the mixture.",
+            "Bubbles cover the surface.",
+            "The mixture clings to a spoon.",
+            "A trail is visible behind the spoon.",
+            "Powder sits on the surface.",
+            "The mixture falls into a dish.",
+            "A mound of pudding sits in a dish."
+          ],
+          "title": "Observation",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "frame_id",
+        "observation"
+      ],
+      "title": "Visual",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "maximum": 1,
+      "minimum": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "source": {
+      "$ref": "#/$defs/Source"
+    },
+    "video_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Video Sha256",
+      "type": "string"
+    },
+    "transcript": {
+      "$ref": "#/$defs/Transcript"
+    },
+    "provider": {
+      "$ref": "#/$defs/ProviderInfo"
+    },
+    "moments": {
+      "items": {
+        "$ref": "#/$defs/Moment"
+      },
+      "maxItems": 9,
+      "title": "Moments",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "source",
+    "video_sha256",
+    "transcript",
+    "provider",
+    "moments"
+  ],
+  "title": "Result",
+  "type": "object"
+}

@@ -30,7 +30,7 @@ class VisionProvider(Protocol):
     async def choose(self, line: Utterance, images: tuple[bytes, ...]) -> str: ...
 
 
-def _unique(pairs: list[tuple[str, object]]) -> dict[str, object]:
+def unique_fields(pairs: list[tuple[str, object]]) -> dict[str, object]:
     data = dict(pairs)
     if len(data) != len(pairs):
         raise ValueError("ambiguous JSON fields")
@@ -42,7 +42,7 @@ def parse_answer(raw: object) -> Visual | Abstain:
         raise ValueError("expected JSON text")
     if len(raw.encode()) > MAX_RESPONSE_BYTES:
         raise ValueError("oversized response")
-    return Decision.model_validate(json.loads(raw, object_pairs_hook=_unique)).choice
+    return Decision.model_validate(json.loads(raw, object_pairs_hook=unique_fields)).choice
 
 
 async def select(

@@ -1,0 +1,226 @@
+{
+  "$defs": {
+    "Identity": {
+      "additionalProperties": false,
+      "properties": {
+        "source": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Source",
+          "type": "string"
+        },
+        "video": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Video",
+          "type": "string"
+        },
+        "start": {
+          "maximum": 3600000,
+          "minimum": 0,
+          "title": "Start",
+          "type": "integer"
+        },
+        "end": {
+          "maximum": 3600000,
+          "minimum": 0,
+          "title": "End",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "source",
+        "video",
+        "start",
+        "end"
+      ],
+      "title": "Identity",
+      "type": "object"
+    },
+    "Media": {
+      "additionalProperties": false,
+      "properties": {
+        "source_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Source Sha256",
+          "type": "string"
+        },
+        "video_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Video Sha256",
+          "type": "string"
+        },
+        "audio_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Audio Sha256",
+          "type": "string"
+        },
+        "config_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Config Sha256",
+          "type": "string"
+        },
+        "ffmpeg": {
+          "title": "Ffmpeg",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source_sha256",
+        "video_sha256",
+        "audio_sha256",
+        "config_sha256",
+        "ffmpeg"
+      ],
+      "title": "Media",
+      "type": "object"
+    },
+    "ProviderInfo": {
+      "additionalProperties": false,
+      "properties": {
+        "route": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Route",
+          "type": "string"
+        },
+        "model": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Model",
+          "type": "string"
+        },
+        "digest": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Digest",
+          "type": "string"
+        },
+        "prompt_version": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Prompt Version",
+          "type": "string"
+        },
+        "config_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Config Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "route",
+        "model",
+        "digest",
+        "prompt_version",
+        "config_sha256"
+      ],
+      "title": "ProviderInfo",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "code_commit": {
+      "pattern": "^[a-f0-9]{40}$",
+      "title": "Code Commit",
+      "type": "string"
+    },
+    "recorded_at": {
+      "maxLength": 160,
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Recorded At",
+      "type": "string"
+    },
+    "manifest": {
+      "$ref": "#/$defs/Identity"
+    },
+    "origin": {
+      "enum": [
+        "provisional-ai",
+        "human"
+      ],
+      "title": "Origin",
+      "type": "string"
+    },
+    "labels_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Labels Sha256",
+      "type": "string"
+    },
+    "references": {
+      "maximum": 100,
+      "minimum": 1,
+      "title": "References",
+      "type": "integer"
+    },
+    "files": {
+      "additionalProperties": {
+        "pattern": "^[a-f0-9]{64}$",
+        "type": "string"
+      },
+      "title": "Files",
+      "type": "object"
+    },
+    "media": {
+      "$ref": "#/$defs/Media"
+    },
+    "asr_revision": {
+      "maxLength": 160,
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Asr Revision",
+      "type": "string"
+    },
+    "asr_weights": {
+      "additionalProperties": {
+        "pattern": "^[a-f0-9]{64}$",
+        "type": "string"
+      },
+      "title": "Asr Weights",
+      "type": "object"
+    },
+    "provider": {
+      "$ref": "#/$defs/ProviderInfo"
+    },
+    "text_config_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Text Config Sha256",
+      "type": "string"
+    },
+    "sdk_versions": {
+      "additionalProperties": {
+        "maxLength": 160,
+        "minLength": 1,
+        "pattern": "\\S",
+        "type": "string"
+      },
+      "title": "Sdk Versions",
+      "type": "object"
+    }
+  },
+  "required": [
+    "schema_version",
+    "code_commit",
+    "recorded_at",
+    "manifest",
+    "origin",
+    "labels_sha256",
+    "references",
+    "files",
+    "media",
+    "asr_revision",
+    "asr_weights",
+    "provider",
+    "text_config_sha256",
+    "sdk_versions"
+  ],
+  "title": "Freeze",
+  "type": "object"
+}

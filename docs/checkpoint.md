@@ -47,6 +47,6 @@ dependencies, acceptance criteria and the next task.
 
 ## Competition build
 
-Windows fallback and blind worksheet verified (dc83f59 and 55c8666). [Fresh Strands trace](evaluation/aws-execution.md) verified from two live turns, now a mandatory offline gate. No cloud use. Jollof stays sealed until protocol, labels and pipeline are frozen. No independent reference received so far.
+Windows access and mandatory Strands gate verified. Fixed scoring and inference code before Jollof evaluation. No predictions on Jollof yet. Collect blind annotations from pictures and sound only. Commit the freeze manifest before make run-holdout. The original independent human acceptance check is separate.
 
 **Next task** — p3-freeze. See [registry](tasks.json).

@@ -30,6 +30,7 @@ from andaaz.evidence import (
     amounts,
     detect,
     sample_times,
+    truncated,
 )
 from andaaz.inputs import development_source
 
@@ -121,6 +122,16 @@ def test_exact_quotes_and_unknowns() -> None:
     assert amounts("a pinch and some water") == (Unknown(kind="unknown"),)
     assert detect(transcript_for("Do not fry.", "Describe an egg.")) == ()
     assert len(detect(transcript_for(*(["Stir in sugar."] * 12)))) == 9
+    assert truncated(transcript_for(*(["Stir in sugar."] * 12))) == 3
+
+
+def test_empty_is_valid_only_when_detector_found_nothing() -> None:
+    obj = example().model_dump()
+    obj["moments"] = ()
+    with pytest.raises(ValidationError, match="missing"):
+        Result.model_validate(obj)
+    obj["transcript"] = transcript_for("Welcome to the kitchen.").model_dump()
+    assert not Result.model_validate(obj).moments
 
 
 def test_action_cues_generalize_without_treating_commentary_as_instructions() -> None:

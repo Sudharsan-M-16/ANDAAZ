@@ -157,3 +157,17 @@ def test_nonzero_excerpt_preserves_audio_origin_and_first_picture() -> None:
     args = media.video_args(119000)
     assert "fps=24:start_time=0," in args[args.index("-vf") + 1]
     assert args != media.video_args(0)
+
+
+def test_decoded_grid_rejects_shifted_pictures(monkeypatch: pytest.MonkeyPatch) -> None:
+    import json
+    from unittest.mock import Mock
+
+    frames = [{"best_effort_timestamp_time": str(i / 24)} for i in range(24)]
+    probe = Mock(return_value=json.dumps({"frames": frames}))
+    monkeypatch.setattr("subprocess.check_output", probe)
+    assert 375 in media.decoded_times(Path("test.webm"), 1000)
+    frames[9]["best_effort_timestamp_time"] = "0.416"
+    probe.return_value = json.dumps({"frames": frames})
+    with pytest.raises(ValueError, match="decoded times"):
+        media.decoded_times(Path("test.webm"), 1000)

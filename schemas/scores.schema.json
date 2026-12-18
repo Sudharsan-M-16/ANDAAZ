@@ -1,0 +1,192 @@
+{
+  "$defs": {
+    "Fraction": {
+      "additionalProperties": false,
+      "properties": {
+        "count": {
+          "minimum": 0,
+          "title": "Count",
+          "type": "integer"
+        },
+        "total": {
+          "minimum": 0,
+          "title": "Total",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "count",
+        "total"
+      ],
+      "title": "Fraction",
+      "type": "object"
+    },
+    "System": {
+      "additionalProperties": false,
+      "properties": {
+        "selected": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Selected"
+        },
+        "timing_hits": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Fraction"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "within_2s": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Fraction"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "precision": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Fraction"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "median_error_ms": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Median Error Ms"
+        },
+        "correct_abstentions": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Fraction"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "abstentions": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Abstentions"
+        },
+        "unknown_recovery": {
+          "$ref": "#/$defs/Fraction"
+        },
+        "unsupported_measures": {
+          "$ref": "#/$defs/Fraction"
+        },
+        "unquoted_measures": {
+          "$ref": "#/$defs/Fraction"
+        },
+        "reference_measures": {
+          "$ref": "#/$defs/Fraction"
+        },
+        "provider_failures": {
+          "title": "Provider Failures",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "selected",
+        "timing_hits",
+        "within_2s",
+        "precision",
+        "median_error_ms",
+        "correct_abstentions",
+        "abstentions",
+        "unknown_recovery",
+        "unsupported_measures",
+        "unquoted_measures",
+        "reference_measures",
+        "provider_failures"
+      ],
+      "title": "System",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "cue_precision": {
+      "$ref": "#/$defs/Fraction"
+    },
+    "cue_recall": {
+      "$ref": "#/$defs/Fraction"
+    },
+    "f1": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "F1"
+    },
+    "missed": {
+      "title": "Missed",
+      "type": "integer"
+    },
+    "unmatched": {
+      "title": "Unmatched",
+      "type": "integer"
+    },
+    "candidate_recall": {
+      "$ref": "#/$defs/Fraction"
+    },
+    "candidates_within_2s": {
+      "$ref": "#/$defs/Fraction"
+    },
+    "text_only": {
+      "$ref": "#/$defs/System"
+    },
+    "nearest": {
+      "$ref": "#/$defs/System"
+    },
+    "andaaz": {
+      "$ref": "#/$defs/System"
+    }
+  },
+  "required": [
+    "cue_precision",
+    "cue_recall",
+    "f1",
+    "missed",
+    "unmatched",
+    "candidate_recall",
+    "candidates_within_2s",
+    "text_only",
+    "nearest",
+    "andaaz"
+  ],
+  "title": "Scores",
+  "type": "object"
+}

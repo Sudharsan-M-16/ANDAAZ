@@ -1,0 +1,315 @@
+{
+  "$defs": {
+    "Claims": {
+      "additionalProperties": false,
+      "properties": {
+        "count": {
+          "maximum": 10,
+          "minimum": 0,
+          "title": "Count",
+          "type": "integer"
+        },
+        "unsupported": {
+          "maximum": 10,
+          "minimum": 0,
+          "title": "Unsupported",
+          "type": "integer"
+        },
+        "not_quoted": {
+          "maximum": 10,
+          "minimum": 0,
+          "title": "Not Quoted",
+          "type": "integer"
+        },
+        "phrases": {
+          "items": {
+            "pattern": "^[a-f0-9]{64}$",
+            "type": "string"
+          },
+          "title": "Phrases",
+          "type": "array"
+        },
+        "missing_amount": {
+          "title": "Missing Amount",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "count",
+        "unsupported",
+        "not_quoted",
+        "phrases",
+        "missing_amount"
+      ],
+      "title": "Claims",
+      "type": "object"
+    },
+    "Control": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "valid",
+            "invalid",
+            "timeout",
+            "error"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "measures": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Claims"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "status",
+        "measures"
+      ],
+      "title": "Control",
+      "type": "object"
+    },
+    "Trial": {
+      "additionalProperties": false,
+      "properties": {
+        "utterance_index": {
+          "exclusiveMaximum": 200,
+          "minimum": 0,
+          "title": "Utterance Index",
+          "type": "integer"
+        },
+        "key": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Key",
+          "type": "string"
+        },
+        "vision": {
+          "items": {
+            "$ref": "#/$defs/Turn"
+          },
+          "maxItems": 2,
+          "minItems": 1,
+          "title": "Vision",
+          "type": "array"
+        },
+        "text": {
+          "$ref": "#/$defs/Turn"
+        },
+        "control": {
+          "$ref": "#/$defs/Control"
+        }
+      },
+      "required": [
+        "utterance_index",
+        "key",
+        "vision",
+        "text",
+        "control"
+      ],
+      "title": "Trial",
+      "type": "object"
+    },
+    "Turn": {
+      "additionalProperties": false,
+      "description": "One actual invoke_async boundary. Never emit prompts, model prose or image bytes.",
+      "properties": {
+        "started": {
+          "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d\\.\\d{3}\\+00:00$",
+          "title": "Started",
+          "type": "string"
+        },
+        "agent": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Agent",
+          "type": "string"
+        },
+        "adapter": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Adapter",
+          "type": "string"
+        },
+        "quote_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Quote Sha256",
+          "type": "string"
+        },
+        "image_sha256": {
+          "items": {
+            "pattern": "^[a-f0-9]{64}$",
+            "type": "string"
+          },
+          "maxItems": 3,
+          "title": "Image Sha256",
+          "type": "array"
+        },
+        "raw_sha256": {
+          "anyOf": [
+            {
+              "pattern": "^[a-f0-9]{64}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Raw Sha256"
+        },
+        "stop": {
+          "enum": [
+            "end_turn",
+            "incomplete",
+            "timeout",
+            "error"
+          ],
+          "title": "Stop",
+          "type": "string"
+        },
+        "cycles": {
+          "minimum": 0,
+          "title": "Cycles",
+          "type": "integer"
+        },
+        "input_tokens": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Input Tokens"
+        },
+        "output_tokens": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Output Tokens"
+        },
+        "elapsed_ms": {
+          "minimum": 0,
+          "title": "Elapsed Ms",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "started",
+        "agent",
+        "adapter",
+        "quote_sha256",
+        "image_sha256",
+        "raw_sha256",
+        "stop",
+        "cycles",
+        "input_tokens",
+        "output_tokens",
+        "elapsed_ms"
+      ],
+      "title": "Turn",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "freeze_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Freeze Sha256",
+      "type": "string"
+    },
+    "commit": {
+      "pattern": "^[a-f0-9]{40}$",
+      "title": "Commit",
+      "type": "string"
+    },
+    "started": {
+      "maxLength": 160,
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "Started",
+      "type": "string"
+    },
+    "snapshot_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Snapshot Sha256",
+      "type": "string"
+    },
+    "media": {
+      "const": "verified-cache",
+      "title": "Media",
+      "type": "string"
+    },
+    "asr": {
+      "const": "fresh",
+      "title": "Asr",
+      "type": "string"
+    },
+    "stages_ms": {
+      "additionalProperties": {
+        "type": "integer"
+      },
+      "title": "Stages Ms",
+      "type": "object"
+    },
+    "peak_rss_kib": {
+      "exclusiveMinimum": 0,
+      "title": "Peak Rss Kib",
+      "type": "integer"
+    },
+    "process_cpu_ms": {
+      "minimum": 0,
+      "title": "Process Cpu Ms",
+      "type": "integer"
+    },
+    "calls": {
+      "items": {
+        "$ref": "#/$defs/Trial"
+      },
+      "maxItems": 9,
+      "title": "Calls",
+      "type": "array"
+    },
+    "metered_cost_usd": {
+      "const": 0,
+      "title": "Metered Cost Usd",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "schema_version",
+    "freeze_sha256",
+    "commit",
+    "started",
+    "snapshot_sha256",
+    "media",
+    "asr",
+    "stages_ms",
+    "peak_rss_kib",
+    "process_cpu_ms",
+    "calls",
+    "metered_cost_usd"
+  ],
+  "title": "Run",
+  "type": "object"
+}

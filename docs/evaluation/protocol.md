@@ -63,3 +63,37 @@ is provisional and never counts as independent human verification.
   Local-only inference has no metered service charge. Hardware, electricity
   and existing subscriptions are outside that accounting. No credit balance
   or cloud invoice is inferred.
+
+## Implementation fixed before annotation
+
+- English faster-whisper small.en on CPU. Up to nine detected cues in time
+  order, with the number truncated reported separately. Each reviewed proxy
+  runs at 24 fps. Verify every decoded picture, then check all samples have
+  real presentation timestamps. Candidate times use thirds and five sixths
+  rounded down on a 125 ms grid. Intervals are half-open to the millisecond.
+- The text-only baseline uses a separate Strands agent on the same Qwen
+  digest for each detected quote. It returns exact measure phrases with no
+  photos. Nearest shares the deterministic amount extractor with ANDAAZ.
+  The model never populates measurements in the product. Count unquoted
+  phrases separately from those rejected by the stricter syntax rules
+  (including lost hedges, duplicates and unsupported units). A syntax
+  rejection alone does not establish that a measure was invented. Compare
+  against reference phrases on matched rows by case and whitespace
+  normalization only. Missing reference rows stay in the recall denominator.
+- A missing ingredient amount is preserved if the corresponding cue has no
+  quantitative phrase except durations or temperatures. A baseline failure
+  does not earn abstention credit. This coarse cue-level metric can penalize
+  a correct amount when another ingredient is left unspecified in one quote.
+- No holdout frames or predictions change the detector, vocabulary, prompt,
+  excerpt or scoring. The worksheet encoder runs before the measured trial.
+  The time boundary includes media verification, ASR, extraction, independent
+  text comparison, vision and assembly. CPU time and peak RSS are for the
+  Python process only. No inference loops run on verification or replay.
+
+Run `make freeze-holdout` once on a clean commit with the local reference
+file. Commit the manifest before `make run-holdout`. The lock prevents blind
+repeats. `make score` needs the private labels and generates public aggregate
+counts and a per-case table without reference quotes. The
+[schema files](../../schemas/) reflect the strict Pydantic models.
+Use `make study-check` for offline run validation and `make archive` to
+rebuild both lessons from their respective verified licensed originals.

@@ -82,7 +82,7 @@ def amounts(text: str) -> tuple[Amount, ...]:
     return found or (Unknown(kind="unknown"),)
 
 
-def detect(transcript: Transcript, corrections: tuple[Correction, ...] = ()) -> tuple[Step, ...]:
+def _steps(transcript: Transcript, corrections: tuple[Correction, ...]) -> tuple[Step, ...]:
     reviewed = {c.utterance_index: c for c in corrections}
     if len(reviewed) != len(corrections) or any(
         c.source_sha256 != transcript.source_sha256 for c in corrections
@@ -105,11 +105,20 @@ def detect(transcript: Transcript, corrections: tuple[Correction, ...] = ()) -> 
                     )
                 )
                 break
-        if len(steps) == MAX_CUES:
-            break
     if reviewed:
         raise ValueError("correction must reference a detected cue")
     return tuple(steps)
+
+
+def detect(transcript: Transcript, corrections: tuple[Correction, ...] = ()) -> tuple[Step, ...]:
+    steps = _steps(transcript, corrections)[:MAX_CUES]
+    if any(c.utterance_index not in {s.utterance_index for s in steps} for c in corrections):
+        raise ValueError("correction outside the retained cues")
+    return steps
+
+
+def truncated(transcript: Transcript) -> int:
+    return max(0, len(_steps(transcript, ())) - MAX_CUES)
 
 
 def sample_times(line: Utterance, start_ms: int) -> tuple[tuple[FrameId, int], ...]:
@@ -127,7 +136,8 @@ class Result(Record):
     video_sha256: Digest
     transcript: Transcript
     provider: ProviderInfo
-    moments: tuple[Moment, ...] = Field(min_length=1, max_length=MAX_CUES)
+    # The cross-record check requires exactly the detected set, including when it is empty.
+    moments: tuple[Moment, ...] = Field(max_length=MAX_CUES)
 
     @model_validator(mode="after")
     def grounded(self, info: ValidationInfo) -> Self:
