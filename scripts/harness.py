@@ -113,7 +113,9 @@ def main() -> int:
         return int(bool(missing))
     if command in {"eval", "release"}:
         print(
-            f"BLOCKED {command}: no approved product acceptance dataset, licensed media provenance, or measured inference evidence. Release also requires completed verification and current network audits."
+            f"BLOCKED {command}: independent evaluation requires an approved acceptance dataset, "
+            "licensed provenance and measured results. Development evidence alone is insufficient. "
+            "Release also requires completed verification and current network audits."
         )
         return 2
     raise ValueError(command)

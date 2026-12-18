@@ -39,6 +39,8 @@ def test_unmet_prerequisites_fail() -> None:
         )
         assert result.returncode == 2
         assert "BLOCKED" in result.stdout
+        assert "approved acceptance dataset" in result.stdout
+        assert "Development evidence alone is insufficient" in result.stdout
 
 
 def test_architecture_integration() -> None:

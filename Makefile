@@ -47,7 +47,7 @@ eval:
 release:
 > $(PY) scripts/harness.py release
 
-# Explicit product workflows. Only source/acquire download data. Only process runs models.
+# Explicit product workflows. Only source/acquire download data. Only process/vision-check run models.
 .PHONY: source acquire process replay view
 source acquire:
 > $(BIN)/andaaz $@
