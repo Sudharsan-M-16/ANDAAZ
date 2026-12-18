@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "baseline": "0215117",
-  "next_task": "evidence",
+  "next_task": "alignment",
   "tasks": [
     {
       "id": "harness",
@@ -24,34 +24,37 @@
     },
     {
       "id": "evidence",
-      "status": "active",
+      "status": "verified",
       "depends_on": [
         "intake"
       ],
       "requirement": "Enforce source, time, candidate and amount invariants",
       "acceptance": "Strict models reject invented or cross-linked evidence and false licenses",
-      "evidence": "tests/"
+      "evidence": "tests/test_evidence.py, evidence/7d1d33f68feeb0cca0bf2bb2deff438b0c4242543d5e7165ba16ea3c7e24b2b4.txt",
+      "result": "71 focused contract, evidence, intake and media tests passed."
     },
     {
       "id": "processing",
-      "status": "ready",
+      "status": "verified",
       "depends_on": [
         "intake",
         "evidence"
       ],
       "requirement": "Normalize footage, transcribe locally, extract candidates",
       "acceptance": "Genuine timed faster-whisper output and indexed frames match source clip",
-      "evidence": "data/processed/"
+      "evidence": "data/processed/425d94fa5aa85d846f01da88c0b5bbcb2961f2409907faef320079ca1d226398/, evidence/2958a3ea4715da1631221b636b9eb321aaad9fff728163037c8f3a594e01c69d.txt",
+      "result": "FFprobe confirmed 1536 VP9 frames and Opus audio. Local faster-whisper returned 11 utterances, 7 cues and 21 JPEG candidates."
     },
     {
       "id": "alignment",
-      "status": "ready",
+      "status": "active",
       "depends_on": [
         "processing"
       ],
       "requirement": "Select frames via local Qwen3-VL with AWS Strands",
       "acceptance": "Exercise image input and bounded structured output with cached provenance",
-      "evidence": "artifacts/"
+      "evidence": "artifacts/review/strands-smoke.log",
+      "result": "Initial local Strands calls completed, 6 visual choices and 1 abstention. CLI export and cache verification in progress."
     },
     {
       "id": "viewer",

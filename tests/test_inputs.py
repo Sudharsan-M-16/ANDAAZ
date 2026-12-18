@@ -13,7 +13,7 @@ from andaaz.contracts import Source
 def test_reviewed_split() -> None:
     dev = inputs.development_source()
     held = Source.model_validate_json(Path("data/sources/jollof.json").read_bytes())
-    assert dev.length_ms == 81_000
+    assert dev.length_ms == 64_000
     assert held.sha256 != dev.sha256 and held.creator != dev.creator
     assert held.role == "evaluation"
     with pytest.raises(ValueError, match="reviewed"):

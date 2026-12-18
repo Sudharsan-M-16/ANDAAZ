@@ -1,0 +1,3 @@
+stream|codec_name=vp9|width=960|height=540|r_frame_rate=24/1|start_time=0.000000|nb_read_packets=1536|tag:DURATION=00:01:04.000000000
+stream|codec_name=opus|r_frame_rate=0/0|start_time=0.001000|nb_read_packets=3200|tag:DURATION=00:01:04.008000000
+format|duration=64.008000|size=13835002

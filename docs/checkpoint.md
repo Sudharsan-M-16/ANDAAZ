@@ -5,14 +5,19 @@ matches its SHA-256. Python 3.12.16, uv 0.13.17, Node 24.24.0, FFmpeg 6.1.1,
 RTX 4070. Bounded GET /api/tags at localhost:11434 succeeded after resuming.
 Ollama 0.40.23 lists qwen3-vl:4b-instruct, digest 84f7ed8042fa, with vision.
 
-Selected Shaai Sattar's Mugu Bondibai (0–81 s) and reserved africaricecenter's
+Selected Shaai Sattar's Mugu Bondibai (0–64 s) and reserved africaricecenter's
 Jollof rice. Both CC BY 3.0, SHA-1 checked against Commons. Review and
 provenance in docs/evaluation/source-review.md and data/sources. SHA-256
 receipt 2749d7fd98d4 includes ASR weights. Media and models stay local.
 No billable API, cloud access, publication or deployment. Hosted CI unverified.
 
-Installed locked faster-whisper 1.2.1 and strands-agents 1.70.0 with Ollama.
-Intake and contract tests passed (23). Whisper's decoder conflicts with PyAV
-19 on metadata_errors. Local transcription of FFmpeg mono PCM samples
-succeeded through the supported NumPy input path. Next work covers strict
-evidence contracts, the actual pipeline and the player.
+Intake commit 820a322. The first 81 s trial exposed an audio-only tail.
+Original video ends at 67.949 s. The 64 s excerpt has 1,536 VP9 frames
+(2958a3ea4715). Local faster-whisper 1.2.1 uses FFmpeg mono PCM samples,
+avoiding the PyAV 19 metadata_errors issue. There are 11 utterances,
+7 cues and 21 candidates in data/processed/425d94fa… .
+The focused 71 tests passed (7d1d33f68fee).
+
+Strands 1.70.0 Agent.invoke_async with OllamaModel accepted images and
+returned JSON. First run, six choices and one abstention. Next work covers
+provider integration tests, validated export, the viewer and final checks.

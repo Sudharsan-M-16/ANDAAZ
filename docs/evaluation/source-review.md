@@ -38,3 +38,10 @@ No endorsement is implied. See [source manifests](../../data/sources/).
   FFprobe found one video stream and no audio in each original.
 - [Dragon fruit halwa](https://commons.wikimedia.org/wiki/File:Delicious_Dragon_Fruit_Halwa_Making_-_Halwa_recipe.webm)
   still carried the unreviewed license warning. Excluded without a media download.
+
+## Excerpt boundary
+
+The development original has 1,629 VP9 packets, ending at 67.949 s. Its Opus
+track continues to 86.601 s. The first 81 s experiment failed frame extraction
+at the audio-only tail. The final excerpt ends at 64 s after the spice cue.
+It omits the later finishing and serving instructions. It is a teaching excerpt.
