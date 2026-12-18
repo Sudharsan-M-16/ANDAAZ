@@ -1,5 +1,6 @@
 import source from '../../data/sources/mugu-bondibai.json' with { type: 'json' };
 import observations from '../../data/visual-observations.json' with { type: 'json' };
+import patterns from '../../data/measure-patterns.json' with { type: 'json' };
 
 export type Line = { start_ms: number; end_ms: number; text: string };
 type Frame = { frame_id: string; at_ms: number; source_sha256: string; sha256: string };
@@ -101,6 +102,24 @@ function isDigest(value: unknown) {
   return typeof value === 'string' && /^[a-f0-9]{64}$/.test(value);
 }
 
+// The exported English patterns and observation vocabulary are parity-tested
+// against the Python domain. A substring alone can drop "about" or a fraction.
+const measure = new RegExp(patterns.measure, 'gi');
+const ambiguousPrefix = new RegExp(patterns.ambiguousPrefix, 'i');
+const ambiguousSuffix = new RegExp(patterns.ambiguousSuffix, 'i');
+
+function supportedAmounts(amounts: Amount[], text: string) {
+  if (!Array.isArray(amounts) || !amounts.length || amounts.length > 10) return false;
+  const quotes = Array.from(text.matchAll(measure))
+    .filter(m => !ambiguousPrefix.test(text.slice(0, m.index))
+      && !ambiguousSuffix.test(text.slice(m.index + m[0].length)))
+    .map(m => m[0]);
+  if (!quotes.length) return amounts.length === 1 && amounts[0].kind === 'unknown';
+  return amounts.length === quotes.length && amounts.every(
+    (amount, i) => amount.kind === 'stated' && amount.quote === quotes[i],
+  );
+}
+
 // The Python exporter owns the full schema. Refuse stale links and unsafe display
 // values here too. Use only catalog URLs and numeric, in-clip frame paths.
 export function readLesson(input: unknown): Lesson {
@@ -130,11 +149,7 @@ export function readLesson(input: unknown): Lesson {
       && Object.hasOwn(headings, moment.cue));
     previous = index;
     const line = lines[index];
-    check(Array.isArray(moment.amounts) && moment.amounts.length > 0 && moment.amounts.length <= 10 && moment.amounts.every(
-      amount => amount.kind === 'unknown' ? moment.amounts.length === 1
-        : amount.kind === 'stated' && typeof amount.quote === 'string'
-        && !!amount.quote.trim() && line.text.includes(amount.quote),
-    ));
+    check(supportedAmounts(moment.amounts, line.text));
     check(Array.isArray(moment.candidates) && moment.candidates.length === 3);
     moment.candidates.forEach((frame, i) => {
       // Match sample_times() on the 24 fps clip, including the excerpt offset.

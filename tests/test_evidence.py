@@ -22,13 +22,29 @@ from andaaz.contracts import (
     Utterance,
     Visual,
 )
-from andaaz.evidence import Result, amounts, detect, sample_times
+from andaaz.evidence import (
+    AMBIGUOUS_PREFIX,
+    AMBIGUOUS_SUFFIX,
+    MEASURE,
+    Result,
+    amounts,
+    detect,
+    sample_times,
+)
 from andaaz.inputs import development_source
 
 
 def test_browser_and_model_share_the_same_observation_vocabulary() -> None:
     phrases = json.loads(Path("data/visual-observations.json").read_bytes())
     assert tuple(phrases) == get_args(Observation)
+
+
+def test_browser_and_exporter_share_the_same_measure_patterns() -> None:
+    assert json.loads(Path("data/measure-patterns.json").read_bytes()) == {
+        "measure": MEASURE.pattern,
+        "ambiguousPrefix": AMBIGUOUS_PREFIX.pattern,
+        "ambiguousSuffix": AMBIGUOUS_SUFFIX.pattern,
+    }
 
 
 def transcript_for(*phrases: str) -> Transcript:

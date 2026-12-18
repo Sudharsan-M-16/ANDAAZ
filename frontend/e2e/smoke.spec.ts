@@ -113,6 +113,10 @@ if (existsSync('public/lesson/result.json')) {
     await expect(dialog.getByText(/selected stills/)).toBeVisible();
     await expect(dialog.getByRole('link', { name: 'CC BY 3.0' })).toBeVisible();
     await dialog.getByRole('button', { name: 'Close credits' }).click();
+    await page.setViewportSize({ width: 320, height: 640 });
+    await expect(page.getByText('Auto-transcribed', { exact: true })).toBeVisible();
+    await expect(page.locator('.frameLink b')).toBeVisible();
+    expect(await page.evaluate(() => document.body.scrollWidth)).toBeLessThanOrEqual(320);
     expect(errors).toEqual([]);
   });
 } else {
