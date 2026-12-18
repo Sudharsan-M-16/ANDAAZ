@@ -48,7 +48,7 @@ submission-check:
 > $(PY) scripts/submission.py
 eval:
 > $(PY) scripts/harness.py eval
-release: aws-check study-check
+release: aws-check study-check film-receipts submission-check
 > $(PY) scripts/harness.py release
 
 # Explicit product workflows. Offline verification never runs models or fetches recordings.

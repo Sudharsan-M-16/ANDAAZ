@@ -12,7 +12,7 @@ Extract the full Winter Hacks ZIP into an empty folder. Open `index.html` in a l
 
 ## Build and test a kit from Git
 
-Use a clean, full Git checkout with the original approved site inputs, film master, three deliverables and [frozen captures](../release/film.json) in their recorded locations. Use the pinned dependencies and a local Playwright Chromium installation. From the project root run each target in order.
+Use a clean, full Git checkout with the original approved site inputs, film master, three deliverables and [frozen captures](../release/film.json) in their recorded locations. Use the pinned dependencies and a local Playwright Chromium installation. From the project root run each target in order. Finish any `make clean-check` first. Its browser test and `make kit` share loopback port 4172.
 
 ```sh
 make kit

@@ -182,7 +182,8 @@
       ],
       "requirement": "Audit official criteria and produce a private submission kit",
       "acceptance": "Five criteria mapped to real timecodes, local release verified, required owner steps explicit",
-      "evidence": "docs/submission/, docs/release/"
+      "evidence": "docs/submission/, docs/release/, evidence/870e5104666007588dc8138541fe67107ce70833e20dd076d44868ea765a45ae.txt, evidence/c15b71be04f4376528c0ffb06a7288697e528de596c4cc548b1bdce763d39bd5.txt",
+      "result": "At 7b9d2b2 all 50 files reproduced from a clean checkout. First concurrent kit check collided with the clone on port 4172. Run sequentially. An isolated test confused the two-second lead-in with the sugar frame. Updated test verifies both 40.125 and 42.125 s. Full kit unpacking pending."
     },
     {
       "id": "p2-compare",

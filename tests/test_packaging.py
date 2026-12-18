@@ -4,6 +4,7 @@ import hashlib
 import importlib.util
 import json
 import sys
+from datetime import UTC, datetime
 from pathlib import Path
 from types import ModuleType
 
@@ -125,3 +126,30 @@ def test_history_window_is_ist_and_checks_author_and_commit_times(kit: ModuleTyp
     ):
         with pytest.raises(ValueError, match="window"):
             kit.check_times(dates)
+
+
+def test_repeatable_archive_refuses_to_replace_a_changed_kit(
+    kit: ModuleType, tmp_path: Path
+) -> None:
+    files = {"guide.txt": b"Example text", "screen.txt": b"Unchanged"}
+    folder = tmp_path / "candidate"
+    at = datetime(2026, 12, 18, 11, 15, tzinfo=UTC)
+    archive = kit.bundle(files, at)
+    assert archive == kit.bundle(dict(reversed(list(files.items()))), at)
+    kit.export(folder, files, archive)
+    kit.export(folder, files, archive)
+    (folder / "guide.txt").write_bytes(b"Local edit")
+    with pytest.raises(ValueError, match="Changed kit"):
+        kit.export(folder, files, archive)
+    assert (folder / "guide.txt").read_bytes() == b"Local edit"
+    (folder / "guide.txt").write_bytes(files["guide.txt"])
+    folder.with_suffix(".zip").write_bytes(b"Different archive")
+    with pytest.raises(ValueError, match="archive differs"):
+        kit.export(folder, files, archive)
+    assert folder.with_suffix(".zip").read_bytes() == b"Different archive"
+
+
+def test_local_paths_outside_receipts_stop_export(kit: ModuleType) -> None:
+    files, key = sample()
+    with pytest.raises(ValueError, match="Unsafe"):
+        kit.sanitize(files | {"docs/new-notes.md": files[f"evidence/{key}.txt"]})

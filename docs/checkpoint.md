@@ -55,4 +55,6 @@ dependencies, acceptance criteria and the next task.
 
 **Handoff** The [rubric and owner checklist](submission/README.md) distinguish the local AWS gate from eligibility. Commit `ccaeddf` records the earlier hosted run and security review. Unauthenticated requests to the repository and CI link returned 404. Keep existing archives intact, redact user paths only in exported copies, and independently test the new kit before claiming readiness.
 
+[Clean rebuild at 7b9d2b2](../evidence/870e5104666007588dc8138541fe67107ce70833e20dd076d44868ea765a45ae.txt) matched the frozen site. Run `make kit`, `make kit-check` and then `make kit-movie` from the clean handoff revision. Do not overlap browser suites on port 4172.
+
 **Next task** — p5-review. See [registry](tasks.json).

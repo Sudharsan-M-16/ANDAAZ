@@ -82,9 +82,12 @@ async function checkLessons(browser) {
     await page.getByRole('button',{name:/Play cue/}).click();
     await page.waitForFunction(() => {
       const v = document.querySelector('video');
-      return v && !v.paused && v.videoWidth>0 && v.getVideoPlaybackQuality().totalVideoFrames>2;
+      return v && !v.paused && !v.seeking && v.videoWidth>0 && v.currentTime>24.1 &&
+        v.currentTime<27 && v.getVideoPlaybackQuality().totalVideoFrames>2;
     });
     await page.locator('.cueButton').filter({hasText:/Stir in the sugar/}).click();
+    await pausedAt(40125);
+    await page.locator('.frameLink').click();
     await pausedAt(42125);
     assert.equal((await page.locator('.unknown').innerText()).trim(),'Amount unknown');
     await page.getByRole('link',{name:'Evidence',exact:true}).click();
