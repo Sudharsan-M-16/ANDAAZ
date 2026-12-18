@@ -47,6 +47,6 @@ dependencies, acceptance criteria and the next task.
 
 ## Competition build
 
-Windows fallback and blind worksheet verified (dc83f59 and 55c8666). Holdout remains sealed. Original ASR/vision result and seven recorded keys match. Added SDK metrics, closed text-only control, generic action rule and an instrumented probe. Run make vision-check locally, preserve the genuine capture and test the mandatory offline AWS gate before freezing evaluation.
+Windows fallback and blind worksheet verified (dc83f59 and 55c8666). [Fresh Strands trace](evaluation/aws-execution.md) verified from two live turns, now a mandatory offline gate. No cloud use. Jollof stays sealed until protocol, labels and pipeline are frozen. No independent reference received so far.
 
-**Next task** — p2-trace. See [registry](tasks.json).
+**Next task** — p3-freeze. See [registry](tasks.json).

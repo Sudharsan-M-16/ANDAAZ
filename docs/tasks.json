@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "baseline": "0215117",
-  "next_task": "p2-trace",
+  "next_task": "p3-freeze",
   "tasks": [
     {
       "id": "harness",
@@ -114,14 +114,14 @@
     },
     {
       "id": "p2-trace",
-      "status": "active",
+      "status": "verified",
       "depends_on": [
         "phase1-check"
       ],
       "requirement": "Prove meaningful Strands orchestration with no cloud use",
       "acceptance": "Bounded actual invocation recorded, offline integrity checks, reject cached-as-live proof",
-      "evidence": "src/andaaz/strands_local.py",
-      "result": "75 focused checks passed including transport, error, source, and cache controls. Original live request keys rederived. New uncached permutation probe ready."
+      "evidence": "docs/evaluation/aws-execution.md, docs/evaluation/strands-proof.json, evidence/5425ce2ef0f4f27f4e4870da73d94ba1d03d1994a7955a8940696393dd55f0a4.txt",
+      "result": "Two live turns captured at 8d1732d. 3439 in / 38 out tokens each. C then A both resolve to 30.750 s. Agent invocation times 9761 and 2369 ms. Offline proof verifies seven original calls, both new records and image order."
     },
     {
       "id": "p3-freeze",

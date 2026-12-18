@@ -18,6 +18,7 @@ from andaaz.strands_local import MODEL, PROMPT_VERSION, Turn, vision_config
 
 PROOF = Path("docs/evaluation/strands-proof.json")
 ORIGINAL = "22363179c6a7ddfe0f6e664c9ad040d774f1ec3ac3994a37a59985eef44ad9cb"
+CAPTURE = "5425ce2ef0f4f27f4e4870da73d94ba1d03d1994a7955a8940696393dd55f0a4"
 
 
 def sha(text: str) -> str:
@@ -113,6 +114,11 @@ def verify_original(result: Result, snapshot_sha: str, receipt: Path) -> None:
 
 
 def verify_archive() -> Proof:
+    receipt = Path(f"evidence/{CAPTURE}.txt")
+    if digest(receipt) != CAPTURE or not receipt.read_text().rstrip().endswith(
+        f"sha256={digest(PROOF)}"
+    ):
+        raise ValueError("probe is missing its original execution receipt")
     result = Result.model_validate_json(SNAPSHOT.read_bytes())
     proof = Proof.model_validate_json(PROOF.read_bytes())
     snapshot_sha = digest(SNAPSHOT)

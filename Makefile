@@ -39,12 +39,12 @@ build: frontend-ready
 > cd frontend && npm run build
 smoke: frontend-ready
 > cd frontend && npm run smoke
-verify: lint format-check typecheck test architecture security build
+verify: lint format-check typecheck test architecture security aws-check build
 > @echo "OFFLINE VERIFICATION PASSED; network audits and browser smoke are separate"
 check: verify
 eval:
 > $(PY) scripts/harness.py eval
-release:
+release: aws-check
 > $(PY) scripts/harness.py release
 
 # Explicit product workflows. Only source/acquire download data. Only process/vision-check run models.
@@ -63,9 +63,11 @@ view-windows: build
 edge-check: build
 > mkdir -p artifacts/review
 > timeout 45s node.exe "$$(wslpath -w "$$PWD/scripts/edge-check.mjs")"
-.PHONY: vision-check
+.PHONY: vision-check aws-check
 vision-check:
 > OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true timeout 180s $(PY) scripts/vision_check.py
+aws-check:
+> $(PY) scripts/vision_check.py --offline
 .PHONY: worksheet
 worksheet:
 > $(PY) scripts/worksheet.py
