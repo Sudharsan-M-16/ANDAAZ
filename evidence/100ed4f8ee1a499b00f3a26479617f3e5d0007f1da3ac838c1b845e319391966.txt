@@ -1,0 +1,3 @@
+.venv/bin/python scripts/harness.py doctor
+{"missing": ["pydantic", "hypothesis", "pip_audit", "frontend/package-lock.json", "frontend/node_modules"], "python": "3.12.16", "aws": "unverified; no operations invoked", "inference": "unverified; no model invoked"}
+make: *** [Makefile:11: doctor] Error 1

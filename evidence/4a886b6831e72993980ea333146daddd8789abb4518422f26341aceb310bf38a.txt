@@ -1,0 +1,2 @@
+.venv/bin/python scripts/harness.py security
+Offline secret scan PASS (pattern-based; not a vulnerability audit)

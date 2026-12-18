@@ -1,0 +1,2 @@
+BLOCKED: frontend lockfile and local dependencies required; see README.md
+make: *** [Makefile:13: frontend-ready] Error 2

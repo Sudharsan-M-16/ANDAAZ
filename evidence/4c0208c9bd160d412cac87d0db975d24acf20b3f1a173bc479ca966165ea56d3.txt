@@ -1,0 +1,2 @@
+.venv/bin/python scripts/harness.py architecture
+Architecture PASS (content cache 97091b6fde53)

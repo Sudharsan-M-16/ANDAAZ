@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "baseline": "403b81a",
+  "next_task": "finalize-harness",
+  "tasks": [
+    {
+      "id": "contracts",
+      "status": "verified",
+      "description": "Pydantic strict/frozen request and deterministic Hypothesis boundary tests",
+      "acceptance": "Full Pytest and Pyright passed"
+    },
+    {
+      "id": "frontend",
+      "status": "partial",
+      "description": "React/Vite, TypeScript, ESLint, Vitest and Playwright scaffold",
+      "acceptance": "Lint, types, unit test, build and browser smoke passed; clean CI install pending"
+    },
+    {
+      "id": "architecture",
+      "status": "verified",
+      "description": "Contract import allowlist and content cache",
+      "acceptance": "Architecture checks and negative controls passed"
+    },
+    {
+      "id": "security",
+      "status": "verified",
+      "description": "Offline patterns and explicit network audit target",
+      "acceptance": "Offline secret scan and both dependency audits passed"
+    },
+    {
+      "id": "workflow",
+      "status": "partial",
+      "description": "Make targets and expanded existing CI",
+      "acceptance": "Local verification passed; hosted CI pending"
+    },
+    {
+      "id": "evidence",
+      "status": "verified",
+      "description": "Hash-addressed outputs, append-only hash-linked receipts and checkpoint",
+      "acceptance": "Receipt integrity tests passed"
+    },
+    {
+      "id": "hooks",
+      "status": "partial",
+      "description": "Inactive five-event proposal; active RTK and hooks preserved",
+      "acceptance": "Five hooks configured; standalone checks passed; new live delivery pending"
+    },
+    {
+      "id": "lock-and-verify",
+      "status": "verified",
+      "description": "Next task: finish dependency resolution and verify harness",
+      "acceptance": "Both lockfiles generated; dependencies installed and local verification passed"
+    },
+    {
+      "id": "finalize-harness",
+      "status": "partial",
+      "description": "Finalize the verified engineering harness",
+      "acceptance": "Review evidence, CI configuration and staged files; create an authorized local commit"
+    }
+  ]
+}

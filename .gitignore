@@ -46,3 +46,12 @@ node_modules/
 *.tmp
 .DS_Store
 Thumbs.db
+
+.harness/cache/
+frontend/dist/
+frontend/test-results/
+frontend/playwright-report/
+
+.harness/verification-stale
+
+/.harness/precompact.json

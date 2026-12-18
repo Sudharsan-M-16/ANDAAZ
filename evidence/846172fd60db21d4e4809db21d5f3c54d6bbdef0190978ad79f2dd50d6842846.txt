@@ -1,0 +1,9 @@
+.venv/bin/ruff check .
+All checks passed!
+cd frontend && npm run lint
+
+> andaaz-ui@0.1.0 lint
+> eslint .
+
+sh: 1: eslint: Permission denied
+make: *** [Makefile:14: lint] Error 127

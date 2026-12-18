@@ -1,0 +1,82 @@
+.venv/bin/ruff check .
+All checks passed!
+cd frontend && npm run lint
+
+> andaaz-ui@0.1.0 lint
+> eslint .
+
+.venv/bin/ruff format --check .
+22 files already formatted
+.venv/bin/pyright
+0 errors, 0 warnings, 0 informations
+cd frontend && npm run typecheck
+
+> andaaz-ui@0.1.0 typecheck
+> tsc --noEmit
+
+.venv/bin/pytest -q
+..................                                                       [100%]
+18 passed in 0.50s
+cd frontend && npm test
+
+> andaaz-ui@0.1.0 test
+> vitest run
+
+
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.12 [39m[90m/home/sudharsan/projects/andaaz/frontend[39m
+
+ [32m✓[39m src/App.test.tsx [2m([22m[2m1 test[22m[2m)[22m[32m 6[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m   Start at [22m 05:14:19
+[2m   Duration [22m 166ms[2m (transform 43ms, setup 0ms, import 77ms, tests 6ms, environment 0ms)[22m
+
+.venv/bin/python scripts/harness.py architecture
+Architecture PASS (content cache 0cef76812208)
+.venv/bin/python scripts/harness.py security
+Offline secret scan PASS (pattern-based; not a vulnerability audit)
+cd frontend && npm run build
+
+> andaaz-ui@0.1.0 build
+> tsc --noEmit && vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 27 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                  0.28 kB │ gzip:  0.22 kB
+dist/assets/index-CNkCRmzB.js  193.34 kB │ gzip: 60.71 kB
+✓ built in 544ms
+OFFLINE VERIFICATION PASSED; network audits and browser smoke are separate
+.venv/bin/pytest -q --cov=andaaz --cov-report=term-missing --cov-fail-under=90
+..................                                                       [100%]
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.16-final-0 _______________
+
+Name    Stmts   Miss Branch BrPart  Cover   Missing
+---------------------------------------------------
+TOTAL       8      0      0      0   100%
+
+2 files skipped due to complete coverage.
+Required test coverage of 90% reached. Total coverage: 100.00%
+18 passed in 0.59s
+cd frontend && npm run smoke
+
+> andaaz-ui@0.1.0 smoke
+> playwright test
+
+
+Running 1 test using 1 worker
+
+  ✓  1 e2e/smoke.spec.ts:2:1 › workspace loads in a browser (479ms)
+
+  1 passed (2.3m)
+.venv/bin/pip-audit --local
+Name   Skip Reason
+------ ---------------------------------------------------------------------
+andaaz Dependency not found on PyPI and could not be audited: andaaz (0.1.0)
+cd frontend && npm audit --audit-level=low
+found 0 vulnerabilities
+No known vulnerabilities found

@@ -39,6 +39,18 @@ jobs:
       - name: Install locked dependencies
         run: uv sync --locked --dev
 
+      - name: Install pinned Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: "24.24.0"
+          package-manager-cache: false
+
+      - name: Install locked frontend
+        run: |
+          node --version
+          npm --version
+          npm ci --prefix frontend --ignore-scripts --no-audit --no-fund
+
       - name: Run quality gates
         run: make check
 
@@ -47,3 +59,12 @@ jobs:
 
       - name: Verify package build
         run: uv build
+
+      - name: Install Chromium for browser smoke
+        run: cd frontend && npx --no-install playwright install --with-deps chromium
+
+      - name: Browser smoke
+        run: make smoke
+
+      - name: Network dependency vulnerability audits
+        run: make security-audit

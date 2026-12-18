@@ -1,0 +1,3 @@
+.venv/bin/python scripts/harness.py release
+BLOCKED release: no approved product acceptance dataset, licensed media provenance, or measured inference evidence. Release also requires completed verification and current network audits.
+make: *** [Makefile:46: release] Error 2

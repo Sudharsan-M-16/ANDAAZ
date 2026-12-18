@@ -1,0 +1,26 @@
+/home/sudharsan/projects/andaaz/src/andaaz/contracts.py
+  /home/sudharsan/projects/andaaz/src/andaaz/contracts.py:3:6 - error: Import "pydantic" could not be resolved (reportMissingImports)
+  /home/sudharsan/projects/andaaz/src/andaaz/contracts.py:3:22 - error: Type of "BaseModel" is unknown (reportUnknownVariableType)
+  /home/sudharsan/projects/andaaz/src/andaaz/contracts.py:3:33 - error: Type of "ConfigDict" is unknown (reportUnknownVariableType)
+  /home/sudharsan/projects/andaaz/src/andaaz/contracts.py:3:45 - error: Type of "Field" is unknown (reportUnknownVariableType)
+  /home/sudharsan/projects/andaaz/src/andaaz/contracts.py:6:20 - error: Base class type is unknown, obscuring type of derived class (reportUntypedBaseClass)
+  /home/sudharsan/projects/andaaz/src/andaaz/contracts.py:7:5 - error: Type of "model_config" is unknown (reportUnknownVariableType)
+  /home/sudharsan/projects/andaaz/src/andaaz/contracts.py:8:5 - error: Type of "request_id" is unknown (reportUnknownVariableType)
+  /home/sudharsan/projects/andaaz/src/andaaz/contracts.py:9:5 - error: Type of "prompt" is unknown (reportUnknownVariableType)
+  /home/sudharsan/projects/andaaz/src/andaaz/contracts.py:10:5 - error: Type of "seed" is unknown (reportUnknownVariableType)
+/home/sudharsan/projects/andaaz/tests/test_contracts.py
+  /home/sudharsan/projects/andaaz/tests/test_contracts.py:2:6 - error: Import "hypothesis" could not be resolved (reportMissingImports)
+  /home/sudharsan/projects/andaaz/tests/test_contracts.py:2:24 - error: Type of "given" is unknown (reportUnknownVariableType)
+  /home/sudharsan/projects/andaaz/tests/test_contracts.py:2:31 - error: Type of "settings" is unknown (reportUnknownVariableType)
+  /home/sudharsan/projects/andaaz/tests/test_contracts.py:3:6 - error: Import "hypothesis" could not be resolved (reportMissingImports)
+  /home/sudharsan/projects/andaaz/tests/test_contracts.py:3:38 - error: Type of "st" is unknown (reportUnknownVariableType)
+  /home/sudharsan/projects/andaaz/tests/test_contracts.py:4:6 - error: Import "pydantic" could not be resolved (reportMissingImports)
+  /home/sudharsan/projects/andaaz/tests/test_contracts.py:4:22 - error: Type of "ValidationError" is unknown (reportUnknownVariableType)
+  /home/sudharsan/projects/andaaz/tests/test_contracts.py:10:2 - error: Untyped function decorator obscures type of function; ignoring decorator (reportUntypedFunctionDecorator)
+  /home/sudharsan/projects/andaaz/tests/test_contracts.py:10:8 - error: Type of "integers" is unknown (reportUnknownMemberType)
+  /home/sudharsan/projects/andaaz/tests/test_contracts.py:13:12 - error: Type of "model_validate_json" is unknown (reportUnknownMemberType)
+  /home/sudharsan/projects/andaaz/tests/test_contracts.py:13:45 - error: Type of "model_dump_json" is unknown (reportUnknownMemberType)
+  /home/sudharsan/projects/andaaz/tests/test_contracts.py:31:24 - error: Argument type is unknown
+    Argument corresponds to parameter "expected_exception" in function "raises" (reportUnknownArgumentType)
+  /home/sudharsan/projects/andaaz/tests/test_contracts.py:32:9 - error: Type of "model_validate" is unknown (reportUnknownMemberType)
+22 errors, 0 warnings, 0 informations
