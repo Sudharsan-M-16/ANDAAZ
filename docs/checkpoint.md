@@ -47,6 +47,6 @@ dependencies, acceptance criteria and the next task.
 
 ## Competition build
 
-Windows access and mandatory Strands gate verified. Fixed scoring and inference code before Jollof evaluation. No predictions on Jollof yet. Collect blind annotations from pictures and sound only. Commit the freeze manifest before make run-holdout. The original independent human acceptance check is separate.
+Windows access and the offline Strands gate passed. Jollof 119–239 s fixed at 68bf0d1. Labels derived from original sound and pictures without any ASR or predictions, provisional AI only. Independent human acceptance unverified. Frozen manifest ab4129a7a865. Run make run-holdout exactly once, then make score. Check data/jobs for the reservation and evals/results before resuming. No tuning or label changes.
 
-**Next task** — p3-freeze. See [registry](tasks.json).
+**Next task** — p3-eval. See [registry](tasks.json).

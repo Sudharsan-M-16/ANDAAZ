@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "code_commit": "68bf0d14fbe2f6cfd4dd6cbfea7f11b6d07b1776",
+  "recorded_at": "2026-12-18T10:26:34+00:00",
+  "manifest": {
+    "source": "90cd08ca732662e6e9a52f1679aca04c0852fa4fa71a61f0b5f60196b9b11367",
+    "video": "952aac51bdfd99d904183715b992bd5efa8b8d47f2bb12912fb5bb52a539777f",
+    "start": 119000,
+    "end": 239000
+  },
+  "origin": "provisional-ai",
+  "labels_sha256": "3eb6e9bffa77d925db56b75056a513f217cd5ea0baabe49fc17f6297465b1a3f",
+  "references": 14,
+  "files": {
+    "src/andaaz/alignment.py": "ffd8d538cad18f5412186e65a15e6206493cef6ae09b7395017596c83ac98f10",
+    "src/andaaz/cache.py": "25ea16e64bad4886732d4ca41f20e4a79365e31b8d93789e05c591ae42f926c2",
+    "src/andaaz/contracts.py": "63aeb9ee1e89f6afa4f2c06a1bd760370566e1cbd12d6c39e850c49b0972fbe7",
+    "src/andaaz/evidence.py": "bfddb50e7ad34e62c2ab5e7df141491cf6f7711cfb2e4ad64165875b49455e01",
+    "src/andaaz/inputs.py": "eef264514d7dc63d375cbba4f9564b0d17748af98b3ab9892af4c531ac77f4f1",
+    "src/andaaz/media.py": "7a6c558ad71449fccfd9ea4dbe25bd7d86237a48342a2e8d8d29d093d0fee507",
+    "src/andaaz/pipeline.py": "4f76df0ff4ce0e59f76c03ae7485af1d5fafb03b9760ec16186fd89d6d77a835",
+    "src/andaaz/proof.py": "1e6cb4dee16732296779b4dc8827543d1bf58dba576e854816818e7853e6da6a",
+    "src/andaaz/scoring.py": "852d87827cb4d0b6de8f7b66cafeaffc6cf85fd3cd7fa73eadeaf0a0215d1ce3",
+    "src/andaaz/speech.py": "fa5a49337fd97b9b9545e9ca86ec813142a4041d1caf644df9c93c511cf9c8c4",
+    "src/andaaz/strands_local.py": "27e541ddc995dd23d90d59693267451b9edda394ac93c40a50109b69dfd1a981",
+    "src/andaaz/study.py": "87459803994d601e94597e7363f3a9aa867cc515b7b657a437dd833a56cfc6b8",
+    "data/sources/jollof.json": "26cfcee1bedad7b9a14286f4ddaa29b1f57104535ecfc01efa47817774d6eea1",
+    "data/measure-patterns.json": "682a00e057d24f1b4d21c6e94ee0f6b0cb18ab28b2dd83f77a382aa587bab6e8",
+    "data/visual-observations.json": "fb21248ee9798d60d26c639f9fcf22dac7dba6d31c48a090e37a09b1955336ab",
+    "docs/evaluation/protocol.md": "69717f2200b39db3d12bf18bb60910cf14ce02dc24d8eea3ed8682b5b229438a",
+    "scripts/benchmark.py": "49ce31a3b7f58bfc354395ff9bd8843a3a391303b4bd84ad4d8788e39379d83a",
+    "scripts/worksheet.html": "658db42d76bf6b55f4c0615163807770197da0b09574235c9da6947cd588fd88",
+    "pyproject.toml": "ac2ff36ad36f11b1ec15f25f3c42045b8817351dd19bc7685e5a03ff3f3b8345",
+    "uv.lock": "ae7e072d9edfec5cf31357462db4dad3ca53113a289ed9bc1c8c8a3074e7600c"
+  },
+  "media": {
+    "source_sha256": "90cd08ca732662e6e9a52f1679aca04c0852fa4fa71a61f0b5f60196b9b11367",
+    "video_sha256": "952aac51bdfd99d904183715b992bd5efa8b8d47f2bb12912fb5bb52a539777f",
+    "audio_sha256": "364c6cffcf6549e5d848614310ff566a6541b2195d0b0e218350fb62ec29c7b1",
+    "config_sha256": "ace2d6d8168daa8d2e9f66fa82148c2b4c764c0f2b14fd57fcef4d54ea432912",
+    "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers"
+  },
+  "asr_revision": "d1d751a5f8271d482d14ca55d9e2deeebbae577f",
+  "asr_weights": {
+    "config.json": "666a9605530ac1f61fa8177f3702b4dacec9966749e42610839fcc32661d5fae",
+    "model.bin": "62b2a45b05ee59acb4a5341b33ee35e041395d378d418a18acfe4c9e768ee37a",
+    "tokenizer.json": "929c5252409436dce1b38a75d1abbcb5e132d170d8e324e4e04ed915fa2d22df",
+    "vocabulary.txt": "ff77588746d3a2595d32ab5b69ffd7b95ce2441ac57533cb66fc3eb575a115cf"
+  },
+  "provider": {
+    "route": "strands-agents 1.70.0 / Ollama",
+    "model": "qwen3-vl:4b-instruct",
+    "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+    "prompt_version": "visible-state-v1",
+    "config_sha256": "3775c5cfe06b1333a2d1ceb7671159816239a30fd436f44a62d136d5da4f6e10"
+  },
+  "text_config_sha256": "64f63b269842980b185fe2bfded751f008a1be6acdd44b6cafbb3ccbc470c87c",
+  "sdk_versions": {
+    "strands-agents": "1.70.0",
+    "ollama": "0.6.5",
+    "faster-whisper": "1.2.1",
+    "ctranslate2": "4.9.3",
+    "pydantic": "2.14.4"
+  }
+}

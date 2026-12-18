@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "baseline": "0215117",
-  "next_task": "p3-freeze",
+  "next_task": "p3-eval",
   "tasks": [
     {
       "id": "harness",
@@ -82,14 +82,14 @@
     },
     {
       "id": "phase2-evaluation",
-      "status": "ready",
+      "status": "blocked",
       "depends_on": [
         "phase1-check"
       ],
       "requirement": "Define independent evaluation of cues, spoken measures and visual evidence.",
       "acceptance": "Document criteria and independent human references for the reserved recording before model evaluation.",
       "evidence": "data/sources/jollof.json, docs/evaluation/source-review.md",
-      "blockers": "Scoring awaits approved criteria and labels. No inference or tuning on this recording so far."
+      "blockers": "No independent human labels. Blind provisional AI labels used under the competition mandate. Independent acceptance remains unverified."
     },
     {
       "id": "p2-access",
@@ -125,25 +125,26 @@
     },
     {
       "id": "p3-freeze",
-      "status": "active",
+      "status": "verified",
       "depends_on": [
         "phase1-check"
       ],
       "requirement": "Pre-register a blinded Jollof comparison and lock inputs and inference code",
       "acceptance": "Immutable local source and label hashes before prediction, eligible provenance, frozen scoring protocol",
-      "evidence": "docs/evaluation/protocol.md, scripts/worksheet.py, evidence/d9c7eebeaad49df6e374a246d4518214688a8ad629241d5b8902c01c4771bade.txt",
-      "result": "Worksheet validated. Protocol, source, scoring, control and blind first-run lock implemented before inspecting held-out predictions. Decoded timestamp grid verified over 1536 and 2880 pictures. Provisional AI annotation pending."
+      "evidence": "docs/evaluation/freeze.json, docs/evaluation/protocol.md, evidence/feb9e3e2246ab9c20749f2842268c2100189c8e23ea342a9508065eb82316ecd.txt",
+      "result": "68bf0d1 fixed pipeline and scoring before viewing predictions. Listened to original audio in sections and inspected numbered 1–2 fps frame grids. 14 provisional AI references, 13 with target intervals. Freeze ab4129a7a865, private labels 3eb6e9bffa77. No holdout model run before commit."
     },
     {
       "id": "p3-eval",
-      "status": "pending",
+      "status": "active",
       "depends_on": [
         "p3-freeze",
         "p2-trace"
       ],
       "requirement": "Compare text-only, nearest and multimodal systems",
       "acceptance": "Report all cases and limits, including failures, resource measures and N/A denominators",
-      "evidence": "docs/evaluation/"
+      "evidence": "docs/evaluation/",
+      "result": "First authorized, local-only comparison pending. Keep the reservation and all outcomes."
     },
     {
       "id": "p3-rc",
