@@ -44,6 +44,14 @@ if (existsSync('public/lesson/result.json')) {
     const video = page.locator('video');
     await expect(video).toBeVisible();
     await expect.poll(() => video.evaluate((v: HTMLVideoElement) => v.readyState)).toBeGreaterThanOrEqual(2);
+    // A requested playback position can differ from the frame sent to the compositor.
+    await video.evaluate((v: HTMLVideoElement) => {
+      const report: VideoFrameRequestCallback = (_, metadata) => {
+        v.dataset.presentedMs = String(Math.round(metadata.mediaTime * 1000));
+        v.requestVideoFrameCallback(report);
+      };
+      v.requestVideoFrameCallback(report);
+    });
     const duration = await video.evaluate((v: HTMLVideoElement) => v.duration);
     expect(Math.abs(duration * 1000 - lesson.source.end_ms + lesson.source.start_ms)).toBeLessThan(50);
     await page.getByRole('button', { name: 'Play recording' }).click();
@@ -78,6 +86,7 @@ if (existsSync('public/lesson/result.json')) {
         await expect.poll(() => video.evaluate((v: HTMLVideoElement, ms) =>
           v.paused && !v.seeking && Math.abs(v.currentTime * 1000 - ms) < 2,
           frame.at_ms - lesson.source.start_ms)).toBe(true);
+        await expect(video).toHaveAttribute('data-presented-ms', String(frame.at_ms - lesson.source.start_ms));
       } else {
         await expect(page.locator('.frameLink')).toHaveCount(0);
         await expect(buttons.nth(i)).toContainText('Speech only');
