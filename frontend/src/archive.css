@@ -150,3 +150,17 @@ th:last-child,td:last-child { color:var(--clay); font-weight:600; }
   .strip button,.proofStrip figure { font-size:11px; }
 }
 @media (prefers-reduced-motion:reduce) { .cover video { transition:none; } }
+
+.pairMode { display:flex; gap:4px; margin:0 0 12px; background:var(--sage); border-radius:12px; padding:4px; }
+.pairMode button { flex:1; min-height:44px; border-radius:9px; font-size:15px; line-height:1.2; padding:4px; }
+.pairMode button[aria-pressed=true] { background:var(--paper); font-weight:600; box-shadow:0 1px 3px #19312421; }
+.inspector:has(.pair) { width:min(1020px,96%); }
+.pair { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.pair button { min-width:0; }
+.pair button img { display:block; width:100%; border-radius:10px; }
+.pair button span { display:flex; align-items:center; justify-content:space-between; min-height:44px; font-size:16px; }
+.pair button:hover span { color:var(--clay); text-decoration:underline; }
+@media(max-width:660px) {
+  .pair { grid-template-columns:1fr; gap:6px; }
+  .pairMode button { font-size:14px; }
+}

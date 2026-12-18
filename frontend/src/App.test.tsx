@@ -2,7 +2,7 @@ import { expect, test } from 'vitest';
 import { renderToStaticMarkup } from 'react-dom/server';
 import recorded from '../../docs/evaluation/phase1-result.json';
 import { App, Player } from './App';
-import { amountUnknown, clock, heading, leadIn, readLesson, selectedFrame } from './lesson';
+import { amountUnknown, clock, earlierFrame, heading, leadIn, readLesson, selectedFrame } from './lesson';
 import fieldTest from '../../evals/results/result.json';
 import type { Lesson } from './lesson';
 
@@ -50,6 +50,19 @@ test('renders the second licensed excerpt with the correct source and an explici
   expect(html).toContain('Unverified AI description');
   expect(html).toContain('/held-out/captions.vtt');
   expect(html).toContain('0:06.750');
+});
+
+test('pairs only an earlier, distinct, same-source candidate with a real selection', () => {
+  const lesson = readLesson(recorded);
+  const moment = structuredClone(lesson.moments[1]);
+  expect(earlierFrame(moment)?.at_ms).toBe(29375);
+  expect(earlierFrame(lesson.moments[4])).toBeUndefined();
+  const before = moment.candidates[1], target = moment.candidates[2];
+  for (const change of [{ at_ms: target.at_ms }, { at_ms: target.at_ms + 1 },
+      { source_sha256: '0'.repeat(64) }, { sha256: target.sha256 }]) {
+    expect(earlierFrame({ ...moment, candidates: [ { ...before, ...change }, target ] })).toBeUndefined();
+  }
+  expect(earlierFrame({ ...moment, candidates: [before] })).toBeUndefined();
 });
 
 const invalid: [string, (lesson: Lesson) => void][] = [

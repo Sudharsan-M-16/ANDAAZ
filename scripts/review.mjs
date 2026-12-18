@@ -28,6 +28,8 @@ await browse(async browser => {
     await shot('player');
     await page.locator('.compare').click();
     await shot('compare',false);
+    await page.getByRole('button',{name:'Earlier and selected'}).click();
+    await shot('earlier',false);
     await page.keyboard.press('Escape');
     await page.getByRole('link',{name:'Evidence', exact:true}).click();
     await page.locator('.trial').last().waitFor();
@@ -38,7 +40,7 @@ await browse(async browser => {
     await page.waitForFunction(()=>!document.querySelector('video').seeking && document.querySelector('video').currentTime===42);
     await page.evaluate(()=>scrollTo(0,0));
     await shot('field');
-    console.log(width, 'px · 5 views captured · page errors',errors);
+    console.log(width, 'px · 6 views captured · page errors',errors);
     assert.deepEqual(errors, []);
     await page.close();
   }

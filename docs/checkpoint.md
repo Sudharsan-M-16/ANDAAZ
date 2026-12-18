@@ -47,6 +47,6 @@ dependencies, acceptance criteria and the next task.
 
 ## Competition build
 
-[Windows playback](windows.md), [mandatory Strands evidence](evaluation/aws-execution.md) and [one provisional Jollof trial](evaluation/report.md) verified. Keep the blind freeze at 595e761. Never rerun the held-out inference. The technical view and both lessons use the recorded outputs. From a clean checkout run `make setup`, `make sources`, `make archive`, then `make view` or `make view-windows`. The local archive is read-only. [Owner review](decisions/0005-owner-review.md) passed isolated checks. No real annotations. Current offline verification counts are 166 Python, 20 Vitest.
+[Windows playback](windows.md), [mandatory Strands evidence](evaluation/aws-execution.md) and [one provisional Jollof trial](evaluation/report.md) verified. Keep the blind freeze at 595e761. Never rerun the held-out inference. The technical view and both lessons use the recorded outputs. From a clean checkout run `make setup`, `make sources`, `make archive`, then `make view` or `make view-windows`. The local archive is read-only. [Owner review](decisions/0005-owner-review.md) and real earlier/selected frame inspection passed. Comparison uses the immediately preceding, distinct frame only. No real edits. The separate new-recording route must keep the frozen catalog unchanged.
 
-**Next task** — p2-compare. See [registry](tasks.json).
+**Next task** — p2-intake. See [registry](tasks.json).

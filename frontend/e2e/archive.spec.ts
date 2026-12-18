@@ -45,6 +45,17 @@ if (full) {
       await expect(dialog).toBeVisible();
       await expect(dialog.getByRole('button',{name:/Inspect/})).toHaveCount(3);
       await expect(dialog.getByRole('button',{name:/Inspect C/})).toHaveAttribute('aria-pressed','true');
+      await dialog.getByRole('button',{name:'Earlier and selected'}).press('Space');
+      const pair=dialog.locator('.pair');
+      await expect(pair.locator('img')).toHaveCount(2);
+      await expect(pair).toContainText('Earlier · 0:29.375');
+      await expect(pair).toContainText('Selected · 0:30.750');
+      await audit(page,'earlier and selected');
+      expect(await dialog.evaluate(el=>el.scrollWidth<=el.clientWidth)).toBe(true);
+      await pair.getByRole('button',{name:/Earlier/}).press('Enter');
+      await pausedAt(page,29375);
+      await compare.press('Enter');
+      await dialog.getByRole('button',{name:'Single frame'}).press('Space');
       await dialog.getByRole('button',{name:/Inspect B/}).press('Space');
       await expect(dialog.locator('figure')).toContainText('0:29.375');
       await audit(page,'comparison');
@@ -60,6 +71,7 @@ if (full) {
       await expect(page.locator('.frameLink')).toHaveCount(0);
       await compare.click();
       await expect(dialog).toContainText('no selection');
+      await expect(dialog.getByRole('button',{name:'Earlier and selected'})).toHaveCount(0);
       await page.keyboard.press('Escape');
       await expect(compare).toBeFocused();
       await page.getByRole('link',{name:'Evidence',exact:true}).press('Enter');

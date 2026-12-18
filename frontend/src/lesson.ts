@@ -66,6 +66,17 @@ export function selectedFrame(moment: Moment) {
     ? moment.candidates.find(frame => frame.frame_id === answer.frame_id) : undefined;
 }
 
+// Input has already passed readLesson and byte verification. This is a
+// chronological comparison, never an inference about an intermediate state.
+export function earlierFrame(moment: Moment) {
+  const target = selectedFrame(moment);
+  if (!target) return;
+  const index = moment.candidates.indexOf(target);
+  const previous = moment.candidates[index - 1];
+  if (previous && previous.at_ms < target.at_ms && previous.sha256 !== target.sha256 &&
+      previous.source_sha256 === target.source_sha256) return previous;
+}
+
 export type Folder = keyof typeof checksums;
 export function folderOf(lesson: Lesson): Folder {
   return lesson.source.role === 'evaluation' ? 'held-out' : 'lesson';

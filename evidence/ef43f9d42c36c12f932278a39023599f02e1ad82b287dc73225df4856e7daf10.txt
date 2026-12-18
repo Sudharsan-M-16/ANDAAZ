@@ -1,0 +1,19 @@
+cd frontend && npm run build
+
+> andaaz-ui@0.1.0 build
+> tsc --noEmit && vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 41 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.45 kB │ gzip:  0.30 kB
+dist/assets/index-b8dJ2TCp.css   18.00 kB │ gzip:  5.03 kB
+dist/assets/index-DL9bdJaP.js   235.56 kB │ gzip: 76.07 kB
+✓ built in 483ms
+node scripts/review.mjs
+1366 px · 6 views captured · page errors []
+360 px · 6 views captured · page errors []
+1024 px · 6 views captured · page errors []
+1920 px · 6 views captured · page errors []

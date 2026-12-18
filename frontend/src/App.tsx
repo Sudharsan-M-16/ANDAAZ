@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Brand, Icon } from './Icons';
-import { amountUnknown, clock, folderOf, heading, leadIn, MissingLesson, openLesson, selectedFrame } from './lesson';
+import { amountUnknown, clock, earlierFrame, folderOf, heading, leadIn, MissingLesson, openLesson, selectedFrame } from './lesson';
 import type { Frame, Lesson, Line, Moment, Playback } from './lesson';
 import { Archive, Evidence } from './Archive';
 import './style.css';
@@ -70,6 +70,12 @@ function Inspection({ moment, offset, image, seek }: {
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const selected = selectedFrame(moment);
+  const earlier = earlierFrame(moment);
+  const [paired, setPaired] = useState(false);
+  function jump(f: Frame) {
+    dialog.current?.close();
+    seek(f.at_ms, false);
+  }
   const [view, setView] = useState<Frame>(selected ?? moment.candidates[0]);
   const stamp = (f: Frame) => clock(f.at_ms - offset, true);
   return <>
@@ -83,6 +89,20 @@ function Inspection({ moment, offset, image, seek }: {
       <div className="dialogTitle"><h2 id="compare-title">Compare frames</h2>
         <button aria-label="Close comparison" onClick={() => dialog.current?.close()}><Icon name="close" /></button>
       </div>
+      {earlier && <div className="pairMode" role="group" aria-label="Comparison layout">
+        <button aria-pressed={!paired} onClick={() => setPaired(false)}>Single frame</button>
+        <button aria-pressed={paired} onClick={() => setPaired(true)}>Earlier and selected</button>
+      </div>}
+      {paired && earlier && selected ? <>
+        <p>Two moments from this cue. Choose a picture to pause the recording there.</p>
+        <div className="pair">
+          {[earlier, selected].map((frame, i) =>
+            <button key={frame.frame_id} onClick={() => jump(frame)}>
+              <img src={image(frame)} alt="" />
+              <span>{i ? 'Selected' : 'Earlier'} · {stamp(frame)}<Icon name="forward" size={16} /></span>
+            </button>)}
+        </div>
+      </> : <>
       <p>{selected ? 'The model chose ' + selected.frame_id + '. Compare it with the other two pictures.'
         : 'The model made no selection. Inspect any picture without changing the result.'}</p>
       <figure>
@@ -97,9 +117,10 @@ function Inspection({ moment, offset, image, seek }: {
           <img src={image(f)} alt="" /><span>{f.frame_id} · {stamp(f)}</span>
         </button>)}
       </div>
-      <button className="jump" onClick={() => { dialog.current?.close(); seek(view.at_ms, false); }}>
+      <button className="jump" onClick={() => jump(view)}>
         Show {view.frame_id} in the video <Icon name="forward" />
       </button>
+      </>}
     </dialog>
   </>;
 }

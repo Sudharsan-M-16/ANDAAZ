@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "baseline": "0215117",
-  "next_task": "p2-compare",
+  "next_task": "p2-intake",
   "tasks": [
     {
       "id": "harness",
@@ -182,13 +182,25 @@
     },
     {
       "id": "p2-compare",
-      "status": "active",
+      "status": "verified",
       "depends_on": [
         "p2-player"
       ],
       "requirement": "Inspect an earlier frame beside the selected moment using the same verified candidates",
       "acceptance": "Show source timestamps and actual earlier content, withhold on abstention or invalid ordering, desktop and mobile verification",
-      "evidence": "frontend/e2e/archive.spec.ts"
+      "evidence": "evidence/8d87f95b8cfd16d237521a26bc8cf88ee29d680ddc689236a59e2a55a2390932.txt, evidence/ef43f9d42c36c12f932278a39023599f02e1ad82b287dc73225df4856e7daf10.txt",
+      "result": "Pairs verified same-cue adjacent frames only. Inspected 29.375 s and 30.750 s comparison on actual 360 and 1366 px captures. Both links seek. Abstentions retain single frame inspection. No inferred transition or extra model call."
+    },
+    {
+      "id": "p2-intake",
+      "status": "active",
+      "depends_on": [
+        "p2-player",
+        "p2-trace"
+      ],
+      "requirement": "Process a new authorized English recording into a private lesson outside the frozen catalog",
+      "acceptance": "Intake denial without authority, real local Strands route, working private playback, no public export or holdout rerun",
+      "evidence": "data/jobs/ (private)"
     }
   ]
 }
