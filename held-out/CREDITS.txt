@@ -1,0 +1,6 @@
+AfricaRice Recipes -- Jollof rice by africaricecenter
+https://www.youtube.com/watch?v=hqjQBRiLnhU
+https://commons.wikimedia.org/wiki/File:AfricaRice_Recipes_--_Jollof_rice.webm
+CC-BY-3.0 · https://creativecommons.org/licenses/by/3.0/
+Source interval [119000, 239000) ms. Excerpt from 119 to 239 seconds. Resized and re-encoded at 24 fps with audio. Any extracted stills, automatic captions and evidence cards are adaptations by ANDAAZ.
+Automatic speech transcription by faster-whisper. Visual selection by qwen3-vl:4b-instruct via strands-agents 1.70.0 / Ollama. AI can make mistakes.

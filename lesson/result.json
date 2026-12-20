@@ -1,0 +1,351 @@
+{
+  "schema_version": 1,
+  "source": {
+    "role": "development",
+    "dish": "Mugu Bondibai",
+    "description": "Maldivian lentil pudding",
+    "title": "Easy Maldivian Dessert Recipe - Maldives Traditional Food",
+    "creator": "Shaai Sattar",
+    "original_url": "https://www.youtube.com/watch?v=XDcVASDh8WI",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Easy_Maldivian_Dessert_Recipe_-_Maldives_Traditional_Food.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Easy_Maldivian_Dessert_Recipe_-_Maldives_Traditional_Food.webm",
+    "license": {
+      "id": "CC-BY-3.0",
+      "url": "https://creativecommons.org/licenses/by/3.0/",
+      "status": "verified",
+      "reviewer": "Yahya",
+      "reviewed_on": "2023-08-25",
+      "evidence_url": "https://commons.wikimedia.org/w/index.php?title=File:Easy_Maldivian_Dessert_Recipe_-_Maldives_Traditional_Food.webm&oldid=1221657161"
+    },
+    "bytes": 148222973,
+    "commons_sha1": "aa0b6beac33f9de60f63906e283ee746910a514c",
+    "sha256": "607e70dda479503f33cfa9b9d7d72bb376144c08879dc0f21a050c633b741b13",
+    "duration_ms": 86601,
+    "start_ms": 0,
+    "end_ms": 64000,
+    "transformations": "Excerpt resized and transcoded to WebM with original audio. Mono audio extracted for automatic transcription. Still frames, captions and AI annotations added."
+  },
+  "video_sha256": "1ea0053efe109bbbe62a39cc1cf12bd777fee48b867443a122127db5212499b6",
+  "transcript": {
+    "source_sha256": "607e70dda479503f33cfa9b9d7d72bb376144c08879dc0f21a050c633b741b13",
+    "provenance": {
+      "kind": "asr",
+      "engine": "faster-whisper",
+      "version": "1.2.1",
+      "model": "Systran/faster-whisper-small.en",
+      "revision": "d1d751a5f8271d482d14ca55d9e2deeebbae577f",
+      "audio_sha256": "930a5cf1f8c8ceeae8dddf2b1cf69374bceaafd3b9265d2e5e9d8eb16b2e2253",
+      "config_sha256": "e7f85c231c7665c849ae36a6de673341cb715fb4a136208de32b9d90b636926c"
+    },
+    "utterances": [
+      {
+        "start_ms": 0,
+        "end_ms": 4500,
+        "text": "We're making a Maldivian lentil pudding dessert today called Mugubundibai."
+      },
+      {
+        "start_ms": 5180,
+        "end_ms": 7580,
+        "text": "Mugu is the Maldivian word for lentils."
+      },
+      {
+        "start_ms": 8800,
+        "end_ms": 11360,
+        "text": "We're using red lentils because they're quick to cook."
+      },
+      {
+        "start_ms": 12860,
+        "end_ms": 14660,
+        "text": "These are the ingredients you'll need."
+      },
+      {
+        "start_ms": 16500,
+        "end_ms": 20500,
+        "text": "To start, fry the onions in about a tablespoon of butter."
+      },
+      {
+        "start_ms": 23860,
+        "end_ms": 32240,
+        "text": "Then set aside the onions and the extra butter and add the one cup of washed lentils with two and a half cups of water."
+      },
+      {
+        "start_ms": 32920,
+        "end_ms": 37180,
+        "text": "Add the piece of ginger and boil till the lentils are completely soft."
+      },
+      {
+        "start_ms": 39500,
+        "end_ms": 42660,
+        "text": "Remove that piece of ginger and now stir in the sugar."
+      },
+      {
+        "start_ms": 44300,
+        "end_ms": 48440,
+        "text": "Mix for a minute and then add the fried onions and the leftover butter."
+      },
+      {
+        "start_ms": 49360,
+        "end_ms": 57280,
+        "text": "Stir periodically and keep cooking on a medium flame until more of the water evaporates and the mixture starts to thicken."
+      },
+      {
+        "start_ms": 58740,
+        "end_ms": 63620,
+        "text": "Now you want to add the ground cardamom powder, the cinnamon and the rose water."
+      }
+    ]
+  },
+  "provider": {
+    "route": "strands-agents 1.70.0 / Ollama",
+    "model": "qwen3-vl:4b-instruct",
+    "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+    "prompt_version": "visible-state-v1",
+    "config_sha256": "3775c5cfe06b1333a2d1ceb7671159816239a30fd436f44a62d136d5da4f6e10"
+  },
+  "moments": [
+    {
+      "cue": "fry",
+      "utterance_index": 4,
+      "amounts": [
+        {
+          "kind": "stated",
+          "quote": "about a tablespoon"
+        }
+      ],
+      "candidates": [
+        {
+          "frame_id": "A",
+          "source_sha256": "607e70dda479503f33cfa9b9d7d72bb376144c08879dc0f21a050c633b741b13",
+          "at_ms": 17750,
+          "sha256": "69507f8a0087f1a045dfde0e530e5567f510687690e1c4400ba96ed8f0ac85e6"
+        },
+        {
+          "frame_id": "B",
+          "source_sha256": "607e70dda479503f33cfa9b9d7d72bb376144c08879dc0f21a050c633b741b13",
+          "at_ms": 19125,
+          "sha256": "53ff8001d69f35e868f4adc1af2426719d5d1a1419270e13fc82ce7ab0410a37"
+        },
+        {
+          "frame_id": "C",
+          "source_sha256": "607e70dda479503f33cfa9b9d7d72bb376144c08879dc0f21a050c633b741b13",
+          "at_ms": 19750,
+          "sha256": "17eb6790438b737f5f6e15f2e53244b93312fea18dda907b625a02a62dbefc82"
+        }
+      ],
+      "alignment": {
+        "kind": "visual",
+        "frame_id": "B",
+        "observation": "Bubbles cover the surface."
+      }
+    },
+    {
+      "cue": "hydrate",
+      "utterance_index": 5,
+      "amounts": [
+        {
+          "kind": "stated",
+          "quote": "one cup"
+        },
+        {
+          "kind": "stated",
+          "quote": "two and a half cups"
+        }
+      ],
+      "candidates": [
+        {
+          "frame_id": "A",
+          "source_sha256": "607e70dda479503f33cfa9b9d7d72bb376144c08879dc0f21a050c633b741b13",
+          "at_ms": 26625,
+          "sha256": "9a0f20069d0c62936334010f929f490e2e025793f55441dd281932579b84f393"
+        },
+        {
+          "frame_id": "B",
+          "source_sha256": "607e70dda479503f33cfa9b9d7d72bb376144c08879dc0f21a050c633b741b13",
+          "at_ms": 29375,
+          "sha256": "19b86e7dbcb6f2f40d2efa5ee246bae15b38a42b69d8e27a3fa910202b8239b5"
+        },
+        {
+          "frame_id": "C",
+          "source_sha256": "607e70dda479503f33cfa9b9d7d72bb376144c08879dc0f21a050c633b741b13",
+          "at_ms": 30750,
+          "sha256": "ea7b126f2d769e4787685a85eda89c8e36617528faf07bc73b96e92c2134b986"
+        }
+      ],
+      "alignment": {
+        "kind": "visual",
+        "frame_id": "C",
+        "observation": "A stream of liquid enters the pot."
+      }
+    },
+    {
+      "cue": "soften",
+      "utterance_index": 6,
+      "amounts": [
+        {
+          "kind": "unknown"
+        }
+      ],
+      "candidates": [
+        {
+          "frame_id": "A",
+          "source_sha256": "607e70dda479503f33cfa9b9d7d72bb376144c08879dc0f21a050c633b741b13",
+          "at_ms": 34250,
+          "sha256": "ec3839bab6d9a73c1228bb8fed0eb08444d4490627e508b9f316503d72a8a05f"
+        },
+        {
+          "frame_id": "B",
+          "source_sha256": "607e70dda479503f33cfa9b9d7d72bb376144c08879dc0f21a050c633b741b13",
+          "at_ms": 35750,
+          "sha256": "51b953b0bf54ae3e48f313a5ae00b2a5c8588130cc390f37f1735721edd2a35a"
+        },
+        {
+          "frame_id": "C",
+          "source_sha256": "607e70dda479503f33cfa9b9d7d72bb376144c08879dc0f21a050c633b741b13",
+          "at_ms": 36375,
+          "sha256": "bddc062f71ff80d01a18c1c18ad3960b9002289b5786984a688752c7a07b7aea"
+        }
+      ],
+      "alignment": {
+        "kind": "visual",
+        "frame_id": "A",
+        "observation": "Orange lentils are visible in a pot."
+      }
+    },
+    {
+      "cue": "stir",
+      "utterance_index": 7,
+      "amounts": [
+        {
+          "kind": "unknown"
+        }
+      ],
+      "candidates": [
+        {
+          "frame_id": "A",
+          "source_sha256": "607e70dda479503f33cfa9b9d7d72bb376144c08879dc0f21a050c633b741b13",
+          "at_ms": 40500,
+          "sha256": "8913cd5ad564c33a738f37faa1baa587df79cdbeeff96e9eca9e5c220aa58f13"
+        },
+        {
+          "frame_id": "B",
+          "source_sha256": "607e70dda479503f33cfa9b9d7d72bb376144c08879dc0f21a050c633b741b13",
+          "at_ms": 41500,
+          "sha256": "107c1ca9627ea4f679c2a2a72405f4306a0c0532186a5100036944550b8cb935"
+        },
+        {
+          "frame_id": "C",
+          "source_sha256": "607e70dda479503f33cfa9b9d7d72bb376144c08879dc0f21a050c633b741b13",
+          "at_ms": 42125,
+          "sha256": "fcbeba95bf187f33c1c6a5d1b93442ff73b08d36764b656a3e127edf3cb18fb8"
+        }
+      ],
+      "alignment": {
+        "kind": "visual",
+        "frame_id": "C",
+        "observation": "White granules fall into the pot."
+      }
+    },
+    {
+      "cue": "mix",
+      "utterance_index": 8,
+      "amounts": [
+        {
+          "kind": "stated",
+          "quote": "a minute"
+        }
+      ],
+      "candidates": [
+        {
+          "frame_id": "A",
+          "source_sha256": "607e70dda479503f33cfa9b9d7d72bb376144c08879dc0f21a050c633b741b13",
+          "at_ms": 45625,
+          "sha256": "de8c870224763e0835e7dcd65e032fcc6292cf267e7e61a44c25e6e54024b23b"
+        },
+        {
+          "frame_id": "B",
+          "source_sha256": "607e70dda479503f33cfa9b9d7d72bb376144c08879dc0f21a050c633b741b13",
+          "at_ms": 47000,
+          "sha256": "1a17e10d36bb8a59ee01007b9a8fe44f1881de81e21d498e528e0a155eb08505"
+        },
+        {
+          "frame_id": "C",
+          "source_sha256": "607e70dda479503f33cfa9b9d7d72bb376144c08879dc0f21a050c633b741b13",
+          "at_ms": 47750,
+          "sha256": "8f48f5c7e6024fe064765d71a36c437d95be480ea567b5bf82411a0e3e7b5bbc"
+        }
+      ],
+      "alignment": {
+        "kind": "abstain",
+        "reason": "unclear"
+      }
+    },
+    {
+      "cue": "thicken",
+      "utterance_index": 9,
+      "amounts": [
+        {
+          "kind": "unknown"
+        }
+      ],
+      "candidates": [
+        {
+          "frame_id": "A",
+          "source_sha256": "607e70dda479503f33cfa9b9d7d72bb376144c08879dc0f21a050c633b741b13",
+          "at_ms": 52000,
+          "sha256": "d1535c07f5d64099f65fdd66897c3e1dad75d2a3ebc51d1a10a6296203850b9d"
+        },
+        {
+          "frame_id": "B",
+          "source_sha256": "607e70dda479503f33cfa9b9d7d72bb376144c08879dc0f21a050c633b741b13",
+          "at_ms": 54625,
+          "sha256": "0063f00207c577b907977e716cb859008cff96448d730bf2a90fe784fe569898"
+        },
+        {
+          "frame_id": "C",
+          "source_sha256": "607e70dda479503f33cfa9b9d7d72bb376144c08879dc0f21a050c633b741b13",
+          "at_ms": 55875,
+          "sha256": "4d5640184e05c6c353df33c32f03fbbd0aba9b61a2d26a2a73d1afe4aea2145a"
+        }
+      ],
+      "alignment": {
+        "kind": "visual",
+        "frame_id": "A",
+        "observation": "A spoon is in the mixture."
+      }
+    },
+    {
+      "cue": "season",
+      "utterance_index": 10,
+      "amounts": [
+        {
+          "kind": "unknown"
+        }
+      ],
+      "candidates": [
+        {
+          "frame_id": "A",
+          "source_sha256": "607e70dda479503f33cfa9b9d7d72bb376144c08879dc0f21a050c633b741b13",
+          "at_ms": 60250,
+          "sha256": "5e0b0cd3e1022b4efc10eb43f32df3471be4402bc3ddaec2131fdf971eb32245"
+        },
+        {
+          "frame_id": "B",
+          "source_sha256": "607e70dda479503f33cfa9b9d7d72bb376144c08879dc0f21a050c633b741b13",
+          "at_ms": 61875,
+          "sha256": "7da872eda8011e78acdf21f9d11e0a36123e8afe0b5c1c5ca1f12a1370f6f9bf"
+        },
+        {
+          "frame_id": "C",
+          "source_sha256": "607e70dda479503f33cfa9b9d7d72bb376144c08879dc0f21a050c633b741b13",
+          "at_ms": 62750,
+          "sha256": "9a9f45f82c4d49bba79d83e4a6d2e7a32f9e16f02d9c852b3b3a063d08c5f4aa"
+        }
+      ],
+      "alignment": {
+        "kind": "visual",
+        "frame_id": "A",
+        "observation": "A container is held over the pot."
+      }
+    }
+  ]
+}

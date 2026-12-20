@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "source": {
+    "role": "evaluation",
+    "dish": "Jollof rice",
+    "description": "West African rice dish",
+    "title": "AfricaRice Recipes -- Jollof rice",
+    "creator": "africaricecenter",
+    "original_url": "https://www.youtube.com/watch?v=hqjQBRiLnhU",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:AfricaRice_Recipes_--_Jollof_rice.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/AfricaRice_Recipes_--_Jollof_rice.webm",
+    "license": {
+      "id": "CC-BY-3.0",
+      "url": "https://creativecommons.org/licenses/by/3.0/",
+      "status": "verified",
+      "reviewer": "Daphne Lantier",
+      "reviewed_on": "2017-04-24",
+      "evidence_url": "https://commons.wikimedia.org/w/index.php?title=File:AfricaRice_Recipes_--_Jollof_rice.webm&oldid=1039472945"
+    },
+    "bytes": 194451216,
+    "commons_sha1": "38f19c1fd104ecaa8518a535e7e0bdfcd8247309",
+    "sha256": "90cd08ca732662e6e9a52f1679aca04c0852fa4fa71a61f0b5f60196b9b11367",
+    "duration_ms": 430786,
+    "start_ms": 119000,
+    "end_ms": 239000,
+    "transformations": "Excerpt from 119 to 239 seconds. Resized and re-encoded at 24 fps with audio. Any extracted stills, automatic captions and evidence cards are adaptations by ANDAAZ."
+  },
+  "video_sha256": "952aac51bdfd99d904183715b992bd5efa8b8d47f2bb12912fb5bb52a539777f",
+  "transcript": {
+    "source_sha256": "90cd08ca732662e6e9a52f1679aca04c0852fa4fa71a61f0b5f60196b9b11367",
+    "provenance": {
+      "kind": "asr",
+      "engine": "faster-whisper",
+      "version": "1.2.1",
+      "model": "Systran/faster-whisper-small.en",
+      "revision": "d1d751a5f8271d482d14ca55d9e2deeebbae577f",
+      "audio_sha256": "364c6cffcf6549e5d848614310ff566a6541b2195d0b0e218350fb62ec29c7b1",
+      "config_sha256": "5ee440da634d8a4bb1966be88d4820cdd3b72dd3377e0f408a029600f523669e"
+    },
+    "utterances": [
+      {
+        "start_ms": 119000,
+        "end_ms": 127180,
+        "text": "Heat the oil in a large pot. Add the beef and fry until it turns brown on all sides."
+      },
+      {
+        "start_ms": 129180,
+        "end_ms": 131440,
+        "text": "Remove the beef to another pan."
+      },
+      {
+        "start_ms": 137400,
+        "end_ms": 141080,
+        "text": "Add the onions and saute for 2 minutes."
+      },
+      {
+        "start_ms": 147400,
+        "end_ms": 152420,
+        "text": "Add chili and garlic paste and saute for 1-2 minutes."
+      },
+      {
+        "start_ms": 160220,
+        "end_ms": 162560,
+        "text": "Add the tomato paste."
+      },
+      {
+        "start_ms": 169600,
+        "end_ms": 181040,
+        "text": "Add the blended fresh tomatoes. Cook for 5-7 minutes."
+      },
+      {
+        "start_ms": 195520,
+        "end_ms": 213220,
+        "text": "Add water or stock. Add fried beef. Add spices."
+      },
+      {
+        "start_ms": 220220,
+        "end_ms": 237220,
+        "text": "Add rice and stir well. Add salt to taste. Cook for 10 minutes on low heat."
+      }
+    ]
+  },
+  "provider": {
+    "route": "strands-agents 1.70.0 / Ollama",
+    "model": "qwen3-vl:4b-instruct",
+    "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+    "prompt_version": "visible-state-v1",
+    "config_sha256": "3775c5cfe06b1333a2d1ceb7671159816239a30fd436f44a62d136d5da4f6e10"
+  },
+  "moments": [
+    {
+      "cue": "fry",
+      "utterance_index": 0,
+      "amounts": [
+        {
+          "kind": "unknown"
+        }
+      ],
+      "candidates": [
+        {
+          "frame_id": "A",
+          "source_sha256": "90cd08ca732662e6e9a52f1679aca04c0852fa4fa71a61f0b5f60196b9b11367",
+          "at_ms": 121625,
+          "sha256": "5328d91f19d5250e7dcabd19f6610dcd06e6a642cc7f671efd03695182455273"
+        },
+        {
+          "frame_id": "B",
+          "source_sha256": "90cd08ca732662e6e9a52f1679aca04c0852fa4fa71a61f0b5f60196b9b11367",
+          "at_ms": 124375,
+          "sha256": "69591d960d10772522210c6073299c0c5d2e7aa4ff334ce04633c84357119176"
+        },
+        {
+          "frame_id": "C",
+          "source_sha256": "90cd08ca732662e6e9a52f1679aca04c0852fa4fa71a61f0b5f60196b9b11367",
+          "at_ms": 125750,
+          "sha256": "b4cb588542051152ed12378975fe5fd492bb9848809b04499462d73dea7ed616"
+        }
+      ],
+      "alignment": {
+        "kind": "visual",
+        "frame_id": "C",
+        "observation": "Browned pieces are visible in the pan."
+      }
+    },
+    {
+      "cue": "action",
+      "utterance_index": 1,
+      "amounts": [
+        {
+          "kind": "unknown"
+        }
+      ],
+      "candidates": [
+        {
+          "frame_id": "A",
+          "source_sha256": "90cd08ca732662e6e9a52f1679aca04c0852fa4fa71a61f0b5f60196b9b11367",
+          "at_ms": 129875,
+          "sha256": "8c3b5446b4f3baf7104fb29589bfda851395ea9786d1f2b714b3e2e431f7f0ae"
+        },
+        {
+          "frame_id": "B",
+          "source_sha256": "90cd08ca732662e6e9a52f1679aca04c0852fa4fa71a61f0b5f60196b9b11367",
+          "at_ms": 130625,
+          "sha256": "68e7b15efa1b072b3a81b5761d4a74ab3fbf0ec89b57a374c7a9a5c589e7eb81"
+        },
+        {
+          "frame_id": "C",
+          "source_sha256": "90cd08ca732662e6e9a52f1679aca04c0852fa4fa71a61f0b5f60196b9b11367",
+          "at_ms": 131000,
+          "sha256": "bc63f00421e6518ea0705095add53336680784f3b9be0141790a2b773bbf7da8"
+        }
+      ],
+      "alignment": {
+        "kind": "visual",
+        "frame_id": "A",
+        "observation": "Dark pieces fall into the pot."
+      }
+    },
+    {
+      "cue": "action",
+      "utterance_index": 2,
+      "amounts": [
+        {
+          "kind": "stated",
+          "quote": "2 minutes"
+        }
+      ],
+      "candidates": [
+        {
+          "frame_id": "A",
+          "source_sha256": "90cd08ca732662e6e9a52f1679aca04c0852fa4fa71a61f0b5f60196b9b11367",
+          "at_ms": 138625,
+          "sha256": "66cec5d4ba7e5fe526a2aa16dd879b565fcc8b7e73890192ff76d85d5d2263a1"
+        },
+        {
+          "frame_id": "B",
+          "source_sha256": "90cd08ca732662e6e9a52f1679aca04c0852fa4fa71a61f0b5f60196b9b11367",
+          "at_ms": 139750,
+          "sha256": "20f14ccf7f52077d7d988da69674c372d326836bd87b42802b0104a7e54bae01"
+        },
+        {
+          "frame_id": "C",
+          "source_sha256": "90cd08ca732662e6e9a52f1679aca04c0852fa4fa71a61f0b5f60196b9b11367",
+          "at_ms": 140375,
+          "sha256": "48bf75f20ba23f9048847525e135a995437fda73e7331b9c1d29c17bb3aba265"
+        }
+      ],
+      "alignment": {
+        "kind": "visual",
+        "frame_id": "A",
+        "observation": "A spoon is in the mixture."
+      }
+    },
+    {
+      "cue": "action",
+      "utterance_index": 3,
+      "amounts": [
+        {
+          "kind": "unknown"
+        }
+      ],
+      "candidates": [
+        {
+          "frame_id": "A",
+          "source_sha256": "90cd08ca732662e6e9a52f1679aca04c0852fa4fa71a61f0b5f60196b9b11367",
+          "at_ms": 149000,
+          "sha256": "fcecc574be3f56f89a7249530204cc5cae1cd0cc8513edbe5b54ad6e47218293"
+        },
+        {
+          "frame_id": "B",
+          "source_sha256": "90cd08ca732662e6e9a52f1679aca04c0852fa4fa71a61f0b5f60196b9b11367",
+          "at_ms": 150625,
+          "sha256": "d5b108a036fb37272746ce28248498ca977f39f6315d732cc1528e54d7bef08d"
+        },
+        {
+          "frame_id": "C",
+          "source_sha256": "90cd08ca732662e6e9a52f1679aca04c0852fa4fa71a61f0b5f60196b9b11367",
+          "at_ms": 151500,
+          "sha256": "4abffd93b7d98e738d7803ac5cee717401658c0a14c6a0324d47d2adc8eff4fa"
+        }
+      ],
+      "alignment": {
+        "kind": "visual",
+        "frame_id": "C",
+        "observation": "A spoon is in the mixture."
+      }
+    },
+    {
+      "cue": "action",
+      "utterance_index": 4,
+      "amounts": [
+        {
+          "kind": "unknown"
+        }
+      ],
+      "candidates": [
+        {
+          "frame_id": "A",
+          "source_sha256": "90cd08ca732662e6e9a52f1679aca04c0852fa4fa71a61f0b5f60196b9b11367",
+          "at_ms": 161000,
+          "sha256": "21f5c23e50a87e67376fac85ad716f8dba640f158442c8fead4acd1547a593c0"
+        },
+        {
+          "frame_id": "B",
+          "source_sha256": "90cd08ca732662e6e9a52f1679aca04c0852fa4fa71a61f0b5f60196b9b11367",
+          "at_ms": 161750,
+          "sha256": "6b7f495d6114409b249d0e1207a8dc9e6d24cf9e22caa97a243bdc41f2e3f1c1"
+        },
+        {
+          "frame_id": "C",
+          "source_sha256": "90cd08ca732662e6e9a52f1679aca04c0852fa4fa71a61f0b5f60196b9b11367",
+          "at_ms": 162125,
+          "sha256": "d370b0b5c827d50f68a21a2db52eeab5bff4ca942e60336e546f028914b9e093"
+        }
+      ],
+      "alignment": {
+        "kind": "visual",
+        "frame_id": "A",
+        "observation": "A spoon holds a mound of grains."
+      }
+    },
+    {
+      "cue": "action",
+      "utterance_index": 5,
+      "amounts": [
+        {
+          "kind": "unknown"
+        }
+      ],
+      "candidates": [
+        {
+          "frame_id": "A",
+          "source_sha256": "90cd08ca732662e6e9a52f1679aca04c0852fa4fa71a61f0b5f60196b9b11367",
+          "at_ms": 173375,
+          "sha256": "0b3edc8e59ace26fe314b577352fcbaea9048ca6a494045ddec85afa7b193275"
+        },
+        {
+          "frame_id": "B",
+          "source_sha256": "90cd08ca732662e6e9a52f1679aca04c0852fa4fa71a61f0b5f60196b9b11367",
+          "at_ms": 177125,
+          "sha256": "b6c7995381c7e208371ffe9fd887b2ec7690605adb0b5e8f2addf2feccf9c69a"
+        },
+        {
+          "frame_id": "C",
+          "source_sha256": "90cd08ca732662e6e9a52f1679aca04c0852fa4fa71a61f0b5f60196b9b11367",
+          "at_ms": 179125,
+          "sha256": "8d971b24f3c3500f1c7780fb71125e1386b7a1eab2d57d836a986583751d7f19"
+        }
+      ],
+      "alignment": {
+        "kind": "visual",
+        "frame_id": "A",
+        "observation": "A container is held over the pot."
+      }
+    }
+  ]
+}

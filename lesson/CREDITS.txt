@@ -1,0 +1,6 @@
+Easy Maldivian Dessert Recipe - Maldives Traditional Food by Shaai Sattar
+https://www.youtube.com/watch?v=XDcVASDh8WI
+https://commons.wikimedia.org/wiki/File:Easy_Maldivian_Dessert_Recipe_-_Maldives_Traditional_Food.webm
+CC-BY-3.0 · https://creativecommons.org/licenses/by/3.0/
+Source interval [0, 64000) ms. Excerpt resized and transcoded to WebM with original audio. Mono audio extracted for automatic transcription. Still frames, captions and AI annotations added.
+Automatic speech transcription by faster-whisper. Visual selection by qwen3-vl:4b-instruct via strands-agents 1.70.0 / Ollama. AI can make mistakes.
