@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="175" height="24" viewBox="0 0 175 24" role="img" aria-labelledby="hosting">
+  <title id="hosting">AWS Amplify · Static replay</title>
+  <rect width="175" height="24" rx="5" fill="#243d30"/>
+  <path d="M89 0h81q5 0 5 5v14q0 5-5 5H89z" fill="#9e4221"/>
+  <g fill="#fffefb" font-family="Verdana, DejaVu Sans, sans-serif" text-anchor="middle" font-size="11">
+    <text x="45" y="16">AWS Amplify</text>
+    <text x="132" y="16">Static replay</text>
+  </g>
+</svg>
