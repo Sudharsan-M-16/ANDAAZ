@@ -1,0 +1,4 @@
+timeout 2m node scripts/product/mounted.mjs
+Signed-out nested lesson 360 px, delayed verification, cue 2 reload, captions, in-folder evidence, native seek, exact 206 bytes, no owner routes or storage
+Signed-out nested lesson 1280 px, delayed verification, cue 2 reload, captions, in-folder evidence, native seek, exact 206 bytes, no owner routes or storage
+360 px synthetic zero-cue private viewer, delayed delivery, no autoplay, transcript keyboard seek, no network dependency

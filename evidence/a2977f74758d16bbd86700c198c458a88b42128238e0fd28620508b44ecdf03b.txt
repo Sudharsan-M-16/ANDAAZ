@@ -1,0 +1,5 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 4m .venv/bin/python -B -u -c 'from scripts.library import create; import subprocess; subprocess.run(["node","scripts/network-check.mjs",str(create("development"))],check=True,timeout=140)'
+Private library · recordings 3 lines 45 actions 43
+3 sources · 45 lines · 52 terms · 100 occurrences retained · phrase pairs 23 with 24 witnesses, broad 68 with 70
+360 px · 52/52 terms browsed · 100/100 bound JSON mentions · exact sensory jump, keyboard return, Tamil alias, filtering, broader scope and axe passed
+1280 px · 52/52 terms browsed · 100/100 bound JSON mentions · exact sensory jump, keyboard return, Tamil alias, filtering, broader scope and axe passed

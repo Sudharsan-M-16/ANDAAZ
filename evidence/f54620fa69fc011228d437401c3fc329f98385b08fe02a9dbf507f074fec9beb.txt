@@ -1,0 +1,36 @@
+.venv/bin/python -m scripts.rc2.ablate
+mode,grid,matched,predicted,total,visible,matched_visible,candidates,candidates_2s,nearest,nearest_2s,amounts,truncated
+rc1,rc1,11,11,41,31,11,10,10,5,10,1,0
+rc1,center,11,11,41,31,11,10,11,7,10,1,0
+rc1,edges,11,11,41,31,11,10,11,7,10,1,0
+long,rc1,13,13,41,31,12,11,11,5,11,1,0
+long,center,13,13,41,31,12,11,12,7,11,1,0
+long,edges,13,13,41,31,12,10,12,7,11,1,0
+sentence,rc1,15,15,41,31,13,11,13,6,12,1,0
+sentence,center,15,15,41,31,13,11,13,7,12,1,0
+sentence,edges,15,15,41,31,13,10,13,7,12,1,0
+action,rc1,16,16,41,31,14,11,13,8,12,1,0
+action,center,16,16,41,31,14,11,13,9,12,1,0
+action,edges,16,16,41,31,14,11,14,9,12,1,0
+rescue,rc1,18,18,41,31,15,13,14,8,14,1,1
+rescue,center,18,18,41,31,15,13,14,10,13,1,1
+rescue,edges,18,18,41,31,15,13,15,10,13,1,1
+expanded,rc1,19,20,41,31,16,13,15,10,15,1,2
+expanded,center,19,20,41,31,16,13,15,11,14,1,2
+expanded,edges,19,20,41,31,16,13,16,11,14,1,2
+mode,grid,matched,predicted,total,visible,matched_visible,candidates,candidates_2s,nearest,nearest_2s,amounts,truncated
+guarded,rc1,16,16,41,31,15,13,15,8,15,1,1
+guarded,center,16,16,41,31,15,13,15,10,13,1,1
+guarded,edges,16,16,41,31,15,14,15,10,13,1,1
+joined,rc1,18,18,41,31,15,13,15,9,14,1,2
+joined,center,18,18,41,31,15,13,15,10,13,1,2
+joined,edges,18,18,41,31,15,13,15,10,13,1,2
+mode,grid,matched,predicted,total,visible,matched_visible,candidates,candidates_2s,nearest,nearest_2s,amounts,truncated
+protected,rc1,17,17,41,31,16,13,15,8,15,1,1
+protected,center,17,17,41,31,16,13,16,10,13,1,1
+protected,edges,17,17,41,31,16,14,16,10,13,1,1
+.venv/bin/python -c 'from scripts.rc2.trial import lock; lock()'
+Mugu · all seven original requests preserved
+pasta · 4 requests · 1 unchanged · 0 truncated · 657991cfb2e7c9967cbcd78f10624b1b0aab7a168db0427e110cca02ed9090a5
+eggplant · 9 requests · 7 unchanged · 1 truncated · 6ab6369d81b0be6557a0f62acaa1b7c8a17e5d02cd63dfe58e33a40dd2a579fb
+noodles · 4 requests · 3 unchanged · 0 truncated · b526f00830035c398b8a91ebadce2964d37958b14c6b5652615803a6237aba48

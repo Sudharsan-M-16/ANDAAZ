@@ -1,0 +1,9 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 6m .venv/bin/python -u -m scripts.product.mixed run
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Checking recording timeline without model calls.
+Decoding small, auto, 16 voice intervals.
+Fresh slot 1, request 93ca7af15f6be5496da481fa2ff5164544dd538671e206e74edfd1b09229bfa5, receipt 93f10b78250e46842ca9a2a359959b0606faa75ac28f2292a438a8fad27a626c.
+en · 18 lines · 170 bound word clocks · 170 input tokens · 15 mentions · 8944 ms original decode and setup.
+Review the audio before relying on this draft. No visual inference.
+Development derivative 138ec65a98530451a81b0f9db7af4a308d0d2fd8bedcdfcad407a4a198b86da5 proxy bec8e4698a3c3e863e9b25094768c0d4c406d9808c2ea5a7acd9d82427e7a4b6 request 93ca7af15f6be5496da481fa2ff5164544dd538671e206e74edfd1b09229bfa5 revision 536b0662742c02347bc0e980a01041f333bce120 config e2f9d70f9b08e7186e8d562871836e44c8f6bde1a7420178445fb449415ae2c6 receipt 93f10b78250e46842ca9a2a359959b0606faa75ac28f2292a438a8fad27a626c
+Draft lines 18 mentions 15 recorded ms 8944 process peak KiB 1063860

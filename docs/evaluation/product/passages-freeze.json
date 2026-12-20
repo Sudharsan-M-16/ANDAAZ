@@ -1,0 +1,10 @@
+{
+  "config": "7cae445749046dd4c15a6432fa30d5b5df5fa13fc80faab67900f05bee7e536a",
+  "inputs": {
+    "meaning-freeze.json": "3e12f48dba32e69f3bd13fc468ed576e5ad82528127526580396350e3953f389",
+    "meaning-results.json": "fe4dd6fa2482d04d622661bd9958f3ffe18ed8b3d7343599440cb2637d23d609",
+    "passages-protocol.md": "b90ba6a5c29dfb6fc1260456348b22bb05c70e015dd7d197df874e81577bb421",
+    "passages.py": "7d0cf520961ac857eb7be03e6c14db6b48cb2828539f38c43876ab22ea93cfdb"
+  },
+  "split": "db137f11347a5e7c5746c4c17349849448cbd573a7b57502a560b7bd66a9148f"
+}

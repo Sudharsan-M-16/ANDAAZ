@@ -1,0 +1,20 @@
+.venv/bin/python -m scripts.product.navigation score
+primary_full triples slots 49/51 scheduled 17 matched 15 visible 14 exact 12 near 12 of 31
+primary_full spread slots 51/51 scheduled 43 matched 34 visible 28 exact 18 near 22 of 31
+primary_full spread_first slots 51/51 scheduled 43 matched 34 visible 28 exact 14 near 20 of 31
+primary_full lost exact ['pasta/2'] lost near []
+ceiling_full triples slots 79/81 scheduled 27 matched 23 visible 20 exact 16 near 18 of 31
+ceiling_full spread slots 81/81 scheduled 51 matched 39 visible 31 exact 21 near 27 of 31
+ceiling_full spread_first slots 81/81 scheduled 51 matched 39 visible 31 exact 18 near 25 of 31
+ceiling_full lost exact [] lost near []
+primary_clause triples slots 50/51 scheduled 17 matched 15 visible 14 exact 12 near 12 of 31
+primary_clause spread slots 51/51 scheduled 40 matched 35 visible 28 exact 18 near 23 of 31
+primary_clause spread_first slots 51/51 scheduled 40 matched 35 visible 28 exact 14 near 19 of 31
+primary_clause lost exact ['pasta/2'] lost near []
+ceiling_clause triples slots 80/81 scheduled 27 matched 24 visible 21 exact 16 near 19 of 31
+ceiling_clause spread slots 81/81 scheduled 44 matched 39 visible 31 exact 22 near 28 of 31
+ceiling_clause spread_first slots 81/81 scheduled 44 matched 39 visible 31 exact 19 near 25 of 31
+ceiling_clause lost exact [] lost near []
+replay {'markers': 51, 'line_ms': 307340, 'word_ms': 180120, 'matched': 39, 'references': 41, 'visible': 31, 'visible_matched': 31, 'line_any': 27, 'line_500': 26, 'word_any': 26, 'word_500': 24, 'hidden': 10, 'hidden_matched': 8}
+spread for study False word only False
+result digest 91cb9aa766891e4a80bbf0fd4b932fe98016636bd908b7a6aed48a4b76b67846

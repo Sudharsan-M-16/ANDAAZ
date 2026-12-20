@@ -1,0 +1,20 @@
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false HOME=/nonexistent timeout 2m .venv/bin/python -B -u -m scripts.product.proposal_trial score
+All 15 previous cases reproduced across 41 development references. Twelve cached calls. No new inference.
+rules rules 18 added 0 new 0 false 0 covered 9 of 41 failed 0
+lexical rules 18 added 18 new 15 false 3 covered 24 of 41 failed 0
+4b-lexical rules 18 added 18 new 16 false 2 covered 25 of 41 failed 0
+4b-open rules 18 added 0 new 0 false 0 covered 9 of 41 failed 3
+8b-lexical rules 18 added 18 new 16 false 2 covered 25 of 41 failed 0
+8b-open rules 18 added 18 new 10 false 8 covered 19 of 41 failed 0
+replay digest 8c5e1eac39281f2cb3913726003b354161c4129ac0cd800165863a88a10efa7c
+local validation and computation ms 143
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false HOME=/nonexistent timeout 2m .venv/bin/python -B -u -m scripts.product.proposal_trial replay
+All 15 previous cases reproduced across 41 development references. Twelve cached calls. No new inference.
+rules rules 18 added 0 new 0 false 0 covered 9 of 41 failed 0
+lexical rules 18 added 18 new 15 false 3 covered 24 of 41 failed 0
+4b-lexical rules 18 added 18 new 16 false 2 covered 25 of 41 failed 0
+4b-open rules 18 added 0 new 0 false 0 covered 9 of 41 failed 3
+8b-lexical rules 18 added 18 new 16 false 2 covered 25 of 41 failed 0
+8b-open rules 18 added 18 new 10 false 8 covered 19 of 41 failed 0
+replay digest 8c5e1eac39281f2cb3913726003b354161c4129ac0cd800165863a88a10efa7c
+local validation and computation ms 140

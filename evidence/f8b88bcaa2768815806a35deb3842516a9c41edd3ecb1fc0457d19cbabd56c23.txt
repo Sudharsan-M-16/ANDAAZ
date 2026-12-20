@@ -1,0 +1,32 @@
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false PATH="$(dirname "$(command -v node)"):/usr/bin:/bin" timeout 3m .venv/bin/python -B -u -m scripts.product.background_trial score
+Confirmed all 196 original rankings on 45 rows using cache only.
+New batches 0 · distinct phrases 242 · encode µs 842081
+196/196 short-passage lists reproduced using the product index and cached vectors
+New batches 0 · distinct phrases 242 · encode µs 842081
+lines 45 distinct for 45 rows · 6 batches · recorded 209635 µs
+cooking 103 distinct for 104 rows · 103 batches · recorded 421136 µs
+clean 426 distinct for 426 rows · 54 batches · recorded 2823457 µs
+recognized 167 distinct for 192 rows · 21 batches · recorded 1336205 µs
+shared IDs 126 · fit 63 · calibration 63 · new model calls 0
+short archive 45 first 26 single 53 lost 0 gained 0 declined 0
+centered archive 41 first 24 single 51 lost 6 gained 2 declined 0
+background archive 40 first 22 single 50 lost 6 gained 1 declined 0
+selective archive 35 first 18 single 42 lost 11 gained 1 declined 8
+p95 estimate µs 5126 · selective eligible False
+replay digest d6cc59f39d783392c2c30de2e462b47e9438f054447be057111c020a1e83c56b
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false PATH="$(dirname "$(command -v node)"):/usr/bin:/bin" timeout 3m .venv/bin/python -B -u -m scripts.product.background_trial replay
+Confirmed all 196 original rankings on 45 rows using cache only.
+New batches 0 · distinct phrases 242 · encode µs 842081
+196/196 short-passage lists reproduced using the product index and cached vectors
+New batches 0 · distinct phrases 242 · encode µs 842081
+lines 45 distinct for 45 rows · 6 batches · recorded 209635 µs
+cooking 103 distinct for 104 rows · 103 batches · recorded 421136 µs
+clean 426 distinct for 426 rows · 54 batches · recorded 2823457 µs
+recognized 167 distinct for 192 rows · 21 batches · recorded 1336205 µs
+shared IDs 126 · fit 63 · calibration 63 · new model calls 0
+short archive 45 first 26 single 53 lost 0 gained 0 declined 0
+centered archive 41 first 24 single 51 lost 6 gained 2 declined 0
+background archive 40 first 22 single 50 lost 6 gained 1 declined 0
+selective archive 35 first 18 single 42 lost 11 gained 1 declined 8
+p95 estimate µs 5126 · selective eligible False
+replay digest d6cc59f39d783392c2c30de2e462b47e9438f054447be057111c020a1e83c56b

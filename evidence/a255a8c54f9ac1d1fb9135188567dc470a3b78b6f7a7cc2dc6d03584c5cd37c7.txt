@@ -1,0 +1,26 @@
+.venv/bin/python -m scripts.product.ordering verify
+pasta 0 ok replay
+pasta 1 ok replay
+pasta 2 ok replay
+pasta 3 ok replay
+eggplant 0 ok replay
+eggplant 1 ok replay
+eggplant 2 ok replay
+eggplant 3 ok replay
+eggplant 4 ok replay
+eggplant 5 ok replay
+eggplant 6 ok replay
+eggplant 7 ok replay
+eggplant 8 ok replay
+noodles 0 ok replay
+noodles 1 ok replay
+noodles 2 ok replay
+noodles 3 ok replay
+fresh 0 cached 17 wall_ms 64 python_max_rss_kib 50832
+rotated {'attempted': 17, 'matched_visible': 16, 'selected': 14, 'exact': 10, 'within_2s': 13, 'relevant': 11, 'displayed': 11, 'supported': 7, 'unsupported': 4, 'withheld_on_pick': 3, 'useful': 7, 'useful_exact': 6, 'abstained': 3, 'abstained_hidden': 1, 'abstained_no_relevant_candidate': 2, 'no_relevant_candidate': 5, 'selection_failure': 0}
+consistent {'attempted': 17, 'matched_visible': 16, 'selected': 8, 'exact': 6, 'within_2s': 7, 'relevant': 6, 'displayed': 6, 'supported': 2, 'unsupported': 4, 'withheld_on_pick': 2, 'useful': 2, 'useful_exact': 2, 'abstained': 9, 'abstained_hidden': 1, 'abstained_no_relevant_candidate': 3, 'no_relevant_candidate': 5, 'selection_failure': 0}
+summary 22db6d966767cd4f2de0aa0eb52c3e94d142f96f62b27ade78f1373d55236afc
+.venv/bin/python -m scripts.product.ordering count
+rotated {'attempted': 17, 'matched_visible': 16, 'selected': 14, 'exact': 10, 'within_2s': 13, 'relevant': 11, 'displayed': 11, 'supported': 7, 'unsupported': 4, 'withheld_on_pick': 3, 'useful': 7, 'useful_exact': 6, 'abstained': 3, 'abstained_hidden': 1, 'abstained_no_relevant_candidate': 2, 'no_relevant_candidate': 5, 'selection_failure': 0}
+consistent {'attempted': 17, 'matched_visible': 16, 'selected': 8, 'exact': 6, 'within_2s': 7, 'relevant': 6, 'displayed': 6, 'supported': 2, 'unsupported': 4, 'withheld_on_pick': 2, 'useful': 2, 'useful_exact': 2, 'abstained': 9, 'abstained_hidden': 1, 'abstained_no_relevant_candidate': 3, 'no_relevant_candidate': 5, 'selection_failure': 0}
+summary 22db6d966767cd4f2de0aa0eb52c3e94d142f96f62b27ade78f1373d55236afc

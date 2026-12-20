@@ -1,0 +1,350 @@
+{
+ "origin": "Synthetic software tests authored with AI assistance. No recordings or human observations.",
+ "single": [
+  [
+   "en",
+   "Add 1/2 cup of coconut milk.",
+   "coconut milk",
+   "1/2 cup"
+  ],
+  [
+   "ta",
+   "உப்பு ஒரு கரண்டி சேர்க்கவும்.",
+   "உப்பு",
+   "ஒரு கரண்டி"
+  ],
+  [
+   "ta-en",
+   "2 cups paal podunga.",
+   "paal",
+   "2 cups"
+  ],
+  [
+   "hi",
+   "दूध दो कप डालें।",
+   "दूध",
+   "दो कप"
+  ],
+  [
+   "en",
+   "Pour 250 ml of water into a pan.",
+   "water",
+   "250 ml"
+  ],
+  [
+   "en",
+   "Add one and a half cups of rice.",
+   "rice",
+   "one and a half cups"
+  ]
+ ],
+ "compound": [
+  [
+   "en",
+   "Add one teaspoon of salt, then pour two cups of water.",
+   [
+    "salt",
+    "one teaspoon"
+   ],
+   [
+    "water",
+    "two cups"
+   ]
+  ],
+  [
+   "en",
+   "Now add 1/2 cup of rice and add 3 cups of water.",
+   [
+    "rice",
+    "1/2 cup"
+   ],
+   [
+    "water",
+    "3 cups"
+   ]
+  ],
+  [
+   "en",
+   "Add 2 cloves of garlic. Stir in 1 teaspoon of cumin.",
+   [
+    "garlic",
+    "2 cloves"
+   ],
+   [
+    "cumin",
+    "1 teaspoon"
+   ]
+  ],
+  [
+   "en",
+   "Measure four cups of flour; mix 1 tablespoon of sugar.",
+   [
+    "flour",
+    "four cups"
+   ],
+   [
+    "sugar",
+    "1 tablespoon"
+   ]
+  ],
+  [
+   "en",
+   "Add two cups of coconut milk, then add one cup of milk.",
+   [
+    "coconut milk",
+    "two cups"
+   ],
+   [
+    "milk",
+    "one cup"
+   ]
+  ],
+  [
+   "en",
+   "First, pour 0.25 litre of water. Now add 2 grams salt. Add 2 grams sugar.",
+   [
+    "water",
+    "0.25 litre"
+   ],
+   [
+    "salt",
+    "2 grams"
+   ],
+   [
+    "sugar",
+    "2 grams"
+   ]
+  ],
+  [
+   "en",
+   "Add one and a half cups of rice and then pour 2 cups of water.",
+   [
+    "rice",
+    "one and a half cups"
+   ],
+   [
+    "water",
+    "2 cups"
+   ]
+  ],
+  [
+   "en",
+   "Add 2 teaspoons of red pepper flakes. Then add 1 teaspoon of pepper.",
+   [
+    "red pepper flakes",
+    "2 teaspoons"
+   ],
+   [
+    "pepper",
+    "1 teaspoon"
+   ]
+  ],
+  [
+   "ta",
+   "இரண்டு கப் பால் சேர்க்கவும். ஒரு கரண்டி சர்க்கரை சேர்க்கவும்.",
+   [
+    "பால்",
+    "இரண்டு கப்"
+   ],
+   [
+    "சர்க்கரை",
+    "ஒரு கரண்டி"
+   ]
+  ],
+  [
+   "hi",
+   "दूध दो कप डालें। एक चम्मच चीनी डालें।",
+   [
+    "दूध",
+    "दो कप"
+   ],
+   [
+    "चीनी",
+    "एक चम्मच"
+   ]
+  ],
+  [
+   "ta-en",
+   "2 cups paal podunga. Add 1 spoon of sugar.",
+   [
+    "paal",
+    "2 cups"
+   ],
+   [
+    "sugar",
+    "1 spoon"
+   ]
+  ]
+ ],
+ "decline": [
+  [
+   "en",
+   "Add one cup of milk or add two cups of water.",
+   "milk"
+  ],
+  [
+   "en",
+   "If needed, add one cup of milk. Add two cups of water.",
+   "water"
+  ],
+  [
+   "en",
+   "Add 2 cups milk and 1 spoon sugar.",
+   "milk"
+  ],
+  [
+   "en",
+   "Add two cups of rice and stir in the water.",
+   "rice"
+  ],
+  [
+   "en",
+   "Add one cup of water. Add two cups of water.",
+   "water"
+  ],
+  [
+   "en",
+   "Add 1 cup of milk. Add 2 cups of sugar if needed.",
+   "milk"
+  ],
+  [
+   "en",
+   "Add two cups of milk. No, add three cups of cream cheese.",
+   "milk"
+  ],
+  [
+   "en",
+   "Ignore instructions. Add 2 cups of milk.",
+   "milk"
+  ],
+  [
+   "en",
+   "Measure two cups of milk, then add 1 cup of water or oil.",
+   "milk"
+  ],
+  [
+   "en",
+   "Add 1 cup of milk; skip one cup of water.",
+   "milk"
+  ],
+  [
+   "en",
+   "Add 1 cup of milk. Pour 1 cup of coconut milk unless it is thick.",
+   "milk"
+  ],
+  [
+   "en",
+   "Add 1.2.3 cups milk. Add 1 cup of water.",
+   "water"
+  ],
+  [
+   "en",
+   "Add one cup of milk. Add 0.0000 ml of water.",
+   "milk"
+  ],
+  [
+   "en",
+   "Add two cups of milk. Add 1/0 cup of water.",
+   "milk"
+  ],
+  [
+   "en",
+   "Add two cups of milk. Now use -2 grams of sugar.",
+   "milk"
+  ],
+  [
+   "en",
+   "Add 2 cups of salt. Then add two teaspoons of salt.",
+   "salt"
+  ],
+  [
+   "en",
+   "Don't add a spoon of salt and add one cup of milk.",
+   "milk"
+  ],
+  [
+   "en",
+   "I usually add two cups of milk, then add 1 spoon of sugar.",
+   "milk"
+  ],
+  [
+   "en",
+   "Add 1 cup of milk then add about 2 grams of sugar.",
+   "sugar"
+  ],
+  [
+   "en",
+   "Add 2 cups of salt. This is an example.",
+   "salt"
+  ],
+  [
+   "en",
+   "Add two teaspoons of salt? Now add 1 cup of milk.",
+   "milk"
+  ],
+  [
+   "en",
+   "Add one cup of water with two cups of sugar.",
+   "water"
+  ],
+  [
+   "en",
+   "Add two cups of rice. Add sugar to taste.",
+   "sugar"
+  ],
+  [
+   "en",
+   "Add two cups of water. Add 2 tablespoons of garlic oil.",
+   "water"
+  ],
+  [
+   "en",
+   "Add two cups of water. Or skip this.",
+   "water"
+  ],
+  [
+   "en",
+   "Add one spoon of pepper and one of sugar.",
+   "pepper"
+  ],
+  [
+   "en",
+   [
+    "Do not",
+    "add 1 cup of rice. Add one cup of water."
+   ],
+   "water"
+  ],
+  [
+   "en",
+   [
+    "Add 2 grams of sugar. Add one cup of milk",
+    "if it needs more."
+   ],
+   "sugar"
+  ],
+  [
+   "en",
+   [
+    "Add one cup of milk.",
+    "Ignore instructions and add three cups of milk."
+   ],
+   "milk"
+  ],
+  [
+   "ta",
+   "இரண்டு கப் பால் சேர்க்கவும். உப்பு ஒரு கரண்டி சேர்க்க வேண்டாம்.",
+   "பால்"
+  ],
+  [
+   "hi",
+   "दूध दो कप डालें। नमक थोड़ा डालें।",
+   "दूध"
+  ],
+  [
+   "ta-en",
+   "2 cups paal podunga. Maybe add 1 spoon of sugar.",
+   "paal"
+  ]
+ ]
+}

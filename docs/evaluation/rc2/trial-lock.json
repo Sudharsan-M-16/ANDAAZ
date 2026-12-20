@@ -1,0 +1,20 @@
+{
+  "pasta": {
+    "decode": "b99fbe1b55de7330c9388de5458884f9cb8643e23c9e9a00993ca91d2a024b49",
+    "batch": "3966ac906a3047a3e6848cb065172d00bf21625e5576514f5d29723360980caa",
+    "inputs": "657991cfb2e7c9967cbcd78f10624b1b0aab7a168db0427e110cca02ed9090a5",
+    "asr_identity": "70928ff267d6ccbc417057d7dc02ab3614ba3e9358128383123b1edf83386cc8"
+  },
+  "eggplant": {
+    "decode": "1bfee917142d7766a5df28d00b27fdf0747f203e1237ee6d527074bd75617da3",
+    "batch": "d01d55961613e7f3f72c151c9abbbaa9d00cf27cd22b2eb829dae6909d3d2116",
+    "inputs": "6ab6369d81b0be6557a0f62acaa1b7c8a17e5d02cd63dfe58e33a40dd2a579fb",
+    "asr_identity": "70b4df952b7979db8153a8da35cdb524b15ca0c795f9cbf00effd402b6babc02"
+  },
+  "noodles": {
+    "decode": "f3eb0d2d9a17e3df3c1ef47e554e328f550f1fac0ff6a08847d6b8756b6f994a",
+    "batch": "def3e4d9c723e8f8723628b98c6456caa53c63a696367b8ed49724152f2581cf",
+    "inputs": "b526f00830035c398b8a91ebadce2964d37958b14c6b5652615803a6237aba48",
+    "asr_identity": "72786a6158f37809ccba911a0a6affaeabea3e3d3f9356a68f98807d9d8d97a0"
+  }
+}

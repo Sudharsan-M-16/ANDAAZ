@@ -1,0 +1,3696 @@
+{
+  "grades": "fb83362bb7165428d9d2f8800317775a1ba5a81c11f6806bf03c863f67421795",
+  "status": "AI-assisted development only",
+  "references": 41,
+  "all_visible": 31,
+  "missed": [
+    {
+      "recording": "pasta",
+      "reference": 1,
+      "visible": false
+    },
+    {
+      "recording": "pasta",
+      "reference": 2,
+      "visible": true
+    },
+    {
+      "recording": "pasta",
+      "reference": 3,
+      "visible": true
+    },
+    {
+      "recording": "pasta",
+      "reference": 4,
+      "visible": false
+    },
+    {
+      "recording": "pasta",
+      "reference": 5,
+      "visible": true
+    },
+    {
+      "recording": "pasta",
+      "reference": 9,
+      "visible": true
+    },
+    {
+      "recording": "eggplant",
+      "reference": 4,
+      "visible": true
+    },
+    {
+      "recording": "eggplant",
+      "reference": 5,
+      "visible": true
+    },
+    {
+      "recording": "eggplant",
+      "reference": 6,
+      "visible": true
+    },
+    {
+      "recording": "eggplant",
+      "reference": 10,
+      "visible": true
+    },
+    {
+      "recording": "eggplant",
+      "reference": 11,
+      "visible": false
+    },
+    {
+      "recording": "eggplant",
+      "reference": 14,
+      "visible": true
+    },
+    {
+      "recording": "noodles",
+      "reference": 1,
+      "visible": true
+    },
+    {
+      "recording": "noodles",
+      "reference": 2,
+      "visible": true
+    },
+    {
+      "recording": "noodles",
+      "reference": 3,
+      "visible": true
+    },
+    {
+      "recording": "noodles",
+      "reference": 4,
+      "visible": true
+    },
+    {
+      "recording": "noodles",
+      "reference": 5,
+      "visible": false
+    },
+    {
+      "recording": "noodles",
+      "reference": 6,
+      "visible": false
+    },
+    {
+      "recording": "noodles",
+      "reference": 9,
+      "visible": false
+    },
+    {
+      "recording": "noodles",
+      "reference": 11,
+      "visible": true
+    },
+    {
+      "recording": "noodles",
+      "reference": 12,
+      "visible": true
+    },
+    {
+      "recording": "noodles",
+      "reference": 13,
+      "visible": false
+    },
+    {
+      "recording": "noodles",
+      "reference": 14,
+      "visible": false
+    },
+    {
+      "recording": "noodles",
+      "reference": 15,
+      "visible": false
+    }
+  ],
+  "text_only": {
+    "attempted": 17,
+    "visual_decisions": 0,
+    "visual_metrics": null
+  },
+  "nearest": {
+    "totals": {
+      "attempted": 17,
+      "matched_visible": 16,
+      "selected": 17,
+      "exact": 8,
+      "within_2s": 15,
+      "relevant": 10,
+      "displayed": 0,
+      "supported": 0,
+      "unsupported": 0,
+      "withheld_on_pick": 17,
+      "useful": 0,
+      "useful_exact": 0,
+      "abstained": 0,
+      "abstained_hidden": 0,
+      "abstained_no_relevant_candidate": 0,
+      "no_relevant_candidate": 5,
+      "selection_failure": 0
+    },
+    "per_recording": {
+      "pasta": {
+        "attempted": 4,
+        "matched_visible": 3,
+        "selected": 4,
+        "exact": 2,
+        "within_2s": 3,
+        "relevant": 2,
+        "displayed": 0,
+        "supported": 0,
+        "unsupported": 0,
+        "withheld_on_pick": 4,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 1,
+        "selection_failure": 0
+      },
+      "eggplant": {
+        "attempted": 9,
+        "matched_visible": 9,
+        "selected": 9,
+        "exact": 6,
+        "within_2s": 9,
+        "relevant": 7,
+        "displayed": 0,
+        "supported": 0,
+        "unsupported": 0,
+        "withheld_on_pick": 9,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 1,
+        "selection_failure": 0
+      },
+      "noodles": {
+        "attempted": 4,
+        "matched_visible": 4,
+        "selected": 4,
+        "exact": 0,
+        "within_2s": 3,
+        "relevant": 1,
+        "displayed": 0,
+        "supported": 0,
+        "unsupported": 0,
+        "withheld_on_pick": 4,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 3,
+        "selection_failure": 0
+      }
+    },
+    "omit_one_recording": {
+      "pasta": {
+        "attempted": 13,
+        "matched_visible": 13,
+        "selected": 13,
+        "exact": 6,
+        "within_2s": 12,
+        "relevant": 8,
+        "displayed": 0,
+        "supported": 0,
+        "unsupported": 0,
+        "withheld_on_pick": 13,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 4,
+        "selection_failure": 0
+      },
+      "eggplant": {
+        "attempted": 8,
+        "matched_visible": 7,
+        "selected": 8,
+        "exact": 2,
+        "within_2s": 6,
+        "relevant": 3,
+        "displayed": 0,
+        "supported": 0,
+        "unsupported": 0,
+        "withheld_on_pick": 8,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 4,
+        "selection_failure": 0
+      },
+      "noodles": {
+        "attempted": 13,
+        "matched_visible": 12,
+        "selected": 13,
+        "exact": 8,
+        "within_2s": 12,
+        "relevant": 9,
+        "displayed": 0,
+        "supported": 0,
+        "unsupported": 0,
+        "withheld_on_pick": 13,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 2,
+        "selection_failure": 0
+      }
+    },
+    "cases": [
+      {
+        "recording": "pasta",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            1500,
+            5500
+          ]
+        ],
+        "choice": "B",
+        "at": 5250,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 1,
+        "reference": 6,
+        "targets": [
+          [
+            29000,
+            33000
+          ]
+        ],
+        "choice": "B",
+        "at": 30000,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 2,
+        "reference": 7,
+        "targets": [
+          [
+            39000,
+            41500
+          ]
+        ],
+        "choice": "B",
+        "at": 37125,
+        "distance_ms": 1875,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 3,
+        "reference": 8,
+        "targets": [],
+        "choice": "B",
+        "at": 43000,
+        "distance_ms": null,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "eggplant",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            15000,
+            17500
+          ]
+        ],
+        "choice": "B",
+        "at": 17000,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 1,
+        "reference": 1,
+        "targets": [
+          [
+            19000,
+            24500
+          ]
+        ],
+        "choice": "B",
+        "at": 24625,
+        "distance_ms": 126,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 2,
+        "reference": 2,
+        "targets": [
+          [
+            28500,
+            32500
+          ]
+        ],
+        "choice": "B",
+        "at": 30000,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 3,
+        "reference": 3,
+        "targets": [
+          [
+            32500,
+            34500
+          ]
+        ],
+        "choice": "B",
+        "at": 34000,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 4,
+        "reference": 7,
+        "targets": [
+          [
+            44000,
+            49000
+          ]
+        ],
+        "choice": "B",
+        "at": 46750,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 5,
+        "reference": 8,
+        "targets": [
+          [
+            49500,
+            52500
+          ]
+        ],
+        "choice": "B",
+        "at": 50375,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 6,
+        "reference": 9,
+        "targets": [
+          [
+            54500,
+            56500
+          ]
+        ],
+        "choice": "B",
+        "at": 54125,
+        "distance_ms": 375,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 7,
+        "reference": 12,
+        "targets": [
+          [
+            61000,
+            63500
+          ]
+        ],
+        "choice": "B",
+        "at": 61625,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 8,
+        "reference": 13,
+        "targets": [
+          [
+            63500,
+            65000
+          ]
+        ],
+        "choice": "B",
+        "at": 65875,
+        "distance_ms": 876,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            26000,
+            29000
+          ]
+        ],
+        "choice": "B",
+        "at": 30875,
+        "distance_ms": 1876,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "noodles",
+        "index": 1,
+        "reference": 7,
+        "targets": [
+          [
+            62000,
+            64750
+          ]
+        ],
+        "choice": "B",
+        "at": 60125,
+        "distance_ms": 1875,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 2,
+        "reference": 8,
+        "targets": [
+          [
+            62000,
+            64750
+          ]
+        ],
+        "choice": "B",
+        "at": 71000,
+        "distance_ms": 6251,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 3,
+        "reference": 10,
+        "targets": [
+          [
+            75500,
+            77500
+          ]
+        ],
+        "choice": "B",
+        "at": 77625,
+        "distance_ms": 126,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      }
+    ]
+  },
+  "first": {
+    "totals": {
+      "attempted": 17,
+      "matched_visible": 16,
+      "selected": 17,
+      "exact": 11,
+      "within_2s": 13,
+      "relevant": 10,
+      "displayed": 0,
+      "supported": 0,
+      "unsupported": 0,
+      "withheld_on_pick": 17,
+      "useful": 0,
+      "useful_exact": 0,
+      "abstained": 0,
+      "abstained_hidden": 0,
+      "abstained_no_relevant_candidate": 0,
+      "no_relevant_candidate": 5,
+      "selection_failure": 0
+    },
+    "per_recording": {
+      "pasta": {
+        "attempted": 4,
+        "matched_visible": 3,
+        "selected": 4,
+        "exact": 2,
+        "within_2s": 2,
+        "relevant": 2,
+        "displayed": 0,
+        "supported": 0,
+        "unsupported": 0,
+        "withheld_on_pick": 4,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 1,
+        "selection_failure": 0
+      },
+      "eggplant": {
+        "attempted": 9,
+        "matched_visible": 9,
+        "selected": 9,
+        "exact": 7,
+        "within_2s": 9,
+        "relevant": 7,
+        "displayed": 0,
+        "supported": 0,
+        "unsupported": 0,
+        "withheld_on_pick": 9,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 1,
+        "selection_failure": 0
+      },
+      "noodles": {
+        "attempted": 4,
+        "matched_visible": 4,
+        "selected": 4,
+        "exact": 2,
+        "within_2s": 2,
+        "relevant": 1,
+        "displayed": 0,
+        "supported": 0,
+        "unsupported": 0,
+        "withheld_on_pick": 4,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 3,
+        "selection_failure": 0
+      }
+    },
+    "omit_one_recording": {
+      "pasta": {
+        "attempted": 13,
+        "matched_visible": 13,
+        "selected": 13,
+        "exact": 9,
+        "within_2s": 11,
+        "relevant": 8,
+        "displayed": 0,
+        "supported": 0,
+        "unsupported": 0,
+        "withheld_on_pick": 13,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 4,
+        "selection_failure": 0
+      },
+      "eggplant": {
+        "attempted": 8,
+        "matched_visible": 7,
+        "selected": 8,
+        "exact": 4,
+        "within_2s": 4,
+        "relevant": 3,
+        "displayed": 0,
+        "supported": 0,
+        "unsupported": 0,
+        "withheld_on_pick": 8,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 4,
+        "selection_failure": 0
+      },
+      "noodles": {
+        "attempted": 13,
+        "matched_visible": 12,
+        "selected": 13,
+        "exact": 9,
+        "within_2s": 11,
+        "relevant": 9,
+        "displayed": 0,
+        "supported": 0,
+        "unsupported": 0,
+        "withheld_on_pick": 13,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 2,
+        "selection_failure": 0
+      }
+    },
+    "cases": [
+      {
+        "recording": "pasta",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            1500,
+            5500
+          ]
+        ],
+        "choice": "A",
+        "at": 2625,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 1,
+        "reference": 6,
+        "targets": [
+          [
+            29000,
+            33000
+          ]
+        ],
+        "choice": "A",
+        "at": 29375,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 2,
+        "reference": 7,
+        "targets": [
+          [
+            39000,
+            41500
+          ]
+        ],
+        "choice": "A",
+        "at": 34000,
+        "distance_ms": 5000,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 3,
+        "reference": 8,
+        "targets": [],
+        "choice": "A",
+        "at": 42000,
+        "distance_ms": null,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "eggplant",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            15000,
+            17500
+          ]
+        ],
+        "choice": "A",
+        "at": 15375,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 1,
+        "reference": 1,
+        "targets": [
+          [
+            19000,
+            24500
+          ]
+        ],
+        "choice": "A",
+        "at": 22125,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 2,
+        "reference": 2,
+        "targets": [
+          [
+            28500,
+            32500
+          ]
+        ],
+        "choice": "A",
+        "at": 29000,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 3,
+        "reference": 3,
+        "targets": [
+          [
+            32500,
+            34500
+          ]
+        ],
+        "choice": "A",
+        "at": 33250,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 4,
+        "reference": 7,
+        "targets": [
+          [
+            44000,
+            49000
+          ]
+        ],
+        "choice": "A",
+        "at": 45250,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 5,
+        "reference": 8,
+        "targets": [
+          [
+            49500,
+            52500
+          ]
+        ],
+        "choice": "A",
+        "at": 49875,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 6,
+        "reference": 9,
+        "targets": [
+          [
+            54500,
+            56500
+          ]
+        ],
+        "choice": "A",
+        "at": 53125,
+        "distance_ms": 1375,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 7,
+        "reference": 12,
+        "targets": [
+          [
+            61000,
+            63500
+          ]
+        ],
+        "choice": "A",
+        "at": 60875,
+        "distance_ms": 125,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 8,
+        "reference": 13,
+        "targets": [
+          [
+            63500,
+            65000
+          ]
+        ],
+        "choice": "A",
+        "at": 64625,
+        "distance_ms": 0,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            26000,
+            29000
+          ]
+        ],
+        "choice": "A",
+        "at": 28875,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "noodles",
+        "index": 1,
+        "reference": 7,
+        "targets": [
+          [
+            62000,
+            64750
+          ]
+        ],
+        "choice": "A",
+        "at": 59000,
+        "distance_ms": 3000,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 2,
+        "reference": 8,
+        "targets": [
+          [
+            62000,
+            64750
+          ]
+        ],
+        "choice": "A",
+        "at": 67750,
+        "distance_ms": 3001,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 3,
+        "reference": 10,
+        "targets": [
+          [
+            75500,
+            77500
+          ]
+        ],
+        "choice": "A",
+        "at": 75875,
+        "distance_ms": 0,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      }
+    ]
+  },
+  "classic-4b": {
+    "totals": {
+      "attempted": 17,
+      "matched_visible": 16,
+      "selected": 13,
+      "exact": 10,
+      "within_2s": 12,
+      "relevant": 10,
+      "displayed": 13,
+      "supported": 3,
+      "unsupported": 10,
+      "withheld_on_pick": 0,
+      "useful": 2,
+      "useful_exact": 2,
+      "abstained": 4,
+      "abstained_hidden": 1,
+      "abstained_no_relevant_candidate": 2,
+      "no_relevant_candidate": 5,
+      "selection_failure": 0
+    },
+    "per_recording": {
+      "pasta": {
+        "attempted": 4,
+        "matched_visible": 3,
+        "selected": 2,
+        "exact": 2,
+        "within_2s": 2,
+        "relevant": 2,
+        "displayed": 2,
+        "supported": 1,
+        "unsupported": 1,
+        "withheld_on_pick": 0,
+        "useful": 1,
+        "useful_exact": 1,
+        "abstained": 2,
+        "abstained_hidden": 1,
+        "abstained_no_relevant_candidate": 1,
+        "no_relevant_candidate": 1,
+        "selection_failure": 0
+      },
+      "eggplant": {
+        "attempted": 9,
+        "matched_visible": 9,
+        "selected": 9,
+        "exact": 7,
+        "within_2s": 9,
+        "relevant": 8,
+        "displayed": 9,
+        "supported": 2,
+        "unsupported": 7,
+        "withheld_on_pick": 0,
+        "useful": 1,
+        "useful_exact": 1,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 1,
+        "selection_failure": 0
+      },
+      "noodles": {
+        "attempted": 4,
+        "matched_visible": 4,
+        "selected": 2,
+        "exact": 1,
+        "within_2s": 1,
+        "relevant": 0,
+        "displayed": 2,
+        "supported": 0,
+        "unsupported": 2,
+        "withheld_on_pick": 0,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 2,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 1,
+        "no_relevant_candidate": 3,
+        "selection_failure": 0
+      }
+    },
+    "omit_one_recording": {
+      "pasta": {
+        "attempted": 13,
+        "matched_visible": 13,
+        "selected": 11,
+        "exact": 8,
+        "within_2s": 10,
+        "relevant": 8,
+        "displayed": 11,
+        "supported": 2,
+        "unsupported": 9,
+        "withheld_on_pick": 0,
+        "useful": 1,
+        "useful_exact": 1,
+        "abstained": 2,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 1,
+        "no_relevant_candidate": 4,
+        "selection_failure": 0
+      },
+      "eggplant": {
+        "attempted": 8,
+        "matched_visible": 7,
+        "selected": 4,
+        "exact": 3,
+        "within_2s": 3,
+        "relevant": 2,
+        "displayed": 4,
+        "supported": 1,
+        "unsupported": 3,
+        "withheld_on_pick": 0,
+        "useful": 1,
+        "useful_exact": 1,
+        "abstained": 4,
+        "abstained_hidden": 1,
+        "abstained_no_relevant_candidate": 2,
+        "no_relevant_candidate": 4,
+        "selection_failure": 0
+      },
+      "noodles": {
+        "attempted": 13,
+        "matched_visible": 12,
+        "selected": 11,
+        "exact": 9,
+        "within_2s": 11,
+        "relevant": 10,
+        "displayed": 11,
+        "supported": 3,
+        "unsupported": 8,
+        "withheld_on_pick": 0,
+        "useful": 2,
+        "useful_exact": 2,
+        "abstained": 2,
+        "abstained_hidden": 1,
+        "abstained_no_relevant_candidate": 1,
+        "no_relevant_candidate": 2,
+        "selection_failure": 0
+      }
+    },
+    "cases": [
+      {
+        "recording": "pasta",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            1500,
+            5500
+          ]
+        ],
+        "choice": "A",
+        "at": 2625,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "original-v1",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 1,
+        "reference": 6,
+        "targets": [
+          [
+            29000,
+            33000
+          ]
+        ],
+        "choice": "B",
+        "at": 30000,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "original-v1",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 2,
+        "reference": 7,
+        "targets": [
+          [
+            39000,
+            41500
+          ]
+        ],
+        "choice": "none",
+        "at": null,
+        "distance_ms": null,
+        "relevant": null,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 3,
+        "reference": 8,
+        "targets": [],
+        "choice": "none",
+        "at": null,
+        "distance_ms": null,
+        "relevant": null,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "eggplant",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            15000,
+            17500
+          ]
+        ],
+        "choice": "A",
+        "at": 15375,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "original-v1",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 1,
+        "reference": 1,
+        "targets": [
+          [
+            19000,
+            24500
+          ]
+        ],
+        "choice": "C",
+        "at": 25875,
+        "distance_ms": 1376,
+        "relevant": true,
+        "shown": "original-v1",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 2,
+        "reference": 2,
+        "targets": [
+          [
+            28500,
+            32500
+          ]
+        ],
+        "choice": "A",
+        "at": 29000,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "original-v1",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 3,
+        "reference": 3,
+        "targets": [
+          [
+            32500,
+            34500
+          ]
+        ],
+        "choice": "A",
+        "at": 33250,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "original-v1",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 4,
+        "reference": 7,
+        "targets": [
+          [
+            44000,
+            49000
+          ]
+        ],
+        "choice": "C",
+        "at": 47500,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "original-v1",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 5,
+        "reference": 8,
+        "targets": [
+          [
+            49500,
+            52500
+          ]
+        ],
+        "choice": "B",
+        "at": 50375,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "original-v1",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 6,
+        "reference": 9,
+        "targets": [
+          [
+            54500,
+            56500
+          ]
+        ],
+        "choice": "C",
+        "at": 54625,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "original-v1",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 7,
+        "reference": 12,
+        "targets": [
+          [
+            61000,
+            63500
+          ]
+        ],
+        "choice": "C",
+        "at": 62375,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "original-v1",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 8,
+        "reference": 13,
+        "targets": [
+          [
+            63500,
+            65000
+          ]
+        ],
+        "choice": "C",
+        "at": 66500,
+        "distance_ms": 1501,
+        "relevant": false,
+        "shown": "original-v1",
+        "phrase_supported": true,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            26000,
+            29000
+          ]
+        ],
+        "choice": "none",
+        "at": null,
+        "distance_ms": null,
+        "relevant": null,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "noodles",
+        "index": 1,
+        "reference": 7,
+        "targets": [
+          [
+            62000,
+            64750
+          ]
+        ],
+        "choice": "none",
+        "at": null,
+        "distance_ms": null,
+        "relevant": null,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 2,
+        "reference": 8,
+        "targets": [
+          [
+            62000,
+            64750
+          ]
+        ],
+        "choice": "A",
+        "at": 67750,
+        "distance_ms": 3001,
+        "relevant": false,
+        "shown": "original-v1",
+        "phrase_supported": false,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 3,
+        "reference": 10,
+        "targets": [
+          [
+            75500,
+            77500
+          ]
+        ],
+        "choice": "A",
+        "at": 75875,
+        "distance_ms": 0,
+        "relevant": false,
+        "shown": "original-v1",
+        "phrase_supported": false,
+        "visible_option": false
+      }
+    ]
+  },
+  "property-4b": {
+    "totals": {
+      "attempted": 17,
+      "matched_visible": 16,
+      "selected": 14,
+      "exact": 11,
+      "within_2s": 13,
+      "relevant": 11,
+      "displayed": 12,
+      "supported": 7,
+      "unsupported": 5,
+      "withheld_on_pick": 2,
+      "useful": 7,
+      "useful_exact": 6,
+      "abstained": 3,
+      "abstained_hidden": 1,
+      "abstained_no_relevant_candidate": 2,
+      "no_relevant_candidate": 5,
+      "selection_failure": 0
+    },
+    "per_recording": {
+      "pasta": {
+        "attempted": 4,
+        "matched_visible": 3,
+        "selected": 2,
+        "exact": 2,
+        "within_2s": 2,
+        "relevant": 2,
+        "displayed": 2,
+        "supported": 0,
+        "unsupported": 2,
+        "withheld_on_pick": 0,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 2,
+        "abstained_hidden": 1,
+        "abstained_no_relevant_candidate": 1,
+        "no_relevant_candidate": 1,
+        "selection_failure": 0
+      },
+      "eggplant": {
+        "attempted": 9,
+        "matched_visible": 9,
+        "selected": 9,
+        "exact": 8,
+        "within_2s": 9,
+        "relevant": 8,
+        "displayed": 8,
+        "supported": 7,
+        "unsupported": 1,
+        "withheld_on_pick": 1,
+        "useful": 7,
+        "useful_exact": 6,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 1,
+        "selection_failure": 0
+      },
+      "noodles": {
+        "attempted": 4,
+        "matched_visible": 4,
+        "selected": 3,
+        "exact": 1,
+        "within_2s": 2,
+        "relevant": 1,
+        "displayed": 2,
+        "supported": 0,
+        "unsupported": 2,
+        "withheld_on_pick": 1,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 1,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 1,
+        "no_relevant_candidate": 3,
+        "selection_failure": 0
+      }
+    },
+    "omit_one_recording": {
+      "pasta": {
+        "attempted": 13,
+        "matched_visible": 13,
+        "selected": 12,
+        "exact": 9,
+        "within_2s": 11,
+        "relevant": 9,
+        "displayed": 10,
+        "supported": 7,
+        "unsupported": 3,
+        "withheld_on_pick": 2,
+        "useful": 7,
+        "useful_exact": 6,
+        "abstained": 1,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 1,
+        "no_relevant_candidate": 4,
+        "selection_failure": 0
+      },
+      "eggplant": {
+        "attempted": 8,
+        "matched_visible": 7,
+        "selected": 5,
+        "exact": 3,
+        "within_2s": 4,
+        "relevant": 3,
+        "displayed": 4,
+        "supported": 0,
+        "unsupported": 4,
+        "withheld_on_pick": 1,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 3,
+        "abstained_hidden": 1,
+        "abstained_no_relevant_candidate": 2,
+        "no_relevant_candidate": 4,
+        "selection_failure": 0
+      },
+      "noodles": {
+        "attempted": 13,
+        "matched_visible": 12,
+        "selected": 11,
+        "exact": 10,
+        "within_2s": 11,
+        "relevant": 10,
+        "displayed": 10,
+        "supported": 7,
+        "unsupported": 3,
+        "withheld_on_pick": 1,
+        "useful": 7,
+        "useful_exact": 6,
+        "abstained": 2,
+        "abstained_hidden": 1,
+        "abstained_no_relevant_candidate": 1,
+        "no_relevant_candidate": 2,
+        "selection_failure": 0
+      }
+    },
+    "cases": [
+      {
+        "recording": "pasta",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            1500,
+            5500
+          ]
+        ],
+        "choice": "B",
+        "at": 5250,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "contact",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 1,
+        "reference": 6,
+        "targets": [
+          [
+            29000,
+            33000
+          ]
+        ],
+        "choice": "B",
+        "at": 30000,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "contact",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 2,
+        "reference": 7,
+        "targets": [
+          [
+            39000,
+            41500
+          ]
+        ],
+        "choice": "none",
+        "at": null,
+        "distance_ms": null,
+        "relevant": null,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 3,
+        "reference": 8,
+        "targets": [],
+        "choice": "none",
+        "at": null,
+        "distance_ms": null,
+        "relevant": null,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "eggplant",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            15000,
+            17500
+          ]
+        ],
+        "choice": "A",
+        "at": 15375,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "stream",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 1,
+        "reference": 1,
+        "targets": [
+          [
+            19000,
+            24500
+          ]
+        ],
+        "choice": "C",
+        "at": 25875,
+        "distance_ms": 1376,
+        "relevant": true,
+        "shown": "pieces",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 2,
+        "reference": 2,
+        "targets": [
+          [
+            28500,
+            32500
+          ]
+        ],
+        "choice": "A",
+        "at": 29000,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "contact",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 3,
+        "reference": 3,
+        "targets": [
+          [
+            32500,
+            34500
+          ]
+        ],
+        "choice": "C",
+        "at": 34250,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "contact",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 4,
+        "reference": 7,
+        "targets": [
+          [
+            44000,
+            49000
+          ]
+        ],
+        "choice": "B",
+        "at": 46750,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "contact",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 5,
+        "reference": 8,
+        "targets": [
+          [
+            49500,
+            52500
+          ]
+        ],
+        "choice": "B",
+        "at": 50375,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "stream",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 6,
+        "reference": 9,
+        "targets": [
+          [
+            54500,
+            56500
+          ]
+        ],
+        "choice": "C",
+        "at": 54625,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "lid",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 7,
+        "reference": 12,
+        "targets": [
+          [
+            61000,
+            63500
+          ]
+        ],
+        "choice": "C",
+        "at": 62375,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "stream",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 8,
+        "reference": 13,
+        "targets": [
+          [
+            63500,
+            65000
+          ]
+        ],
+        "choice": "A",
+        "at": 64625,
+        "distance_ms": 0,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            26000,
+            29000
+          ]
+        ],
+        "choice": "A",
+        "at": 28875,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "pool",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "noodles",
+        "index": 1,
+        "reference": 7,
+        "targets": [
+          [
+            62000,
+            64750
+          ]
+        ],
+        "choice": "none",
+        "at": null,
+        "distance_ms": null,
+        "relevant": null,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 2,
+        "reference": 8,
+        "targets": [
+          [
+            62000,
+            64750
+          ]
+        ],
+        "choice": "A",
+        "at": 67750,
+        "distance_ms": 3001,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 3,
+        "reference": 10,
+        "targets": [
+          [
+            75500,
+            77500
+          ]
+        ],
+        "choice": "B",
+        "at": 77625,
+        "distance_ms": 126,
+        "relevant": false,
+        "shown": "contact",
+        "phrase_supported": false,
+        "visible_option": false
+      }
+    ],
+    "execution": {
+      "sha256": "be6c8eb80ca57fb1b8a78c73692445c7138e99e8762b4cf89ed027dbb9bf4bf0",
+      "attempts": 29,
+      "errors": 0,
+      "input_tokens": 72626,
+      "output_tokens": 414,
+      "sdk_ms": 55922,
+      "median_turn_ms": 2063
+    }
+  },
+  "property-4b-verified": {
+    "totals": {
+      "attempted": 17,
+      "matched_visible": 16,
+      "selected": 14,
+      "exact": 11,
+      "within_2s": 13,
+      "relevant": 11,
+      "displayed": 10,
+      "supported": 7,
+      "unsupported": 3,
+      "withheld_on_pick": 4,
+      "useful": 7,
+      "useful_exact": 6,
+      "abstained": 3,
+      "abstained_hidden": 1,
+      "abstained_no_relevant_candidate": 2,
+      "no_relevant_candidate": 5,
+      "selection_failure": 0
+    },
+    "per_recording": {
+      "pasta": {
+        "attempted": 4,
+        "matched_visible": 3,
+        "selected": 2,
+        "exact": 2,
+        "within_2s": 2,
+        "relevant": 2,
+        "displayed": 2,
+        "supported": 0,
+        "unsupported": 2,
+        "withheld_on_pick": 0,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 2,
+        "abstained_hidden": 1,
+        "abstained_no_relevant_candidate": 1,
+        "no_relevant_candidate": 1,
+        "selection_failure": 0
+      },
+      "eggplant": {
+        "attempted": 9,
+        "matched_visible": 9,
+        "selected": 9,
+        "exact": 8,
+        "within_2s": 9,
+        "relevant": 8,
+        "displayed": 7,
+        "supported": 7,
+        "unsupported": 0,
+        "withheld_on_pick": 2,
+        "useful": 7,
+        "useful_exact": 6,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 1,
+        "selection_failure": 0
+      },
+      "noodles": {
+        "attempted": 4,
+        "matched_visible": 4,
+        "selected": 3,
+        "exact": 1,
+        "within_2s": 2,
+        "relevant": 1,
+        "displayed": 1,
+        "supported": 0,
+        "unsupported": 1,
+        "withheld_on_pick": 2,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 1,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 1,
+        "no_relevant_candidate": 3,
+        "selection_failure": 0
+      }
+    },
+    "omit_one_recording": {
+      "pasta": {
+        "attempted": 13,
+        "matched_visible": 13,
+        "selected": 12,
+        "exact": 9,
+        "within_2s": 11,
+        "relevant": 9,
+        "displayed": 8,
+        "supported": 7,
+        "unsupported": 1,
+        "withheld_on_pick": 4,
+        "useful": 7,
+        "useful_exact": 6,
+        "abstained": 1,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 1,
+        "no_relevant_candidate": 4,
+        "selection_failure": 0
+      },
+      "eggplant": {
+        "attempted": 8,
+        "matched_visible": 7,
+        "selected": 5,
+        "exact": 3,
+        "within_2s": 4,
+        "relevant": 3,
+        "displayed": 3,
+        "supported": 0,
+        "unsupported": 3,
+        "withheld_on_pick": 2,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 3,
+        "abstained_hidden": 1,
+        "abstained_no_relevant_candidate": 2,
+        "no_relevant_candidate": 4,
+        "selection_failure": 0
+      },
+      "noodles": {
+        "attempted": 13,
+        "matched_visible": 12,
+        "selected": 11,
+        "exact": 10,
+        "within_2s": 11,
+        "relevant": 10,
+        "displayed": 9,
+        "supported": 7,
+        "unsupported": 2,
+        "withheld_on_pick": 2,
+        "useful": 7,
+        "useful_exact": 6,
+        "abstained": 2,
+        "abstained_hidden": 1,
+        "abstained_no_relevant_candidate": 1,
+        "no_relevant_candidate": 2,
+        "selection_failure": 0
+      }
+    },
+    "cases": [
+      {
+        "recording": "pasta",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            1500,
+            5500
+          ]
+        ],
+        "choice": "B",
+        "at": 5250,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "contact",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 1,
+        "reference": 6,
+        "targets": [
+          [
+            29000,
+            33000
+          ]
+        ],
+        "choice": "B",
+        "at": 30000,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "contact",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 2,
+        "reference": 7,
+        "targets": [
+          [
+            39000,
+            41500
+          ]
+        ],
+        "choice": "none",
+        "at": null,
+        "distance_ms": null,
+        "relevant": null,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 3,
+        "reference": 8,
+        "targets": [],
+        "choice": "none",
+        "at": null,
+        "distance_ms": null,
+        "relevant": null,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "eggplant",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            15000,
+            17500
+          ]
+        ],
+        "choice": "A",
+        "at": 15375,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "stream",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 1,
+        "reference": 1,
+        "targets": [
+          [
+            19000,
+            24500
+          ]
+        ],
+        "choice": "C",
+        "at": 25875,
+        "distance_ms": 1376,
+        "relevant": true,
+        "shown": "pieces",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 2,
+        "reference": 2,
+        "targets": [
+          [
+            28500,
+            32500
+          ]
+        ],
+        "choice": "A",
+        "at": 29000,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "contact",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 3,
+        "reference": 3,
+        "targets": [
+          [
+            32500,
+            34500
+          ]
+        ],
+        "choice": "C",
+        "at": 34250,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 4,
+        "reference": 7,
+        "targets": [
+          [
+            44000,
+            49000
+          ]
+        ],
+        "choice": "B",
+        "at": 46750,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "contact",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 5,
+        "reference": 8,
+        "targets": [
+          [
+            49500,
+            52500
+          ]
+        ],
+        "choice": "B",
+        "at": 50375,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "stream",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 6,
+        "reference": 9,
+        "targets": [
+          [
+            54500,
+            56500
+          ]
+        ],
+        "choice": "C",
+        "at": 54625,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "lid",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 7,
+        "reference": 12,
+        "targets": [
+          [
+            61000,
+            63500
+          ]
+        ],
+        "choice": "C",
+        "at": 62375,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "stream",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 8,
+        "reference": 13,
+        "targets": [
+          [
+            63500,
+            65000
+          ]
+        ],
+        "choice": "A",
+        "at": 64625,
+        "distance_ms": 0,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            26000,
+            29000
+          ]
+        ],
+        "choice": "A",
+        "at": 28875,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "noodles",
+        "index": 1,
+        "reference": 7,
+        "targets": [
+          [
+            62000,
+            64750
+          ]
+        ],
+        "choice": "none",
+        "at": null,
+        "distance_ms": null,
+        "relevant": null,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 2,
+        "reference": 8,
+        "targets": [
+          [
+            62000,
+            64750
+          ]
+        ],
+        "choice": "A",
+        "at": 67750,
+        "distance_ms": 3001,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 3,
+        "reference": 10,
+        "targets": [
+          [
+            75500,
+            77500
+          ]
+        ],
+        "choice": "B",
+        "at": 77625,
+        "distance_ms": 126,
+        "relevant": false,
+        "shown": "contact",
+        "phrase_supported": false,
+        "visible_option": false
+      }
+    ]
+  },
+  "property-8b": {
+    "totals": {
+      "attempted": 17,
+      "matched_visible": 16,
+      "selected": 14,
+      "exact": 9,
+      "within_2s": 13,
+      "relevant": 12,
+      "displayed": 14,
+      "supported": 9,
+      "unsupported": 5,
+      "withheld_on_pick": 0,
+      "useful": 9,
+      "useful_exact": 7,
+      "abstained": 3,
+      "abstained_hidden": 1,
+      "abstained_no_relevant_candidate": 3,
+      "no_relevant_candidate": 5,
+      "selection_failure": 0
+    },
+    "per_recording": {
+      "pasta": {
+        "attempted": 4,
+        "matched_visible": 3,
+        "selected": 3,
+        "exact": 2,
+        "within_2s": 3,
+        "relevant": 3,
+        "displayed": 3,
+        "supported": 1,
+        "unsupported": 2,
+        "withheld_on_pick": 0,
+        "useful": 1,
+        "useful_exact": 1,
+        "abstained": 1,
+        "abstained_hidden": 1,
+        "abstained_no_relevant_candidate": 1,
+        "no_relevant_candidate": 1,
+        "selection_failure": 0
+      },
+      "eggplant": {
+        "attempted": 9,
+        "matched_visible": 9,
+        "selected": 9,
+        "exact": 7,
+        "within_2s": 9,
+        "relevant": 8,
+        "displayed": 9,
+        "supported": 7,
+        "unsupported": 2,
+        "withheld_on_pick": 0,
+        "useful": 7,
+        "useful_exact": 6,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 1,
+        "selection_failure": 0
+      },
+      "noodles": {
+        "attempted": 4,
+        "matched_visible": 4,
+        "selected": 2,
+        "exact": 0,
+        "within_2s": 1,
+        "relevant": 1,
+        "displayed": 2,
+        "supported": 1,
+        "unsupported": 1,
+        "withheld_on_pick": 0,
+        "useful": 1,
+        "useful_exact": 0,
+        "abstained": 2,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 2,
+        "no_relevant_candidate": 3,
+        "selection_failure": 0
+      }
+    },
+    "omit_one_recording": {
+      "pasta": {
+        "attempted": 13,
+        "matched_visible": 13,
+        "selected": 11,
+        "exact": 7,
+        "within_2s": 10,
+        "relevant": 9,
+        "displayed": 11,
+        "supported": 8,
+        "unsupported": 3,
+        "withheld_on_pick": 0,
+        "useful": 8,
+        "useful_exact": 6,
+        "abstained": 2,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 2,
+        "no_relevant_candidate": 4,
+        "selection_failure": 0
+      },
+      "eggplant": {
+        "attempted": 8,
+        "matched_visible": 7,
+        "selected": 5,
+        "exact": 2,
+        "within_2s": 4,
+        "relevant": 4,
+        "displayed": 5,
+        "supported": 2,
+        "unsupported": 3,
+        "withheld_on_pick": 0,
+        "useful": 2,
+        "useful_exact": 1,
+        "abstained": 3,
+        "abstained_hidden": 1,
+        "abstained_no_relevant_candidate": 3,
+        "no_relevant_candidate": 4,
+        "selection_failure": 0
+      },
+      "noodles": {
+        "attempted": 13,
+        "matched_visible": 12,
+        "selected": 12,
+        "exact": 9,
+        "within_2s": 12,
+        "relevant": 11,
+        "displayed": 12,
+        "supported": 8,
+        "unsupported": 4,
+        "withheld_on_pick": 0,
+        "useful": 8,
+        "useful_exact": 7,
+        "abstained": 1,
+        "abstained_hidden": 1,
+        "abstained_no_relevant_candidate": 1,
+        "no_relevant_candidate": 2,
+        "selection_failure": 0
+      }
+    },
+    "cases": [
+      {
+        "recording": "pasta",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            1500,
+            5500
+          ]
+        ],
+        "choice": "C",
+        "at": 6500,
+        "distance_ms": 1001,
+        "relevant": true,
+        "shown": "pool",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 1,
+        "reference": 6,
+        "targets": [
+          [
+            29000,
+            33000
+          ]
+        ],
+        "choice": "C",
+        "at": 30625,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "contact",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 2,
+        "reference": 7,
+        "targets": [
+          [
+            39000,
+            41500
+          ]
+        ],
+        "choice": "C",
+        "at": 40375,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "mound",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 3,
+        "reference": 8,
+        "targets": [],
+        "choice": "none",
+        "at": null,
+        "distance_ms": null,
+        "relevant": null,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "eggplant",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            15000,
+            17500
+          ]
+        ],
+        "choice": "A",
+        "at": 15375,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "stream",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 1,
+        "reference": 1,
+        "targets": [
+          [
+            19000,
+            24500
+          ]
+        ],
+        "choice": "C",
+        "at": 25875,
+        "distance_ms": 1376,
+        "relevant": true,
+        "shown": "pieces",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 2,
+        "reference": 2,
+        "targets": [
+          [
+            28500,
+            32500
+          ]
+        ],
+        "choice": "A",
+        "at": 29000,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "contact",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 3,
+        "reference": 3,
+        "targets": [
+          [
+            32500,
+            34500
+          ]
+        ],
+        "choice": "C",
+        "at": 34250,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "contact",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 4,
+        "reference": 7,
+        "targets": [
+          [
+            44000,
+            49000
+          ]
+        ],
+        "choice": "C",
+        "at": 47500,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "contact",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 5,
+        "reference": 8,
+        "targets": [
+          [
+            49500,
+            52500
+          ]
+        ],
+        "choice": "A",
+        "at": 49875,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "stream",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 6,
+        "reference": 9,
+        "targets": [
+          [
+            54500,
+            56500
+          ]
+        ],
+        "choice": "C",
+        "at": 54625,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "lid",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 7,
+        "reference": 12,
+        "targets": [
+          [
+            61000,
+            63500
+          ]
+        ],
+        "choice": "C",
+        "at": 62375,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "stream",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 8,
+        "reference": 13,
+        "targets": [
+          [
+            63500,
+            65000
+          ]
+        ],
+        "choice": "C",
+        "at": 66500,
+        "distance_ms": 1501,
+        "relevant": false,
+        "shown": "trail",
+        "phrase_supported": false,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            26000,
+            29000
+          ]
+        ],
+        "choice": "C",
+        "at": 31875,
+        "distance_ms": 2876,
+        "relevant": true,
+        "shown": "packet",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "noodles",
+        "index": 1,
+        "reference": 7,
+        "targets": [
+          [
+            62000,
+            64750
+          ]
+        ],
+        "choice": "none",
+        "at": null,
+        "distance_ms": null,
+        "relevant": null,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 2,
+        "reference": 8,
+        "targets": [
+          [
+            62000,
+            64750
+          ]
+        ],
+        "choice": "none",
+        "at": null,
+        "distance_ms": null,
+        "relevant": null,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 3,
+        "reference": 10,
+        "targets": [
+          [
+            75500,
+            77500
+          ]
+        ],
+        "choice": "C",
+        "at": 78500,
+        "distance_ms": 1001,
+        "relevant": false,
+        "shown": "contact",
+        "phrase_supported": false,
+        "visible_option": false
+      }
+    ],
+    "execution": {
+      "sha256": "9c7966c1193fa8c671d5b85236442ce2889ebac1dc79bcba1a509b26ef8c5e91",
+      "attempts": 31,
+      "errors": 0,
+      "input_tokens": 74937,
+      "output_tokens": 429,
+      "sdk_ms": 108664,
+      "median_turn_ms": 3889
+    }
+  },
+  "property-8b-verified": {
+    "totals": {
+      "attempted": 17,
+      "matched_visible": 16,
+      "selected": 14,
+      "exact": 9,
+      "within_2s": 13,
+      "relevant": 12,
+      "displayed": 11,
+      "supported": 8,
+      "unsupported": 3,
+      "withheld_on_pick": 3,
+      "useful": 8,
+      "useful_exact": 6,
+      "abstained": 3,
+      "abstained_hidden": 1,
+      "abstained_no_relevant_candidate": 3,
+      "no_relevant_candidate": 5,
+      "selection_failure": 0
+    },
+    "per_recording": {
+      "pasta": {
+        "attempted": 4,
+        "matched_visible": 3,
+        "selected": 3,
+        "exact": 2,
+        "within_2s": 3,
+        "relevant": 3,
+        "displayed": 2,
+        "supported": 0,
+        "unsupported": 2,
+        "withheld_on_pick": 1,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 1,
+        "abstained_hidden": 1,
+        "abstained_no_relevant_candidate": 1,
+        "no_relevant_candidate": 1,
+        "selection_failure": 0
+      },
+      "eggplant": {
+        "attempted": 9,
+        "matched_visible": 9,
+        "selected": 9,
+        "exact": 7,
+        "within_2s": 9,
+        "relevant": 8,
+        "displayed": 7,
+        "supported": 7,
+        "unsupported": 0,
+        "withheld_on_pick": 2,
+        "useful": 7,
+        "useful_exact": 6,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 1,
+        "selection_failure": 0
+      },
+      "noodles": {
+        "attempted": 4,
+        "matched_visible": 4,
+        "selected": 2,
+        "exact": 0,
+        "within_2s": 1,
+        "relevant": 1,
+        "displayed": 2,
+        "supported": 1,
+        "unsupported": 1,
+        "withheld_on_pick": 0,
+        "useful": 1,
+        "useful_exact": 0,
+        "abstained": 2,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 2,
+        "no_relevant_candidate": 3,
+        "selection_failure": 0
+      }
+    },
+    "omit_one_recording": {
+      "pasta": {
+        "attempted": 13,
+        "matched_visible": 13,
+        "selected": 11,
+        "exact": 7,
+        "within_2s": 10,
+        "relevant": 9,
+        "displayed": 9,
+        "supported": 8,
+        "unsupported": 1,
+        "withheld_on_pick": 2,
+        "useful": 8,
+        "useful_exact": 6,
+        "abstained": 2,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 2,
+        "no_relevant_candidate": 4,
+        "selection_failure": 0
+      },
+      "eggplant": {
+        "attempted": 8,
+        "matched_visible": 7,
+        "selected": 5,
+        "exact": 2,
+        "within_2s": 4,
+        "relevant": 4,
+        "displayed": 4,
+        "supported": 1,
+        "unsupported": 3,
+        "withheld_on_pick": 1,
+        "useful": 1,
+        "useful_exact": 0,
+        "abstained": 3,
+        "abstained_hidden": 1,
+        "abstained_no_relevant_candidate": 3,
+        "no_relevant_candidate": 4,
+        "selection_failure": 0
+      },
+      "noodles": {
+        "attempted": 13,
+        "matched_visible": 12,
+        "selected": 12,
+        "exact": 9,
+        "within_2s": 12,
+        "relevant": 11,
+        "displayed": 9,
+        "supported": 7,
+        "unsupported": 2,
+        "withheld_on_pick": 3,
+        "useful": 7,
+        "useful_exact": 6,
+        "abstained": 1,
+        "abstained_hidden": 1,
+        "abstained_no_relevant_candidate": 1,
+        "no_relevant_candidate": 2,
+        "selection_failure": 0
+      }
+    },
+    "cases": [
+      {
+        "recording": "pasta",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            1500,
+            5500
+          ]
+        ],
+        "choice": "C",
+        "at": 6500,
+        "distance_ms": 1001,
+        "relevant": true,
+        "shown": "pool",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 1,
+        "reference": 6,
+        "targets": [
+          [
+            29000,
+            33000
+          ]
+        ],
+        "choice": "C",
+        "at": 30625,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "contact",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 2,
+        "reference": 7,
+        "targets": [
+          [
+            39000,
+            41500
+          ]
+        ],
+        "choice": "C",
+        "at": 40375,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 3,
+        "reference": 8,
+        "targets": [],
+        "choice": "none",
+        "at": null,
+        "distance_ms": null,
+        "relevant": null,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "eggplant",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            15000,
+            17500
+          ]
+        ],
+        "choice": "A",
+        "at": 15375,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "stream",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 1,
+        "reference": 1,
+        "targets": [
+          [
+            19000,
+            24500
+          ]
+        ],
+        "choice": "C",
+        "at": 25875,
+        "distance_ms": 1376,
+        "relevant": true,
+        "shown": "pieces",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 2,
+        "reference": 2,
+        "targets": [
+          [
+            28500,
+            32500
+          ]
+        ],
+        "choice": "A",
+        "at": 29000,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "contact",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 3,
+        "reference": 3,
+        "targets": [
+          [
+            32500,
+            34500
+          ]
+        ],
+        "choice": "C",
+        "at": 34250,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 4,
+        "reference": 7,
+        "targets": [
+          [
+            44000,
+            49000
+          ]
+        ],
+        "choice": "C",
+        "at": 47500,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "contact",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 5,
+        "reference": 8,
+        "targets": [
+          [
+            49500,
+            52500
+          ]
+        ],
+        "choice": "A",
+        "at": 49875,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "stream",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 6,
+        "reference": 9,
+        "targets": [
+          [
+            54500,
+            56500
+          ]
+        ],
+        "choice": "C",
+        "at": 54625,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "lid",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 7,
+        "reference": 12,
+        "targets": [
+          [
+            61000,
+            63500
+          ]
+        ],
+        "choice": "C",
+        "at": 62375,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "stream",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 8,
+        "reference": 13,
+        "targets": [
+          [
+            63500,
+            65000
+          ]
+        ],
+        "choice": "C",
+        "at": 66500,
+        "distance_ms": 1501,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            26000,
+            29000
+          ]
+        ],
+        "choice": "C",
+        "at": 31875,
+        "distance_ms": 2876,
+        "relevant": true,
+        "shown": "packet",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "noodles",
+        "index": 1,
+        "reference": 7,
+        "targets": [
+          [
+            62000,
+            64750
+          ]
+        ],
+        "choice": "none",
+        "at": null,
+        "distance_ms": null,
+        "relevant": null,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 2,
+        "reference": 8,
+        "targets": [
+          [
+            62000,
+            64750
+          ]
+        ],
+        "choice": "none",
+        "at": null,
+        "distance_ms": null,
+        "relevant": null,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 3,
+        "reference": 10,
+        "targets": [
+          [
+            75500,
+            77500
+          ]
+        ],
+        "choice": "C",
+        "at": 78500,
+        "distance_ms": 1001,
+        "relevant": false,
+        "shown": "contact",
+        "phrase_supported": false,
+        "visible_option": false
+      }
+    ]
+  },
+  "classic-8b": {
+    "totals": {
+      "attempted": 17,
+      "matched_visible": 16,
+      "selected": 15,
+      "exact": 10,
+      "within_2s": 14,
+      "relevant": 12,
+      "displayed": 15,
+      "supported": 1,
+      "unsupported": 14,
+      "withheld_on_pick": 0,
+      "useful": 1,
+      "useful_exact": 1,
+      "abstained": 2,
+      "abstained_hidden": 1,
+      "abstained_no_relevant_candidate": 2,
+      "no_relevant_candidate": 5,
+      "selection_failure": 0
+    },
+    "per_recording": {
+      "pasta": {
+        "attempted": 4,
+        "matched_visible": 3,
+        "selected": 3,
+        "exact": 2,
+        "within_2s": 3,
+        "relevant": 3,
+        "displayed": 3,
+        "supported": 0,
+        "unsupported": 3,
+        "withheld_on_pick": 0,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 1,
+        "abstained_hidden": 1,
+        "abstained_no_relevant_candidate": 1,
+        "no_relevant_candidate": 1,
+        "selection_failure": 0
+      },
+      "eggplant": {
+        "attempted": 9,
+        "matched_visible": 9,
+        "selected": 9,
+        "exact": 7,
+        "within_2s": 9,
+        "relevant": 8,
+        "displayed": 9,
+        "supported": 1,
+        "unsupported": 8,
+        "withheld_on_pick": 0,
+        "useful": 1,
+        "useful_exact": 1,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 1,
+        "selection_failure": 0
+      },
+      "noodles": {
+        "attempted": 4,
+        "matched_visible": 4,
+        "selected": 3,
+        "exact": 1,
+        "within_2s": 2,
+        "relevant": 1,
+        "displayed": 3,
+        "supported": 0,
+        "unsupported": 3,
+        "withheld_on_pick": 0,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 1,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 1,
+        "no_relevant_candidate": 3,
+        "selection_failure": 0
+      }
+    },
+    "omit_one_recording": {
+      "pasta": {
+        "attempted": 13,
+        "matched_visible": 13,
+        "selected": 12,
+        "exact": 8,
+        "within_2s": 11,
+        "relevant": 9,
+        "displayed": 12,
+        "supported": 1,
+        "unsupported": 11,
+        "withheld_on_pick": 0,
+        "useful": 1,
+        "useful_exact": 1,
+        "abstained": 1,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 1,
+        "no_relevant_candidate": 4,
+        "selection_failure": 0
+      },
+      "eggplant": {
+        "attempted": 8,
+        "matched_visible": 7,
+        "selected": 6,
+        "exact": 3,
+        "within_2s": 5,
+        "relevant": 4,
+        "displayed": 6,
+        "supported": 0,
+        "unsupported": 6,
+        "withheld_on_pick": 0,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 2,
+        "abstained_hidden": 1,
+        "abstained_no_relevant_candidate": 2,
+        "no_relevant_candidate": 4,
+        "selection_failure": 0
+      },
+      "noodles": {
+        "attempted": 13,
+        "matched_visible": 12,
+        "selected": 12,
+        "exact": 9,
+        "within_2s": 12,
+        "relevant": 11,
+        "displayed": 12,
+        "supported": 1,
+        "unsupported": 11,
+        "withheld_on_pick": 0,
+        "useful": 1,
+        "useful_exact": 1,
+        "abstained": 1,
+        "abstained_hidden": 1,
+        "abstained_no_relevant_candidate": 1,
+        "no_relevant_candidate": 2,
+        "selection_failure": 0
+      }
+    },
+    "cases": [
+      {
+        "recording": "pasta",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            1500,
+            5500
+          ]
+        ],
+        "choice": "C",
+        "at": 6500,
+        "distance_ms": 1001,
+        "relevant": true,
+        "shown": "Bubbles cover the surface.",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 1,
+        "reference": 6,
+        "targets": [
+          [
+            29000,
+            33000
+          ]
+        ],
+        "choice": "C",
+        "at": 30625,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "A spoon is in the mixture.",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 2,
+        "reference": 7,
+        "targets": [
+          [
+            39000,
+            41500
+          ]
+        ],
+        "choice": "C",
+        "at": 40375,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "Bubbles cover the surface.",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 3,
+        "reference": 8,
+        "targets": [],
+        "choice": "none",
+        "at": null,
+        "distance_ms": null,
+        "relevant": null,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "eggplant",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            15000,
+            17500
+          ]
+        ],
+        "choice": "A",
+        "at": 15375,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "A stream of liquid enters the pot.",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 1,
+        "reference": 1,
+        "targets": [
+          [
+            19000,
+            24500
+          ]
+        ],
+        "choice": "C",
+        "at": 25875,
+        "distance_ms": 1376,
+        "relevant": true,
+        "shown": "A mound of pudding sits in a dish.",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 2,
+        "reference": 2,
+        "targets": [
+          [
+            28500,
+            32500
+          ]
+        ],
+        "choice": "A",
+        "at": 29000,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "Browned pieces are visible in the pan.",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 3,
+        "reference": 3,
+        "targets": [
+          [
+            32500,
+            34500
+          ]
+        ],
+        "choice": "B",
+        "at": 34000,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "Browned pieces are visible in the pan.",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 4,
+        "reference": 7,
+        "targets": [
+          [
+            44000,
+            49000
+          ]
+        ],
+        "choice": "C",
+        "at": 47500,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "A spoon is in the mixture.",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 5,
+        "reference": 8,
+        "targets": [
+          [
+            49500,
+            52500
+          ]
+        ],
+        "choice": "A",
+        "at": 49875,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "A stream of liquid enters the pot.",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 6,
+        "reference": 9,
+        "targets": [
+          [
+            54500,
+            56500
+          ]
+        ],
+        "choice": "C",
+        "at": 54625,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "A container is held over the pot.",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 7,
+        "reference": 12,
+        "targets": [
+          [
+            61000,
+            63500
+          ]
+        ],
+        "choice": "C",
+        "at": 62375,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "A stream of liquid enters the pot.",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 8,
+        "reference": 13,
+        "targets": [
+          [
+            63500,
+            65000
+          ]
+        ],
+        "choice": "B",
+        "at": 65875,
+        "distance_ms": 876,
+        "relevant": false,
+        "shown": "A spoon is in the mixture.",
+        "phrase_supported": false,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            26000,
+            29000
+          ]
+        ],
+        "choice": "A",
+        "at": 28875,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "A container is held over the pot.",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "noodles",
+        "index": 1,
+        "reference": 7,
+        "targets": [
+          [
+            62000,
+            64750
+          ]
+        ],
+        "choice": "none",
+        "at": null,
+        "distance_ms": null,
+        "relevant": null,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 2,
+        "reference": 8,
+        "targets": [
+          [
+            62000,
+            64750
+          ]
+        ],
+        "choice": "A",
+        "at": 67750,
+        "distance_ms": 3001,
+        "relevant": false,
+        "shown": "A spoon holds a mound of grains.",
+        "phrase_supported": false,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 3,
+        "reference": 10,
+        "targets": [
+          [
+            75500,
+            77500
+          ]
+        ],
+        "choice": "C",
+        "at": 78500,
+        "distance_ms": 1001,
+        "relevant": false,
+        "shown": "A spoon is in the mixture.",
+        "phrase_supported": false,
+        "visible_option": false
+      }
+    ],
+    "execution": {
+      "sha256": "dd80ec15666835d5c46d5463355516d2203e881ca9b3bbcf44cd25c404546ef9",
+      "attempts": 17,
+      "errors": 0,
+      "input_tokens": 58284,
+      "output_tokens": 619,
+      "sdk_ms": 84277,
+      "median_turn_ms": 4909
+    }
+  }
+}

@@ -1,0 +1,631 @@
+{
+  "lock": "2111716991cdac24beccd0fb0851895dbb8b5aef7e42a2ab170fc8dab84d8787",
+  "records": [
+    {
+      "receipt": {
+        "key": "a45f0055762597196393b12a5503a240ec1ad4d34bceb0514da9721b701e6d3d",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "inventory",
+        "config": "6830a9971759e6987f1309a9945f28a95cef7f842c650d6bab9f9209b044125b",
+        "turn": {
+          "started": "2026-12-19T04:27:00.407+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "2379982dd8f2bd54ae3a55413d605ca19621cd229bb0d7c1183da39383a5c259",
+          "image_sha256": [
+            "13b6d79229013d989cc4af0c51b6acd77a6cd34a91a08f8062566c65a66fd820"
+          ],
+          "raw_sha256": "1dd4896ed5ab8884edfeb4afa3a5e4e610ecf8e249ab628a8677ef216641585c",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1339,
+          "output_tokens": 16,
+          "elapsed_ms": 9903
+        },
+        "status": "ok",
+        "receipt_sha256": "2946756960baf37542640972cc459205ecce20af57c1dc2967fd0993cc49a3fa"
+      },
+      "result": {
+        "features": [
+          "pieces",
+          "foam",
+          "streaks"
+        ]
+      }
+    },
+    {
+      "receipt": {
+        "key": "af8b83e03f54700b4a7517aea51ba335b472cbe36b6d8e5c87791409b14dd907",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "inventory",
+        "config": "6830a9971759e6987f1309a9945f28a95cef7f842c650d6bab9f9209b044125b",
+        "turn": {
+          "started": "2026-12-19T04:27:10.344+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "2379982dd8f2bd54ae3a55413d605ca19621cd229bb0d7c1183da39383a5c259",
+          "image_sha256": [
+            "15d38adc1b824328efa61a901b6c5ea7b76e1481e4cca8d7a0a7bc274dcefa57"
+          ],
+          "raw_sha256": "acaa808168729c19c7edf6e8a0f607c57785698988ad9a2e40c67791a1fd9acc",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1339,
+          "output_tokens": 8,
+          "elapsed_ms": 688
+        },
+        "status": "ok",
+        "receipt_sha256": "460b14245b2694b416f51436cd21177eeb0962bf3c20fcfd6938330848968ed2"
+      },
+      "result": {
+        "features": []
+      }
+    },
+    {
+      "receipt": {
+        "key": "fec7403b471f23c72b41e8db3832a63f6d8f52271cae62417e2023c592501e1d",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "inventory",
+        "config": "6830a9971759e6987f1309a9945f28a95cef7f842c650d6bab9f9209b044125b",
+        "turn": {
+          "started": "2026-12-19T04:27:11.064+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "2379982dd8f2bd54ae3a55413d605ca19621cd229bb0d7c1183da39383a5c259",
+          "image_sha256": [
+            "233ccc6c820e6d58ed5b21af4bdac1f6444da3cee8bb39dcd833d035b2590c86"
+          ],
+          "raw_sha256": "941e9e751c7d3a94052a1516ba23e2f0d6fc843248597d0a91c2dd7ece3be3c3",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1339,
+          "output_tokens": 23,
+          "elapsed_ms": 855
+        },
+        "status": "ok",
+        "receipt_sha256": "e6f4cd2230c6c613bc208b4c4c6ff3586eda6ea59509d501ee5c0c43d076b2ed"
+      },
+      "result": {
+        "features": [
+          "pieces",
+          "powder",
+          "stream"
+        ]
+      }
+    },
+    {
+      "receipt": {
+        "key": "7af7bf55da1e22b41c252a626b6d9d155f005c9140c860b3bec90301db0c9c60",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "inventory",
+        "config": "6830a9971759e6987f1309a9945f28a95cef7f842c650d6bab9f9209b044125b",
+        "turn": {
+          "started": "2026-12-19T04:27:11.991+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "2379982dd8f2bd54ae3a55413d605ca19621cd229bb0d7c1183da39383a5c259",
+          "image_sha256": [
+            "25647ef714d02946a64c864b8a30b9b2f1892646f51832e5881594087ca4627c"
+          ],
+          "raw_sha256": "b69c210195fcfae03cb39e21bacef4f33167b6ae12938bbc6c73a00b1379e83c",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1339,
+          "output_tokens": 23,
+          "elapsed_ms": 889
+        },
+        "status": "ok",
+        "receipt_sha256": "5694257094d6bfe81c1465d5aca0f86a55ffe79a888e472d14b24c12f2346b82"
+      },
+      "result": {
+        "features": [
+          "pieces",
+          "foam",
+          "contact"
+        ]
+      }
+    },
+    {
+      "receipt": {
+        "key": "1bc0361177a08dde7fa6ee2bdee0b940af89bc8cdd7ff6ab46c69b7d5b71e308",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "inventory",
+        "config": "6830a9971759e6987f1309a9945f28a95cef7f842c650d6bab9f9209b044125b",
+        "turn": {
+          "started": "2026-12-19T04:27:12.953+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "2379982dd8f2bd54ae3a55413d605ca19621cd229bb0d7c1183da39383a5c259",
+          "image_sha256": [
+            "34fc84f1827a00f177e5def5aeb80d1b12fecfb729a0cd1a09b40cb9d2a34df3"
+          ],
+          "raw_sha256": "545bdb2ce641deb6d53317421b167d5facc91c100edcaf2df74cb2df2e6e5f31",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1339,
+          "output_tokens": 6,
+          "elapsed_ms": 650
+        },
+        "status": "ok",
+        "receipt_sha256": "78b0474c22c5216918b7183ffac58c8540f6ee0cf6929243e48a33cd1f008d7e"
+      },
+      "result": {
+        "features": []
+      }
+    },
+    {
+      "receipt": {
+        "key": "0e5f48cd338be9fe811e56d4fcad6e597cfac33254e6568979adc2b0aaef462b",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "inventory",
+        "config": "6830a9971759e6987f1309a9945f28a95cef7f842c650d6bab9f9209b044125b",
+        "turn": {
+          "started": "2026-12-19T04:27:13.681+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "2379982dd8f2bd54ae3a55413d605ca19621cd229bb0d7c1183da39383a5c259",
+          "image_sha256": [
+            "59408e21868d89abc8f4685f24273d5e21af644460df0a01b494a15b634aa0e2"
+          ],
+          "raw_sha256": "3bab7cabe8027717af4d7540be30c25015bd2065377e9d89e2baf2753be71c06",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1339,
+          "output_tokens": 15,
+          "elapsed_ms": 753
+        },
+        "status": "ok",
+        "receipt_sha256": "4ba8633dd254dbd72913b25fb71bf52c791d3ca7712919964e21c9c5b7efd637"
+      },
+      "result": {
+        "features": [
+          "foam"
+        ]
+      }
+    },
+    {
+      "receipt": {
+        "key": "c010b2d07557800776e7b6bcadb8a55a932c5a1c86b69ae4e8b6a83d13fec366",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "inventory",
+        "config": "6830a9971759e6987f1309a9945f28a95cef7f842c650d6bab9f9209b044125b",
+        "turn": {
+          "started": "2026-12-19T04:27:14.465+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "2379982dd8f2bd54ae3a55413d605ca19621cd229bb0d7c1183da39383a5c259",
+          "image_sha256": [
+            "5d34366585ec73d8f81fc201b3f99897ee62a5813def5a9063a33b7a0682620c"
+          ],
+          "raw_sha256": "a488122c5996548300fe4ef837af43c9316e610536c3393b1a7c386665d36a4c",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1339,
+          "output_tokens": 7,
+          "elapsed_ms": 687
+        },
+        "status": "ok",
+        "receipt_sha256": "09149f38e4e89da11202b80a90615ccb98f8a1fb7ffc51b822ea049cc9a8fc00"
+      },
+      "result": {
+        "features": [
+          "packet"
+        ]
+      }
+    },
+    {
+      "receipt": {
+        "key": "a41f13879d24acce72804e020864c0e965ef4563e83074cea46c3cab5ef05cc7",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "inventory",
+        "config": "6830a9971759e6987f1309a9945f28a95cef7f842c650d6bab9f9209b044125b",
+        "turn": {
+          "started": "2026-12-19T04:27:15.210+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "2379982dd8f2bd54ae3a55413d605ca19621cd229bb0d7c1183da39383a5c259",
+          "image_sha256": [
+            "654f1ecb96fba07db367f586896f761b2fd2c1a4b3c8c80f050819a7d75a37b9"
+          ],
+          "raw_sha256": "e7c1e4dd63b91f7d79ac07e7e77aebd99d98808ae609f1de0d0ba5569dc299d3",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1339,
+          "output_tokens": 14,
+          "elapsed_ms": 762
+        },
+        "status": "ok",
+        "receipt_sha256": "6395be382b51b2406c73606cd88f065962708edef69915b8dcb23f5a681ec9c3"
+      },
+      "result": {
+        "features": [
+          "stream"
+        ]
+      }
+    },
+    {
+      "receipt": {
+        "key": "fa6b2a4ab7b5efd4104248d6f8e1d57d3f40d12712a65aa23d062d26b6fe0328",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "inventory",
+        "config": "6830a9971759e6987f1309a9945f28a95cef7f842c650d6bab9f9209b044125b",
+        "turn": {
+          "started": "2026-12-19T04:27:16.005+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "2379982dd8f2bd54ae3a55413d605ca19621cd229bb0d7c1183da39383a5c259",
+          "image_sha256": [
+            "85b83efca1b5e4da9c80360fc452581e0a19159ce54f9cc967c81e08c6063956"
+          ],
+          "raw_sha256": "233e4ea160cfa0672ecf78285308b6f8084b11ba958afc12d69231c1fffc8716",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1339,
+          "output_tokens": 14,
+          "elapsed_ms": 750
+        },
+        "status": "ok",
+        "receipt_sha256": "a24abfebeedbc3465024b8da4f55a7eec21f75c584e97b8ae1338fb21c71ba2a"
+      },
+      "result": {
+        "features": [
+          "pieces"
+        ]
+      }
+    },
+    {
+      "receipt": {
+        "key": "d1c3c1e1682d3f02ce2bc8adea95c98e2b3b9ad8c574fd3a22fc3fd1a3b60aed",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "inventory",
+        "config": "6830a9971759e6987f1309a9945f28a95cef7f842c650d6bab9f9209b044125b",
+        "turn": {
+          "started": "2026-12-19T04:27:16.820+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "2379982dd8f2bd54ae3a55413d605ca19621cd229bb0d7c1183da39383a5c259",
+          "image_sha256": [
+            "86ce446c1d19500c073ebdf9a3440d95a0de17dafab1590bd3ab9a183b894f4d"
+          ],
+          "raw_sha256": "fabaf516d2cc9d0961a9f23e77f61f7bc92bbdea2c4fea62f0d392835e963353",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1339,
+          "output_tokens": 8,
+          "elapsed_ms": 674
+        },
+        "status": "ok",
+        "receipt_sha256": "5cd5372a675bca4cb8424acd3cdb7d768121d12bb1d9cb51a3360927929948e0"
+      },
+      "result": {
+        "features": [
+          "foam"
+        ]
+      }
+    },
+    {
+      "receipt": {
+        "key": "ef94eda5caeea6c48660addd1b36059b7f0105b109e365fd9a6bf2b0e1d8cab4",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "inventory",
+        "config": "6830a9971759e6987f1309a9945f28a95cef7f842c650d6bab9f9209b044125b",
+        "turn": {
+          "started": "2026-12-19T04:27:17.532+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "2379982dd8f2bd54ae3a55413d605ca19621cd229bb0d7c1183da39383a5c259",
+          "image_sha256": [
+            "8fb68ecaa592fc945df8e698f0f10be2a04828c3672f83c52dc9427d0fddb3f7"
+          ],
+          "raw_sha256": "292a8eaf63ea1e92ee49dc6002ad69b468d14802be8d808e336146439b31a091",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1339,
+          "output_tokens": 14,
+          "elapsed_ms": 772
+        },
+        "status": "ok",
+        "receipt_sha256": "a50210ff85d1e055ba6650269b7a6710ab930d948244b739c41337750b7a4a03"
+      },
+      "result": {
+        "features": [
+          "stream",
+          "pieces",
+          "foam"
+        ]
+      }
+    },
+    {
+      "receipt": {
+        "key": "c8dd48a7257ef8d68264363169a4c4b8f10c9cb74971cb8ff871b1a69097f245",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "inventory",
+        "config": "6830a9971759e6987f1309a9945f28a95cef7f842c650d6bab9f9209b044125b",
+        "turn": {
+          "started": "2026-12-19T04:27:18.370+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "2379982dd8f2bd54ae3a55413d605ca19621cd229bb0d7c1183da39383a5c259",
+          "image_sha256": [
+            "8feafe07fb7ed93932538204951c51eb39dfb4e314138d2cc707d0ef5ac5312a"
+          ],
+          "raw_sha256": "6cc4c4f24395ab3c0afc8b4c709affe29c8629464781f14f7c2d6b6eaddb84cc",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1339,
+          "output_tokens": 7,
+          "elapsed_ms": 660
+        },
+        "status": "ok",
+        "receipt_sha256": "b8d9fc365cbace503546615011a2ed901617918379536dac5ecd0726caaa6b77"
+      },
+      "result": {
+        "features": [
+          "pieces"
+        ]
+      }
+    },
+    {
+      "receipt": {
+        "key": "3e15e5486afb2c2ca4075c2fc8c7b31e956fb8b9546d0edeecf21d49e3fd9758",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "inventory",
+        "config": "6830a9971759e6987f1309a9945f28a95cef7f842c650d6bab9f9209b044125b",
+        "turn": {
+          "started": "2026-12-19T04:27:19.061+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "2379982dd8f2bd54ae3a55413d605ca19621cd229bb0d7c1183da39383a5c259",
+          "image_sha256": [
+            "aefbaa22e68d26cb17fbdd1f257cc9e18d56402407f3ae03edbd8f37a37f3b82"
+          ],
+          "raw_sha256": "629a613e20ba6ecf62b8b54e320ef3f4d308fc1ba7efc822f03996dad2ce20cb",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1339,
+          "output_tokens": 14,
+          "elapsed_ms": 784
+        },
+        "status": "ok",
+        "receipt_sha256": "5b85663930477839cefcc0a6e4737639e49e2d946c8caf05086226055a84c3ab"
+      },
+      "result": {
+        "features": [
+          "lid"
+        ]
+      }
+    },
+    {
+      "receipt": {
+        "key": "d76d3b17ecae1f9ffc31c5efd70dfbf8d3172005df75b6a0d1645a452994c0ae",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "inventory",
+        "config": "6830a9971759e6987f1309a9945f28a95cef7f842c650d6bab9f9209b044125b",
+        "turn": {
+          "started": "2026-12-19T04:27:19.881+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "2379982dd8f2bd54ae3a55413d605ca19621cd229bb0d7c1183da39383a5c259",
+          "image_sha256": [
+            "c23ca8970c8427ca0b2489c46aba3cba8ae33eb7fb955da83826606c57a305d4"
+          ],
+          "raw_sha256": "545bdb2ce641deb6d53317421b167d5facc91c100edcaf2df74cb2df2e6e5f31",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1339,
+          "output_tokens": 6,
+          "elapsed_ms": 680
+        },
+        "status": "ok",
+        "receipt_sha256": "ebee7e692d158acf5168e1dadb831862ba13301a704ad47f33fcc0e321de7e79"
+      },
+      "result": {
+        "features": []
+      }
+    },
+    {
+      "receipt": {
+        "key": "88e0ffdb95e902dd1b1c68258a5d0eac5bac8a0b3c1000428cd8f78e2dd8c1fd",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "inventory",
+        "config": "6830a9971759e6987f1309a9945f28a95cef7f842c650d6bab9f9209b044125b",
+        "turn": {
+          "started": "2026-12-19T04:27:20.610+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "2379982dd8f2bd54ae3a55413d605ca19621cd229bb0d7c1183da39383a5c259",
+          "image_sha256": [
+            "cda71fa19b65bcfc99c7628026a98e64e86542d6dec55956f9022e456ee0f668"
+          ],
+          "raw_sha256": "233e4ea160cfa0672ecf78285308b6f8084b11ba958afc12d69231c1fffc8716",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1339,
+          "output_tokens": 14,
+          "elapsed_ms": 738
+        },
+        "status": "ok",
+        "receipt_sha256": "f986c39bbae080891db7ebcccb4c1aab15890ff354614e038db20e1e14dc2537"
+      },
+      "result": {
+        "features": [
+          "pieces"
+        ]
+      }
+    },
+    {
+      "receipt": {
+        "key": "bacb32cf6400405d2c70a3391c75d3fa98ef10519be56726edc54d10392849b1",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "inventory",
+        "config": "6830a9971759e6987f1309a9945f28a95cef7f842c650d6bab9f9209b044125b",
+        "turn": {
+          "started": "2026-12-19T04:27:21.380+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "2379982dd8f2bd54ae3a55413d605ca19621cd229bb0d7c1183da39383a5c259",
+          "image_sha256": [
+            "cdf0fa117e2d01dc33f9161cda083788f6ed26ad736a7f6e07f8dfd980766674"
+          ],
+          "raw_sha256": "3bab7cabe8027717af4d7540be30c25015bd2065377e9d89e2baf2753be71c06",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1339,
+          "output_tokens": 15,
+          "elapsed_ms": 765
+        },
+        "status": "ok",
+        "receipt_sha256": "37241b74fbff65d875e94332b58b956a1bc8e5b1fcb019e062e413ddb7801d71"
+      },
+      "result": {
+        "features": [
+          "foam"
+        ]
+      }
+    },
+    {
+      "receipt": {
+        "key": "44fb7c0d6c6c67da555510f56bd8b98deb8e44fbd1e0b480861c2bb8301a5a75",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "inventory",
+        "config": "6830a9971759e6987f1309a9945f28a95cef7f842c650d6bab9f9209b044125b",
+        "turn": {
+          "started": "2026-12-19T04:27:22.197+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "2379982dd8f2bd54ae3a55413d605ca19621cd229bb0d7c1183da39383a5c259",
+          "image_sha256": [
+            "d1d7cb903599aeaebbe3d5dcebdcbdd337e635c5d51b319d212efdd6d6cd3da8"
+          ],
+          "raw_sha256": "e7c1e4dd63b91f7d79ac07e7e77aebd99d98808ae609f1de0d0ba5569dc299d3",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1339,
+          "output_tokens": 14,
+          "elapsed_ms": 796
+        },
+        "status": "ok",
+        "receipt_sha256": "3fd219159e872d7ea447dc9589dfc999c510e1aa443fff8d6cd169dd90394f7d"
+      },
+      "result": {
+        "features": [
+          "stream"
+        ]
+      }
+    },
+    {
+      "receipt": {
+        "key": "514f80617e800423e26b31cb9aafe5f7e13bda11ff3378b1f80064d373b12e19",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "inventory",
+        "config": "6830a9971759e6987f1309a9945f28a95cef7f842c650d6bab9f9209b044125b",
+        "turn": {
+          "started": "2026-12-19T04:27:23.033+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "2379982dd8f2bd54ae3a55413d605ca19621cd229bb0d7c1183da39383a5c259",
+          "image_sha256": [
+            "dc27fdf3a43a047f5ba65ed81c1e44ccbcb1d0c93988e5314627a78b4533b4cb"
+          ],
+          "raw_sha256": "23d20a71ab8fd1df2efd42ac73164800141691f07422b0c5e6f14ccb372d439b",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1339,
+          "output_tokens": 25,
+          "elapsed_ms": 930
+        },
+        "status": "ok",
+        "receipt_sha256": "7e1fef1d6d0073120d092692c3af39699c59af1939bc21e11e361c1b04c42004"
+      },
+      "result": {
+        "features": [
+          "pieces",
+          "foam",
+          "streaks"
+        ]
+      }
+    },
+    {
+      "receipt": {
+        "key": "f6be5221325dfa31df16ba8f7b8c04f6f704488c2bf79428bb014e3de8f99189",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "inventory",
+        "config": "6830a9971759e6987f1309a9945f28a95cef7f842c650d6bab9f9209b044125b",
+        "turn": {
+          "started": "2026-12-19T04:27:24.039+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "2379982dd8f2bd54ae3a55413d605ca19621cd229bb0d7c1183da39383a5c259",
+          "image_sha256": [
+            "f3efffd5db1dd4a57e3236322ac2411ba58b2a605a948566ed7116015994c0da"
+          ],
+          "raw_sha256": "233e4ea160cfa0672ecf78285308b6f8084b11ba958afc12d69231c1fffc8716",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1339,
+          "output_tokens": 14,
+          "elapsed_ms": 775
+        },
+        "status": "ok",
+        "receipt_sha256": "3f5b6c9d79655675f1f00c5e2fdd53cc3420298334b3296b25e440d7daa77a47"
+      },
+      "result": {
+        "features": [
+          "pieces"
+        ]
+      }
+    },
+    {
+      "receipt": {
+        "key": "96f43f2a896699ea220567ebb3580b4d4fa30120bb9932b06bde3ee602a08921",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "inventory",
+        "config": "6830a9971759e6987f1309a9945f28a95cef7f842c650d6bab9f9209b044125b",
+        "turn": {
+          "started": "2026-12-19T04:27:24.891+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "2379982dd8f2bd54ae3a55413d605ca19621cd229bb0d7c1183da39383a5c259",
+          "image_sha256": [
+            "f59178aa4ccb76c91146347432e0dc813233de89457b7155f8e72da9e7d8b5ac"
+          ],
+          "raw_sha256": "661500f03debd15e1a06a155d68750e72d95461cb2e8f6d0b62d12b697a22112",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1339,
+          "output_tokens": 24,
+          "elapsed_ms": 897
+        },
+        "status": "ok",
+        "receipt_sha256": "dc2342c3ad448a125779a8625436d04111d81cfde5fa3b1dac782b844a1765bf"
+      },
+      "result": {
+        "features": [
+          "pieces",
+          "foam",
+          "mound"
+        ]
+      }
+    }
+  ]
+}

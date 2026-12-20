@@ -1,0 +1,21 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 bash scripts/product/profile.sh classic-8b
+classic-8b pasta 0 ok fresh 1 replay 0
+classic-8b pasta 1 ok fresh 2 replay 0
+classic-8b pasta 2 ok fresh 3 replay 0
+classic-8b pasta 3 ok fresh 4 replay 0
+classic-8b eggplant 0 ok fresh 5 replay 0
+classic-8b eggplant 1 ok fresh 6 replay 0
+classic-8b eggplant 2 ok fresh 7 replay 0
+classic-8b eggplant 3 ok fresh 8 replay 0
+classic-8b eggplant 4 ok fresh 9 replay 0
+classic-8b eggplant 5 ok fresh 10 replay 0
+classic-8b eggplant 6 ok fresh 11 replay 0
+classic-8b eggplant 7 ok fresh 12 replay 0
+classic-8b eggplant 8 ok fresh 13 replay 0
+classic-8b noodles 0 ok fresh 14 replay 0
+classic-8b noodles 1 ok fresh 15 replay 0
+classic-8b noodles 2 ok fresh 16 replay 0
+classic-8b noodles 3 ok fresh 17 replay 0
+classic-8b dd80ec15666835d5c46d5463355516d2203e881ca9b3bbcf44cd25c404546ef9 fresh=17 cached=0 ms=86382 python_max_rss_kib=93828
+GPU samples 174 initial MiB 6547 peak MiB 6547
+56c501123fc9a82f2afedd277c3ff2b68c2cc734918878b49010d09a34976b04  artifacts/product/classic-8b-gpu-99lPxS.csv

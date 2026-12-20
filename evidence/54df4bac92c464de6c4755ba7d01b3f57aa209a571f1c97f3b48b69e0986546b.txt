@@ -1,0 +1,10 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_____________ test_run_details_reject_drift_from_the_recorded_turn _____________
+tests/test_product_desk.py:18: in test_run_details_reject_drift_from_the_recorded_turn
+    report = desk.run_details(record, raw)
+             ^^^^^^^^^^^^^^^^
+E   AttributeError: module 'scripts.product.desk' has no attribute 'run_details'
+=========================== short test summary info ============================
+FAILED tests/test_product_desk.py::test_run_details_reject_drift_from_the_recorded_turn
+1 failed, 3 deselected in 0.26s

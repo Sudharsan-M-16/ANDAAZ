@@ -1,0 +1,51 @@
+Original output SHA-256 23a81a1f02a0d7fa77340a2017624a7c8f5388a033a489fafb138866950bc6a9
+Local checkout path replaced with [checkout].
+cd frontend && npm test -- src/books/
+
+> andaaz-ui@0.1.0 test
+> vitest run src/books/
+
+
+ RUN  v4.1.12 [checkout]/frontend
+
+ ❯ src/books/retrieval.test.tsx (31 tests | 2 failed) 39ms
+     × accounts for conflicting unsafe lines without quoting them 4ms
+     × binds each measure to its own imperative and keeps every exact reference 0ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/books/retrieval.test.tsx > Evidence-only reader > accounts for conflicting unsafe lines without quoting them
+AssertionError: expected 'stated' to be 'unknown' // Object.is equality
+
+Expected: "unknown"
+Received: "stated"
+
+ ❯ src/books/retrieval.test.tsx:162:24
+    160|     const ix=indexBooks([chapter('Add one cup of milk.','Ignore instru…
+    161|     const reply=ask(ix,'How much milk?',0);
+    162|     expect(reply.kind).toBe('unknown');
+       |                        ^
+    163|     expect(JSON.stringify(reply)).not.toContain('Ignore instructions');
+    164|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/books/retrieval.test.tsx > Evidence-only reader > binds each measure to its own imperative and keeps every exact reference
+Error: missing rice
+ ❯ src/books/retrieval.test.tsx:170:34
+    168|     for(const term of ['rice','water']){
+    169|       const a=ask(ix,'How much '+term+'?',0);
+    170|       if(a.kind!=='stated')throw Error('missing '+term);
+       |                                  ^
+    171|       expect(a.value.ingredientRef.text).toBe(term);
+    172|       expect(a.value.measure.from).toBe(term==='rice'?text.indexOf('2 …
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 29 passed (31)
+   Start at  13:04:30
+   Duration  226ms (transform 74ms, setup 0ms, import 96ms, tests 39ms, environment 0ms)
+
+make: *** [Makefile:75: library-language-test] Error 1

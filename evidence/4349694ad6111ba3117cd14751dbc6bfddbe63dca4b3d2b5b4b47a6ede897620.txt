@@ -1,0 +1,10 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 8m .venv/bin/python -B -u -c 'from scripts.library import create; import subprocess; subprocess.run(["node","scripts/clocks-check.mjs",str(create("development"))],check=True,timeout=410)'
+Private library · recordings 3 lines 45 actions 43
+360 recording 1 cumulative words 149 actions 11 lines 5
+360 recording 2 cumulative words 319 actions 26 lines 23
+360 recording 3 cumulative words 642 actions 43 lines 45
+360 all verified, actions after first pages 16
+1280 recording 1 cumulative words 149 actions 11 lines 5
+1280 recording 2 cumulative words 319 actions 26 lines 23
+1280 recording 3 cumulative words 642 actions 43 lines 45
+1280 all verified, actions after first pages 16

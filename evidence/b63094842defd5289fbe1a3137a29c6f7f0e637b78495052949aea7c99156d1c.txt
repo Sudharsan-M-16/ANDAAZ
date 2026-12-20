@@ -1,0 +1,11 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 1m .venv/bin/python -m scripts.product.motion_score
+pasta joint / 7 [('adaptive', 4, [], []), ('detail', 4, [], []), ('activity', 6, [], [7, 9]), ('adaptive-replay', 6, [], []), ('detail-replay', 5, [9], []), ('activity-replay', 7, [], [3])]
+eggplant joint / 14 [('adaptive', 12, [], []), ('detail', 11, [9], []), ('activity', 12, [], []), ('adaptive-replay', 13, [], []), ('detail-replay', 12, [14], []), ('activity-replay', 12, [14], [])]
+noodles joint / 10 [('adaptive', 4, [], []), ('detail', 4, [], []), ('activity', 4, [], []), ('adaptive-replay', 4, [], []), ('detail-replay', 4, [], []), ('activity-replay', 4, [], [])]
+adaptive {'mentions': 43, 'visible': 31, 'hidden': 10, 'extras': 2, 'positions': 258, 'distinct': 246, 'exact': 28, 'joint': 20, 'near': 31, 'invalid': 0}
+detail {'mentions': 43, 'visible': 31, 'hidden': 10, 'extras': 2, 'positions': 258, 'distinct': 217, 'exact': 27, 'joint': 19, 'near': 31, 'invalid': 0}
+activity {'mentions': 43, 'visible': 31, 'hidden': 10, 'extras': 2, 'positions': 258, 'distinct': 222, 'exact': 29, 'joint': 22, 'near': 31, 'invalid': 0}
+adaptive-replay {'mentions': 43, 'visible': 31, 'hidden': 10, 'extras': 2, 'positions': 747, 'distinct': 645, 'exact': 31, 'joint': 23, 'near': 31, 'invalid': 0}
+detail-replay {'mentions': 43, 'visible': 31, 'hidden': 10, 'extras': 2, 'positions': 716, 'distinct': 553, 'exact': 29, 'joint': 21, 'near': 31, 'invalid': 0}
+activity-replay {'mentions': 43, 'visible': 31, 'hidden': 10, 'extras': 2, 'positions': 735, 'distinct': 574, 'exact': 29, 'joint': 23, 'near': 31, 'invalid': 0}
+replay digest ac5f7fb33be1f4449dc6bc4f28a87a330f0590d2ab889d768e38e8b557be2cd4

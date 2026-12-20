@@ -1,0 +1,604 @@
+{
+  "lookup_sha256": "16f28d08fba4e691c291e8e5ab06047579d81c97e667dc2991151fdb9ff0d7ca",
+  "control_sha256": "bfddb50e7ad34e62c2ab5e7df141491cf6f7711cfb2e4ad64165875b49455e01",
+  "trials": [
+    {
+      "method": "control",
+      "rows": [
+        {
+          "clip": "pasta",
+          "input": "4c1dd7f9563fcea85c3e5d7f05339ef39b3a8880003965a0edadc2391f468e09",
+          "audio": "278710611eff2424387c8b85b004dd5bed65b52e414f9b2bf77f5b22a1ef5a19",
+          "literal": {
+            "hits": [],
+            "missed": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                7,
+                0
+              ]
+            ],
+            "counts": {
+              "operations": 10,
+              "lines": 5,
+              "reference_measures": 3,
+              "hits": 0,
+              "correct": 0,
+              "extra": 0,
+              "missing": 3,
+              "context_only": 0
+            }
+          },
+          "digits": {
+            "hits": [],
+            "missed": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                7,
+                0
+              ]
+            ],
+            "counts": {
+              "operations": 10,
+              "lines": 5,
+              "reference_measures": 3,
+              "hits": 0,
+              "correct": 0,
+              "extra": 0,
+              "missing": 3,
+              "context_only": 0
+            }
+          }
+        },
+        {
+          "clip": "eggplant",
+          "input": "b496694fff4f2af3ae791e5a30bbf9fdc4b9d28b94a66df2596880553cb93d58",
+          "audio": "a91445bf7191220a5892e56a143e22e086c43e9677ff370d4a2e88bc31a5feeb",
+          "literal": {
+            "hits": [
+              {
+                "line": 3,
+                "from": 14,
+                "to": 26,
+                "context": false,
+                "phrase_sha256": "b2a5d7b4cced275605220732eae59a121108ff249fd01ee6475321dc383c712f",
+                "reference": null
+              },
+              {
+                "line": 11,
+                "from": 5,
+                "to": 16,
+                "context": false,
+                "phrase_sha256": "00816de00ee3d8bcdbd64515b96f8afd4a010525bce4ca86b1247b7063cf2fde",
+                "reference": [
+                  8,
+                  0
+                ]
+              },
+              {
+                "line": 13,
+                "from": 15,
+                "to": 31,
+                "context": false,
+                "phrase_sha256": "c457a36aabb4fb9389077d10d24970fd02fa380be38dcbe4d575a924c488c6cc",
+                "reference": null
+              },
+              {
+                "line": 15,
+                "from": 41,
+                "to": 56,
+                "context": false,
+                "phrase_sha256": "859e41e297f1c470f35803f5d8c71cedb3aaa4f1328ebd69dfe1681677c50f3a",
+                "reference": null
+              }
+            ],
+            "missed": [
+              [
+                0,
+                0
+              ],
+              [
+                11,
+                0
+              ],
+              [
+                14,
+                0
+              ]
+            ],
+            "counts": {
+              "operations": 15,
+              "lines": 18,
+              "reference_measures": 4,
+              "hits": 4,
+              "correct": 1,
+              "extra": 3,
+              "missing": 3,
+              "context_only": 0
+            }
+          },
+          "digits": {
+            "hits": [
+              {
+                "line": 3,
+                "from": 14,
+                "to": 26,
+                "context": false,
+                "phrase_sha256": "b2a5d7b4cced275605220732eae59a121108ff249fd01ee6475321dc383c712f",
+                "reference": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "line": 11,
+                "from": 5,
+                "to": 16,
+                "context": false,
+                "phrase_sha256": "00816de00ee3d8bcdbd64515b96f8afd4a010525bce4ca86b1247b7063cf2fde",
+                "reference": [
+                  8,
+                  0
+                ]
+              },
+              {
+                "line": 13,
+                "from": 15,
+                "to": 31,
+                "context": false,
+                "phrase_sha256": "c457a36aabb4fb9389077d10d24970fd02fa380be38dcbe4d575a924c488c6cc",
+                "reference": [
+                  11,
+                  0
+                ]
+              },
+              {
+                "line": 15,
+                "from": 41,
+                "to": 56,
+                "context": false,
+                "phrase_sha256": "859e41e297f1c470f35803f5d8c71cedb3aaa4f1328ebd69dfe1681677c50f3a",
+                "reference": [
+                  14,
+                  0
+                ]
+              }
+            ],
+            "missed": [],
+            "counts": {
+              "operations": 15,
+              "lines": 18,
+              "reference_measures": 4,
+              "hits": 4,
+              "correct": 4,
+              "extra": 0,
+              "missing": 0,
+              "context_only": 0
+            }
+          }
+        },
+        {
+          "clip": "noodles",
+          "input": "0f56eeb8462f6ae498f2bb55f62efb19ab917693be5a644e497d635b4cac8618",
+          "audio": "24ba98cf3c0ca4ea19a180d61e0c5436fe33a35a4f1796047bac473e6fbb99f4",
+          "literal": {
+            "hits": [],
+            "missed": [
+              [
+                4,
+                0
+              ],
+              [
+                15,
+                0
+              ]
+            ],
+            "counts": {
+              "operations": 16,
+              "lines": 22,
+              "reference_measures": 2,
+              "hits": 0,
+              "correct": 0,
+              "extra": 0,
+              "missing": 2,
+              "context_only": 0
+            }
+          },
+          "digits": {
+            "hits": [],
+            "missed": [
+              [
+                4,
+                0
+              ],
+              [
+                15,
+                0
+              ]
+            ],
+            "counts": {
+              "operations": 16,
+              "lines": 22,
+              "reference_measures": 2,
+              "hits": 0,
+              "correct": 0,
+              "extra": 0,
+              "missing": 2,
+              "context_only": 0
+            }
+          }
+        }
+      ],
+      "totals": {
+        "literal": {
+          "operations": 41,
+          "lines": 45,
+          "reference_measures": 9,
+          "hits": 4,
+          "correct": 1,
+          "extra": 3,
+          "missing": 8,
+          "context_only": 0
+        },
+        "digits": {
+          "operations": 41,
+          "lines": 45,
+          "reference_measures": 9,
+          "hits": 4,
+          "correct": 4,
+          "extra": 0,
+          "missing": 5,
+          "context_only": 0
+        }
+      }
+    },
+    {
+      "method": "lookup",
+      "rows": [
+        {
+          "clip": "pasta",
+          "input": "4c1dd7f9563fcea85c3e5d7f05339ef39b3a8880003965a0edadc2391f468e09",
+          "audio": "278710611eff2424387c8b85b004dd5bed65b52e414f9b2bf77f5b22a1ef5a19",
+          "literal": {
+            "hits": [
+              {
+                "line": 0,
+                "from": 43,
+                "to": 59,
+                "context": false,
+                "phrase_sha256": "501f07701738d35b7fcc8d3f0ea3519a4048c89f200d9840aeb07a32dcbdc93e",
+                "reference": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "line": 1,
+                "from": 17,
+                "to": 22,
+                "context": true,
+                "phrase_sha256": "370db84908340fe699e4fe7998f8c6af611076aae77e32de58d948a246724096",
+                "reference": [
+                  2,
+                  0
+                ]
+              },
+              {
+                "line": 3,
+                "from": 106,
+                "to": 117,
+                "context": false,
+                "phrase_sha256": "9d7cfdcc26e779b69dc6b0c536f24861c6be1c03b86d35b0f1c8de9ef0923516",
+                "reference": [
+                  7,
+                  0
+                ]
+              }
+            ],
+            "missed": [],
+            "counts": {
+              "operations": 10,
+              "lines": 5,
+              "reference_measures": 3,
+              "hits": 3,
+              "correct": 3,
+              "extra": 0,
+              "missing": 0,
+              "context_only": 1
+            }
+          },
+          "digits": {
+            "hits": [
+              {
+                "line": 0,
+                "from": 43,
+                "to": 59,
+                "context": false,
+                "phrase_sha256": "501f07701738d35b7fcc8d3f0ea3519a4048c89f200d9840aeb07a32dcbdc93e",
+                "reference": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "line": 1,
+                "from": 17,
+                "to": 22,
+                "context": true,
+                "phrase_sha256": "370db84908340fe699e4fe7998f8c6af611076aae77e32de58d948a246724096",
+                "reference": [
+                  2,
+                  0
+                ]
+              },
+              {
+                "line": 3,
+                "from": 106,
+                "to": 117,
+                "context": false,
+                "phrase_sha256": "9d7cfdcc26e779b69dc6b0c536f24861c6be1c03b86d35b0f1c8de9ef0923516",
+                "reference": [
+                  7,
+                  0
+                ]
+              }
+            ],
+            "missed": [],
+            "counts": {
+              "operations": 10,
+              "lines": 5,
+              "reference_measures": 3,
+              "hits": 3,
+              "correct": 3,
+              "extra": 0,
+              "missing": 0,
+              "context_only": 1
+            }
+          }
+        },
+        {
+          "clip": "eggplant",
+          "input": "b496694fff4f2af3ae791e5a30bbf9fdc4b9d28b94a66df2596880553cb93d58",
+          "audio": "a91445bf7191220a5892e56a143e22e086c43e9677ff370d4a2e88bc31a5feeb",
+          "literal": {
+            "hits": [
+              {
+                "line": 3,
+                "from": 14,
+                "to": 26,
+                "context": false,
+                "phrase_sha256": "b2a5d7b4cced275605220732eae59a121108ff249fd01ee6475321dc383c712f",
+                "reference": null
+              },
+              {
+                "line": 11,
+                "from": 5,
+                "to": 16,
+                "context": false,
+                "phrase_sha256": "00816de00ee3d8bcdbd64515b96f8afd4a010525bce4ca86b1247b7063cf2fde",
+                "reference": [
+                  8,
+                  0
+                ]
+              },
+              {
+                "line": 13,
+                "from": 15,
+                "to": 31,
+                "context": false,
+                "phrase_sha256": "c457a36aabb4fb9389077d10d24970fd02fa380be38dcbe4d575a924c488c6cc",
+                "reference": null
+              },
+              {
+                "line": 15,
+                "from": 41,
+                "to": 56,
+                "context": false,
+                "phrase_sha256": "859e41e297f1c470f35803f5d8c71cedb3aaa4f1328ebd69dfe1681677c50f3a",
+                "reference": null
+              }
+            ],
+            "missed": [
+              [
+                0,
+                0
+              ],
+              [
+                11,
+                0
+              ],
+              [
+                14,
+                0
+              ]
+            ],
+            "counts": {
+              "operations": 15,
+              "lines": 18,
+              "reference_measures": 4,
+              "hits": 4,
+              "correct": 1,
+              "extra": 3,
+              "missing": 3,
+              "context_only": 0
+            }
+          },
+          "digits": {
+            "hits": [
+              {
+                "line": 3,
+                "from": 14,
+                "to": 26,
+                "context": false,
+                "phrase_sha256": "b2a5d7b4cced275605220732eae59a121108ff249fd01ee6475321dc383c712f",
+                "reference": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "line": 11,
+                "from": 5,
+                "to": 16,
+                "context": false,
+                "phrase_sha256": "00816de00ee3d8bcdbd64515b96f8afd4a010525bce4ca86b1247b7063cf2fde",
+                "reference": [
+                  8,
+                  0
+                ]
+              },
+              {
+                "line": 13,
+                "from": 15,
+                "to": 31,
+                "context": false,
+                "phrase_sha256": "c457a36aabb4fb9389077d10d24970fd02fa380be38dcbe4d575a924c488c6cc",
+                "reference": [
+                  11,
+                  0
+                ]
+              },
+              {
+                "line": 15,
+                "from": 41,
+                "to": 56,
+                "context": false,
+                "phrase_sha256": "859e41e297f1c470f35803f5d8c71cedb3aaa4f1328ebd69dfe1681677c50f3a",
+                "reference": [
+                  14,
+                  0
+                ]
+              }
+            ],
+            "missed": [],
+            "counts": {
+              "operations": 15,
+              "lines": 18,
+              "reference_measures": 4,
+              "hits": 4,
+              "correct": 4,
+              "extra": 0,
+              "missing": 0,
+              "context_only": 0
+            }
+          }
+        },
+        {
+          "clip": "noodles",
+          "input": "0f56eeb8462f6ae498f2bb55f62efb19ab917693be5a644e497d635b4cac8618",
+          "audio": "24ba98cf3c0ca4ea19a180d61e0c5436fe33a35a4f1796047bac473e6fbb99f4",
+          "literal": {
+            "hits": [
+              {
+                "line": 7,
+                "from": 52,
+                "to": 72,
+                "context": true,
+                "phrase_sha256": "233822a727c2e737a5c59c17342dc5a2d44cf8ee0e2ba513065a0d4382e881b3",
+                "reference": [
+                  4,
+                  0
+                ]
+              },
+              {
+                "line": 18,
+                "from": 49,
+                "to": 63,
+                "context": true,
+                "phrase_sha256": "44a876ce4be4444b2818421c3e0009ba97d491feaec10cdadf5c318e1ea9223f",
+                "reference": [
+                  15,
+                  0
+                ]
+              }
+            ],
+            "missed": [],
+            "counts": {
+              "operations": 16,
+              "lines": 22,
+              "reference_measures": 2,
+              "hits": 2,
+              "correct": 2,
+              "extra": 0,
+              "missing": 0,
+              "context_only": 2
+            }
+          },
+          "digits": {
+            "hits": [
+              {
+                "line": 7,
+                "from": 52,
+                "to": 72,
+                "context": true,
+                "phrase_sha256": "233822a727c2e737a5c59c17342dc5a2d44cf8ee0e2ba513065a0d4382e881b3",
+                "reference": [
+                  4,
+                  0
+                ]
+              },
+              {
+                "line": 18,
+                "from": 49,
+                "to": 63,
+                "context": true,
+                "phrase_sha256": "44a876ce4be4444b2818421c3e0009ba97d491feaec10cdadf5c318e1ea9223f",
+                "reference": [
+                  15,
+                  0
+                ]
+              }
+            ],
+            "missed": [],
+            "counts": {
+              "operations": 16,
+              "lines": 22,
+              "reference_measures": 2,
+              "hits": 2,
+              "correct": 2,
+              "extra": 0,
+              "missing": 0,
+              "context_only": 2
+            }
+          }
+        }
+      ],
+      "totals": {
+        "literal": {
+          "operations": 41,
+          "lines": 45,
+          "reference_measures": 9,
+          "hits": 9,
+          "correct": 6,
+          "extra": 3,
+          "missing": 3,
+          "context_only": 3
+        },
+        "digits": {
+          "operations": 41,
+          "lines": 45,
+          "reference_measures": 9,
+          "hits": 9,
+          "correct": 9,
+          "extra": 0,
+          "missing": 0,
+          "context_only": 3
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false HOME=/nonexistent timeout 4m .venv/bin/python -B -u -m scripts.product.bracket_trial replay
+pasta 11 eligible 65 distinct pictures
+eggplant 15 eligible 83 distinct pictures
+noodles 17 eligible 98 distinct pictures
+pasta 11 actions 176 distinct positions
+eggplant 15 actions 208 distinct positions
+noodles 17 actions 261 distinct positions
+pasta 1 cached ok 3558 59719 ms
+pasta 2 cached ok 3558 51881 ms
+pasta 3 cached ok 3554 52562 ms
+pasta 4 cached ok 3554 52306 ms
+pasta 5 cached ok 3564 52563 ms
+pasta 6 cached ok 3564 53502 ms
+pasta 7 cached ok 3563 53757 ms
+pasta 8 cached ok 3565 52574 ms
+pasta 9 cached ok 3565 52933 ms
+pasta 10 cached ok 3565 52929 ms
+pasta 11 cached ok 3556 55330 ms
+eggplant 1 cached ok 3541 54687 ms
+eggplant 2 cached ok 3544 55703 ms
+eggplant 3 cached ok 3537 53513 ms
+eggplant 4 cached ok 3533 52394 ms
+eggplant 5 cached ok 3535 52489 ms
+eggplant 6 cached ok 3546 52760 ms
+eggplant 7 cached ok 3547 52725 ms
+eggplant 8 cached ok 3538 52765 ms
+eggplant 9 cached ok 3530 52529 ms
+eggplant 10 cached ok 3535 52740 ms
+eggplant 11 cached ok 3535 52520 ms
+eggplant 12 cached ok 3534 52361 ms
+eggplant 13 cached ok 3534 52365 ms
+eggplant 14 cached ok 3538 52905 ms
+eggplant 15 cached ok 3539 52591 ms
+noodles 1 cached ok 3545 52094 ms
+noodles 2 cached ok 3543 52554 ms
+noodles 3 cached ok 3543 52359 ms
+noodles 4 cached ok 3543 52132 ms
+noodles 5 cached ok 3542 52722 ms
+noodles 6 cached ok 3543 52324 ms
+noodles 7 cached ok 3545 52349 ms
+noodles 8 cached ok 3541 52720 ms
+noodles 9 cached ok 3543 52359 ms
+noodles 10 cached ok 3543 52744 ms
+noodles 11 cached ok 3542 52366 ms
+noodles 12 cached ok 3542 52512 ms
+noodles 13 cached ok 3543 57384 ms
+noodles 14 cached ok 3548 55071 ms
+noodles 15 cached ok 3547 52479 ms
+noodles 16 cached ok 3544 54932 ms
+noodles 17 cached ok 3544 53328 ms
+new calls 0
+replay digest 53b020d8e7f68c78ae1bb3d12507743b356b4d707f8df4c29b9c0aa178997a7e
+center {'proposed': 43, 'visible': 31, 'hidden': 10, 'extra': 2, 'selected': 38, 'hidden_selected': 5, 'extra_selected': 2, 'failed': 0, 'abstained': 5, 'hidden_abstained': 5, 'visible_abstained': 0, 'exact': 17, 'near': 22, 'relevant': 15, 'joint': 13, 'described': 0, 'supported': 0, 'unsupported': 0, 'useful': 0, 'invalid_reference': 0, 'ungraded': 0, 'side': 0} eligible False
+context {'proposed': 43, 'visible': 31, 'hidden': 10, 'extra': 2, 'selected': 38, 'hidden_selected': 5, 'extra_selected': 2, 'failed': 0, 'abstained': 5, 'hidden_abstained': 5, 'visible_abstained': 0, 'exact': 20, 'near': 25, 'relevant': 19, 'joint': 15, 'described': 0, 'supported': 0, 'unsupported': 0, 'useful': 0, 'invalid_reference': 0, 'ungraded': 0, 'side': 0} eligible False
+contact {'proposed': 43, 'visible': 31, 'hidden': 10, 'extra': 2, 'selected': 36, 'hidden_selected': 4, 'extra_selected': 1, 'failed': 0, 'abstained': 7, 'hidden_abstained': 6, 'visible_abstained': 0, 'exact': 17, 'near': 22, 'relevant': 15, 'joint': 13, 'described': 0, 'supported': 0, 'unsupported': 0, 'useful': 0, 'invalid_reference': 0, 'ungraded': 0, 'side': 0} eligible False
+extend {'proposed': 43, 'visible': 31, 'hidden': 10, 'extra': 2, 'selected': 38, 'hidden_selected': 5, 'extra_selected': 2, 'failed': 0, 'abstained': 5, 'hidden_abstained': 5, 'visible_abstained': 0, 'exact': 17, 'near': 22, 'relevant': 15, 'joint': 13, 'described': 0, 'supported': 0, 'unsupported': 0, 'useful': 0, 'invalid_reference': 0, 'ungraded': 0, 'side': 0} eligible False
+replay digest 89acd8c8b178912023411fce0eeb7e5298b3cc33ca1d21398911c83872d84cf2
+wall s 18.101 CPU s 1.302 child CPU s 22.201 peak KiB 195828 195828

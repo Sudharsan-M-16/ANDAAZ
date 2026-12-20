@@ -1,0 +1,2 @@
+.venv/bin/python -m scripts.product.inventory freeze
+Registered images 20 2111716991cdac24beccd0fb0851895dbb8b5aef7e42a2ab170fc8dab84d8787

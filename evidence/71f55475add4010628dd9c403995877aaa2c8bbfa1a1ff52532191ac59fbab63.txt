@@ -1,0 +1,3 @@
+.venv/bin/python -m scripts.rc2.worksheet
+BLOCKED · No independent worksheet received. Holdout remains sealed.
+make: *** [Makefile:30: research-worksheet] Error 2

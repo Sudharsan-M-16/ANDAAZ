@@ -1,0 +1,8 @@
+uv.lock 403b81a323109967cb28a06adac418518ea1a26d 2026-12-17T18:24:17+00:00
+frontend/package-lock.json 384726f392abcdc60f4c6e81200943da8496e37b 2026-12-18T05:17:56+00:00
+sha256sum uv.lock frontend/package-lock.json
+ae7e072d9edfec5cf31357462db4dad3ca53113a289ed9bc1c8c8a3074e7600c  uv.lock
+39b43595e6b7f1f330ecc488d03473062bca84e5f37edcbdf70b80f46d487325  frontend/package-lock.json
+.venv/bin/python --version && node --version
+Python 3.12.16
+v24.24.0

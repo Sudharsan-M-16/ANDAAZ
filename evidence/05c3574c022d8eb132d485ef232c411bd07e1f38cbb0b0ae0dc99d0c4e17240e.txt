@@ -1,0 +1,5 @@
+.venv/bin/pytest -q -s tests/selection_flow.py
+Disposable clip · preview, refusal, repair, replay, rerun, source change and withdrawal verified
+Two isolated runs · three simulated replies · no actual model request
+.
+1 passed in 54.68s

@@ -1,0 +1,11 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 15m .venv/bin/python -m scripts.rc2.observe
+Observer 95857cc3cd140e72f244680aa76de64c9e129210a610cd2757c2dd86c663035d · projection review d43d2de8822dcce905c22ca18ccc6e383550eb50f5189958bce6117f1e7caf45
+pasta 0 fresh complete 1 cycle 1157 ms a24ff0cf4fb82c411712c9080d05f665c51d010a818a6affb0d582c263fdc513
+pasta 1 fresh complete 1 cycle 820 ms 37a3e646437f91c9894c05d7832da8707c43c0353a9a00452d9a3e2993a732ae
+eggplant 0 fresh complete 1 cycle 1022 ms 578a3e17188696dab90ecc7f1388db59dd3ef1f8b8bdacbb9cbb395922e60630
+eggplant 4 fresh complete 1 cycle 847 ms a24ff0cf4fb82c411712c9080d05f665c51d010a818a6affb0d582c263fdc513
+eggplant 5 fresh complete 1 cycle 866 ms 578a3e17188696dab90ecc7f1388db59dd3ef1f8b8bdacbb9cbb395922e60630
+eggplant 7 fresh complete 1 cycle 884 ms f6abd24eb72a23a08776fb63e8e70da32f6e93504105a723a50ef7e360eb7afb
+eggplant 8 fresh complete 1 cycle 856 ms a24ff0cf4fb82c411712c9080d05f665c51d010a818a6affb0d582c263fdc513
+noodles 2 fresh complete 1 cycle 1067 ms 37a3e646437f91c9894c05d7832da8707c43c0353a9a00452d9a3e2993a732ae
+noodles 3 fresh complete 1 cycle 850 ms 37a3e646437f91c9894c05d7832da8707c43c0353a9a00452d9a3e2993a732ae

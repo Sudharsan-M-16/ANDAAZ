@@ -1,0 +1,7 @@
+.venv/bin/python -m scripts.product.reserve
+Second reserve · 2016 verified video times · 84000 ms · 31f8d7c39625a6b58fa83d76a34c13f8aa011f76b40fdfe1aa4b8c402ad41105
+Offline, source-only worksheet. No content judgement, inference or evaluation.
+timeout 30s node scripts/product/reserve.mjs
+360 px · in-memory test only · zero-row screen kept separate, bounds and draft states enforced
+1280 px · in-memory test only · zero-row screen kept separate, bounds and draft states enforced
+No recording loaded, no independence confirmation and no worksheet saved.

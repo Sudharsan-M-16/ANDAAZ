@@ -1,0 +1,22 @@
+.venv/bin/python -m scripts.product.operation_study
+pasta full index µs 1818
+pasta base TP/FP/FN 10 1 0 lost [] gain [] classifier µs 4
+pasta context TP/FP/FN 10 1 0 lost [] gain [] classifier µs 233
+pasta editorial TP/FP/FN 10 1 0 lost [] gain [] classifier µs 20
+pasta combined TP/FP/FN 10 1 0 lost [] gain [] classifier µs 242
+eggplant full index µs 1276
+eggplant base TP/FP/FN 15 2 0 lost [] gain [] classifier µs 3
+eggplant context TP/FP/FN 15 2 0 lost [] gain [] classifier µs 204
+eggplant editorial TP/FP/FN 15 0 0 lost [] gain [] classifier µs 18
+eggplant combined TP/FP/FN 15 0 0 lost [] gain [] classifier µs 202
+noodles full index µs 1789
+noodles base TP/FP/FN 14 2 2 lost [] gain [] classifier µs 3
+noodles context TP/FP/FN 16 2 0 lost [] gain [6, 13] classifier µs 341
+noodles editorial TP/FP/FN 14 1 2 lost [] gain [] classifier µs 15
+noodles combined TP/FP/FN 16 1 0 lost [] gain [6, 13] classifier µs 307
+base {'tp': 39, 'fp': 5, 'fn': 2, 'precision': [39, 44], 'recall': [39, 41], 'f1': [78, 85]} no regression True
+context {'tp': 41, 'fp': 5, 'fn': 0, 'precision': [41, 46], 'recall': [41, 41], 'f1': [82, 87]} no regression True
+editorial {'tp': 39, 'fp': 2, 'fn': 2, 'precision': [39, 41], 'recall': [39, 41], 'f1': [78, 82]} no regression True
+combined {'tp': 41, 'fp': 2, 'fn': 0, 'precision': [41, 43], 'recall': [41, 41], 'f1': [82, 84]} no regression True
+peak process KiB 50148 model calls 0
+replay digest e24a9b16f1e550351861df235c4dede584bd351ac2d956c70bd7100f91d3fe01

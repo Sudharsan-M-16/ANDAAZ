@@ -1,0 +1,29 @@
+Original output SHA-256 0d9ea9329a395117460dde779dc7aafad400f1c31227629788a551a434c42ce8
+Local checkout path replaced with [checkout].
+Injected decoder fault dropped { decoders: 1, visible: 0, errors: 1 }
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  {
++   decoders: 1,
++   errors: 1,
++   visible: 0
+-   decoders: 2,
+-   errors: 0,
+-   visible: 6
+  }
+
+    at file://[checkout]/scripts/activity-faults.mjs:40:17 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: { decoders: 1, visible: 0, errors: 1 },
+  expected: { decoders: 2, visible: 6, errors: 0 },
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.24.0

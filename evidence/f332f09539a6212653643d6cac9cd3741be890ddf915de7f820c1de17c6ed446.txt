@@ -1,0 +1,4 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 3m .venv/bin/python -u -m scripts.product.link_reader
+Verified large-v3 draft from original recording. No new calls. 11c609ed84c038d0c419cb3a5816d6bec1dd1a96bcab5f6329f97634ccd29d80
+360px · four action anchors, three preceding lines, linked playback, two QA citations, amount refusal, JSON. No HTTP.
+1280px · four action anchors, three preceding lines, linked playback, two QA citations, amount refusal, JSON. No HTTP.

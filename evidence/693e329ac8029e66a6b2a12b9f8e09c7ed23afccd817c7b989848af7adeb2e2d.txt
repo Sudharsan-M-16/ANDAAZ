@@ -1,0 +1,43 @@
+Original output SHA-256 3d46756e4471d663b600fa099c7a46e3cc95f69c66a1509cbcd8b1622f4208b1
+Local checkout path replaced with [checkout].
+cd frontend && npm test -- src/books/
+
+> andaaz-ui@0.1.0 test
+> vitest run src/books/
+
+
+ RUN  v4.1.12 [checkout]/frontend
+
+ ❯ src/books/retrieval.test.tsx (25 tests | 1 failed) 22ms
+     × separates a whole ingredient from similar substrings in any script 6ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/books/retrieval.test.tsx > Evidence-only reader > separates a whole ingredient from similar substrings in any script
+AssertionError: expected [ +0, 1 ] to deeply equal [ 1 ]
+
+- Expected
++ Received
+
+  [
++   0,
+    1,
+  ]
+
+ ❯ src/books/retrieval.test.tsx:18:48
+     16|   it('separates a whole ingredient from similar substrings in any scri…
+     17|     const index=indexBooks([chapter('Boil.','Oil.','Eggplant.','Egg.',…
+     18|     expect(lookup(index,'oil').map(r=>r.line)).toEqual([1]);
+       |                                                ^
+     19|     expect(lookup(index,'egg').map(r=>r.line)).toEqual([3]);
+     20|     expect(lookup(index,'நீர்').map(r=>r.line)).toEqual([4]);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 24 passed (25)
+   Start at  10:38:58
+   Duration  163ms (transform 48ms, setup 0ms, import 61ms, tests 22ms, environment 0ms)
+
+make: *** [Makefile:9: library-language-test] Error 1

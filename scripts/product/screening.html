@@ -1,0 +1,47 @@
+<section id="screen-panel" aria-labelledby="screen-title">
+<h2 id="screen-title">No instructions to mark?</h2>
+<p>Save a screening note if you heard no spoken instruction or could not review this clip.
+This records no labels and cannot count as an independent evaluation.</p>
+<label>Reason for screening
+<select id="reason">
+<option value="">Choose a reason</option>
+<option value="no_spoken_instructions">I heard no spoken cooking instructions</option>
+<option value="audio_unavailable">I could not hear the audio</option>
+<option value="language_unfamiliar">I could not understand the language</option>
+<option value="incomplete">I could not review the whole clip</option>
+</select></label>
+<p><button type="button" disabled id="screen">Save a screening note</button></p>
+<small>Save as <b>nomiku-screening.json</b> beside this page. Nothing is uploaded.</small>
+</section>
+<script>
+const reason = document.getElementById('reason');
+const screenNote = document.getElementById('screen');
+const independent = document.getElementById('independent');
+const download = document.getElementById('download');
+const panel = document.getElementById('screen-panel');
+document.querySelector('main section').append(panel);
+function hasDraft(){
+  return [...document.querySelectorAll('form input, form select, form textarea')]
+    .some(el => el.type==='checkbox' ? el.checked : el.value.trim()!=='');
+}
+function eligibility(){
+  const pending = hasDraft();
+  reason.disabled = Boolean(rows.length) || pending;
+  if (reason.disabled) reason.value = '';
+  independent.disabled = !rows.length || pending;
+  if (independent.disabled) independent.checked = false;
+  screenNote.disabled = reason.disabled || !reason.value;
+  download.disabled = independent.disabled || !independent.checked;
+}
+reason.addEventListener('change',eligibility);
+for (const event of ['input','change','click','submit']) document.addEventListener(event,eligibility);
+screenNote.onclick=()=>{
+  eligibility();
+  if (screenNote.disabled) return;
+  const note={manifest,status:'screening_only',reason:reason.value,rows:[],independent:false,eligible_for_scoring:false};
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([JSON.stringify(note,null,2)],{type:'application/json'}));
+  a.download='nomiku-screening.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+eligibility();
+</script>

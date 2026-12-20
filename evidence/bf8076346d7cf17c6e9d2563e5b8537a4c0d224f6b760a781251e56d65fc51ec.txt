@@ -1,0 +1,14 @@
+Original output SHA-256 925d6f032137d8aec5969173bac68ba9710b15c4b7c43353385f4a4846882313
+Local checkout path replaced with [checkout].
+timeout 8m .venv/bin/python -B -u -m scripts.product.meaning_assets acquire
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "[checkout]/scripts/product/meaning_assets.py", line 75, in <module>
+    main()
+  File "[checkout]/scripts/product/meaning_assets.py", line 64, in main
+    preflight()
+  File "[checkout]/scripts/product/meaning_assets.py", line 54, in preflight
+    raise ValueError("registry limit")
+ValueError: registry limit
+make: *** [Makefile:5: meaning-assets] Error 1

@@ -1,0 +1,28 @@
+Original output SHA-256 0e77beffe5dbf44a39111e0d5131d15cfaf1f78002fc44eb2aa84f60acadfe06
+Local paths replaced with [checkout] and [python].
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false timeout 5m .venv/bin/python -B -u -m scripts.product.related_check
+5 real CLI queries · identical to 5 frozen result lists · no query echoes or stored codes
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.textContent: Timeout 10000ms exceeded.
+Call log:
+[2m  - waiting for locator('#books')[22m
+
+    at [checkout]/scripts/related-check.mjs:20:66 {
+  name: 'TimeoutError'
+}
+
+Node.js v24.24.0
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "[checkout]/scripts/product/related_check.py", line 61, in <module>
+    main()
+  File "[checkout]/scripts/product/related_check.py", line 52, in main
+    subprocess.run(
+  File "[python]/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node', 'scripts/related-check.mjs', 'artifacts/ultimate/books/library-2e9b3d95e4fe5124069e0f053e355aa9135f85db8877c97bc0f7d4692476053b.html']' returned non-zero exit status 1.
+make: *** [Makefile:9: related-check] Error 1

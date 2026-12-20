@@ -1,0 +1,21 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 10m .venv/bin/python -m scripts.product.wide run
+pasta 0 ok fresh 2 cached 0
+pasta 1 ok fresh 4 cached 0
+pasta 2 ok fresh 5 cached 0
+pasta 3 ok fresh 6 cached 0
+eggplant 0 ok fresh 8 cached 0
+eggplant 1 ok fresh 10 cached 0
+eggplant 2 ok fresh 12 cached 0
+eggplant 3 ok fresh 14 cached 0
+eggplant 4 ok fresh 16 cached 0
+eggplant 5 ok fresh 18 cached 0
+eggplant 6 ok fresh 20 cached 0
+eggplant 7 ok fresh 22 cached 0
+eggplant 8 ok fresh 24 cached 0
+noodles 0 ok fresh 26 cached 0
+noodles 1 ok fresh 28 cached 0
+noodles 2 ok fresh 30 cached 0
+noodles 3 ok fresh 32 cached 0
+nearest {'attempted': 17, 'matched_visible': 16, 'selected': 17, 'exact': 10, 'within_2s': 14, 'relevant': 10, 'displayed': 0, 'supported': 0, 'unsupported': 0, 'withheld_on_pick': 17, 'useful': 0, 'useful_exact': 0, 'abstained': 0, 'abstained_hidden': 0, 'abstained_no_relevant_candidate': 0, 'no_relevant_candidate': 3, 'selection_failure': 0}
+proposed {'attempted': 17, 'matched_visible': 16, 'selected': 15, 'exact': 12, 'within_2s': 14, 'relevant': 11, 'displayed': 15, 'supported': 8, 'unsupported': 7, 'withheld_on_pick': 0, 'useful': 7, 'useful_exact': 5, 'abstained': 2, 'abstained_hidden': 1, 'abstained_no_relevant_candidate': 1, 'no_relevant_candidate': 3, 'selection_failure': 0}
+checked {'attempted': 17, 'matched_visible': 16, 'selected': 15, 'exact': 12, 'within_2s': 14, 'relevant': 11, 'displayed': 10, 'supported': 7, 'unsupported': 3, 'withheld_on_pick': 5, 'useful': 7, 'useful_exact': 5, 'abstained': 2, 'abstained_hidden': 1, 'abstained_no_relevant_candidate': 1, 'no_relevant_candidate': 3, 'selection_failure': 0}

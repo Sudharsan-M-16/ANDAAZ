@@ -1,0 +1,8 @@
+.venv/bin/python -m scripts.product.word_clocks
+en small.en {'cases': 32, 'errors': 0, 'segments': 50, 'tokens': 729, 'terms': 726, 'linked': 728, 'complete': 722, 'split': 3}
+en small {'cases': 32, 'errors': 0, 'segments': 47, 'tokens': 728, 'terms': 726, 'linked': 727, 'complete': 723, 'split': 2}
+en large-v3 {'cases': 32, 'errors': 0, 'segments': 39, 'tokens': 723, 'terms': 720, 'linked': 722, 'complete': 716, 'split': 3}
+hi small {'cases': 32, 'errors': 0, 'segments': 46, 'tokens': 772, 'terms': 771, 'linked': 738, 'complete': 736, 'split': 1}
+hi large-v3 {'cases': 32, 'errors': 0, 'segments': 37, 'tokens': 749, 'terms': 744, 'linked': 741, 'complete': 731, 'split': 5}
+ta small {'cases': 32, 'errors': 0, 'segments': 53, 'tokens': 537, 'terms': 537, 'linked': 533, 'complete': 533, 'split': 0}
+ta large-v3 {'cases': 32, 'errors': 0, 'segments': 40, 'tokens': 498, 'terms': 493, 'linked': 498, 'complete': 489, 'split': 4}

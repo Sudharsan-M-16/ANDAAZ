@@ -1,0 +1,9 @@
+# 0024 · Keep one origin for the 30 fps proxy and existing reader
+
+Some phone recordings use variable frame times, rotation metadata or an audio track that starts later. Use the first media timestamp for both tracks. Dropping the gap separately from either track would move a spoken cue away from the picture. For fresh manual recordings, `make manual-proxy` explicitly requests this route before the first status command.
+
+The private 960 × 540 H.264/AAC MP4 establishes the 30 fps clock. FFmpeg applies the rotation, fits the complete picture and pads empty borders. Audio delay becomes silence. Video delay becomes black rounded to a frame. End the excerpt at the last complete frame of the common interval. Reject unrecognized streams, origins, rotation, unsupported aspect ratios and offsets over two seconds. Compare every decoded picture timestamp with its exact rational position. Save the digest of the rounded millisecond positions and the source and proxy hashes.
+
+The existing private reader requires a 24 fps WebM with exact eighth-second positions. Derive it from this MP4 and preserve the same zero and common prefix. The 16 kHz speech waveform comes from that playback copy. The index and later decisions continue to bind the WebM digest. The MP4 remains in the same private inventory and withdrawal plan. Old private jobs, study media and the public viewer retain their original formats.
+
+For each third of the recording compare the original audio, aligned by its start time, with each derivative. Use 10 ms root mean square energy at 1 ms steps over offsets up to 250 ms. Reject weak matches, excess drift and measured shifts over 100 ms. Silence or stationary energy lacks an identifiable landmark and receives a null measurement. This guard cannot prove lip sync on every sound, distinguish repeated identical signals, or justify an inference claim. [Measured behavior](../evaluation/product/proxy-clock.md).

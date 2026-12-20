@@ -1,0 +1,183 @@
+Pytest formatting cleaned of trailing spaces. Temporary paths replaced with [fixture-directory].
+Original output SHA-256 9bab88adea6e53fb36a4c508facc4744301854d9ecb65dd762ffa2e05fb1138b
+Private path prefixes replaced with [checkout] and [fixture-directory].
+.venv/bin/pytest -q tests/test_vault.py tests/test_library.py
+FFFF................                                                     [100%]
+=================================== FAILURES ===================================
+____________ test_collection_rejects_ambiguous_sources_before_copy _____________
+
+    def test_collection_rejects_ambiguous_sources_before_copy() -> None:
+        doc, _, _ = demo()
+        first = doc.include[0]
+>       with pytest.raises(ValueError, match="duplicate"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests/test_vault.py:73: Failed
+___________ test_last_byte_permission_change_leaves_no_output[read] ____________
+
+tmp_path = PosixPath('[fixture-directory]/test_last_byte_permission_chan0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x704bfcd15b20>
+mode = 'read'
+
+    @pytest.mark.parametrize("mode", ["read", "pack", "restore"])
+    def test_last_byte_permission_change_leaves_no_output(
+        tmp_path: Path, monkeypatch: pytest.MonkeyPatch, mode: str
+    ) -> None:
+        sources = Path("data/sources").resolve()
+        monkeypatch.chdir(tmp_path)
+        library.HOME.mkdir(mode=0o700, parents=True)
+        Path("data/sources").symlink_to(sources, target_is_directory=True)
+        doc, shelf, data = demo()
+        choice = library.HOME / "collection.json"
+        choice.write_text(doc.model_dump_json())
+        books = tuple(library.Book(c, Path("unused")) for c in shelf.chapters)
+        monkeypatch.setattr(library, "selected", lambda _: iter(books))
+        monkeypatch.setattr(library, "reader", lambda: ("ok()", "p{}"))
+
+        def change_permission() -> None:
+            choice.write_text(doc.model_dump_json().replace("test-only", "changed"))
+
+        def during_write(_: tuple[library.Book, ...]) -> Iterator[bytes]:
+            yield from data
+            change_permission()
+
+        monkeypatch.setattr(library, "films", during_write)
+        if mode == "restore":
+            raw = pack()
+            vault.BACKUPS.mkdir(mode=0o700)
+            path = vault.destination(sha(raw))
+            path.write_bytes(raw)
+            path.chmod(0o600)
+            render = library.render
+
+            def during_restore(
+                shelf: Shelf, clips: Iterator[bytes], code: str, css: str
+            ) -> Iterator[bytes]:
+                yield from render(shelf, clips, code, css)
+                change_permission()
+
+            monkeypatch.setattr(library, "render", during_restore)
+>       with pytest.raises(ValueError, match="selection"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+[checkout]/tests/test_vault.py:123: Failed
+----------------------------- Captured stdout call -----------------------------
+Private library · recordings 2 lines 2 actions 0
+___________ test_last_byte_permission_change_leaves_no_output[pack] ____________
+
+tmp_path = PosixPath('[fixture-directory]/test_last_byte_permission_chan1')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x704bfcd83dd0>
+mode = 'pack'
+
+    @pytest.mark.parametrize("mode", ["read", "pack", "restore"])
+    def test_last_byte_permission_change_leaves_no_output(
+        tmp_path: Path, monkeypatch: pytest.MonkeyPatch, mode: str
+    ) -> None:
+        sources = Path("data/sources").resolve()
+        monkeypatch.chdir(tmp_path)
+        library.HOME.mkdir(mode=0o700, parents=True)
+        Path("data/sources").symlink_to(sources, target_is_directory=True)
+        doc, shelf, data = demo()
+        choice = library.HOME / "collection.json"
+        choice.write_text(doc.model_dump_json())
+        books = tuple(library.Book(c, Path("unused")) for c in shelf.chapters)
+        monkeypatch.setattr(library, "selected", lambda _: iter(books))
+        monkeypatch.setattr(library, "reader", lambda: ("ok()", "p{}"))
+
+        def change_permission() -> None:
+            choice.write_text(doc.model_dump_json().replace("test-only", "changed"))
+
+        def during_write(_: tuple[library.Book, ...]) -> Iterator[bytes]:
+            yield from data
+            change_permission()
+
+        monkeypatch.setattr(library, "films", during_write)
+        if mode == "restore":
+            raw = pack()
+            vault.BACKUPS.mkdir(mode=0o700)
+            path = vault.destination(sha(raw))
+            path.write_bytes(raw)
+            path.chmod(0o600)
+            render = library.render
+
+            def during_restore(
+                shelf: Shelf, clips: Iterator[bytes], code: str, css: str
+            ) -> Iterator[bytes]:
+                yield from render(shelf, clips, code, css)
+                change_permission()
+
+            monkeypatch.setattr(library, "render", during_restore)
+        with pytest.raises(ValueError, match="selection"):
+            if mode == "read":
+                library.create("collection")
+            elif mode == "restore":
+                vault.restore(sha(pack()))
+            else:
+                vault.save()
+        assert "changed" in choice.read_text()
+        target = vault.BACKUPS if mode == "pack" else library.OUTPUT
+>       assert {p.name for p in target.iterdir()} <= {".lock"}
+E       AssertionError: assert {'.lock', 'li...3f1ff.andaaz'} <= {'.lock'}
+E
+E         Extra items in the left set:
+E         'library-83d110470fb31aa9850adbd8709e77176eb248677292a7055b40984995b3f1ff.andaaz'
+
+[checkout]/tests/test_vault.py:132: AssertionError
+__________ test_last_byte_permission_change_leaves_no_output[restore] __________
+
+tmp_path = PosixPath('[fixture-directory]/test_last_byte_permission_chan2')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x704bfcd83ad0>
+mode = 'restore'
+
+    @pytest.mark.parametrize("mode", ["read", "pack", "restore"])
+    def test_last_byte_permission_change_leaves_no_output(
+        tmp_path: Path, monkeypatch: pytest.MonkeyPatch, mode: str
+    ) -> None:
+        sources = Path("data/sources").resolve()
+        monkeypatch.chdir(tmp_path)
+        library.HOME.mkdir(mode=0o700, parents=True)
+        Path("data/sources").symlink_to(sources, target_is_directory=True)
+        doc, shelf, data = demo()
+        choice = library.HOME / "collection.json"
+        choice.write_text(doc.model_dump_json())
+        books = tuple(library.Book(c, Path("unused")) for c in shelf.chapters)
+        monkeypatch.setattr(library, "selected", lambda _: iter(books))
+        monkeypatch.setattr(library, "reader", lambda: ("ok()", "p{}"))
+
+        def change_permission() -> None:
+            choice.write_text(doc.model_dump_json().replace("test-only", "changed"))
+
+        def during_write(_: tuple[library.Book, ...]) -> Iterator[bytes]:
+            yield from data
+            change_permission()
+
+        monkeypatch.setattr(library, "films", during_write)
+        if mode == "restore":
+            raw = pack()
+            vault.BACKUPS.mkdir(mode=0o700)
+            path = vault.destination(sha(raw))
+            path.write_bytes(raw)
+            path.chmod(0o600)
+            render = library.render
+
+            def during_restore(
+                shelf: Shelf, clips: Iterator[bytes], code: str, css: str
+            ) -> Iterator[bytes]:
+                yield from render(shelf, clips, code, css)
+                change_permission()
+
+            monkeypatch.setattr(library, "render", during_restore)
+>       with pytest.raises(ValueError, match="selection"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+[checkout]/tests/test_vault.py:123: Failed
+=========================== short test summary info ============================
+FAILED tests/test_vault.py::test_collection_rejects_ambiguous_sources_before_copy
+FAILED tests/test_vault.py::test_last_byte_permission_change_leaves_no_output[read]
+FAILED tests/test_vault.py::test_last_byte_permission_change_leaves_no_output[pack]
+FAILED tests/test_vault.py::test_last_byte_permission_change_leaves_no_output[restore]
+4 failed, 16 passed in 0.52s
+make: *** [Makefile:26: vault-test] Error 1

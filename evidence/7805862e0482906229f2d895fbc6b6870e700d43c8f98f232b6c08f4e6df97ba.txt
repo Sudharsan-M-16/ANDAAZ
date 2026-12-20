@@ -1,0 +1,70 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 2m .venv/bin/python -m scripts.product.sequence_trial score
+pasta 11 eligible 65 distinct pictures
+eggplant 15 eligible 83 distinct pictures
+noodles 17 eligible 98 distinct pictures
+pasta 1 1 cached ok 10544 ms
+pasta 1 2 cached ok 1969 ms
+pasta 1 3 cached ok 2040 ms
+pasta 1 4 cached ok 1998 ms
+pasta 1 5 cached ok 2068 ms
+pasta 1 6 cached ok 2024 ms
+pasta 1 7 cached ok 1977 ms
+pasta 1 8 cached ok 2030 ms
+pasta 1 9 cached ok 2065 ms
+pasta 2 10 cached ok 2113 ms
+pasta 2 11 cached ok 2079 ms
+eggplant 1 1 cached ok 2055 ms
+eggplant 1 2 cached ok 2101 ms
+eggplant 1 3 cached ok 2104 ms
+eggplant 1 4 cached ok 2048 ms
+eggplant 1 5 cached ok 2056 ms
+eggplant 1 6 cached ok 2091 ms
+eggplant 1 7 cached ok 2085 ms
+eggplant 1 8 cached ok 2100 ms
+eggplant 1 9 cached ok 2083 ms
+eggplant 2 10 cached ok 2013 ms
+eggplant 2 11 cached ok 2024 ms
+eggplant 2 12 cached ok 1996 ms
+eggplant 2 13 cached ok 2164 ms
+eggplant 2 14 cached ok 2104 ms
+eggplant 2 15 cached ok 2149 ms
+noodles 1 1 cached ok 2053 ms
+noodles 1 2 cached ok 2063 ms
+noodles 1 3 cached ok 2079 ms
+noodles 1 4 cached ok 2082 ms
+noodles 1 5 cached ok 2054 ms
+noodles 1 6 cached ok 2089 ms
+noodles 1 7 cached ok 2055 ms
+noodles 1 8 cached ok 2032 ms
+noodles 1 9 cached ok 2135 ms
+noodles 2 10 cached ok 2038 ms
+noodles 2 11 cached ok 2109 ms
+noodles 2 12 cached ok 2072 ms
+noodles 2 13 cached ok 2122 ms
+noodles 2 14 cached ok 2050 ms
+noodles 2 15 cached ok 2039 ms
+noodles 2 16 cached ok 2105 ms
+noodles 2 17 cached ok 2039 ms
+seconds wall 0.134 process CPU s 0.134 peak process KiB 56684
+replay digest 03401e3450a7c7d38ef395df43fd9237cfcc20cc8a8c475b1a441711dc64a415
+pasta 11 eligible 65 distinct pictures
+eggplant 15 eligible 83 distinct pictures
+noodles 17 eligible 98 distinct pictures
+pasta speech selected/exact/near/relevant/joint/hidden abstained/supported/described/useful 0 0 0 0 0 3 0 0 0
+pasta word selected/exact/near/relevant/joint/hidden abstained/supported/described/useful 11 1 2 3 1 0 0 0 0
+pasta line selected/exact/near/relevant/joint/hidden abstained/supported/described/useful 11 3 3 5 2 0 0 0 0
+pasta model selected/exact/near/relevant/joint/hidden abstained/supported/described/useful 10 3 4 5 3 1 1 3 0
+eggplant speech selected/exact/near/relevant/joint/hidden abstained/supported/described/useful 0 0 0 0 0 1 0 0 0
+eggplant word selected/exact/near/relevant/joint/hidden abstained/supported/described/useful 15 9 12 9 9 0 0 0 0
+eggplant line selected/exact/near/relevant/joint/hidden abstained/supported/described/useful 15 8 12 8 8 0 0 0 0
+eggplant model selected/exact/near/relevant/joint/hidden abstained/supported/described/useful 14 10 13 12 10 1 9 9 7
+noodles speech selected/exact/near/relevant/joint/hidden abstained/supported/described/useful 0 0 0 0 0 6 0 0 0
+noodles word selected/exact/near/relevant/joint/hidden abstained/supported/described/useful 17 6 8 3 3 0 0 0 0
+noodles line selected/exact/near/relevant/joint/hidden abstained/supported/described/useful 17 5 8 3 3 0 0 0 0
+noodles model selected/exact/near/relevant/joint/hidden abstained/supported/described/useful 16 7 8 2 2 1 3 7 2
+speech {'proposed': 43, 'visible': 31, 'hidden': 10, 'extra': 2, 'selected': 0, 'hidden_selected': 0, 'extra_selected': 0, 'failed': 0, 'abstained': 43, 'hidden_abstained': 10, 'visible_abstained': 31, 'exact': 0, 'near': 0, 'relevant': 0, 'joint': 0, 'described': 0, 'supported': 0, 'unsupported': 0, 'useful': 0, 'invalid_reference': 0}
+word {'proposed': 43, 'visible': 31, 'hidden': 10, 'extra': 2, 'selected': 43, 'hidden_selected': 10, 'extra_selected': 2, 'failed': 0, 'abstained': 0, 'hidden_abstained': 0, 'visible_abstained': 0, 'exact': 16, 'near': 22, 'relevant': 15, 'joint': 13, 'described': 0, 'supported': 0, 'unsupported': 0, 'useful': 0, 'invalid_reference': 0}
+line {'proposed': 43, 'visible': 31, 'hidden': 10, 'extra': 2, 'selected': 43, 'hidden_selected': 10, 'extra_selected': 2, 'failed': 0, 'abstained': 0, 'hidden_abstained': 0, 'visible_abstained': 0, 'exact': 16, 'near': 23, 'relevant': 16, 'joint': 13, 'described': 0, 'supported': 0, 'unsupported': 0, 'useful': 0, 'invalid_reference': 0}
+model {'proposed': 43, 'visible': 31, 'hidden': 10, 'extra': 2, 'selected': 40, 'hidden_selected': 7, 'extra_selected': 2, 'failed': 0, 'abstained': 3, 'hidden_abstained': 3, 'visible_abstained': 0, 'exact': 20, 'near': 25, 'relevant': 19, 'joint': 15, 'described': 19, 'supported': 13, 'unsupported': 6, 'useful': 9, 'invalid_reference': 0}
+Joint losses relative to each nearest control {'word': [['pasta', 6], ['eggplant', 1], ['eggplant', 3], ['noodles', 1]], 'line': [['eggplant', 1], ['eggplant', 3], ['noodles', 1]]}
+replay digest 988194b490037f1977372aa1fc48bade7e7dd1752d11ab8f20a9548ff9ecc5c3

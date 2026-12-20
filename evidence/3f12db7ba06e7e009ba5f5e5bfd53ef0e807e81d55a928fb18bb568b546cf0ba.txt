@@ -1,0 +1,51 @@
+.venv/bin/python -m scripts.product.inventory verify
+4b 1 ok cache
+4b 2 ok cache
+4b 3 ok cache
+4b 4 ok cache
+4b 5 ok cache
+4b 6 ok cache
+4b 7 ok cache
+4b 8 ok cache
+4b 9 ok cache
+4b 10 ok cache
+4b 11 ok cache
+4b 12 ok cache
+4b 13 ok cache
+4b 14 ok cache
+4b 15 ok cache
+4b 16 ok cache
+4b 17 ok cache
+4b 18 ok cache
+4b 19 ok cache
+4b 20 ok cache
+fresh 0 cached 20 wall_ms 52 python_max_rss_kib 51388
+8b 1 ok cache
+8b 2 ok cache
+8b 3 ok cache
+8b 4 ok cache
+8b 5 ok cache
+8b 6 ok cache
+8b 7 ok cache
+8b 8 ok cache
+8b 9 ok cache
+8b 10 ok cache
+8b 11 ok cache
+8b 12 ok cache
+8b 13 ok cache
+8b 14 ok cache
+8b 15 ok cache
+8b 16 ok cache
+8b 17 ok cache
+8b 18 ok cache
+8b 19 ok cache
+8b 20 ok cache
+fresh 0 cached 20 wall_ms 52 python_max_rss_kib 51388
+Execution {'4b': {'turns': 20, 'failures': 0, 'ms': 24408, 'median_ms': 763.5, 'available_input_tokens': 26780, 'available_output_tokens': 281}, '8b': {'turns': 20, 'failures': 0, 'ms': 49257, 'median_ms': 1723.5, 'available_input_tokens': 26780, 'available_output_tokens': 434}}
+4b-4b supported 5 / 6 useful_exact 4 lost 2 followup False
+4b-8b supported 7 / 11 useful_exact 6 lost 0 followup False
+4b-intersection supported 5 / 6 useful_exact 4 lost 2 followup False
+8b-4b supported 5 / 5 useful_exact 4 lost 4 followup False
+8b-8b supported 8 / 11 useful_exact 6 lost 1 followup False
+8b-intersection supported 5 / 5 useful_exact 4 lost 4 followup False
+7508ef22c16faea721b8f98b5b5cfe457eca13ed511824008c04e7c0ca1cffcf

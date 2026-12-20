@@ -1,0 +1,54 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 3m .venv/bin/python -m scripts.product.intake verify
+Authorized for local processing · 59125 ms
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Already processed. Verified saved output. Zero new model calls.
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Already processed. Verified saved output. Zero new model calls.
+SDK cycles 4 decisions ['abstain', 'visual', 'abstain', 'abstain'] word anchors 12
+1419 decoded PTS verified. Original source 4c1dd7f9563fcea85c3e5d7f05339ef39b3a8880003965a0edadc2391f468e09 unchanged. Local integrity 4c4bbc54def1bff0957d91c20018058024780a796f0d97655303d5f59a3493e0
+cd artifacts/product/intake && ../../../.venv/bin/python scripts/ingest.py smoke
+1366 px · 12 word markers · checked first, middle and last against source lines
+1366 px · local file · playback, transcript, 4 cue controls · zero HTTP requests
+360 px · 12 word markers · checked first, middle and last against source lines
+360 px · local file · playback, transcript, 4 cue controls · zero HTTP requests
+Altered embedded video rejected
+Altered embedded word index rejected
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+.venv/bin/python -m scripts.product.speech
+pasta 472 verified frames. Speech diagnostics and lookup 0.85 ms. Decode and difference 2908 ms.
+eggplant 672 verified frames. Speech diagnostics and lookup 0.79 ms. Decode and difference 4690 ms.
+noodles 960 verified frames. Speech diagnostics and lookup 1.30 ms. Decode and difference 3818 ms.
+speech {'lines': 45, 'words': 645, 'unusable_words': 3, 'long_segments': 1, 'hits': 51, 'hits_long': 3, 'quote_tokens': 408, 'overlap': 402, 'full_match': 34, 'measures': 9, 'literal': 6, 'digit_equivalent': 9}
+segment {'references': 41, 'hits': 51, 'temporal': 38, 'literal': 34, 'misses': 3, 'unmatched': 13}
+nine {'references': 41, 'hits': 27, 'temporal': 23, 'literal': 23, 'misses': 18, 'unmatched': 4}
+word {'references': 41, 'hits': 51, 'temporal': 39, 'literal': 37, 'misses': 2, 'unmatched': 12}
+index_inside {'visible': 31, 'matched_visible': 31, 'exact': 22, 'within': 27, 'literal_exact': 22}
+index_wide {'visible': 31, 'matched_visible': 31, 'exact': 25, 'within': 29, 'literal_exact': 25}
+index_motion {'visible': 31, 'matched_visible': 31, 'exact': 23, 'within': 29, 'literal_exact': 23}
+index_wide6 {'visible': 31, 'matched_visible': 31, 'exact': 27, 'within': 30, 'literal_exact': 26}
+index_motion6 {'visible': 31, 'matched_visible': 31, 'exact': 27, 'within': 30, 'literal_exact': 26}
+protected_inside {'visible': 31, 'matched_visible': 16, 'exact': 13, 'within': 16, 'literal_exact': 13}
+protected_wide {'visible': 31, 'matched_visible': 16, 'exact': 15, 'within': 16, 'literal_exact': 15}
+protected_motion {'visible': 31, 'matched_visible': 16, 'exact': 13, 'within': 16, 'literal_exact': 13}
+protected_wide6 {'visible': 31, 'matched_visible': 16, 'exact': 16, 'within': 16, 'literal_exact': 16}
+protected_motion6 {'visible': 31, 'matched_visible': 16, 'exact': 16, 'within': 16, 'literal_exact': 16}
+protected_original {'visible': 31, 'matched_visible': 16, 'exact': 14, 'within': 15, 'literal_exact': 14}
+Python peak RSS KiB 67364, highest child RSS KiB 61680
+.venv/bin/python -m scripts.product.grouping
+clause pasta {'references': 10, 'proposed': 11, 'correct': 10, 'extra': 1, 'missed': 0, 'reachable': 10, 'semantic_and_exact': 10, 'semantic_and_near': 10, 'time_only': 10}
+clause eggplant {'references': 15, 'proposed': 17, 'correct': 15, 'extra': 2, 'missed': 0, 'reachable': 15, 'semantic_and_exact': 15, 'semantic_and_near': 15, 'time_only': 15}
+clause noodles {'references': 16, 'proposed': 16, 'correct': 14, 'extra': 2, 'missed': 2, 'reachable': 14, 'semantic_and_exact': 14, 'semantic_and_near': 14, 'time_only': 14}
+clause all {'references': 41, 'proposed': 44, 'correct': 39, 'extra': 5, 'missed': 2, 'reachable': 39, 'semantic_and_exact': 39, 'semantic_and_near': 39, 'time_only': 39}
+modifiers pasta {'references': 10, 'proposed': 11, 'correct': 10, 'extra': 1, 'missed': 0, 'reachable': 10, 'semantic_and_exact': 10, 'semantic_and_near': 10, 'time_only': 10}
+modifiers eggplant {'references': 15, 'proposed': 18, 'correct': 15, 'extra': 3, 'missed': 0, 'reachable': 15, 'semantic_and_exact': 15, 'semantic_and_near': 15, 'time_only': 15}
+modifiers noodles {'references': 16, 'proposed': 18, 'correct': 14, 'extra': 4, 'missed': 2, 'reachable': 14, 'semantic_and_exact': 14, 'semantic_and_near': 14, 'time_only': 14}
+modifiers all {'references': 41, 'proposed': 47, 'correct': 39, 'extra': 8, 'missed': 2, 'reachable': 39, 'semantic_and_exact': 39, 'semantic_and_near': 39, 'time_only': 39}
+.venv/bin/python -m scripts.product.phrases
+control pasta hits 0 literal 0 digit-equivalent 0
+control eggplant hits 4 literal 1 digit-equivalent 4
+control noodles hits 0 literal 0 digit-equivalent 0
+control {'literal': {'operations': 41, 'lines': 45, 'reference_measures': 9, 'hits': 4, 'correct': 1, 'extra': 3, 'missing': 8, 'context_only': 0}, 'digits': {'operations': 41, 'lines': 45, 'reference_measures': 9, 'hits': 4, 'correct': 4, 'extra': 0, 'missing': 5, 'context_only': 0}}
+lookup pasta hits 3 literal 3 digit-equivalent 3
+lookup eggplant hits 4 literal 1 digit-equivalent 4
+lookup noodles hits 2 literal 2 digit-equivalent 2
+lookup {'literal': {'operations': 41, 'lines': 45, 'reference_measures': 9, 'hits': 9, 'correct': 6, 'extra': 3, 'missing': 3, 'context_only': 3}, 'digits': {'operations': 41, 'lines': 45, 'reference_measures': 9, 'hits': 9, 'correct': 9, 'extra': 0, 'missing': 0, 'context_only': 3}}

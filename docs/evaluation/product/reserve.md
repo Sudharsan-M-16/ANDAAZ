@@ -1,0 +1,24 @@
+# Reserved second source · no predictions
+
+19 December 2026. The owner reported no spoken instructions in pumpkin. The [screening report](pumpkin-intake.json) is provisional, with no confirmed independent annotation. Keep it in the register. Leave the pumpkin worksheet, recordings and all prior scores untouched. This second source is a contingency for a future reviewer. Neither clip can justify a change to RC1 now.
+
+## Selection before any playback
+
+[**Sous vide overview by Nomiku with VO**](https://commons.wikimedia.org/w/index.php?title=File:Sous_vide_overview_by_Nomiku_with_VO.webm&oldid=1267414219), by Pkwong89, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Commons lists a self-published work and English closed captions. Its title indicates voice-over. The author and cooking method differ from the development set. The screening used file metadata only. No captions or visual content were used to choose an interval. Presence, language, density and quality of spoken instructions are unverified. The upload is an equipment overview, so the narration may be descriptive or promotional. Exclude general commentary from the inventory. No endorsement or demonstration rights beyond the recorded license are implied.
+
+Use **all whole seconds**, [0, 84,000) ms of 84,488 ms. The [original WebM](https://upload.wikimedia.org/wikipedia/commons/f/f6/Sous_vide_overview_by_Nomiku_with_VO.webm) is 21,547,217 bytes. Source SHA-1 from Commons is `4e911cbce1e94cfac38ec4420d546eecf689fc11`. Verified local SHA-256 is `624667f7235d4155b858e92f933d26d67303b1794f27757d74108c3f3562571d`. Local viewing copy only. Trim to whole seconds, scale to 960 × 540, transcode to VP9 and Opus at 24 fps. No ASR, model, preview frames for the developer or extracted external captions.
+
+## Admission rule
+
+Use the [same annotation protocol](../rc2/protocol.md). Each spoken operation needs a separate phrase, speech times, a visible interval or explicit absence, and any spoken measure and unknown. Obtain a complete, independent human review without exposure to model outputs or AI assistance. A report of no instructions, missing audio, wrong language or unusable content is a screening outcome only. Retain the reason. Do not add a fictitious row or score it as perfect abstention.
+
+Admit all sources with eligible independent labels and confirmed permission, including difficult cases. Report every exclusion, reference count and failed attempt. A single explanatory video cannot establish cooking, speaker or language generalization. Require owner acceptance, an eligible development candidate and a frozen code, weights, prompt, thresholds, source and scoring manifest before any prediction. No repeat on either source. The [product criteria](protocol.md) apply alongside the earlier no-regression requirements. This register never grants access for inference.
+
+## Preparation and status after registration
+
+Source and bounds were registered at `ef56634`. The [blind identity](reserve.json) binds the original hash and the exact viewing copy. The [media and browser check](../../../evidence/02738ff3a1e3c0bb065814231bc187018fab989abe5aa778d5bbbb317d1d4d56.txt) verified 2,016 decoded presentation timestamps, strict bounds and the zero-row path on 360 and 1280 px layouts. Automated form checks disabled the media source and substituted a test-only identity. No content was viewed, no labels created, no independence attested and no data uploaded.
+
+1. For a future independent reviewer only, the local source-only worksheet is `artifacts/product/reserve/index.html`. Keep `clip.webm` beside it. The protected pumpkin worksheet is separate.
+2. Watch the entire clip without AI assistance, captions, outside instructions or predictions. Record exact phrases and visible intervals using the existing definitions. The form stores drafts only in the tab. If the clip cannot be reviewed or contains no spoken instruction, save the reason as `nomiku-screening.json` instead of submitting rows. A screen cannot count as an independent annotation.
+3. Only the reviewer can confirm their own independent work. A complete nonempty worksheet is saved as `nomiku-labels.json` beside the page. Both file types stay private. Conflicting files require manual resolution. Do not erase earlier evidence.
+4. Place the reviewed original at `artifacts/product/reserve/nomiku.webm` to reproduce with `make product-reserve-check`. Use `make product-reserve-status` for a structural check. It returned [blocked, exit 2](../../../evidence/b9f475a101f6e05670aa6d317579b4895a2b18d864260b0b946f0189be29c29a.txt) because no completed worksheet exists. [Negative checks](../../../tests/test_product_reserve.py) exercise substitutions, altered timing, invalid statements and conflicts with synthetic identities. Success here would not verify authorship or license a prediction.

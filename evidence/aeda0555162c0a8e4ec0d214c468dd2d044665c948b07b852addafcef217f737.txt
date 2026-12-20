@@ -1,0 +1,21 @@
+Original output SHA-256 fc194d42a3243fa79d81bcb2f06b803cf6266fcae3614d1419e05a3e257bc8c9
+Local paths redacted in this copy.
+.venv/bin/pytest -q tests/test_windows.py tests/test_scoring.py tests/test_alignment.py tests/test_review.py tests/test_retire.py tests/test_local.py tests/test_ingest_product.py tests/test_audio_timeline.py tests/test_record.py tests/test_study.py tests/test_voice.py tests/test_interrupt.py tests/test_media.py tests/test_requirements.py
+........................................................................ [ 45%]
+........................................................................ [ 91%]
+..............                                                           [100%]
+158 passed in 11.12s
+cd frontend && npm test -- src/books/
+
+> andaaz-ui@0.1.0 test
+> vitest run src/books/
+
+
+ RUN  v4.1.12 [checkout]/frontend
+
+
+ Test Files  5 passed (5)
+      Tests  53 passed (53)
+   Start at  18:20:27
+   Duration  240ms (transform 421ms, setup 0ms, import 534ms, tests 115ms, environment 0ms)
+

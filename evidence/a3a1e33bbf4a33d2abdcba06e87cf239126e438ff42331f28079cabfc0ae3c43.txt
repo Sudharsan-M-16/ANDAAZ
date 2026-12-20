@@ -1,0 +1,13 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 4m .venv/bin/python -u -m scripts.product.observe_check
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Private library · recordings 1 lines 9 actions 11
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Disposable pasta edits. Rejected reverse order and free text. Original clean. Exact v3 snapshot restore.
+360px · pair, no comparison, three verified views, four precise keyboard seeks, owner citations, JSON, print, no HTTP.
+1280px · pair, no comparison, three verified views, four precise keyboard seeks, owner citations, JSON, print, no HTTP.
+Unavailable decoder callback · zero visual descriptions, all three replay links preserved.
+Verified an independent withdrawal in disposable storage. No new ASR or visual inference.

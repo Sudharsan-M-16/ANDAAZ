@@ -1,0 +1,5 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 20m .venv/bin/python -m scripts.rc2.live
+{"route":"strands-agents 1.70.0 / Ollama","model":"qwen3-vl:4b-instruct","digest":"84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318","prompt_version":"visible-state-v1","config_sha256":"3775c5cfe06b1333a2d1ceb7671159816239a30fd436f44a62d136d5da4f6e10"}
+pasta · 1 pairs · 2 new SDK turns · 0 vision and 0 text hits · 11664 ms in SDK · 14075 ms elapsed · 903491cb5c5542be8b4cdb22e1c5a18eaaeee30d0c1b381cea03aa3606019ee4
+eggplant · 7 pairs · 14 new SDK turns · 0 vision and 0 text hits · 19185 ms in SDK · 24405 ms elapsed · 9e47ceb7ceedcfa755ba295c0e3e666ef607efb5d1ff123bef989009ad63faa0
+noodles · 3 pairs · 6 new SDK turns · 0 vision and 0 text hits · 8131 ms in SDK · 11566 ms elapsed · 603d82a081453e6c9b53adfe9c8aa9d5e83baa2d561fccf2b6b3755cdadc057c

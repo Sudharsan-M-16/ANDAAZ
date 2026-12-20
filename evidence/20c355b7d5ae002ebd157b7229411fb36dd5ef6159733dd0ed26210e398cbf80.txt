@@ -1,0 +1,4 @@
+Anonymous source links at 2026-12-19T09:32:07+00:00
+development HTTPS 206, source bytes 148222973 and prefix 4096/4096 match validated local file 607e70dda479503f33cfa9b9d7d72bb376144c08879dc0f21a050c633b741b13
+evaluation HTTPS 206, source bytes 194451216 and prefix 4096/4096 match validated local file 90cd08ca732662e6e9a52f1679aca04c0852fa4fa71a61f0b5f60196b9b11367
+No media written or reprocessed. Partial remote check only.

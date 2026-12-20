@@ -1,0 +1,25 @@
+timeout 2m node scripts/product/mounted.mjs
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: lesson asset escaped the nested site
++ actual - expected
+
++ [
++   '/lesson/result.json'
++ ]
+- []
+
+    at mounted (file://[checkout]/scripts/product/mounted.mjs:93:14)
+    at async file://[checkout]/scripts/product/mounted.mjs:211:38 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: [ '/lesson/result.json' ],
+  expected: [],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.24.0
+make: *** [Makefile:264: mounted-check] Error 1

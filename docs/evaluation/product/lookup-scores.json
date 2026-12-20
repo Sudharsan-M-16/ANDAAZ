@@ -1,0 +1,1450 @@
+{
+ "names": [
+  "pasta",
+  "eggplant",
+  "noodles"
+ ],
+ "lines": 45,
+ "edges": 68,
+ "probes": [
+  {
+   "name": "pasta",
+   "labels": 1,
+   "literal": {
+    "ids": [
+     0
+    ],
+    "hits": [
+     0
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   },
+   "concept": {
+    "ids": [
+     0
+    ],
+    "hits": [
+     0
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   }
+  },
+  {
+   "name": "pasta",
+   "labels": 1,
+   "literal": {
+    "ids": [],
+    "hits": [],
+    "hit": 0,
+    "correct": 0,
+    "missed": [
+     0
+    ]
+   },
+   "concept": {
+    "ids": [
+     0
+    ],
+    "hits": [
+     0
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   }
+  },
+  {
+   "name": "pasta",
+   "labels": 1,
+   "literal": {
+    "ids": [],
+    "hits": [],
+    "hit": 0,
+    "correct": 0,
+    "missed": [
+     0
+    ]
+   },
+   "concept": {
+    "ids": [
+     0
+    ],
+    "hits": [
+     0
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   }
+  },
+  {
+   "name": "pasta",
+   "labels": 1,
+   "literal": {
+    "ids": [],
+    "hits": [],
+    "hit": 0,
+    "correct": 0,
+    "missed": [
+     0
+    ]
+   },
+   "concept": {
+    "ids": [
+     0
+    ],
+    "hits": [
+     0
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   }
+  },
+  {
+   "name": "pasta",
+   "labels": 1,
+   "literal": {
+    "ids": [
+     3
+    ],
+    "hits": [
+     3
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   },
+   "concept": {
+    "ids": [
+     3
+    ],
+    "hits": [
+     3
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   }
+  },
+  {
+   "name": "pasta",
+   "labels": 1,
+   "literal": {
+    "ids": [
+     1
+    ],
+    "hits": [
+     1
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   },
+   "concept": {
+    "ids": [
+     1
+    ],
+    "hits": [
+     1
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   }
+  },
+  {
+   "name": "pasta",
+   "labels": 1,
+   "literal": {
+    "ids": [
+     3
+    ],
+    "hits": [
+     3
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   },
+   "concept": {
+    "ids": [
+     3
+    ],
+    "hits": [
+     3
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   }
+  },
+  {
+   "name": "pasta",
+   "labels": 1,
+   "literal": {
+    "ids": [],
+    "hits": [],
+    "hit": 0,
+    "correct": 0,
+    "missed": [
+     3
+    ]
+   },
+   "concept": {
+    "ids": [
+     3
+    ],
+    "hits": [
+     3
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   }
+  },
+  {
+   "name": "pasta",
+   "labels": 1,
+   "literal": {
+    "ids": [
+     0
+    ],
+    "hits": [
+     0
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   },
+   "concept": {
+    "ids": [
+     0
+    ],
+    "hits": [
+     0
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   }
+  },
+  {
+   "name": "pasta",
+   "labels": 1,
+   "literal": {
+    "ids": [
+     4
+    ],
+    "hits": [
+     4
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   },
+   "concept": {
+    "ids": [
+     4
+    ],
+    "hits": [
+     4
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   }
+  },
+  {
+   "name": "eggplant",
+   "labels": 4,
+   "literal": {
+    "ids": [
+     1,
+     7,
+     12,
+     16
+    ],
+    "hits": [
+     1,
+     7,
+     12,
+     16
+    ],
+    "hit": 1,
+    "correct": 4,
+    "missed": []
+   },
+   "concept": {
+    "ids": [
+     1,
+     7,
+     12,
+     16
+    ],
+    "hits": [
+     1,
+     7,
+     12,
+     16
+    ],
+    "hit": 1,
+    "correct": 4,
+    "missed": []
+   }
+  },
+  {
+   "name": "eggplant",
+   "labels": 4,
+   "literal": {
+    "ids": [],
+    "hits": [],
+    "hit": 0,
+    "correct": 0,
+    "missed": [
+     1,
+     7,
+     12,
+     16
+    ]
+   },
+   "concept": {
+    "ids": [
+     1,
+     7,
+     12,
+     16
+    ],
+    "hits": [
+     1,
+     7,
+     12,
+     16
+    ],
+    "hit": 1,
+    "correct": 4,
+    "missed": []
+   }
+  },
+  {
+   "name": "eggplant",
+   "labels": 4,
+   "literal": {
+    "ids": [],
+    "hits": [],
+    "hit": 0,
+    "correct": 0,
+    "missed": [
+     1,
+     7,
+     12,
+     16
+    ]
+   },
+   "concept": {
+    "ids": [
+     1,
+     7,
+     12,
+     16
+    ],
+    "hits": [
+     1,
+     7,
+     12,
+     16
+    ],
+    "hit": 1,
+    "correct": 4,
+    "missed": []
+   }
+  },
+  {
+   "name": "eggplant",
+   "labels": 4,
+   "literal": {
+    "ids": [],
+    "hits": [],
+    "hit": 0,
+    "correct": 0,
+    "missed": [
+     1,
+     7,
+     12,
+     16
+    ]
+   },
+   "concept": {
+    "ids": [
+     1,
+     7,
+     12,
+     16
+    ],
+    "hits": [
+     1,
+     7,
+     12,
+     16
+    ],
+    "hit": 1,
+    "correct": 4,
+    "missed": []
+   }
+  },
+  {
+   "name": "eggplant",
+   "labels": 1,
+   "literal": {
+    "ids": [],
+    "hits": [],
+    "hit": 0,
+    "correct": 0,
+    "missed": [
+     3
+    ]
+   },
+   "concept": {
+    "ids": [
+     3
+    ],
+    "hits": [
+     3
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   }
+  },
+  {
+   "name": "eggplant",
+   "labels": 1,
+   "literal": {
+    "ids": [
+     14
+    ],
+    "hits": [
+     14
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   },
+   "concept": {
+    "ids": [
+     14
+    ],
+    "hits": [
+     14
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   }
+  },
+  {
+   "name": "eggplant",
+   "labels": 1,
+   "literal": {
+    "ids": [],
+    "hits": [],
+    "hit": 0,
+    "correct": 0,
+    "missed": [
+     14
+    ]
+   },
+   "concept": {
+    "ids": [
+     14
+    ],
+    "hits": [
+     14
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   }
+  },
+  {
+   "name": "eggplant",
+   "labels": 2,
+   "literal": {
+    "ids": [],
+    "hits": [],
+    "hit": 0,
+    "correct": 0,
+    "missed": [
+     4,
+     6
+    ]
+   },
+   "concept": {
+    "ids": [
+     4,
+     6
+    ],
+    "hits": [
+     4,
+     6
+    ],
+    "hit": 1,
+    "correct": 2,
+    "missed": []
+   }
+  },
+  {
+   "name": "eggplant",
+   "labels": 2,
+   "literal": {
+    "ids": [
+     4,
+     6
+    ],
+    "hits": [
+     4,
+     6
+    ],
+    "hit": 1,
+    "correct": 2,
+    "missed": []
+   },
+   "concept": {
+    "ids": [
+     4,
+     6
+    ],
+    "hits": [
+     4,
+     6
+    ],
+    "hit": 1,
+    "correct": 2,
+    "missed": []
+   }
+  },
+  {
+   "name": "eggplant",
+   "labels": 1,
+   "literal": {
+    "ids": [],
+    "hits": [],
+    "hit": 0,
+    "correct": 0,
+    "missed": [
+     15
+    ]
+   },
+   "concept": {
+    "ids": [],
+    "hits": [],
+    "hit": 0,
+    "correct": 0,
+    "missed": [
+     15
+    ]
+   }
+  },
+  {
+   "name": "eggplant",
+   "labels": 1,
+   "literal": {
+    "ids": [
+     8
+    ],
+    "hits": [
+     8
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   },
+   "concept": {
+    "ids": [
+     8
+    ],
+    "hits": [
+     8
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   }
+  },
+  {
+   "name": "eggplant",
+   "labels": 1,
+   "literal": {
+    "ids": [],
+    "hits": [],
+    "hit": 0,
+    "correct": 0,
+    "missed": [
+     4
+    ]
+   },
+   "concept": {
+    "ids": [
+     4
+    ],
+    "hits": [
+     4
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   }
+  },
+  {
+   "name": "eggplant",
+   "labels": 1,
+   "literal": {
+    "ids": [],
+    "hits": [],
+    "hit": 0,
+    "correct": 0,
+    "missed": [
+     8
+    ]
+   },
+   "concept": {
+    "ids": [
+     8
+    ],
+    "hits": [
+     8
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   }
+  },
+  {
+   "name": "noodles",
+   "labels": 3,
+   "literal": {
+    "ids": [
+     5,
+     9,
+     11,
+     13
+    ],
+    "hits": [
+     5,
+     11,
+     13
+    ],
+    "hit": 1,
+    "correct": 3,
+    "missed": []
+   },
+   "concept": {
+    "ids": [
+     5,
+     9,
+     11,
+     13
+    ],
+    "hits": [
+     5,
+     11,
+     13
+    ],
+    "hit": 1,
+    "correct": 3,
+    "missed": []
+   }
+  },
+  {
+   "name": "noodles",
+   "labels": 4,
+   "literal": {
+    "ids": [
+     5,
+     6,
+     9,
+     11
+    ],
+    "hits": [
+     5,
+     6,
+     9,
+     11
+    ],
+    "hit": 1,
+    "correct": 4,
+    "missed": []
+   },
+   "concept": {
+    "ids": [
+     5,
+     6,
+     9,
+     11
+    ],
+    "hits": [
+     5,
+     6,
+     9,
+     11
+    ],
+    "hit": 1,
+    "correct": 4,
+    "missed": []
+   }
+  },
+  {
+   "name": "noodles",
+   "labels": 4,
+   "literal": {
+    "ids": [],
+    "hits": [],
+    "hit": 0,
+    "correct": 0,
+    "missed": [
+     5,
+     6,
+     9,
+     11
+    ]
+   },
+   "concept": {
+    "ids": [
+     5,
+     6,
+     9,
+     11
+    ],
+    "hits": [
+     5,
+     6,
+     9,
+     11
+    ],
+    "hit": 1,
+    "correct": 4,
+    "missed": []
+   }
+  },
+  {
+   "name": "noodles",
+   "labels": 1,
+   "literal": {
+    "ids": [],
+    "hits": [],
+    "hit": 0,
+    "correct": 0,
+    "missed": [
+     13
+    ]
+   },
+   "concept": {
+    "ids": [
+     13
+    ],
+    "hits": [
+     13
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   }
+  },
+  {
+   "name": "noodles",
+   "labels": 1,
+   "literal": {
+    "ids": [
+     16
+    ],
+    "hits": [
+     16
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   },
+   "concept": {
+    "ids": [
+     16
+    ],
+    "hits": [
+     16
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   }
+  },
+  {
+   "name": "noodles",
+   "labels": 2,
+   "literal": {
+    "ids": [
+     5,
+     9,
+     11,
+     13,
+     15
+    ],
+    "hits": [
+     15
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": [
+     16
+    ]
+   },
+   "concept": {
+    "ids": [
+     5,
+     9,
+     11,
+     13,
+     15
+    ],
+    "hits": [
+     15
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": [
+     16
+    ]
+   }
+  },
+  {
+   "name": "noodles",
+   "labels": 1,
+   "literal": {
+    "ids": [
+     15
+    ],
+    "hits": [
+     15
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   },
+   "concept": {
+    "ids": [
+     15
+    ],
+    "hits": [
+     15
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   }
+  },
+  {
+   "name": "noodles",
+   "labels": 1,
+   "literal": {
+    "ids": [],
+    "hits": [],
+    "hit": 0,
+    "correct": 0,
+    "missed": [
+     15
+    ]
+   },
+   "concept": {
+    "ids": [
+     15
+    ],
+    "hits": [
+     15
+    ],
+    "hit": 1,
+    "correct": 1,
+    "missed": []
+   }
+  },
+  {
+   "name": "noodles",
+   "labels": 2,
+   "literal": {
+    "ids": [
+     5,
+     10
+    ],
+    "hits": [
+     5,
+     10
+    ],
+    "hit": 1,
+    "correct": 2,
+    "missed": []
+   },
+   "concept": {
+    "ids": [
+     5,
+     10
+    ],
+    "hits": [
+     5,
+     10
+    ],
+    "hit": 1,
+    "correct": 2,
+    "missed": []
+   }
+  }
+ ],
+ "answers": [
+  {
+   "name": "pasta",
+   "expected": "location",
+   "actual": "location",
+   "correct": true,
+   "valid": 1,
+   "citations": 1,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": 0,
+   "spans": [
+    [
+     0,
+     147
+    ]
+   ]
+  },
+  {
+   "name": "pasta",
+   "expected": "location",
+   "actual": "location",
+   "correct": true,
+   "valid": 1,
+   "citations": 1,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": 3,
+   "spans": [
+    [
+     0,
+     173
+    ]
+   ]
+  },
+  {
+   "name": "pasta",
+   "expected": "stated",
+   "actual": "unknown",
+   "correct": false,
+   "valid": 0,
+   "citations": 0,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": null,
+   "spans": []
+  },
+  {
+   "name": "pasta",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "citations": 0,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": null,
+   "spans": []
+  },
+  {
+   "name": "pasta",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "citations": 0,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": null,
+   "spans": []
+  },
+  {
+   "name": "pasta",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "citations": 0,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": null,
+   "spans": []
+  },
+  {
+   "name": "pasta",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "citations": 0,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": null,
+   "spans": []
+  },
+  {
+   "name": "pasta",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "citations": 0,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": null,
+   "spans": []
+  },
+  {
+   "name": "pasta",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "citations": 0,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": null,
+   "spans": []
+  },
+  {
+   "name": "eggplant",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "citations": 3,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": 3,
+   "spans": [
+    [
+     14,
+     26
+    ],
+    [
+     30,
+     41
+    ],
+    [
+     0,
+     68
+    ]
+   ]
+  },
+  {
+   "name": "eggplant",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "citations": 3,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": 3,
+   "spans": [
+    [
+     14,
+     26
+    ],
+    [
+     30,
+     41
+    ],
+    [
+     0,
+     68
+    ]
+   ]
+  },
+  {
+   "name": "eggplant",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "citations": 3,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": 3,
+   "spans": [
+    [
+     14,
+     26
+    ],
+    [
+     30,
+     41
+    ],
+    [
+     0,
+     68
+    ]
+   ]
+  },
+  {
+   "name": "eggplant",
+   "expected": "location",
+   "actual": "location",
+   "correct": true,
+   "valid": 1,
+   "citations": 1,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": 14,
+   "spans": [
+    [
+     0,
+     40
+    ]
+   ]
+  },
+  {
+   "name": "eggplant",
+   "expected": "location",
+   "actual": "location",
+   "correct": true,
+   "valid": 1,
+   "citations": 1,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": 1,
+   "spans": [
+    [
+     0,
+     32
+    ]
+   ]
+  },
+  {
+   "name": "eggplant",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "citations": 0,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": null,
+   "spans": []
+  },
+  {
+   "name": "eggplant",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "citations": 0,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": null,
+   "spans": []
+  },
+  {
+   "name": "eggplant",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "citations": 0,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": null,
+   "spans": []
+  },
+  {
+   "name": "eggplant",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "citations": 0,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": null,
+   "spans": []
+  },
+  {
+   "name": "eggplant",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "citations": 0,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": null,
+   "spans": []
+  },
+  {
+   "name": "eggplant",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "citations": 0,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": null,
+   "spans": []
+  },
+  {
+   "name": "noodles",
+   "expected": "location",
+   "actual": "location",
+   "correct": true,
+   "valid": 1,
+   "citations": 1,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": 16,
+   "spans": [
+    [
+     0,
+     80
+    ]
+   ]
+  },
+  {
+   "name": "noodles",
+   "expected": "location",
+   "actual": "location",
+   "correct": true,
+   "valid": 1,
+   "citations": 1,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": 13,
+   "spans": [
+    [
+     0,
+     77
+    ]
+   ]
+  },
+  {
+   "name": "noodles",
+   "expected": "location",
+   "actual": "location",
+   "correct": true,
+   "valid": 1,
+   "citations": 1,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": 5,
+   "spans": [
+    [
+     0,
+     79
+    ]
+   ]
+  },
+  {
+   "name": "noodles",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "citations": 0,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": null,
+   "spans": []
+  },
+  {
+   "name": "noodles",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "citations": 0,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": null,
+   "spans": []
+  },
+  {
+   "name": "noodles",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "citations": 0,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": null,
+   "spans": []
+  },
+  {
+   "name": "noodles",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "citations": 0,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": null,
+   "spans": []
+  },
+  {
+   "name": "noodles",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "citations": 0,
+   "invalid": 0,
+   "unsupported": 0,
+   "source": null,
+   "spans": []
+  }
+ ],
+ "totals": {
+  "literal": {
+   "queries": 32,
+   "hits": 16,
+   "positives": 56,
+   "recovered": 26
+  },
+  "concept": {
+   "queries": 32,
+   "hits": 31,
+   "positives": 56,
+   "recovered": 54
+  },
+  "lost": 0,
+  "tasks": 28,
+  "answered": 10,
+  "correct": 27,
+  "refusals": 17,
+  "correctRefusals": 17,
+  "locations": 7,
+  "correctLocations": 7,
+  "stated": 4,
+  "correctMeasures": 3,
+  "citations": 16,
+  "correctCitations": 16,
+  "unsupported": 0,
+  "invalid": 0
+ },
+ "perRecording": {
+  "pasta": {
+   "literal": {
+    "queries": 10,
+    "hits": 6,
+    "positives": 10,
+    "recovered": 6
+   },
+   "concept": {
+    "queries": 10,
+    "hits": 10,
+    "positives": 10,
+    "recovered": 10
+   },
+   "lost": 0,
+   "tasks": 9,
+   "answered": 2,
+   "correct": 8,
+   "refusals": 6,
+   "correctRefusals": 6,
+   "locations": 2,
+   "correctLocations": 2,
+   "stated": 1,
+   "correctMeasures": 0,
+   "citations": 2,
+   "correctCitations": 2,
+   "unsupported": 0,
+   "invalid": 0
+  },
+  "eggplant": {
+   "literal": {
+    "queries": 13,
+    "hits": 4,
+    "positives": 27,
+    "recovered": 8
+   },
+   "concept": {
+    "queries": 13,
+    "hits": 12,
+    "positives": 27,
+    "recovered": 26
+   },
+   "lost": 0,
+   "tasks": 11,
+   "answered": 5,
+   "correct": 11,
+   "refusals": 6,
+   "correctRefusals": 6,
+   "locations": 2,
+   "correctLocations": 2,
+   "stated": 3,
+   "correctMeasures": 3,
+   "citations": 11,
+   "correctCitations": 11,
+   "unsupported": 0,
+   "invalid": 0
+  },
+  "noodles": {
+   "literal": {
+    "queries": 9,
+    "hits": 6,
+    "positives": 19,
+    "recovered": 12
+   },
+   "concept": {
+    "queries": 9,
+    "hits": 9,
+    "positives": 19,
+    "recovered": 18
+   },
+   "lost": 0,
+   "tasks": 8,
+   "answered": 3,
+   "correct": 8,
+   "refusals": 5,
+   "correctRefusals": 5,
+   "locations": 3,
+   "correctLocations": 3,
+   "stated": 0,
+   "correctMeasures": 0,
+   "citations": 3,
+   "correctCitations": 3,
+   "unsupported": 0,
+   "invalid": 0
+  }
+ },
+ "timings": {
+  "node": "v24.24.0",
+  "queries": 1600,
+  "p95Ms": 0.007596999999996967,
+  "indexMs": 2.0955239999999975,
+  "maxMs": 0.29730600000000607,
+  "peakRssKiB": 86236
+ },
+ "origin": "provisional-ai",
+ "speech": [
+  "3d7490aa590014e08420a60dc8d87b854f28ab2f5931156a4c19cb6811ed743f",
+  "6170aee6e7e98dd129010f140640db039389805e3546c90240b638026bd6ffae",
+  "aa75bc2d680f73db8a65df1fae7d089adc3b3efd68d5a14c821da8fd6441a4a8"
+ ],
+ "inputs": {
+  "lookup-protocol.md": "2b6e8afc594e71fe127d66a841809ee36cc5aca0db109ca92a3e9190bf7316e6",
+  "lookup-cases.json": "23825f9a6d64762b88285b2cc1b07f32833bb988e0448a18881f03504f08fe51",
+  "catalog": "accb6e795e96ff77266b6da7409a2b8dc2c2d3ebf2b5ec5ac8ab30ec36153e41",
+  "retrieval": "56af3e73b41e0ed969817fc73bbd6514ef880291a41fba3bf06c479f20dd9411",
+  "topics": "bf4b7badc8db65f037b3e8803d329981f0400f7e1fe2e5c33b902e7e63dfb451",
+  "scorer": "6cb5ee0c8e2a48934103d5271733daf360091d35f1d8f59740e57f4bdd1c1d89"
+ }
+}

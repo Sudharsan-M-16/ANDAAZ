@@ -1,0 +1,24 @@
+Original output SHA-256 77f97074fef074efbd0f9bb5371e2947220a6eb9ad7c9130da5dfddf0beae185
+Local paths redacted in this copy.
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 8m .venv/bin/python -B -u -c 'from scripts.library import create; import subprocess; subprocess.run(["node","scripts/clocks-check.mjs",str(create("development"))],check=True,timeout=410)'
+Private library · recordings 3 lines 45 actions 43
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+page.waitForFunction: Timeout 2500ms exceeded.
+    at pageThrough ([checkout]/scripts/clocks-check.mjs:13:11)
+    at async traverse ([checkout]/scripts/clocks-check.mjs:22:12)
+    at async file://[checkout]/scripts/clocks-check.mjs:49:5
+    at async offline ([checkout]/scripts/product/reader.mjs:62:7)
+    at async file://[checkout]/scripts/clocks-check.mjs:41:1 {
+  name: 'TimeoutError'
+}
+
+Node.js v24.24.0
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "[python]/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node', 'scripts/clocks-check.mjs', 'artifacts/ultimate/books/library-cff6652183ba8ad1675b1bbc44986b7817c14389921e2980eedc77f0aec02bfb.html']' returned non-zero exit status 1.
+make: *** [Makefile:111: clocks-check] Error 1

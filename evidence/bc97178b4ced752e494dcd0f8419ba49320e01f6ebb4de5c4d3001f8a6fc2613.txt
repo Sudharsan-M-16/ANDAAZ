@@ -1,0 +1,8 @@
+.venv/bin/pytest -q tests/test_pointers.py tests/test_visibility.py tests/test_related.py
+................................                                         [100%]
+32 passed in 0.31s
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false PATH="$(dirname "$(command -v node)"):/usr/bin:/bin:/usr/lib/wsl/lib" HOME=/nonexistent NODE_OPTIONS=--max-old-space-size=384 timeout 3m .venv/bin/python -B -u -m scripts.product.pointer_trial check
+Confirmed all 196 original rankings on 45 rows using cache only.
+New batches 0 · distinct phrases 242 · encode µs 842081
+196/196 short-passage lists reproduced using the product index and cached vectors
+196 rankings, 67 preserved, 129 distinct new requests d925a3e25d8b306e53a81afe4acad24ff17df1c0293f0e0dce947e108b88ace5

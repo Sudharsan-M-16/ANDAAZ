@@ -1,0 +1,7 @@
+# Can a local visual retry escape the allowance?
+
+[Decision](../../decisions/0022-local-allowance.md) · [Implementation](../../../src/andaaz/allowance.py) · [Transport guard](../../../src/andaaz/metered.py) · [Tests](../../../tests/test_allowance.py) · [98 checks](../../../evidence/4ddb21da8830ec2d7e48d273f2513bd8068d4ab8cf3be2a2218c63d3077535da.txt)
+
+Before integration a sixth synthetic owner job reached the normalization stub, and a prepared job had no run count. With the gate, the sixth stops before normalization, recognition or selection. A fresh run persists once through prepare, status, resume and completed reopen. The existing selector exercised an invalid response followed by a valid abstention. Both calls observed their own pending slot on disk. A cache hit consumed no slot. Removing the disposable cache did not allow a third call.
+
+Six simultaneous starters acquired one run. Six writers holding its first revision acquired one slot. Separate tests cover the 18:30 UTC day boundary, 25 total runs including failures, timeouts, cancellation, permission changes, a failed atomic replace, stale callbacks, withdrawal and incompatible files. The owner confirmation test rejected a generic yes and accepted only the displayed current challenge on a disposable copy. A completed execution remains immutable. These are deterministic transport and storage checks. No real owner files were reconciled, no new live model work was used for the suite and there is no evidence of AWS execution.

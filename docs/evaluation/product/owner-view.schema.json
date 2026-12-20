@@ -1,0 +1,133 @@
+{
+  "$defs": {
+    "Decision": {
+      "additionalProperties": false,
+      "properties": {
+        "cue": {
+          "maximum": 9,
+          "minimum": 1,
+          "title": "Cue",
+          "type": "integer"
+        },
+        "utterance_index": {
+          "exclusiveMaximum": 200,
+          "minimum": 0,
+          "title": "Utterance Index",
+          "type": "integer"
+        },
+        "revision": {
+          "maximum": 1000,
+          "minimum": 1,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "checksum": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Checksum",
+          "type": "string"
+        },
+        "amount": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Measurement"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "cue",
+        "utterance_index",
+        "revision",
+        "checksum",
+        "amount"
+      ],
+      "title": "Decision",
+      "type": "object"
+    },
+    "Measurement": {
+      "additionalProperties": false,
+      "properties": {
+        "ingredient": {
+          "maxLength": 64,
+          "pattern": "^[A-Za-z]+( [A-Za-z]+){0,4}$",
+          "title": "Ingredient",
+          "type": "string"
+        },
+        "value": {
+          "maxLength": 13,
+          "pattern": "^([1-9][0-9]{0,5}(\\.[0-9]{1,6})?|0\\.[0-9]{1,6})$",
+          "title": "Value",
+          "type": "string"
+        },
+        "unit": {
+          "enum": [
+            "cup",
+            "tablespoon",
+            "teaspoon",
+            "spoon",
+            "gram",
+            "kg",
+            "ml",
+            "litre",
+            "piece",
+            "pinch"
+          ],
+          "title": "Unit",
+          "type": "string"
+        }
+      },
+      "required": [
+        "ingredient",
+        "value",
+        "unit"
+      ],
+      "title": "Measurement",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": "owner-view-v1",
+      "default": "owner-view-v1",
+      "title": "Version",
+      "type": "string"
+    },
+    "result_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Result Sha256",
+      "type": "string"
+    },
+    "source_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "title": "Source Sha256",
+      "type": "string"
+    },
+    "revision": {
+      "maximum": 1000,
+      "minimum": 1,
+      "title": "Revision",
+      "type": "integer"
+    },
+    "decisions": {
+      "items": {
+        "$ref": "#/$defs/Decision"
+      },
+      "maxItems": 9,
+      "minItems": 1,
+      "title": "Decisions",
+      "type": "array"
+    }
+  },
+  "required": [
+    "result_sha256",
+    "source_sha256",
+    "revision",
+    "decisions"
+  ],
+  "title": "ReviewSnapshot",
+  "type": "object"
+}

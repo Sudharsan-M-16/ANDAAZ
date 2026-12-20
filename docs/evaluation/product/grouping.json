@@ -1,0 +1,914 @@
+[
+  {
+    "strategy": "clause",
+    "counts": {
+      "references": 41,
+      "proposed": 44,
+      "correct": 39,
+      "extra": 5,
+      "missed": 2,
+      "reachable": 39,
+      "semantic_and_exact": 39,
+      "semantic_and_near": 39,
+      "time_only": 39
+    },
+    "rows": [
+      {
+        "clip": "pasta",
+        "counts": {
+          "references": 10,
+          "proposed": 11,
+          "correct": 10,
+          "extra": 1,
+          "missed": 0,
+          "reachable": 10,
+          "semantic_and_exact": 10,
+          "semantic_and_near": 10,
+          "time_only": 10
+        },
+        "selected": [
+          4,
+          19,
+          34,
+          54,
+          62,
+          68,
+          70,
+          89,
+          103,
+          117,
+          139
+        ],
+        "extras": [
+          54
+        ],
+        "references": [
+          {
+            "reference": 0,
+            "word": 4,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 4,
+            "reachable": true
+          },
+          {
+            "reference": 1,
+            "word": 19,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 19,
+            "reachable": true
+          },
+          {
+            "reference": 2,
+            "word": 34,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 34,
+            "reachable": true
+          },
+          {
+            "reference": 3,
+            "word": 62,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 62,
+            "reachable": true
+          },
+          {
+            "reference": 4,
+            "word": 68,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 68,
+            "reachable": true
+          },
+          {
+            "reference": 5,
+            "word": 70,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 70,
+            "reachable": true
+          },
+          {
+            "reference": 6,
+            "word": 89,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 89,
+            "reachable": true
+          },
+          {
+            "reference": 7,
+            "word": 103,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 103,
+            "reachable": true
+          },
+          {
+            "reference": 8,
+            "word": 117,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 117,
+            "reachable": true
+          },
+          {
+            "reference": 9,
+            "word": 139,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 139,
+            "reachable": true
+          }
+        ]
+      },
+      {
+        "clip": "eggplant",
+        "counts": {
+          "references": 15,
+          "proposed": 17,
+          "correct": 15,
+          "extra": 2,
+          "missed": 0,
+          "reachable": 15,
+          "semantic_and_exact": 15,
+          "semantic_and_near": 15,
+          "time_only": 15
+        },
+        "selected": [
+          11,
+          27,
+          40,
+          62,
+          64,
+          69,
+          70,
+          82,
+          89,
+          102,
+          109,
+          111,
+          122,
+          127,
+          131,
+          136,
+          167
+        ],
+        "extras": [
+          11,
+          167
+        ],
+        "references": [
+          {
+            "reference": 0,
+            "word": 27,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 27,
+            "reachable": true
+          },
+          {
+            "reference": 1,
+            "word": 40,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 40,
+            "reachable": true
+          },
+          {
+            "reference": 2,
+            "word": 62,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 62,
+            "reachable": true
+          },
+          {
+            "reference": 3,
+            "word": 64,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 64,
+            "reachable": true
+          },
+          {
+            "reference": 4,
+            "word": 69,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 69,
+            "reachable": true
+          },
+          {
+            "reference": 5,
+            "word": 70,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 70,
+            "reachable": true
+          },
+          {
+            "reference": 6,
+            "word": 82,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 82,
+            "reachable": true
+          },
+          {
+            "reference": 7,
+            "word": 89,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 89,
+            "reachable": true
+          },
+          {
+            "reference": 8,
+            "word": 102,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 102,
+            "reachable": true
+          },
+          {
+            "reference": 9,
+            "word": 109,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 109,
+            "reachable": true
+          },
+          {
+            "reference": 10,
+            "word": 111,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 111,
+            "reachable": true
+          },
+          {
+            "reference": 11,
+            "word": 122,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 122,
+            "reachable": true
+          },
+          {
+            "reference": 12,
+            "word": 127,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 127,
+            "reachable": true
+          },
+          {
+            "reference": 13,
+            "word": 131,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 131,
+            "reachable": true
+          },
+          {
+            "reference": 14,
+            "word": 136,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 136,
+            "reachable": true
+          }
+        ]
+      },
+      {
+        "clip": "noodles",
+        "counts": {
+          "references": 16,
+          "proposed": 16,
+          "correct": 14,
+          "extra": 2,
+          "missed": 2,
+          "reachable": 14,
+          "semantic_and_exact": 14,
+          "semantic_and_near": 14,
+          "time_only": 14
+        },
+        "selected": [
+          65,
+          75,
+          82,
+          89,
+          103,
+          114,
+          155,
+          167,
+          175,
+          187,
+          195,
+          200,
+          211,
+          218,
+          246,
+          278
+        ],
+        "extras": [
+          175,
+          187
+        ],
+        "references": [
+          {
+            "reference": 0,
+            "word": 65,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 65,
+            "reachable": true
+          },
+          {
+            "reference": 1,
+            "word": 75,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 75,
+            "reachable": true
+          },
+          {
+            "reference": 2,
+            "word": 82,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 82,
+            "reachable": true
+          },
+          {
+            "reference": 3,
+            "word": 89,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 89,
+            "reachable": true
+          },
+          {
+            "reference": 4,
+            "word": 103,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 103,
+            "reachable": true
+          },
+          {
+            "reference": 5,
+            "word": 114,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 114,
+            "reachable": true
+          },
+          {
+            "reference": 6,
+            "word": null,
+            "exact_speech": false,
+            "temporal_speech": false,
+            "time_only_match": null,
+            "reachable": false
+          },
+          {
+            "reference": 7,
+            "word": 155,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 155,
+            "reachable": true
+          },
+          {
+            "reference": 8,
+            "word": 167,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 167,
+            "reachable": true
+          },
+          {
+            "reference": 9,
+            "word": 195,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 187,
+            "reachable": true
+          },
+          {
+            "reference": 10,
+            "word": 200,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 195,
+            "reachable": true
+          },
+          {
+            "reference": 11,
+            "word": 211,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 211,
+            "reachable": true
+          },
+          {
+            "reference": 12,
+            "word": 218,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 218,
+            "reachable": true
+          },
+          {
+            "reference": 13,
+            "word": null,
+            "exact_speech": false,
+            "temporal_speech": false,
+            "time_only_match": null,
+            "reachable": false
+          },
+          {
+            "reference": 14,
+            "word": 246,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 246,
+            "reachable": true
+          },
+          {
+            "reference": 15,
+            "word": 278,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 278,
+            "reachable": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "strategy": "modifiers",
+    "counts": {
+      "references": 41,
+      "proposed": 47,
+      "correct": 39,
+      "extra": 8,
+      "missed": 2,
+      "reachable": 39,
+      "semantic_and_exact": 39,
+      "semantic_and_near": 39,
+      "time_only": 39
+    },
+    "rows": [
+      {
+        "clip": "pasta",
+        "counts": {
+          "references": 10,
+          "proposed": 11,
+          "correct": 10,
+          "extra": 1,
+          "missed": 0,
+          "reachable": 10,
+          "semantic_and_exact": 10,
+          "semantic_and_near": 10,
+          "time_only": 10
+        },
+        "selected": [
+          4,
+          19,
+          34,
+          54,
+          62,
+          68,
+          70,
+          89,
+          103,
+          117,
+          139
+        ],
+        "extras": [
+          54
+        ],
+        "references": [
+          {
+            "reference": 0,
+            "word": 4,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 4,
+            "reachable": true
+          },
+          {
+            "reference": 1,
+            "word": 19,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 19,
+            "reachable": true
+          },
+          {
+            "reference": 2,
+            "word": 34,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 34,
+            "reachable": true
+          },
+          {
+            "reference": 3,
+            "word": 62,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 62,
+            "reachable": true
+          },
+          {
+            "reference": 4,
+            "word": 68,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 68,
+            "reachable": true
+          },
+          {
+            "reference": 5,
+            "word": 70,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 70,
+            "reachable": true
+          },
+          {
+            "reference": 6,
+            "word": 89,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 89,
+            "reachable": true
+          },
+          {
+            "reference": 7,
+            "word": 103,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 103,
+            "reachable": true
+          },
+          {
+            "reference": 8,
+            "word": 117,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 117,
+            "reachable": true
+          },
+          {
+            "reference": 9,
+            "word": 139,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 139,
+            "reachable": true
+          }
+        ]
+      },
+      {
+        "clip": "eggplant",
+        "counts": {
+          "references": 15,
+          "proposed": 18,
+          "correct": 15,
+          "extra": 3,
+          "missed": 0,
+          "reachable": 15,
+          "semantic_and_exact": 15,
+          "semantic_and_near": 15,
+          "time_only": 15
+        },
+        "selected": [
+          11,
+          27,
+          40,
+          62,
+          64,
+          69,
+          70,
+          82,
+          89,
+          98,
+          102,
+          109,
+          111,
+          122,
+          127,
+          131,
+          136,
+          167
+        ],
+        "extras": [
+          11,
+          98,
+          167
+        ],
+        "references": [
+          {
+            "reference": 0,
+            "word": 27,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 27,
+            "reachable": true
+          },
+          {
+            "reference": 1,
+            "word": 40,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 40,
+            "reachable": true
+          },
+          {
+            "reference": 2,
+            "word": 62,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 62,
+            "reachable": true
+          },
+          {
+            "reference": 3,
+            "word": 64,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 64,
+            "reachable": true
+          },
+          {
+            "reference": 4,
+            "word": 69,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 69,
+            "reachable": true
+          },
+          {
+            "reference": 5,
+            "word": 70,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 70,
+            "reachable": true
+          },
+          {
+            "reference": 6,
+            "word": 82,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 82,
+            "reachable": true
+          },
+          {
+            "reference": 7,
+            "word": 89,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 89,
+            "reachable": true
+          },
+          {
+            "reference": 8,
+            "word": 102,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 102,
+            "reachable": true
+          },
+          {
+            "reference": 9,
+            "word": 109,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 109,
+            "reachable": true
+          },
+          {
+            "reference": 10,
+            "word": 111,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 111,
+            "reachable": true
+          },
+          {
+            "reference": 11,
+            "word": 122,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 122,
+            "reachable": true
+          },
+          {
+            "reference": 12,
+            "word": 127,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 127,
+            "reachable": true
+          },
+          {
+            "reference": 13,
+            "word": 131,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 131,
+            "reachable": true
+          },
+          {
+            "reference": 14,
+            "word": 136,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 136,
+            "reachable": true
+          }
+        ]
+      },
+      {
+        "clip": "noodles",
+        "counts": {
+          "references": 16,
+          "proposed": 18,
+          "correct": 14,
+          "extra": 4,
+          "missed": 2,
+          "reachable": 14,
+          "semantic_and_exact": 14,
+          "semantic_and_near": 14,
+          "time_only": 14
+        },
+        "selected": [
+          65,
+          75,
+          82,
+          89,
+          103,
+          114,
+          117,
+          155,
+          167,
+          175,
+          187,
+          195,
+          200,
+          204,
+          211,
+          218,
+          246,
+          278
+        ],
+        "extras": [
+          117,
+          175,
+          187,
+          204
+        ],
+        "references": [
+          {
+            "reference": 0,
+            "word": 65,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 65,
+            "reachable": true
+          },
+          {
+            "reference": 1,
+            "word": 75,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 75,
+            "reachable": true
+          },
+          {
+            "reference": 2,
+            "word": 82,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 82,
+            "reachable": true
+          },
+          {
+            "reference": 3,
+            "word": 89,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 89,
+            "reachable": true
+          },
+          {
+            "reference": 4,
+            "word": 103,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 103,
+            "reachable": true
+          },
+          {
+            "reference": 5,
+            "word": 114,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 114,
+            "reachable": true
+          },
+          {
+            "reference": 6,
+            "word": null,
+            "exact_speech": false,
+            "temporal_speech": false,
+            "time_only_match": null,
+            "reachable": false
+          },
+          {
+            "reference": 7,
+            "word": 155,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 155,
+            "reachable": true
+          },
+          {
+            "reference": 8,
+            "word": 167,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 167,
+            "reachable": true
+          },
+          {
+            "reference": 9,
+            "word": 195,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 187,
+            "reachable": true
+          },
+          {
+            "reference": 10,
+            "word": 200,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 195,
+            "reachable": true
+          },
+          {
+            "reference": 11,
+            "word": 211,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 211,
+            "reachable": true
+          },
+          {
+            "reference": 12,
+            "word": 218,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 218,
+            "reachable": true
+          },
+          {
+            "reference": 13,
+            "word": null,
+            "exact_speech": false,
+            "temporal_speech": false,
+            "time_only_match": null,
+            "reachable": false
+          },
+          {
+            "reference": 14,
+            "word": 246,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 246,
+            "reachable": true
+          },
+          {
+            "reference": 15,
+            "word": 278,
+            "exact_speech": true,
+            "temporal_speech": true,
+            "time_only_match": 278,
+            "reachable": true
+          }
+        ]
+      }
+    ]
+  }
+]

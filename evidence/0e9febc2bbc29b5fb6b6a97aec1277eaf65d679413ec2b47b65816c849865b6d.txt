@@ -1,0 +1,16 @@
+Original output SHA-256 34661c7cb17d711144a42e374957381627865a37685b1ef76a5212b67db079f3
+Local checkout path replaced with [checkout].
+cd frontend && npm test -- src/books/
+
+> andaaz-ui@0.1.0 test
+> vitest run src/books/
+
+
+ RUN  v4.1.12 [checkout]/frontend
+
+
+ Test Files  1 passed (1)
+      Tests  25 passed (25)
+   Start at  10:39:04
+   Duration  162ms (transform 50ms, setup 0ms, import 63ms, tests 20ms, environment 0ms)
+

@@ -1,0 +1,6 @@
+.venv/bin/pytest -q tests/test_selection.py tests/test_local_choice.py tests/test_inspection.py tests/test_claims.py tests/test_allowance.py tests/test_retire.py tests/test_run_documents.py
+........................................................................ [ 26%]
+........................................................................ [ 52%]
+........................................................................ [ 79%]
+........................................................                 [100%]
+272 passed in 2.56s

@@ -1,0 +1,166 @@
+{
+  "alignment": {
+    "en-hi": {
+      "common": 126,
+      "missing": [
+        "1522",
+        "1535",
+        "1539",
+        "1541",
+        "1542",
+        "1544",
+        "1562",
+        "1563",
+        "1565",
+        "1576",
+        "1580",
+        "1582",
+        "1597",
+        "1606",
+        "1612",
+        "1613",
+        "1614",
+        "1617",
+        "1619",
+        "1623",
+        "1626",
+        "1634",
+        "1637",
+        "1657"
+      ],
+      "missing_speech": [
+        "1542",
+        "1544",
+        "1576",
+        "1597",
+        "1606",
+        "1613",
+        "1617",
+        "1634"
+      ],
+      "paired_speech": 24,
+      "target": 126
+    },
+    "en-ta": {
+      "common": 150,
+      "missing": [],
+      "missing_speech": [],
+      "paired_speech": 32,
+      "target": 150
+    },
+    "hi-en": {
+      "common": 126,
+      "missing": [],
+      "missing_speech": [],
+      "paired_speech": 32,
+      "target": 150
+    },
+    "hi-ta": {
+      "common": 126,
+      "missing": [],
+      "missing_speech": [],
+      "paired_speech": 32,
+      "target": 150
+    },
+    "ta-en": {
+      "common": 150,
+      "missing": [],
+      "missing_speech": [],
+      "paired_speech": 32,
+      "target": 150
+    },
+    "ta-hi": {
+      "common": 126,
+      "missing": [
+        "1522",
+        "1535",
+        "1539",
+        "1541",
+        "1542",
+        "1544",
+        "1562",
+        "1563",
+        "1565",
+        "1576",
+        "1580",
+        "1582",
+        "1597",
+        "1606",
+        "1612",
+        "1613",
+        "1614",
+        "1617",
+        "1619",
+        "1623",
+        "1626",
+        "1634",
+        "1637",
+        "1657"
+      ],
+      "missing_speech": [
+        "1542",
+        "1606",
+        "1612",
+        "1626"
+      ],
+      "paired_speech": 28,
+      "target": 126
+    }
+  },
+  "assets": {
+    "onnx/model.onnx": [
+      470268510,
+      "ca456c06b3a9505ddfd9131408916dd79290368331e7d76bb621f1cba6bc8665"
+    ],
+    "tokenizer.json": [
+      17082730,
+      "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39"
+    ]
+  },
+  "config": "7cae445749046dd4c15a6432fa30d5b5df5fa13fc80faab67900f05bee7e536a",
+  "files": {
+    "docs/evaluation/product/language-results.json": "910609d4d2d5bba5523764a505a21fc7f580bd97c24d630443f3c452e2b94deb",
+    "docs/evaluation/product/large-results.json": "cf81816d0a2c572caa1a2fb2b9698ba446a71d7bed9817c04a7694eb279df9d7",
+    "docs/evaluation/product/lookup-cases.json": "23825f9a6d64762b88285b2cc1b07f32833bb988e0448a18881f03504f08fe51",
+    "docs/evaluation/product/meaning-protocol.md": "0b3730db465bc38963a767027eabd529817577c966be6a6025e7b671c508641a",
+    "docs/evaluation/product/meaning-queries.json": "5e019c4581fe386e7dafce6070367411caecc178e501af576b95d1c3b3bfa1a9",
+    "docs/evaluation/product/transfer-large-v3.json": "608f16cf353c9d97699b5cc56be187d90b5641277b3490c2908ecb328fdb3103",
+    "docs/evaluation/product/transfer-small.json": "0ba6959a58cb1df3e32e193bedd1d366e49a563acfa71e2417b832eec80ecd62",
+    "frontend/src/books/catalog.ts": "ab845738028fad2b87a8454da50f7141139781f02ee25d5d5c0629fc61811fec",
+    "frontend/src/books/measurements.ts": "52617218c0b1a47669c40a8074ae4474e3149790a280532386ffcf643d1f85c9",
+    "frontend/src/books/observations.ts": "879f3a3382fe2655a766575b23dc49d3d8f69661aa16d93892b0c05b25565cf9",
+    "frontend/src/books/retrieval.ts": "8153e474e266528594feba1cb4a8bb0979c358d15018f804594a530201781a24",
+    "frontend/src/books/topics.ts": "b81951ffa75fbddc11ac3ec037b2cdfe2078c9aa24164224ff82366115f85c87",
+    "scripts/product/meaning_assets.py": "8f7d1899e907390605437f6c5e67fa4ad5beb3f1a431a48d2f3c0f9e0e2dd28e",
+    "scripts/product/meaning_control.mjs": "734ddb71b2f89a1787a0f9ce62758408b8c79f96a3ada9f8ac3a7a0ae5d0dea3",
+    "scripts/product/meaning_inputs.py": "eee19240ac218e76cbd582daba5889407e7cbd4b9e6d792a3d41280454e039b9",
+    "scripts/product/meaning_score.py": "6250364809c28e7ffda4da90764e19a822c264d0c216d108000fdb8feb7b6bce",
+    "scripts/product/meaning_trial.py": "8b406095717cd438bfe5a19fb1ea82178e27a81572d2502ca9a14b5f44416d29",
+    "src/andaaz/culinary_terms.json": "b3d3f900586e59f235c1b19dcc4e66688b11e844ec7a1fb6af3abc222a1f97d8",
+    "src/andaaz/meaning.py": "89ac95046d2a09c65ee94125012c9a1b890d960de81c06b2f598a94b68983e01"
+  },
+  "inputs": "53473532d052e4fee16de6bf80b55fa2fc4631dcf04a4b10f32879973ec307c5",
+  "language_source": "70bb2e84b976b7e960aa89f1c648e09c59f894dd",
+  "pins": {
+    "numpy": "2.5.5",
+    "onnxruntime": "1.32.0",
+    "tokenizers": "0.23.3"
+  },
+  "queries": 104,
+  "recordings": [
+    "pasta",
+    "eggplant",
+    "noodles"
+  ],
+  "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "speech": [
+    "3d7490aa590014e08420a60dc8d87b854f28ab2f5931156a4c19cb6811ed743f",
+    "6170aee6e7e98dd129010f140640db039389805e3546c90240b638026bd6ffae",
+    "aa75bc2d680f73db8a65df1fae7d089adc3b3efd68d5a14c821da8fd6441a4a8"
+  ],
+  "tsv": {
+    "en": "9d57ee7e91e9d4c92edb39f6bbea668ef8dc2a3ff96eb510d5580b2ad05d17ec",
+    "hi": "cea87c57a37a0d38ed0afce30e68a35ad7b3945414648430fee09a54ca7b72ba",
+    "ta": "0a5ad9f10d3284f48c268e947efba178ec41c368dce191f652a09a6697a54a8b"
+  }
+}

@@ -1,0 +1,12 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 200s .venv/bin/python -m scripts.library development --check
+1350 px 3 clips, 43 action jumps, 258 checked stills, 3 word jumps. Offline, exports, captions, focus controls, follow, print and automated axe checks passed.
+360 px 3 clips, 6 action jumps, 36 checked stills, 3 word jumps. Offline, exports, captions, focus controls, follow, print and automated axe checks passed.
+Damaged library rejected, no network requests or page errors.
+Library digest 92b7ac908e9d8ddf1af757638336d20d57f3433a25772b40c40a34226fda4f99 screens [["gallery-1350","e2fb2093b475c185523ac1c411511e9b9930c271cfab2ce2dc272d36e6808e01"],["source-1350","95754fc8da8226c985b737158d5ce8d346953695ccf4a9b9260ae24c208ce9cc"],["gallery-360","836845eb818924f50d64d4c86f2006ef3aec031e386bb66f7d2a09799b67d043"],["source-360","1f3272bbbbd6ae196248da4a51fdc42401e665e47e9b68bf024092c21eaa2e14"]]
+Private library · recordings 3 lines 45 actions 43
+cd artifacts/product/intake && HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 200s ../../../.venv/bin/python -m scripts.library current --check
+1350 px 1 clips, 11 action jumps, 66 checked stills, 1 word jumps. Offline, exports, captions, focus controls, follow, print and automated axe checks passed.
+360 px 1 clips, 2 action jumps, 12 checked stills, 1 word jumps. Offline, exports, captions, focus controls, follow, print and automated axe checks passed.
+Damaged library rejected, no network requests or page errors.
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Private library · recordings 1 lines 9 actions 11

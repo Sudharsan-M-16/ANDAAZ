@@ -1,0 +1,21 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 bash scripts/product/profile.sh property-8b
+property-8b pasta 0 ok fresh 2 replay 0
+property-8b pasta 1 ok fresh 4 replay 0
+property-8b pasta 2 ok fresh 6 replay 0
+property-8b pasta 3 ok fresh 7 replay 0
+property-8b eggplant 0 ok fresh 9 replay 0
+property-8b eggplant 1 ok fresh 11 replay 0
+property-8b eggplant 2 ok fresh 13 replay 0
+property-8b eggplant 3 ok fresh 15 replay 0
+property-8b eggplant 4 ok fresh 17 replay 0
+property-8b eggplant 5 ok fresh 19 replay 0
+property-8b eggplant 6 ok fresh 21 replay 0
+property-8b eggplant 7 ok fresh 23 replay 0
+property-8b eggplant 8 ok fresh 25 replay 0
+property-8b noodles 0 ok fresh 27 replay 0
+property-8b noodles 1 ok fresh 28 replay 0
+property-8b noodles 2 ok fresh 29 replay 0
+property-8b noodles 3 ok fresh 31 replay 0
+property-8b 9c7966c1193fa8c671d5b85236442ce2889ebac1dc79bcba1a509b26ef8c5e91 fresh=31 cached=0 ms=111975 python_max_rss_kib=93856
+GPU samples 225 initial MiB 4477 peak MiB 6547
+c5783d2f7b9e37bf1f61e368e458a0bac4f28491c35944b4403b4ee880778c1b  artifacts/product/property-8b-gpu-Ktw2sI.csv

@@ -1,0 +1,112 @@
+{
+  "origin": "provisional-ai",
+  "rubric": "One row per predicted cue, in order. A clearly visible action or associated state counts as relevant. A description needs support for every detail, including the named vessel. Null signifies abstention.",
+  "pasta": [
+    [
+      2625,
+      true,
+      true,
+      "Chopped pieces in glossy liquid and a wooden spoon across them. The still cannot establish simmering."
+    ],
+    [
+      30000,
+      true,
+      false,
+      "Mixing track and herbs in sauce. A partly visible handle at the border does not establish a spoon in contact."
+    ],
+    [
+      null,
+      null,
+      null,
+      "The model passed over a distinct red mass visible in C, at 40.375 s."
+    ],
+    [
+      null,
+      null,
+      null,
+      "No clear water stream in the candidates. The model abstained."
+    ]
+  ],
+  "eggplant": [
+    [
+      15375,
+      true,
+      false,
+      "A stream lands in a shallow pan. A pot is unconfirmed."
+    ],
+    [
+      25875,
+      true,
+      false,
+      "Chopped pieces, leaves and aromatics are visible. Pudding is wrong."
+    ],
+    [
+      29000,
+      true,
+      false,
+      "Chopped purple and yellow pieces being moved by a utensil. Browning is unconfirmed."
+    ],
+    [
+      33250,
+      true,
+      false,
+      "Pale pieces and chopped onions are visible. The image cannot establish browning."
+    ],
+    [
+      47500,
+      true,
+      true,
+      "Wooden spoon among pieces."
+    ],
+    [
+      50375,
+      true,
+      false,
+      "A stream falls among pieces. This close view does not establish a pot."
+    ],
+    [
+      54625,
+      true,
+      false,
+      "The hand holds a lid. A container above the pan is unsupported."
+    ],
+    [
+      62375,
+      true,
+      false,
+      "White stream landing on pieces in a shallow pan. A pot is unconfirmed."
+    ],
+    [
+      66500,
+      false,
+      true,
+      "A spoon is in the mixture. The selected picture shows neither the heat control nor clear simmering."
+    ]
+  ],
+  "noodles": [
+    [
+      null,
+      null,
+      null,
+      "Model abstained. Visible pot and packet handling remain in the candidates."
+    ],
+    [
+      null,
+      null,
+      null,
+      "All three candidates show the speaker, with the food out of frame. The target starts after the speech."
+    ],
+    [
+      67750,
+      false,
+      false,
+      "Utensil held above the pot. No contact with the food."
+    ],
+    [
+      75875,
+      false,
+      false,
+      "The cook holds a pan. Contents and spoon contact are unclear."
+    ]
+  ]
+}

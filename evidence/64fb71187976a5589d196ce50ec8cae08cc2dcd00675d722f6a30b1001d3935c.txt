@@ -1,0 +1,2 @@
+{"abstain": 4, "attempted": 17, "checks": 9, "correct": 6, "failed_checks": 0, "input_tokens": 10386, "lost_supported": 0, "original_correct": 3, "output_tokens": 153, "projected": 9, "projection_correct": 6, "relevant_and_supported": 5, "rendered": 6, "sdk_wall_ms": 8369, "selected": 13, "withheld": 7}
+Mugu vocabulary coverage {"new_model_calls": 0, "representable": 2, "selected": 6}

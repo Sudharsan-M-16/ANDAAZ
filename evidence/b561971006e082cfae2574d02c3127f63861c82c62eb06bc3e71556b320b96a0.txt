@@ -1,0 +1,15 @@
+.venv/bin/pytest -q tests/test_vault.py tests/test_library.py
+...............                                                          [100%]
+15 passed in 0.42s
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 5m .venv/bin/python -m scripts.product.vault_smoke
+1350 px 1 clips, 11 action jumps, 66 checked stills, 1 word jumps. Offline, exports, captions, focus controls, follow, print and automated axe checks passed.
+360 px 1 clips, 2 action jumps, 12 checked stills, 1 word jumps. Offline, exports, captions, focus controls, follow, print and automated axe checks passed.
+Damaged library rejected, no network requests or page errors.
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Private library · recordings 1 lines 9 actions 11
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Restored from data only 2415065d6cbe4d75a7c5e6f07e559733a20bc2d1d9bedb2db41f9ecd1127b0bf 9450714 bytes
+Exact offline reader SHA-256 3ce9ed5a54b50ffd05f6dcb8c28771b4221dbbf3fba17e49e01a99dc6020359c
+Corrupted backup refused. Original study and owner files untouched.

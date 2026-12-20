@@ -1,0 +1,19 @@
+env -i PATH=/usr/bin:/bin:/usr/lib/wsl/lib LANG=C.UTF-8 HOME=/nonexistent HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 bash scripts/product/profile.sh brackets
+pasta 11 eligible 65 distinct pictures
+eggplant 15 eligible 83 distinct pictures
+noodles 17 eligible 98 distinct pictures
+pasta 11 actions 176 distinct positions
+eggplant 15 actions 208 distinct positions
+noodles 17 actions 261 distinct positions
+pasta 1 new ok 3558 59719 ms
+pasta 2 new ok 3558 51881 ms
+pasta 3 new ok 3554 52562 ms
+pasta 4 new ok 3554 52306 ms
+pasta 5 new ok 3564 52563 ms
+pasta 6 new ok 3564 53502 ms
+pasta 7 new ok 3563 53757 ms
+pasta 8 new ok 3565 52574 ms
+pasta 9 new ok 3565 52933 ms
+pasta 10 new ok 3565 52929 ms
+Terminated
+make: *** [Makefile:9: brackets-run] Error 143

@@ -1,0 +1,19 @@
+Original output SHA-256 dd4b819d082bb2dad12f2bdc1371f5b8093bf202c68e718ada8f43614d1e8290
+Local checkout path replaced with [checkout].
+.venv/bin/pytest -q tests/test_observations.py tests/test_editions.py tests/test_vault.py tests/test_library.py
+....................................                                     [100%]
+36 passed in 0.63s
+cd frontend && npm run test -- src/books/observations.test.tsx
+
+> andaaz-ui@0.1.0 test
+> vitest run src/books/observations.test.tsx
+
+
+ RUN  v4.1.12 [checkout]/frontend
+
+
+ Test Files  1 passed (1)
+      Tests  4 passed (4)
+   Start at  15:32:39
+   Duration  194ms (transform 75ms, setup 0ms, import 96ms, tests 20ms, environment 0ms)
+

@@ -1,0 +1,21 @@
+.venv/bin/pytest -q tests/test_proxy_clock.py tests/test_audio_timeline.py tests/test_editions.py tests/test_retire.py
+...................................................                      [100%]
+51 passed in 5.45s
+timeout 5m .venv/bin/pytest -q tests/edition_flow.py
+...                                                                      [100%]
+3 passed in 11.61s
+timeout 5m .venv/bin/pytest -q -s tests/proxy_flow.py
+Checking recording timeline without model calls.
+Private 30 fps proxy and playback checked · 930 frames · audio start relative to video 350 ms
+Private 30 fps proxy and playback checked · 930 frames · audio start relative to video 350 ms
+Audio origin ms 350 CFR frames 930 transition error ms [0, 0, 0, 0, 0, 0] playback error ms [0, 8, 0, 8, 0, 8] PCM error ms [0, 0, 0] sync ms (0, 0, 0) (0, 0, 0)
+Offline WebM browser width 360 time errors ms [ 0, 0, 0, 0 ] orientation and center colors checked
+Offline WebM browser width 1280 time errors ms [ 0, 0, 0, 0 ] orientation and center colors checked
+.Checking recording timeline without model calls.
+Private 30 fps proxy and playback checked · 930 frames · audio start relative to video -250 ms
+Private 30 fps proxy and playback checked · 930 frames · audio start relative to video -250 ms
+Audio origin ms -250 CFR frames 930 transition error ms [17, 17, 17, 17, 17, 17] playback error ms [0, 8, 0, 8, 0, 8] PCM error ms [0, 0, 0] sync ms (0, 0, 0) (0, 0, 0)
+.Checking recording timeline without model calls.
+Owner edition stopped. Check the current permit, media, revision, request and clock.
+.
+3 passed in 14.62s

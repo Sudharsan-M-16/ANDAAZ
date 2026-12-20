@@ -1,0 +1,22 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 16m .venv/bin/python -m scripts.rc2.intake
+Stream seconds {'video': '59.125792', 'audio': '59.178685'} · shared prefix 59125 ms
+Decoded frames 1419 · input SHA-256 495e3f02fec45202241b2b1ab98dd7c2848fb0b1bc99f247a3b464ffb8b19cc2
+expected permission.json. Check authorization, recording, weights and loopback provider. See docs/private.md.
+Authorized for local processing · 59125 ms
+Checkpoint work-f76cf38e-b5bc-4ede-ac8e-7c81d69c661c
+Preparing private video and verifying every decoded timestamp
+Video frames=1419. Transcribing on CPU.
+Timed lines=6 cues=3 truncated=0
+Cue 1 · Strands invocations=1 · visual
+Cue 2 · Strands invocations=1 · visual
+Cue 3 · Strands invocations=1 · abstain
+Selected=2 abstained=1 unavailable=0
+Seconds · media 39.455 · ASR 7.827 · alignment and assembly 17.301
+Ready. Run make local-viewer.
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 6 lines · 3 cues · 3 invocations · 15877 ms in SDK
+Already processed. Verified saved output. Zero new model calls.
+1366 px · local file · playback, transcript, 3 cue controls · zero HTTP requests
+360 px · local file · playback, transcript, 3 cue controls · zero HTTP requests
+Altered embedded video rejected
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 6 lines · 3 cues · 3 invocations · 15877 ms in SDK
+Verified unchanged original and sealed job c61405a7b45c85c67af045c7aa9d84a6f2eb518d47f92e8be23485a4f472b28f

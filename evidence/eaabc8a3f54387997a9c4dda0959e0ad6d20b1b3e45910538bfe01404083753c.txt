@@ -1,0 +1,4 @@
+Anonymous YouTube credit metadata at 2026-12-19T09:33:01+00:00
+development https://www.youtube.com/watch?v=XDcVASDh8WI original current author matches True title matches True
+evaluation https://www.youtube.com/watch?v=hqjQBRiLnhU original current author matches True title matches True
+Metadata only for the two credited originals. No demo link or playback tested.

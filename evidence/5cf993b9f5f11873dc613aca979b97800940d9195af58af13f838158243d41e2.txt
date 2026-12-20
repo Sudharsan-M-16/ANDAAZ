@@ -1,0 +1,49 @@
+Original output SHA-256 cd357e49f31ed5d6ad4134da000001e472a74b8fa0ac90423ca77121957b5511
+Local checkout path replaced with [checkout].
+.venv/bin/pytest -q tests/test_operations.py tests/test_action_terms.py tests/test_discovery.py tests/test_windows.py tests/test_sequence.py
+..........................................                               [100%]
+42 passed in 0.43s
+.venv/bin/python tests/indic_probes.py
+Software cases only ad8a8d9000b3ffe357dba55cfcb0c3bb978529b14a837d3e8570923779f420a4 7d2ad87e09e0694e9e263b49819184993921d6e96c00bbb4e11025834ef7b752
+{"groups": {"ta": {"actions": 11, "match": 11, "lookup": 9, "found": 9, "measures": 5, "exact": 5, "unknown": 6, "refused": 6}, "hi": {"actions": 13, "match": 13, "lookup": 11, "found": 11, "measures": 6, "exact": 6, "unknown": 8, "refused": 8}, "ta-en": {"actions": 6, "match": 6, "lookup": 5, "found": 5, "measures": 4, "exact": 4, "unknown": 11, "refused": 11}}, "failures": {"actions": [], "lookup": [], "answers": [], "unsupported": [], "references": [], "draft": []}}
+cd frontend && npm test -- src/books/
+
+> andaaz-ui@0.1.0 test
+> vitest run src/books/
+
+
+ RUN  v4.1.12 [checkout]/frontend
+
+
+ Test Files  1 passed (1)
+      Tests  28 passed (28)
+   Start at  12:18:13
+   Duration  182ms (transform 57ms, setup 0ms, import 72ms, tests 26ms, environment 0ms)
+
+.venv/bin/python -m scripts.product.lookup
+Totals {'literal': {'queries': 32, 'hits': 16, 'positives': 56, 'recovered': 26}, 'concept': {'queries': 32, 'hits': 31, 'positives': 56, 'recovered': 55}, 'lost': 0, 'tasks': 28, 'answered': 10, 'correct': 27, 'refusals': 17, 'correctRefusals': 17, 'locations': 7, 'correctLocations': 7, 'stated': 4, 'correctMeasures': 3, 'citations': 16, 'correctCitations': 16, 'unsupported': 0, 'invalid': 0}
+pasta {'queries': 10, 'hits': 10, 'positives': 10, 'recovered': 10} answers 8 / 9
+eggplant {'queries': 13, 'hits': 12, 'positives': 27, 'recovered': 26} answers 11 / 11
+noodles {'queries': 9, 'hits': 9, 'positives': 19, 'recovered': 19} answers 8 / 8
+Failed answer IDs [2]
+Missed probe IDs [19]
+{'node': 'v24.24.0', 'queries': 1600, 'p95Ms': 0.009836999999997431, 'indexMs': 2.1573120000000046, 'maxMs': 0.21015699999999526, 'peakRssKiB': 85048}
+Lost concept hits []
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 100s .venv/bin/python -c 'from scripts.library import create; import subprocess; subprocess.run(["node","tests/indic_browser.mjs",str(create("development"))],check=True,timeout=60)'
+Distinct glyph rasters · system 1 reader 6 of 6
+360px offline · 2 cross-script lookups, 2 spoken citations, both licenses, zero network requests · artifacts/ultimate/books/indic-lookup-ea23a532acde.png
+Private library · recordings 3 lines 45 actions 43
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 200s .venv/bin/python -m scripts.library development --check
+1350 px 3 clips, 43 action jumps, 258 checked stills, 3 word jumps. Offline, exports, captions, focus controls, follow, print and automated axe checks passed.
+360 px 3 clips, 6 action jumps, 36 checked stills, 3 word jumps. Offline, exports, captions, focus controls, follow, print and automated axe checks passed.
+Damaged library rejected, no network requests or page errors.
+Library digest ac3fb3cf7879218d6c8441fa99a4ebc37473cbadb615503ed9d7e9c4e67d20f2 screens [["gallery-1350","59e418d0a8520dd8d8d1787f123451b6f39fde06d1f37e7db352ff6bb58ba4a6"],["source-1350","4c247408e1c12aaad5223e888535a616d10bea941ae3a9c2b91f5543c0ab851f"],["gallery-360","6764b7d8368e31adfc4e47367a054bf9efe187024cf9ee41380c0fe662aa20c0"],["source-360","7ed4828a200db8b53d931112aa010bbc3f7cda31fcc43952c25eb8ccd1c661c4"]]
+Private library · recordings 3 lines 45 actions 43
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 5m .venv/bin/python -m scripts.product.draft_smoke check
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+ASR 9 lines 150 clocks 11 mentions
+DRAFT 9 lines 145 clocks 10 mentions
+Source 4c1dd7f9563fcea85c3e5d7f05339ef39b3a8880003965a0edadc2391f468e09 proxy e6a9dc594d24ced5fc8ac54264048d0a7cb1158d150e8783854182b2c7c5b6ed audio 09c091631459e3bf9bd4a4e11b6435186f41e0022ecf6b8aa2eb21b8f34d5eff
+Request 86c83d00b52eddbcd1466768e7b5d21bd9f21734a5e385c0683172d6b3b81629 config e2f9d70f9b08e7186e8d562871836e44c8f6bde1a7420178445fb449415ae2c6 receipt 6260b327c0c22ccd8551d4e0f4652eafca746e29d411e3f241c50a1b2af8b9ef RSS KiB 54492
+Replayed receipt and repeated archive 09912e236cb526b8390a475c4375f8a0a0f070633e01e5dd1e18306ed4a7103b
+Offline 360px · draft attribution, word seek, quantity refusal, no external requests

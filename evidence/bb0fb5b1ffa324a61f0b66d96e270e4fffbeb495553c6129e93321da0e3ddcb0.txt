@@ -1,0 +1,24 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 bash scripts/product/profile.sh inventory-8b
+8b 1 ok fresh
+8b 2 ok fresh
+8b 3 ok fresh
+8b 4 ok fresh
+8b 5 ok fresh
+8b 6 ok fresh
+8b 7 ok fresh
+8b 8 ok fresh
+8b 9 ok fresh
+8b 10 ok fresh
+8b 11 ok fresh
+8b 12 ok fresh
+8b 13 ok fresh
+8b 14 ok fresh
+8b 15 ok fresh
+8b 16 ok fresh
+8b 17 ok fresh
+8b 18 ok fresh
+8b 19 ok fresh
+8b 20 ok fresh
+fresh 20 cached 0 wall_ms 50392 python_max_rss_kib 93768
+GPU samples 102 initial MiB 4475 peak MiB 6545
+18d464f04265610e0a09d949fe7f6828f6fbbe86b2cab2f3345f5429c539d072  artifacts/product/inventory-8b-gpu-NutrsV.csv

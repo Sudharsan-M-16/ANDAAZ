@@ -1,0 +1,15 @@
+# 0022 · Reserve each private visual attempt before dispatch
+
+Previously a private job saved a pending cue, then wrote the provider receipts together after selection. An interruption could leave the individual attempts indistinguishable. The local owner workflow now checks one shared allowance before preparation and reserves each call inside the provider interface. Even the selector's second try must obtain its own slot. Keep the frozen SDK transport and its single turn and disabled retry strategy. No AWS adapter, account request or additional charge is enabled.
+
+## Scope
+
+Count new local owner processing runs from the introduction of this ledger. Include failed starts, pauses and unsuccessful model runs. Limit this workspace to one active execution, five new runs per India calendar day and 25 total. A clean pause releases execution while retaining its original date and counts. A resume of the same run consumes no additional run. Verified completed lessons, status, playback and speech-only reading need no model reservation. Independent research protocols, optional dictation and listening studies retain their separate limits.
+
+Compute a canonical input identity over the version, permission including the original hash, and provider configuration. Bind it to a random UUID4. A separate private directory holds counts and revisions. It contains digests of the run and its binding, the calendar day, status and cue slot outcomes. It retains no permission, source identifier in clear, transcript, image, title, reason, path, raw response or credential. Withdrawing derivatives must never replenish spent slots. Counts remain local and can be associated with a copy of a separately retained working identifier. Keep this metadata private.
+
+## Failure and recovery
+
+Each transaction holds a nonblocking exclusive Linux directory lock, compares the previous revision and full entry, writes an owner-only file, synchronizes it, replaces the snapshot and synchronizes the directory. Check the whole snapshot and its seal on read. A missing half, unexpected file or link, stale writer, clock rollback across booked dates or invalid transition stops processing. This protects the trusted local workspace against races and accidental damage. It cannot enforce account-wide limits across clones or protect against someone deleting the entire directory or rewriting it and its hashes.
+
+Only a rejected payload or an explicitly classified throttle can use the second slot. A timeout or cancelled call consumes its slot and keeps the run unresolved. A pending reservation after an abrupt stop also prevents a repeat. Reconciliation holds the workspace exclusively and requires a fresh owner acknowledgement that no worker remains. It marks that execution cancelled and retains consumed slots. It cannot cancel a running provider or authorize reprocessing. Existing media and pending markers remain subject to their own checks. This implements the zero-cost local route only. Actual AWS spend, usage reconciliation and authorization remain separate.

@@ -1,0 +1,7 @@
+Selected failure lines only. Original local log SHA-256 9f038291352a241a520d7f7caeea32af5472693e8b23090239cbb7450fb1dced
+51 passed in 5.90s
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  assert.ok(printed.includes(text))
+FAILED tests/edition_flow.py::test_time_correction_and_manual_recovery[signal]
+1 failed, 2 passed in 11.76s
+make: *** [Makefile:289: manual-flow] Error 1

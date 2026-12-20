@@ -1,0 +1,20 @@
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false timeout 15m prlimit --as=6442450944 --cpu=900 --core=0 -- .venv/bin/python -B -u -m scripts.product.ctc_trial replay
+ta 32 matched controls 249 / 489
+hi 32 matched controls 207 / 746
+locked 7f83fe0a7daccf2c3d11901d1192d4598539e89d7c2deeb7d74663c8146ed17f
+ta 8 processed 0 new calls
+ta 16 processed 0 new calls
+ta 24 processed 0 new calls
+ta 32 processed 0 new calls
+ta costs {'load_ms': 0, 'features_ms': 0, 'greedy_ms': 0, 'beam_ms': 594} client ms 819 wall ms 820 worker peak KiB 1617576
+ta greedy {'word_edits': 149, 'words': 489, 'codepoint_edits': 491, 'codepoints': 3959, 'exact': 1, 'empty': 0, 'elapsed_ms': 11020, 'duration_ms': 396020, 'errors': 0, 'cases': 32, 'wer95': [0.226244, 0.396694]} paired [-0.2846, -0.117359] investigate True
+ta beam {'word_edits': 142, 'words': 489, 'codepoint_edits': 478, 'codepoints': 3959, 'exact': 3, 'empty': 0, 'elapsed_ms': 11020, 'duration_ms': 396020, 'errors': 0, 'cases': 32, 'wer95': [0.20911, 0.38403]} paired [-0.301282, -0.131519] investigate True
+hi 8 processed 0 new calls
+hi 16 processed 0 new calls
+hi 24 processed 0 new calls
+hi 32 processed 0 new calls
+hi costs {'load_ms': 0, 'features_ms': 0, 'greedy_ms': 0, 'beam_ms': 533} client ms 687 wall ms 687 worker peak KiB 1605488
+hi greedy {'word_edits': 88, 'words': 746, 'codepoint_edits': 175, 'codepoints': 3053, 'exact': 9, 'empty': 0, 'elapsed_ms': 10498, 'duration_ms': 372720, 'errors': 0, 'cases': 32, 'wer95': [0.077022, 0.167347]} paired [-0.196481, -0.12625] investigate True
+hi beam {'word_edits': 91, 'words': 746, 'codepoint_edits': 179, 'codepoints': 3053, 'exact': 8, 'empty': 0, 'elapsed_ms': 10498, 'duration_ms': 372720, 'errors': 0, 'cases': 32, 'wer95': [0.082504, 0.170554]} paired [-0.194009, -0.119728] investigate True
+replay digest f6164287b4de1ba87165a96011133cbbc9e89f18277cdb131e3fd6c3d7837f77
+child cpu ms 0 client peak KiB 109020

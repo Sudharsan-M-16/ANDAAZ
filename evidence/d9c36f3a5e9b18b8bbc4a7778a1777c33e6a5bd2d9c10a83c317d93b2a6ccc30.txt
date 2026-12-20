@@ -1,0 +1,26 @@
+bash scripts/clean-check.sh
+Clean tracked snapshot 666c96d530db4402560817bf3df64b0a185123b8
+Locked setup from offline dependency caches passed
+326 passed in 12.92s
+ Test Files  4 passed (4)
+      Tests  29 passed (29)
+Recorded Strands proof verified offline. No inference made by this check.
+Verified 6 multimodal + text comparisons against frozen source and recorded result.
+OFFLINE VERIFICATION PASSED; network audits and browser smoke are separate
+  3 passed (1.3s)
+Successfully built dist/andaaz-0.1.0.tar.gz
+Successfully built dist/andaaz-0.1.0-py3-none-any.whl
+Originals verified. Regenerating clips and all stills with no model caches.
+Recorded Strands proof verified offline. No inference made by this check.
+326 passed in 10.61s
+ Test Files  4 passed (4)
+      Tests  29 passed (29)
+Recorded Strands proof verified offline. No inference made by this check.
+Verified 6 multimodal + text comparisons against frozen source and recorded result.
+OFFLINE VERIFICATION PASSED; network audits and browser smoke are separate
+Required test coverage of 90% reached. Total coverage: 96.80%
+326 passed in 12.10s
+  17 passed (19.6s)
+Local candidate · 50 files · 2 verified lessons · exact credits, audio/video, VTT, JPEGs, results and SDK proof.
+Manifest digest 7c89320ec3c6affe758fc0e2e093e056eccf75fe7ad6c90dd84469db7bf88c4b
+PASS · 50 static files byte-identical. Clean Git status. No model or cloud calls.

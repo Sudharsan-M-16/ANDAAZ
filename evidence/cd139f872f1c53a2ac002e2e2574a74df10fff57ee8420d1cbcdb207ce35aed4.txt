@@ -1,0 +1,14 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 timeout 5m .venv/bin/python -B -m scripts.product.indic_check run
+ta 32 matched controls 249 / 489
+hi 32 matched controls 207 / 746
+locked 7f83fe0a7daccf2c3d11901d1192d4598539e89d7c2deeb7d74663c8146ed17f
+Checking recording timeline without model calls.
+Fresh slot 1, request caa6d3465afaca0ad0e4460841cf6415fc098efc15b0344526cd11418ec39596, receipt 3862ee6d5dfb227513615b6a446bccb259b0d29dbb7060054200c9a83d381a26.
+ta · 3 lines · 0 bound word clocks · 0 input tokens · 0 mentions · 2963 ms original decode and setup.
+Review the audio before relying on this draft. No visual inference.
+ta 3/3 source regions 3 lines 0 cues, no measurements 3862ee6d5dfb227513615b6a446bccb259b0d29dbb7060054200c9a83d381a26
+Checking recording timeline without model calls.
+Fresh slot 1, request 30342457f08bb6612724c4befc5c1f02a4591fb4984dba0727dd82cbaec25b77, receipt b6665cc35c3e7414193c85a2c6f50de08007d767f6614099e24c36524918c837.
+hi · 3 lines · 0 bound word clocks · 0 input tokens · 0 mentions · 2832 ms original decode and setup.
+Review the audio before relying on this draft. No visual inference.
+hi 3/3 source regions 3 lines 0 cues, no measurements b6665cc35c3e7414193c85a2c6f50de08007d767f6614099e24c36524918c837

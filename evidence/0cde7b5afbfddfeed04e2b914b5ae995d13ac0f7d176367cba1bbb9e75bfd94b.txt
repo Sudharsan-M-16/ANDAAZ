@@ -1,0 +1,28 @@
+Original output SHA-256 40251929fc160ab4cd13ae7765ed88f480d4c763b328388b4e70ced757682d09
+Local checkout path replaced with [checkout].
+.venv/bin/pytest -q tests/test_editions.py tests/test_library.py tests/test_ingest_product.py tests/test_local.py
+.........................................                                [100%]
+41 passed in 7.07s
+cd frontend && npm test -- src/books/
+
+> andaaz-ui@0.1.0 test
+> vitest run src/books/
+
+
+ RUN  v4.1.12 [checkout]/frontend
+
+
+ Test Files  1 passed (1)
+      Tests  26 passed (26)
+   Start at  11:57:45
+   Duration  339ms (transform 115ms, setup 0ms, import 141ms, tests 37ms, environment 0ms)
+
+.venv/bin/python -m scripts.product.lookup
+Totals {'literal': {'queries': 32, 'hits': 16, 'positives': 56, 'recovered': 26}, 'concept': {'queries': 32, 'hits': 31, 'positives': 56, 'recovered': 55}, 'lost': 0, 'tasks': 28, 'answered': 10, 'correct': 27, 'refusals': 17, 'correctRefusals': 17, 'locations': 7, 'correctLocations': 7, 'stated': 4, 'correctMeasures': 3, 'citations': 16, 'correctCitations': 16, 'unsupported': 0, 'invalid': 0}
+pasta {'queries': 10, 'hits': 10, 'positives': 10, 'recovered': 10} answers 8 / 9
+eggplant {'queries': 13, 'hits': 12, 'positives': 27, 'recovered': 26} answers 11 / 11
+noodles {'queries': 9, 'hits': 9, 'positives': 19, 'recovered': 19} answers 8 / 8
+Failed answer IDs [2]
+Missed probe IDs [19]
+{'node': 'v24.24.0', 'queries': 1600, 'p95Ms': 0.01769700000001251, 'indexMs': 2.8956440000000043, 'maxMs': 0.5516159999999957, 'peakRssKiB': 85768}
+Lost concept hits []

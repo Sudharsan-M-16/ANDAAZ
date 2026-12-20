@@ -1,0 +1,210 @@
+{
+  "status": "development diagnostic only",
+  "totals": {
+    "reference_measures": 9,
+    "cues": 17,
+    "emitted_v1": 3,
+    "reference_hits_v1": 1,
+    "emitted_with_highlights": 5,
+    "reference_hits_with_highlights": 3,
+    "unquoted_with_highlights": 0,
+    "outside_frozen_grammar": 2,
+    "supported_new_highlights": 2,
+    "proposed_highlights": 2,
+    "unknowns_wrongly_cleared_by_replacement": 1
+  },
+  "cases": [
+    {
+      "name": "pasta",
+      "index": 0,
+      "reference": 0,
+      "original_measure_count": 0,
+      "highlights": [
+        {
+          "parent": 0,
+          "left": 43,
+          "right": 59,
+          "word_ms": [
+            2500,
+            3260
+          ],
+          "phrase_sha256": "927193d84a8416f7341b7b20da07adb5e3c3dfb7e5f79d46df8f2f7c2bd9cd2d"
+        }
+      ],
+      "hits_before": 0,
+      "hits_after": 1,
+      "keep_original_unknown": true
+    },
+    {
+      "name": "pasta",
+      "index": 1,
+      "reference": 6,
+      "original_measure_count": 0,
+      "highlights": [],
+      "hits_before": 0,
+      "hits_after": 0,
+      "keep_original_unknown": true
+    },
+    {
+      "name": "pasta",
+      "index": 2,
+      "reference": 7,
+      "original_measure_count": 0,
+      "highlights": [
+        {
+          "parent": 3,
+          "left": 106,
+          "right": 117,
+          "word_ms": [
+            38940,
+            39580
+          ],
+          "phrase_sha256": "141d60c34eb19b2e5b4130822bfe20f22bc189fa94557064fddcc655c679f604"
+        }
+      ],
+      "hits_before": 0,
+      "hits_after": 1,
+      "keep_original_unknown": true
+    },
+    {
+      "name": "pasta",
+      "index": 3,
+      "reference": 8,
+      "original_measure_count": 0,
+      "highlights": [],
+      "hits_before": 0,
+      "hits_after": 0,
+      "keep_original_unknown": true
+    },
+    {
+      "name": "eggplant",
+      "index": 0,
+      "reference": 0,
+      "original_measure_count": 1,
+      "highlights": [],
+      "hits_before": 0,
+      "hits_after": 0,
+      "keep_original_unknown": false
+    },
+    {
+      "name": "eggplant",
+      "index": 1,
+      "reference": 1,
+      "original_measure_count": 0,
+      "highlights": [],
+      "hits_before": 0,
+      "hits_after": 0,
+      "keep_original_unknown": true
+    },
+    {
+      "name": "eggplant",
+      "index": 2,
+      "reference": 2,
+      "original_measure_count": 0,
+      "highlights": [],
+      "hits_before": 0,
+      "hits_after": 0,
+      "keep_original_unknown": true
+    },
+    {
+      "name": "eggplant",
+      "index": 3,
+      "reference": 3,
+      "original_measure_count": 0,
+      "highlights": [],
+      "hits_before": 0,
+      "hits_after": 0,
+      "keep_original_unknown": true
+    },
+    {
+      "name": "eggplant",
+      "index": 4,
+      "reference": 7,
+      "original_measure_count": 0,
+      "highlights": [],
+      "hits_before": 0,
+      "hits_after": 0,
+      "keep_original_unknown": true
+    },
+    {
+      "name": "eggplant",
+      "index": 5,
+      "reference": 8,
+      "original_measure_count": 1,
+      "highlights": [],
+      "hits_before": 1,
+      "hits_after": 1,
+      "keep_original_unknown": false
+    },
+    {
+      "name": "eggplant",
+      "index": 6,
+      "reference": 9,
+      "original_measure_count": 0,
+      "highlights": [],
+      "hits_before": 0,
+      "hits_after": 0,
+      "keep_original_unknown": true
+    },
+    {
+      "name": "eggplant",
+      "index": 7,
+      "reference": 12,
+      "original_measure_count": 0,
+      "highlights": [],
+      "hits_before": 0,
+      "hits_after": 0,
+      "keep_original_unknown": true
+    },
+    {
+      "name": "eggplant",
+      "index": 8,
+      "reference": 13,
+      "original_measure_count": 1,
+      "highlights": [],
+      "hits_before": 0,
+      "hits_after": 0,
+      "keep_original_unknown": true
+    },
+    {
+      "name": "noodles",
+      "index": 0,
+      "reference": 0,
+      "original_measure_count": 0,
+      "highlights": [],
+      "hits_before": 0,
+      "hits_after": 0,
+      "keep_original_unknown": true
+    },
+    {
+      "name": "noodles",
+      "index": 1,
+      "reference": 7,
+      "original_measure_count": 0,
+      "highlights": [],
+      "hits_before": 0,
+      "hits_after": 0,
+      "keep_original_unknown": true
+    },
+    {
+      "name": "noodles",
+      "index": 2,
+      "reference": 8,
+      "original_measure_count": 0,
+      "highlights": [],
+      "hits_before": 0,
+      "hits_after": 0,
+      "keep_original_unknown": true
+    },
+    {
+      "name": "noodles",
+      "index": 3,
+      "reference": 10,
+      "original_measure_count": 0,
+      "highlights": [],
+      "hits_before": 0,
+      "hits_after": 0,
+      "keep_original_unknown": true
+    }
+  ]
+}

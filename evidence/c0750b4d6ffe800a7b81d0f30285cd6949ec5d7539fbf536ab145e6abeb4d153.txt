@@ -1,0 +1,14 @@
+.venv/bin/pytest -q tests/test_background.py tests/test_passages.py tests/test_vector_runtime.py
+.................................                                        [100%]
+33 passed in 0.29s
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false PATH="$(dirname "$(command -v node)"):/usr/bin:/bin" timeout 3m .venv/bin/python -B -u -m scripts.product.background_trial freeze
+Confirmed all 196 original rankings on 45 rows using cache only.
+New batches 0 · distinct phrases 242 · encode µs 842081
+196/196 short-passage lists reproduced using the product index and cached vectors
+New batches 0 · distinct phrases 242 · encode µs 842081
+lines 45 distinct for 45 rows · 6 batches · recorded 209635 µs
+cooking 103 distinct for 104 rows · 103 batches · recorded 421136 µs
+clean 426 distinct for 426 rows · 54 batches · recorded 2823457 µs
+recognized 167 distinct for 192 rows · 21 batches · recorded 1336205 µs
+replay digest e6a52d960b7573a1b782681308ab00c9839a048faec2c72b2f001c58434d5bec
+shared IDs 126 · fit 63 · calibration 63 · new model calls 0

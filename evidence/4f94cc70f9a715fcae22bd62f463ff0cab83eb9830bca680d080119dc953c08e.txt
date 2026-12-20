@@ -1,0 +1,19 @@
+Original output SHA-256 cb857b277e0c30bc0d71328a517d3725bf88f49f8cc6bc2be3028c7d0fcc7b4d
+Local paths redacted in this copy.
+.venv/bin/pyright
+[checkout]/tests/test_related.py
+  [checkout]/tests/test_related.py:143:46 - error: Argument type is partially unknown
+    Argument corresponds to parameter "value" in function "setattr"
+    Argument type is "(*_: Unknown) -> list[Unknown]" (reportUnknownArgumentType)
+  [checkout]/tests/test_related.py:143:54 - error: Type of parameter "_" is partially unknown (reportUnknownLambdaType)
+  [checkout]/tests/test_related.py:143:57 - error: Return type of lambda, "list[Unknown]", is partially unknown (reportUnknownLambdaType)
+  [checkout]/tests/test_related.py:148:46 - error: Argument type is partially unknown
+    Argument corresponds to parameter "value" in function "setattr"
+    Argument type is "(*_: Unknown) -> list[int]" (reportUnknownArgumentType)
+  [checkout]/tests/test_related.py:148:54 - error: Type of parameter "_" is partially unknown (reportUnknownLambdaType)
+  [checkout]/tests/test_related.py:150:46 - error: Argument type is partially unknown
+    Argument corresponds to parameter "value" in function "setattr"
+    Argument type is "(*_: Unknown) -> list[int]" (reportUnknownArgumentType)
+  [checkout]/tests/test_related.py:150:54 - error: Type of parameter "_" is partially unknown (reportUnknownLambdaType)
+7 errors, 0 warnings, 0 informations
+make: *** [Makefile:501: typecheck] Error 1

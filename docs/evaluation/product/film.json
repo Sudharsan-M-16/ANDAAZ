@@ -1,0 +1,213 @@
+{
+  "checkpoints_seconds": {
+    "exit": 115.3,
+    "first": 107.8,
+    "reverse": 111.1,
+    "start": 99.4
+  },
+  "master_sha256": "94873928ee868ee8b55ccd196639a4adf771b0d6bead89de22c667e612c2b670",
+  "media": {
+    "ANDAAZ-product.en.srt": "fd5b78ec785e7b91401f6f181fe6c291a80594c459c960e2c39f2b1ce1d852e8",
+    "ANDAAZ-product.mp4": "8dbc15c19493a45ccc1af779817053a134cc5b0f5b99d0cc3667354ba3d41d33",
+    "product-thumbnail.jpg": "bb4144292d98875c1c599f7e54ab9dd7530bf9a187f86ab00d27b4bcd2de53be"
+  },
+  "preview_sha256": "6f21e83f47e3274b975e51b4e2f3191a091ef20a06b578401d149a3be88e191a",
+  "product_commit": "666c96d530db4402560817bf3df64b0a185123b8",
+  "recording": {
+    "archive": "6f21e83f47e3274b975e51b4e2f3191a091ef20a06b578401d149a3be88e191a",
+    "chromium": "141.0.7390.37",
+    "commit": "666c96d530db4402560817bf3df64b0a185123b8",
+    "created": "2026-12-19T04:05:23.638Z",
+    "events": [
+      {
+        "cue": null,
+        "ms": 6949,
+        "selected": null,
+        "time": 0,
+        "unknown": false
+      },
+      {
+        "cue": null,
+        "ms": 13859,
+        "selected": null,
+        "time": 7579,
+        "unknown": false
+      },
+      {
+        "cue": "2",
+        "ms": 17192,
+        "selected": "0:30.750",
+        "time": 28750,
+        "unknown": false
+      },
+      {
+        "cue": "2",
+        "ms": 21142,
+        "selected": "0:30.750",
+        "time": 30750,
+        "unknown": false
+      },
+      {
+        "cue": "2",
+        "ms": 32404,
+        "selected": "0:30.750",
+        "time": 30750,
+        "unknown": false
+      },
+      {
+        "cue": "4",
+        "ms": 34242,
+        "selected": "0:42.125",
+        "time": 40125,
+        "unknown": true
+      },
+      {
+        "cue": "4",
+        "ms": 35676,
+        "selected": "0:42.125",
+        "time": 42125,
+        "unknown": true
+      },
+      {
+        "cue": "5",
+        "ms": 37775,
+        "selected": null,
+        "time": 42300,
+        "unknown": true
+      }
+    ],
+    "marks": [
+      {
+        "ms": 1941,
+        "name": "find"
+      },
+      {
+        "ms": 6894,
+        "name": "line"
+      },
+      {
+        "ms": 10995,
+        "name": "play"
+      },
+      {
+        "ms": 15409,
+        "name": "moments"
+      },
+      {
+        "ms": 19892,
+        "name": "inspect"
+      },
+      {
+        "ms": 25214,
+        "name": "compare"
+      },
+      {
+        "ms": 31605,
+        "name": "return"
+      },
+      {
+        "ms": 37318,
+        "name": "abstain"
+      },
+      {
+        "ms": 43430,
+        "name": "end"
+      }
+    ],
+    "movie": {
+      "duration_ms": 43880,
+      "sha256": "99c0d7cc77aa681de5befb64c4cba4a6b73ac596dde224f57c5dc8d370f55297"
+    },
+    "photos": {
+      "abstain": {
+        "route": "lesson",
+        "selector": ".details",
+        "sha256": "58f2dee20cbe7afc456763bd68fa2e898a204cfe54e0fcb08ed8ed09de84bdfb"
+      },
+      "archive": {
+        "route": "gallery",
+        "selector": "viewport",
+        "sha256": "553f01fe0d2f95c8813303989fcf440b1392049116dc6aebc622bf2bd3fe3af3"
+      },
+      "choice": {
+        "route": "lesson",
+        "selector": "viewport",
+        "sha256": "b0af8f6905f8ee87a7b5c5c2e19832d74df0ea7f09fe93f9bff691bc853eea6e"
+      },
+      "comparison": {
+        "route": "evidence",
+        "selector": ".benchmark",
+        "sha256": "fa334bf1d9f2ea74f8c13d1eeebf15be27f63ce73a3cb088d82ce7bd25d2f1a5"
+      },
+      "manual": {
+        "route": "lesson",
+        "selector": "dialog.inspector",
+        "sha256": "fa9b645f819b8b6c547308d0612036b57d61a53dc73a541d018028ce849e6b86"
+      },
+      "mobile": {
+        "route": "gallery",
+        "selector": "viewport",
+        "sha256": "39718e19626b290626b3e73bf772b5eb88b967434b6b489907a62052f94d666a"
+      },
+      "ordered": {
+        "route": "evidence",
+        "selector": ".challenge",
+        "sha256": "f09be1720850e0de8d783fce0e8eef174b9e2a6e8ba15b8761c612aff673367d"
+      },
+      "pair": {
+        "route": "lesson",
+        "selector": "dialog.inspector",
+        "sha256": "a81dc549d00092e8d51e4ac768ca6aba8935d79a1d86779ce7be2d82958227e4"
+      },
+      "performance": {
+        "route": "evidence",
+        "selector": ".benchmark details",
+        "sha256": "90733832fdd2a4dabe82dd80eea9da09ebb2a17915cbabc8e55349fbb1df39c5"
+      },
+      "route": {
+        "route": "evidence",
+        "selector": ".route",
+        "sha256": "3c9bf5c12fb1c748e36c67382b5a55a4747a02a136edf85ee1e3df340d3420b8"
+      },
+      "sugar": {
+        "route": "lesson",
+        "selector": ".details",
+        "sha256": "2192763bba25bc198bc6cee5d1d88a68a8baaf35689b33814aae79dc369c56b2"
+      },
+      "thicken": {
+        "route": "lesson",
+        "selector": ".details",
+        "sha256": "0e67701c84cd432510bbcd9acfe6e575ffd62c1d7a97939fb015286e6a98e6c2"
+      },
+      "water": {
+        "route": "lesson",
+        "selector": ".details",
+        "sha256": "b3ac51242f137f32e2de9dffc8bd279a184a7877ff6df498f86db2f37bf81de4"
+      },
+      "wrong": {
+        "route": "held-out/5",
+        "selector": ".details",
+        "sha256": "d527208b12d3c9cd75a91a7fda85f8b7eda53169f27a9f1fa6ef7fe7208ade1a"
+      }
+    },
+    "viewport": {
+      "height": 900,
+      "width": 1280
+    }
+  },
+  "sources": {
+    "docs/evaluation/product/build.json": "5857e22496a9a5fef325f6d991245861e21e95900b954748fe7e96ef859221ca",
+    "docs/evaluation/strands-proof.json": "9061dac54b135c72a443a52aca7a234cd313f16180d7464738e5efb57c1c60e4",
+    "docs/release/film-proof.json": "9395029549355d24042cabe55d7b032fa8c1b916caac710938fe2b37ca99845d",
+    "scripts/check_film.py": "63bf0541ab41dfe42ecbae5bc6d0051546d9df5f2a231cbc9eefdc2808bd527e",
+    "scripts/film/common.mjs": "01319a9410d141e1f47b203bd77837070f21f5d59759a813a10b8741fd474b20",
+    "scripts/film/film.css": "c95fa077d2d68c9a0edeee9af18eabcbc2499ea8025ed6c50e83855e9c20f304",
+    "scripts/preview_film.py": "3c758b00913912a365ca61363ac49f9f267398276dd3b9c6f78d3258908c3ce5",
+    "scripts/product/capture.mjs": "df8e1b84e7cc4a99d6fd58764067f19cb809bd0d979d69519775119576e4160d",
+    "scripts/product/cut.json": "8a6ca3594bf0ea82b659171ad222d109ff43f4df0e531a52745c2e71241ae4da",
+    "scripts/product/film.mjs": "0036b6b82d2613ed13d309aa7e68ed2b0cfb60d25dc611e13c6f52093689c2ec",
+    "scripts/product/playback.mjs": "e995af4d0d6c89e97377b6b2d744c429b72824f1fd4945e0b6462837db2479e7",
+    "scripts/product/player.mjs": "cef47fb092ef30094108368a5e925c110b30304de6c26f67d6f4947223cecd46",
+    "scripts/product/render.mjs": "0666086aef7fbe3993ad08761c69efe73ff0d149f2419632b23db10b4acc7ab0"
+  }
+}

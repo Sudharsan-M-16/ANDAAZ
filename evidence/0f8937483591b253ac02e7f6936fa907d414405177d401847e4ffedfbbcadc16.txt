@@ -1,0 +1,21 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 bash scripts/product/profile.sh property-4b
+property-4b pasta 0 ok fresh 2 replay 0
+property-4b pasta 1 ok fresh 4 replay 0
+property-4b pasta 2 ok fresh 5 replay 0
+property-4b pasta 3 ok fresh 6 replay 0
+property-4b eggplant 0 ok fresh 8 replay 0
+property-4b eggplant 1 ok fresh 10 replay 0
+property-4b eggplant 2 ok fresh 12 replay 0
+property-4b eggplant 3 ok fresh 14 replay 0
+property-4b eggplant 4 ok fresh 16 replay 0
+property-4b eggplant 5 ok fresh 18 replay 0
+property-4b eggplant 6 ok fresh 20 replay 0
+property-4b eggplant 7 ok fresh 22 replay 0
+property-4b eggplant 8 ok fresh 23 replay 0
+property-4b noodles 0 ok fresh 25 replay 0
+property-4b noodles 1 ok fresh 26 replay 0
+property-4b noodles 2 ok fresh 27 replay 0
+property-4b noodles 3 ok fresh 29 replay 0
+property-4b be6c8eb80ca57fb1b8a78c73692445c7138e99e8762b4cf89ed027dbb9bf4bf0 fresh=29 cached=0 ms=57527 python_max_rss_kib=94044
+GPU samples 113 initial MiB 0 peak MiB 4477
+40135e8eed41629f3968eab77ef0b48785a43348773b8ee7dcc7b653bc0b6809  artifacts/product/property-4b-gpu-rAyRi3.csv

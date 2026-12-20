@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src file: data:; img-src file:; style-src 'unsafe-inline'; script-src 'sha256-@@HASH@@'; base-uri 'none'; form-action 'none'">
+<title>ANDAAZ · Winter Hacks review</title>
+<style>
+:root{--ink:#223930;--muted:#555849;--paper:#fbf7ef;--rust:#93351e;--rule:#d8ceba;--face:Georgia,"Times New Roman",serif;background:var(--paper);color:var(--ink);font:100%/1.55 system-ui,sans-serif}
+*{box-sizing:border-box}body{max-width:1216px;margin:0 auto;padding:0 clamp(16px,4vw,56px) 32px}a{color:var(--rust);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #115790;outline-offset:4px}button,select,input{min-height:44px;padding:8px 12px;font:inherit;border:1px solid #887e6e;border-radius:6px;color:var(--ink);background:#fffdf7}
+select,input{width:100%}button,summary,select{cursor:pointer}button:hover,summary:hover{background:#eee5d5}button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3{font:normal clamp(2rem,3vw,2.55rem)/1.1 var(--face);text-wrap:balance}
+h1{font-size:clamp(2.35rem,4.35vw,3.9rem);line-height:1.02;letter-spacing:-.035em}h3{font-size:1.45rem}p{margin:12px 0;max-width:72ch}
+.kicker{font:bold .78rem/1.5 system-ui;letter-spacing:.14em;color:var(--rust);text-transform:uppercase}.brand{font:600 1.36rem var(--face);letter-spacing:.16em}
+header,nav,.chapters,.row,footer{display:flex;align-items:center;flex-wrap:wrap;gap:8px 20px}header,footer,.row{justify-content:space-between}
+header{padding:16px 0;border-bottom:1px solid var(--rule)}nav a,.links a{display:inline-flex;align-items:center;min-height:44px}
+.links{display:flex;align-items:center;gap:4px 20px;flex-wrap:wrap}.skip{position:absolute;top:-10rem;background:white;padding:10px;z-index:2}.skip:focus{top:.5rem}
+section{padding:clamp(26px,3.4vw,48px) 0;border-bottom:1px solid var(--rule)}.hero,.analysis{display:grid;gap:clamp(20px,3vw,42px);grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center}
+.hero p:not(.kicker){font-size:1.065rem}.action{padding:10px 16px;background:var(--rust);color:white;border-radius:6px;text-decoration:none;font-weight:600}.action:hover{background:#6f2715}
+.meta,figcaption,footer,#count,.note{color:var(--muted);font-size:.92rem}.mono,td,figcaption{font-variant-numeric:tabular-nums}
+video,#fallback{display:block;width:100%;aspect-ratio:16/9;background:var(--ink);border-radius:10px}
+figcaption{margin-top:10px}.chapters{margin-top:12px;gap:6px}.chapters button{font-size:.9rem;padding:7px 10px;flex:1 0 auto}
+#seek{display:block;min-height:1.6em;font-size:.94rem;margin-top:8px}
+#trace{background:#efe7d9;border-left:4px solid var(--rust);padding:12px 22px;margin-bottom:8px;border-radius:0 8px 8px 0}
+#trace p{max-width:90ch}#trace .links{gap:3px 18px}
+.takes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,23rem),1fr));gap:14px;margin:18px 0}
+.take{display:flex;flex-direction:column;align-items:flex-start;background:#fffdf7;border:1px solid var(--rule);border-radius:8px;padding:16px}
+.take p{margin:6px 0}.take .note{padding:0 0 10px;color:var(--muted);font-variant-numeric:tabular-nums}
+.take button{margin-top:auto}.take h3{font-size:1.45rem}
+.capture{display:flex;align-items:center;margin-top:6px;min-height:44px}
+#below{margin:10px 0 0}#caption{margin-top:8px;min-height:5em;padding:10px 14px;background:var(--ink);color:white;border-radius:6px;font-size:1.07rem}
+.paste{margin-top:18px;display:grid;gap:18px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.paste textarea{font:inherit;font-weight:400;background:#fffdf7;color:var(--ink);border:1px solid #887e6e;border-radius:5px;padding:10px;width:100%;margin-top:6px}
+.paste textarea{resize:vertical;display:block;min-height:5rem}
+.paste .row{gap:6px;margin-bottom:6px}.paste .row label{flex:1;min-width:7em}
+.paste button{min-width:74px}
+#copy-note{display:block;min-height:1.6em;margin-top:12px}
+@media(max-width:720px){.paste{grid-template-columns:minmax(0,1fr)}}
+.analysis{align-items:start;padding-top:0;margin-top:20px}.bar{margin:13px 0}.bar b{color:var(--rust);font-variant-numeric:tabular-nums}
+.line{background:#ded7c9;border-radius:5px;height:9px;margin-top:4px}.line div{background:var(--rust);height:100%;border-radius:5px}
+label{display:block;font-weight:600}label :is(input,select){font-weight:400;margin-top:5px}
+table{border-collapse:collapse;width:100%;text-align:right}table caption{text-align:left;font:normal 1.4rem var(--face);margin:0 0 10px}th,td{padding:9px 6px;border-bottom:1px solid var(--rule);vertical-align:middle}
+th:first-child,td:first-child{text-align:left;padding-left:0}thead th{font-size:.86rem;color:var(--muted);line-height:1.3}
+.summary{margin-bottom:22px}.filters{display:grid;grid-template-columns:2fr 1fr auto;gap:12px;align-items:end;max-width:720px}summary{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:56px;padding:10px 4px;font-weight:640}summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font:1.4rem var(--face)}details[open]>summary:after{content:"−"}summary .name{flex:1}details{border-bottom:1px solid var(--rule)}
+details[open]{background:#fffdf7}details>div{padding:4px 20px 18px 8px}details p{max-width:84ch}
+.tag{font-size:.84rem;font-weight:650;min-width:5em;text-align:center;padding:3px 8px;border-radius:5px;background:#dce8dc;color:#244737}
+.Blocked{color:#772611;background:#f8dfcf}.Reject{background:#ede3de;color:#703827}.Preview{background:#dfe7ef;color:#264462}
+.group{margin-top:26px}.group h3{border-bottom:1px solid var(--rule);padding-bottom:12px}
+[hidden]{display:none!important}.note{padding-top:10px}footer{padding-top:22px}code{word-break:break-all}
+@media(max-width:880px){.hero,.analysis{grid-template-columns:minmax(0,1fr)}.hero p{max-width:60ch}nav{gap:13px}}
+@media(max-width:560px){header{gap:6px;padding-bottom:6px}nav{gap:16px;font-size:.91rem}.filters{grid-template-columns:minmax(0,1fr)}.filters button{justify-self:start}table{font-size:.91rem}th,td{padding:9px 4px}thead th{font-size:.8rem}#trace{padding:8px 14px}.row{gap:5px 10px}summary{font-size:.96rem}.tag{font-size:.77rem}h2{font-size:1.93rem}}
+@media print{nav,video,.chapters,#seek,.filters,.skip,footer{display:none}.hero,.analysis{display:block}section{padding:12px 0}details,table{break-inside:avoid}body{max-width:none;padding:0}.tag{border:1px solid}a{color:inherit}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to review</a>
+<header><span class="brand">ANDAAZ</span><nav aria-label="On this page"><a href="#film">Film</a><a href="#research">Research</a><a href="#quality">Decisions</a><a href="#preview">Preview</a></nav></header>
+<main id="main">
+<section class="hero" id="film">
+<div>
+<p class="kicker">Winter Hacks 2026 · Owner review</p>
+<h1>Keep RC1 for Winter Hacks.</h1>
+<p>Watch the cook pour water, then follow the same photograph through two real AWS Strands Agents calls.</p>
+<p class="meta">RC1 · 2534408 · 2 min 53.2 s<br><a href="../../evidence/@@PUBLIC@@.txt">Public repository verified</a> on 19 December. Hosted checks passed. YouTube and submission remain open.</p>
+<p class="meta"><a href="../../docs/evaluation/product/disclosure.md">Review 11 public receipts</a> that contain local directory names.</p>
+<div class="links"><a class="action" href="#handoff">Prepare submission</a><a href="../submission/ANDAAZ-Winter-Hacks-2534408bcac7/index.html">Open RC1 handoff</a><a href="../../docs/evaluation/product/report.md">Full report</a></div>
+</div>
+<figure>
+<video controls playsinline preload="metadata" aria-label="Original RC1 demonstration" poster="../submission/thumbnail.jpg" src="../submission/ANDAAZ.mp4"><track kind="captions" label="English" srclang="en" src="data:text/vtt;base64,@@VTT@@"></video>
+<img hidden id="fallback" width="1920" height="1080" style="height:auto" src="../submission/thumbnail.jpg" alt="RC1 film poster. A pot of lentils and the question What does thicken look like?">
+<figcaption>Original competition film · <a href="../submission/ANDAAZ.mp4">Open MP4</a> · <a href="../submission/ANDAAZ.en.srt">English captions</a></figcaption>
+<button type="button" id="below" aria-pressed="false" aria-controls="caption" hidden>Captions below video</button>
+<div id="caption" role="region" aria-label="Current English caption" hidden></div>
+<div class="chapters" role="group" aria-label="Film chapters">@@CHAPTERS@@</div>
+<output id="seek" aria-live="polite">Choose a chapter to pause there, then press Play.</output>
+</figure>
+</section>
+<section aria-labelledby="sdk">
+<div id="trace">
+<p class="kicker">The filmed command · 1:36.48</p><h2 id="sdk">Two letters, one pour.</h2>
+<p>AWS Strands Agents 1.70.0 sent the cook’s words and three labelled images to Qwen3-VL 4B through local Ollama. The film shows these two calls. The lesson viewer replays an earlier saved run.</p>
+<div class="takes">@@TRACE@@</div>
+<p class="note">These timings come from the recorded run. Reversing the pictures tested one example. It cannot establish accuracy across recipes.</p>
+<div class="links"><a href="../../docs/release/film-proof.json">SDK trace</a><a href="../../evidence/@@COMMAND@@.txt">Command output</a><a href="../../docs/evaluation/product/transport.md">Request verification</a><a href="../../docs/submission/credits.md">Credits and AI disclosure</a></div>
+</div>
+<p class="note"><strong>Frozen Jollof result.</strong> At the exact interval, nearest time reached 3/6 and ANDAAZ 2/6. With two seconds of tolerance both reached 4/6. One trial with provisional labels. <a href="../../docs/evaluation/report.md">Read the original study</a></p>
+</section>
+<section aria-labelledby="handoff">
+<p class="kicker">Competition files · RC1 only</p>
+<h2 id="handoff" tabindex="-1">Prepare submission</h2>
+<p>Use <strong>ANDAAZ.mp4</strong> from <code>artifacts/submission</code>. Check the audio, add the English captions and thumbnail, then open the public or unlisted YouTube link signed out. Keep the separate product preview private.</p>
+<div class="links"><a href="../submission/ANDAAZ.mp4">RC1 film</a><a href="../submission/thumbnail.jpg">Thumbnail</a><a href="../submission/ANDAAZ.en.srt">Caption file</a><a href="../../docs/evaluation/product/publication.md">Owner checklist</a></div>
+<button type="button" id="showCopy" aria-controls="copyFields" aria-expanded="false">Show submission text</button>
+<div id="copyFields" hidden>
+<p>Use Select, then copy the highlighted text. This offline page sends nothing.</p>
+<div class="paste">
+<div><div class="row"><label for="ytTitle">YouTube title</label><button data-select="ytTitle" aria-label="Select YouTube title">Select</button></div><textarea rows="3" id="ytTitle" readonly>@@TITLE@@</textarea></div>
+<div><div class="row"><label for="repository">Public repository</label><button data-select="repository" aria-label="Select public repository">Select</button></div><textarea rows="3" id="repository" readonly>@@REPOSITORY@@</textarea></div>
+<div><div class="row"><label for="ytDescription">YouTube description</label><button data-select="ytDescription" aria-label="Select YouTube description">Select</button></div><textarea id="ytDescription" rows="10" readonly>@@DESCRIPTION@@</textarea></div>
+<div><div class="row"><label for="blurb">Competition writeup</label><button data-select="blurb" aria-label="Select competition writeup">Select</button></div><textarea id="blurb" rows="10" readonly>@@WRITEUP@@</textarea></div>
+</div>
+<output id="copy-note" aria-live="polite"></output>
+</div>
+</section>
+<section id="research">
+<p class="kicker">Separate development study · AI-assisted labels</p>
+<h2>Where does the picture get lost?</h2>
+<p>Of 31 visible actions, just 12 had a photograph that was on time and relevant to the words. A different selector cannot recover the other 19 from these same pictures. See <a href="../../docs/evaluation/product/navigation.md">what replay can recover</a>.</p>
+<div class="summary"><label for="which">Development recording</label><select id="which" style="max-width:26rem">@@OPTIONS@@</select>
+<output id="announce" aria-live="polite" class="note" style="display:block"></output></div>
+@@TABLES@@
+<div class="links"><a href="../../docs/evaluation/product/losses.md">How losses were counted</a><a href="../../docs/evaluation/product/losses.json">All 41 cases</a><a href="../../docs/evaluation/product/inventory.md">Why the last checks failed</a></div>
+</section>
+<section id="quality">
+<p class="kicker">33 decisions · Review record</p>
+<h2>What stays, and what needs evidence?</h2>
+<p>Keep applies to the existing release. Preview covers local changes only. Reject marks a failed alternative. Blocked identifies missing independent evidence or authorization.</p>
+<div class="filters">
+<label>Find a decision<input type="search" id="query" placeholder="Try word timing, Tamil or cost"></label>
+<label>Decision<select id="filter"><option value="">All decisions</option><option>Keep</option><option>Preview</option><option>Reject</option><option>Blocked</option></select></label>
+<button id="clear" type="button">Clear filters</button>
+</div>
+<p id="count" role="status"></p>
+@@DECISIONS@@
+</section>
+<section id="preview">
+<p class="kicker">Private product preview · 666c96d</p>
+<h2>Keep this build separate.</h2>
+<p>Search the full transcript and compare photos even after an abstention. This version has no independent acceptance result. Use the RC1 film above for the competition.</p>
+<div class="links"><a href="ANDAAZ-product.mp4">Watch the private preview</a><a href="ANDAAZ-private-preview.zip" download>Get private player</a><a href="../../docs/evaluation/product/build.md">Reproduction steps</a></div>
+</section>
+</main>
+<footer><span>Local review · 19 December 2026 · No uploads</span><a href="#main">Back to review</a></footer>
+<script>@@SCRIPT@@</script>
+</body>
+</html>

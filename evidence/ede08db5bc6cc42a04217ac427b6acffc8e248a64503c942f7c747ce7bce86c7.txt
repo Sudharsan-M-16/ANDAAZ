@@ -1,0 +1,20 @@
+.venv/bin/python -m scripts.product.speech
+pasta 472 verified frames. Speech diagnostics and lookup 0.86 ms. Decode and difference 3261 ms.
+eggplant 672 verified frames. Speech diagnostics and lookup 0.84 ms. Decode and difference 4895 ms.
+noodles 960 verified frames. Speech diagnostics and lookup 1.32 ms. Decode and difference 4164 ms.
+speech {'lines': 45, 'words': 645, 'unusable_words': 3, 'long_segments': 1, 'hits': 51, 'hits_long': 3, 'quote_tokens': 408, 'overlap': 402, 'full_match': 34, 'measures': 9, 'literal': 6, 'digit_equivalent': 9}
+segment {'references': 41, 'hits': 51, 'temporal': 38, 'literal': 34, 'misses': 3, 'unmatched': 13}
+nine {'references': 41, 'hits': 27, 'temporal': 23, 'literal': 23, 'misses': 18, 'unmatched': 4}
+word {'references': 41, 'hits': 51, 'temporal': 39, 'literal': 37, 'misses': 2, 'unmatched': 12}
+index_inside {'visible': 31, 'matched_visible': 31, 'exact': 22, 'within': 27, 'literal_exact': 22}
+index_wide {'visible': 31, 'matched_visible': 31, 'exact': 25, 'within': 29, 'literal_exact': 25}
+index_motion {'visible': 31, 'matched_visible': 31, 'exact': 23, 'within': 29, 'literal_exact': 23}
+index_wide6 {'visible': 31, 'matched_visible': 31, 'exact': 27, 'within': 30, 'literal_exact': 26}
+index_motion6 {'visible': 31, 'matched_visible': 31, 'exact': 27, 'within': 30, 'literal_exact': 26}
+protected_inside {'visible': 31, 'matched_visible': 16, 'exact': 13, 'within': 16, 'literal_exact': 13}
+protected_wide {'visible': 31, 'matched_visible': 16, 'exact': 15, 'within': 16, 'literal_exact': 15}
+protected_motion {'visible': 31, 'matched_visible': 16, 'exact': 13, 'within': 16, 'literal_exact': 13}
+protected_wide6 {'visible': 31, 'matched_visible': 16, 'exact': 16, 'within': 16, 'literal_exact': 16}
+protected_motion6 {'visible': 31, 'matched_visible': 16, 'exact': 16, 'within': 16, 'literal_exact': 16}
+protected_original {'visible': 31, 'matched_visible': 16, 'exact': 14, 'within': 15, 'literal_exact': 14}
+Python peak RSS KiB 67632, highest child RSS KiB 61828

@@ -1,0 +1,12 @@
+Original output SHA-256 fc99e0d9d12017ca3f6460d26579fd144dc1fea3052c59a64da1759a31ac002b
+Private path prefixes replaced with [checkout] and [fixture-directory].
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false timeout 5m .venv/bin/python -B -u -m scripts.product.related_check
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "[checkout]/scripts/product/related_check.py", line 61, in <module>
+    main()
+  File "[checkout]/scripts/product/related_check.py", line 31, in main
+    raise ValueError("related development command failed " + str(process.returncode))
+ValueError: related development command failed 2
+make: *** [Makefile:9: related-check] Error 1

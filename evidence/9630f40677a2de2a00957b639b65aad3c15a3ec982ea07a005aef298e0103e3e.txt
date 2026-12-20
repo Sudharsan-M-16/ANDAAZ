@@ -1,0 +1,6 @@
+cd artifacts/product/intake && HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 200s ../../../.venv/bin/python -m scripts.library current --check
+1350 px 1 clips, 11 action jumps, 66 checked stills, 1 word jumps. Offline, exports, captions, focus controls, follow, print and automated axe checks passed.
+360 px 1 clips, 2 action jumps, 12 checked stills, 1 word jumps. Offline, exports, captions, focus controls, follow, print and automated axe checks passed.
+Damaged library rejected, no network requests or page errors.
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Private library · recordings 1 lines 9 actions 11

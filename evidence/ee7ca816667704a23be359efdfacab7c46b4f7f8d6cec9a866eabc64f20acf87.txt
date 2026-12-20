@@ -1,0 +1,9 @@
+.venv/bin/python -m pytest -q tests/test_grid.py
+...                                                                      [100%]
+3 passed in 0.26s
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 90s .venv/bin/python -m scripts.product.grid_score
+pasta {'proposed': 11, 'adaptive': 4, 'adaptive-replay': 6, 'detail': 4, 'detail-replay': 5, 'activity': 6, 'activity-replay': 7, 'visible': 7, 'cells': 166, 'full': 7, 'reachable': 7, 'hidden': 3, 'extra': 1}
+eggplant {'proposed': 15, 'adaptive': 12, 'adaptive-replay': 13, 'detail': 11, 'detail-replay': 12, 'activity': 12, 'activity-replay': 12, 'visible': 14, 'cells': 320, 'full': 13, 'reachable': 13, 'no_relevant_image': 1, 'hidden': 1}
+noodles {'proposed': 17, 'visible': 10, 'cells': 244, 'full': 4, 'no_relevant_image': 6, 'adaptive': 4, 'adaptive-replay': 4, 'detail': 4, 'detail-replay': 4, 'activity': 4, 'activity-replay': 4, 'reachable': 4, 'hidden': 6, 'extra': 1}
+All {'proposed': 43, 'adaptive': 20, 'adaptive-replay': 23, 'detail': 19, 'detail-replay': 21, 'activity': 22, 'activity-replay': 23, 'visible': 31, 'cells': 730, 'full': 24, 'reachable': 24, 'hidden': 10, 'extra': 2, 'no_relevant_image': 7}
+replay digest 66f123d3cbf0fa4773d566805669502f00df863e50af449c669f59892132e1f0

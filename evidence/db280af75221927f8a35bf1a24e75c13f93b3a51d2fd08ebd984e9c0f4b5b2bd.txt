@@ -1,0 +1,6 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 200s .venv/bin/python -m scripts.library development --check
+1350 px 3 clips, 43 action jumps, 258 checked stills, 3 word jumps. Offline, exports, captions, focus controls, follow, print and automated axe checks passed.
+360 px 3 clips, 6 action jumps, 36 checked stills, 3 word jumps. Offline, exports, captions, focus controls, follow, print and automated axe checks passed.
+Damaged library rejected, no network requests or page errors.
+Library digest 8465ecd2abcafda0627a5354f7e8448d2f7f6249b30d313ab5d61b87b7a0e09b screens [["gallery-1350","59e418d0a8520dd8d8d1787f123451b6f39fde06d1f37e7db352ff6bb58ba4a6"],["source-1350","ede3779ae9fe67d63cc45b84ce9dfb8b9445fcbfb1f017c167e1626598520e21"],["gallery-360","6764b7d8368e31adfc4e47367a054bf9efe187024cf9ee41380c0fe662aa20c0"],["source-360","94b9485f5f0228a0d434d793d473c92a165f3bd237011bd707986737346db87f"]]
+Private library · recordings 3 lines 45 actions 43

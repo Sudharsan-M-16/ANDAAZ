@@ -1,0 +1,16 @@
+.venv/bin/pytest -q tests/test_speech_pairs.py tests/test_transfer.py
+.....                                                                    [100%]
+5 passed in 0.27s
+.venv/bin/python -m scripts.product.transfer_compare
+small.en 902fd21f160f6f12c7c4056cc4e739c4512b72a349e4dc1d2eced59337db1cb5 {'fresh': 32, 'cached': 0, 'process_seconds': 288.274, 'wall_seconds': 48.199, 'peak_process_kib': 851816, 'architecture': 'x86_64', 'logical_cpus': 16}
+small 0ba6959a58cb1df3e32e193bedd1d366e49a563acfa71e2417b832eec80ecd62 {'fresh': 64, 'cached': 0, 'process_seconds': 997.377, 'wall_seconds': 161.467, 'peak_process_kib': 1052536, 'architecture': 'x86_64', 'logical_cpus': 16}
+large-v3 608f16cf353c9d97699b5cc56be187d90b5641277b3490c2908ecb328fdb3103 {'fresh': 64, 'cached': 0, 'process_seconds': 4053.459, 'wall_seconds': 681.49, 'peak_process_kib': 4686384, 'architecture': 'x86_64', 'logical_cpus': 16}
+en_us small.en {'word_edits': 35, 'words': 733, 'codepoint_edits': 101, 'codepoints': 3554, 'exact': 16, 'empty': 0, 'elapsed_ms': 41247, 'duration_ms': 300940, 'errors': 0, 'cases': 32, 'wer95': [0.028944, 0.067754]} {'en': 32}
+en_us small {'word_edits': 45, 'words': 733, 'codepoint_edits': 106, 'codepoints': 3554, 'exact': 15, 'empty': 0, 'elapsed_ms': 41466, 'duration_ms': 300940, 'errors': 0, 'cases': 32, 'wer95': [0.036127, 0.088677]} {'en': 32}
+en_us large-v3 {'word_edits': 23, 'words': 733, 'codepoint_edits': 66, 'codepoints': 3554, 'exact': 19, 'empty': 0, 'elapsed_ms': 198642, 'duration_ms': 300940, 'errors': 0, 'cases': 32, 'wer95': [0.01752, 0.046605]} {'en': 32}
+en_us small minus small.en {"edits": 10, "words": 733, "better": 4, "same": 21, "worse": 7, "paired_wer_delta95": [-0.001328, 0.030343], "by_sentence": [-1, 0, 0, 3, 0, 0, 0, 1, 0, 0, 0, 3, 0, 2, -1, 0, 0, 0, 0, 0, 0, -1, 1, 0, 0, -1, 0, 0, 0, 0, 1, 3]}
+en_us large-v3 minus small.en {"edits": -12, "words": 733, "better": 10, "same": 21, "worse": 1, "paired_wer_delta95": [-0.027894, -0.006042], "by_sentence": [-1, -1, 0, 0, 0, 0, 0, 0, 0, -1, 0, 1, 0, -1, -1, 0, 0, 0, 0, 0, 0, -1, -2, 0, 0, -1, 0, -3, 0, -1, 0, 0]}
+en_us large-v3 minus small {"edits": -22, "words": 733, "better": 11, "same": 21, "worse": 0, "paired_wer_delta95": [-0.047619, -0.014608], "by_sentence": [0, -1, 0, -3, 0, 0, 0, -1, 0, -1, 0, -2, 0, -3, 0, 0, 0, 0, 0, 0, 0, 0, -3, 0, 0, 0, 0, -3, 0, -1, -1, -3]}
+hi_in small {'word_edits': 427, 'words': 746, 'codepoint_edits': 840, 'codepoints': 3053, 'exact': 0, 'empty': 0, 'elapsed_ms': 112522, 'duration_ms': 372720, 'errors': 0, 'cases': 32, 'wer95': [0.49404, 0.682338]} {'hi': 32}
+hi_in large-v3 {'word_edits': 207, 'words': 746, 'codepoint_edits': 429, 'codepoints': 3053, 'exact': 0, 'empty': 0, 'elapsed_ms': 470890, 'duration_ms': 372720, 'errors': 0, 'cases': 32, 'wer95': [0.219638, 0.351351]} {'hi': 32}
+hi_in large-v3 minus small {"edits": -220, "words": 746, "better": 32, "same": 0, "worse": 0, "paired_wer_delta95": [-0.346467, -0.251007], "by_sentence": [-2, -9, -2, -6, -4, -1, -7, -4, -6, -1, -15, -20, -4, -3, -6, -10, -5, -8, -13, -7, -5, -6, -9, -9, -3, -10, -9, -5, -10, -10, -7, -4]}

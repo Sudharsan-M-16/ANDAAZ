@@ -1,0 +1,15 @@
+Original output SHA-256 c91bdf73c55bfa66f917762d4a88dd2b9fbef79a3f322132407937bbfbd94947
+Local paths redacted in this copy.
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 4m .venv/bin/python -B -u -c 'from scripts.library import create; import subprocess; subprocess.run(["node","scripts/questions-check.mjs",str(create("development"))],check=True,timeout=140)'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "[checkout]/scripts/library.py", line 334, in create
+    with lock_job(dest):
+         ^^^^^^^^^^^^^^
+  File "[python]/contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "[checkout]/src/andaaz/session.py", line 60, in lock_job
+    fcntl.flock(fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
+BlockingIOError: [Errno 11] Resource temporarily unavailable
+make: *** [Makefile:8: questions-check] Error 1

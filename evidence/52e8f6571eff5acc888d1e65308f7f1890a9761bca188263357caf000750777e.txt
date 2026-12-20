@@ -1,0 +1,1 @@
+{"cues": 17, "emitted_v1": 3, "emitted_with_highlights": 5, "outside_frozen_grammar": 2, "proposed_highlights": 2, "reference_hits_v1": 1, "reference_hits_with_highlights": 3, "reference_measures": 9, "supported_new_highlights": 2, "unknowns_wrongly_cleared_by_replacement": 1, "unquoted_with_highlights": 0}

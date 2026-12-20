@@ -1,0 +1,99 @@
+Original output SHA-256 28461ae42366199a321000599f5c67ae22faa12a9b3c00e409cb72aba468fc7e
+Local paths redacted in this copy.
+.venv/bin/ruff check .
+All checks passed!
+cd frontend && npm run lint
+
+> andaaz-ui@0.1.0 lint
+> eslint .
+
+.venv/bin/ruff format --check .
+466 files already formatted
+.venv/bin/pyright
+0 errors, 0 warnings, 0 informations
+cd frontend && npm run typecheck
+
+> andaaz-ui@0.1.0 typecheck
+> tsc --noEmit
+
+.venv/bin/pytest -q
+........................................................................ [  5%]
+........................................................................ [ 11%]
+........................................................................ [ 17%]
+........................................................................ [ 23%]
+........................................................................ [ 29%]
+........................................................................ [ 35%]
+........................................................................ [ 41%]
+........................................................................ [ 47%]
+........................................................................ [ 53%]
+........................................................................ [ 59%]
+........................................................................ [ 64%]
+........................................................................ [ 70%]
+........................................................................ [ 76%]
+........................................................................ [ 82%]
+........................................................................ [ 88%]
+........................................................................ [ 94%]
+....................................................................     [100%]
+1220 passed in 35.65s
+cd frontend && npm test
+
+> andaaz-ui@0.1.0 test
+> vitest run
+
+
+ RUN  v4.1.12 [checkout]/frontend
+
+
+ Test Files  10 passed (10)
+      Tests  88 passed (88)
+   Start at  09:37:06
+   Duration  358ms (transform 1.08s, setup 0ms, import 1.53s, tests 207ms, environment 1ms)
+
+.venv/bin/python scripts/harness.py architecture
+Architecture PASS (content cache e2beb1e5dc5d)
+.venv/bin/python scripts/harness.py security
+Offline secret scan PASS (pattern-based; not a vulnerability audit)
+.venv/bin/python scripts/vision_check.py --offline
+Recorded Strands proof verified offline. No inference made by this check.
+strands-agents 1.70.0 / Ollama qwen3-vl:4b-instruct 84f7ed8042fa
+Forward 30750 ms · reversed 30750 ms · trace 9061dac54b135c72a443a52aca7a234cd313f16180d7464738e5efb57c1c60e4
+.venv/bin/python scripts/benchmark.py check
+Verified 6 multimodal + text comparisons against frozen source and recorded result.
+cd frontend && npm run build
+
+> andaaz-ui@0.1.0 build
+> tsc --noEmit && vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 44 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.45 kB │ gzip:  0.30 kB
+dist/assets/index-Z1SATY2T.css   22.08 kB │ gzip:  5.89 kB
+dist/assets/index-YRp8otU3.js   247.51 kB │ gzip: 79.89 kB
+✓ built in 505ms
+.venv/bin/python scripts/requirements.py
+269 mapped entries. D26-39 and TM01-32 source cells and dependencies verified.
+{'BLOCKED': 13, 'NOT_APPLICABLE': 19, 'PARTIAL': 82, 'VERIFIED_FAIL': 13, 'VERIFIED_PASS': 142}
+.venv/bin/python scripts/submission.py
+All five judging criteria match the film timeline, verified tasks and local evidence.
+Local documents and source credits checked. Owner eligibility and public links are separate.
+.venv/bin/python scripts/check_film.py --receipts
+Filmed Strands command verified against both SDK turns, JPEG order and source times.
+Checked the film record and captions. Media checks run separately.
+OFFLINE VERIFICATION PASSED; network audits and browser smoke are separate
+test "$(git rev-parse 'winter-hacks-2026-rc1^{tag}')" = 7a49d091026db253177b08ebed5cc5d345441efc
+test "$(git rev-parse 'winter-hacks-2026-rc1^{commit}')" = 2534408bcac706f5cac11abee1b6c70fe765fca6
+git merge-base --is-ancestor e573f43c08611d3489d14953a1501ded4e131055 HEAD
+git diff --quiet e573f43c08611d3489d14953a1501ded4e131055 -- frontend/public data evals schemas docs/submission docs/release docs/evaluation scripts/film scripts/rc2 tests/test_rc2.py uv.lock pyproject.toml ':(exclude)docs/evaluation/product/**'
+git diff --quiet --no-renames --diff-filter=DMRTUXB winter-hacks-2026-rc1 -- evidence
+cd artifacts/submission && printf '%s\n' \
+   '743ca008053af17850104e35dcc67a9668dfab7cec20d5fd3b6a8be127a01877  ANDAAZ-Winter-Hacks-2534408bcac7.zip' \
+   '94873928ee868ee8b55ccd196639a4adf771b0d6bead89de22c667e612c2b670  ANDAAZ.mp4' \
+   'b7e0edbce797d2c61b551158ce2c10b03499c5843b99c5b8909d9d01230675a7  ANDAAZ.en.srt' \
+   '05888c81240379dec711c93e7560af091cc3ed132b41b6cdac30fefe27e55107  thumbnail.jpg' | sha256sum --check
+ANDAAZ-Winter-Hacks-2534408bcac7.zip: OK
+ANDAAZ.mp4: OK
+ANDAAZ.en.srt: OK
+thumbnail.jpg: OK

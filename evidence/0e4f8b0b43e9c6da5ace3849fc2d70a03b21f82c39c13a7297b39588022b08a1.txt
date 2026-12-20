@@ -1,0 +1,27 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 3m .venv/bin/python -B -u -c 'from scripts.library import create; import subprocess; subprocess.run(["node","scripts/product/questions.mjs",str(create("development")),"freeze"],check=True,timeout=115)'
+Private library · recordings 3 lines 45 actions 43
+legacy 27 to 27 of 28 lost []
+Miss 2 stated unknown [] [ 3 ]
+extended 26 to 58 of 60 lost []
+Miss 10 wording unknown [] [ 0 ]
+Miss 49 near near [ 5, 11 ] [ 5, 9, 11 ]
+Revision {
+  count: 60,
+  correct: 58,
+  positive: 34,
+  answered: 33,
+  supported: 32,
+  negative: 26,
+  refused: 26,
+  citations: 120,
+  secondary: 0,
+  invalid: 0,
+  unexpected: 0,
+  unsupported_amounts: 0,
+  failed: [ 10, 49 ]
+} {
+  baseline: { n: 1760, p95_ms: 0.04088200000001052, max_ms: 0.8154230000000098 },
+  revision: { n: 1760, p95_ms: 1.5679589999999735, max_ms: 2.6512579999998707 },
+  peakRSS_KiB: 286968,
+  node: 'v24.24.0'
+} accept true

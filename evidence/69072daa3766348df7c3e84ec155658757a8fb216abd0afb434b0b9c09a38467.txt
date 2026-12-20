@@ -1,0 +1,48 @@
+.venv/bin/pytest -q --cov=andaaz --cov-report=term-missing --cov-fail-under=90
+........................................................................ [ 12%]
+........................................................................ [ 24%]
+........................................................................ [ 37%]
+........................................................................ [ 49%]
+........................................................................ [ 62%]
+........................................................................ [ 74%]
+........................................................................ [ 86%]
+........................................................................ [ 99%]
+....                                                                     [100%]
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.16-final-0 _______________
+
+Name                          Stmts   Miss Branch BrPart  Cover   Missing
+-------------------------------------------------------------------------
+src/andaaz/action_terms.py       47      3     24      3    92%   26, 46, 69
+src/andaaz/dictation.py         149      5     36      4    95%   147, 174, 183, 194, 213
+src/andaaz/discovery.py          75      1     20      1    98%   39
+src/andaaz/editions.py          204      7     74      8    95%   57, 118, 175, 188, 197, 217, 249, 305->297
+src/andaaz/evidence.py           72      1     32      1    98%   116
+src/andaaz/library.py           131     10     48      6    89%   38, 82, 125-132, 151, 154-156, 165
+src/andaaz/listening.py         173      3     48      4    97%   130, 179, 186->195, 192
+src/andaaz/local.py             236     23     98     11    87%   162, 193-213, 244, 256-258, 260-262, 351, 370-371, 375, 378-380, 384->386, 417-449, 464->476
+src/andaaz/locate.py             59      5     26      5    88%   27, 149, 151, 153, 155
+src/andaaz/meaning.py            81     18     24      2    75%   84-112, 115-118, 138
+src/andaaz/motion.py             99      2     32      2    97%   141, 179
+src/andaaz/operations.py        149      5     68      9    94%   76, 84, 132, 201, 207->210, 292, 293->281, 297->296, 300->299
+src/andaaz/privacy.py            48      1     12      1    97%   41
+src/andaaz/proof.py              78      2     26      2    96%   87, 92
+src/andaaz/retirement.py        102     26     34      8    69%   43, 60, 68, 72, 83, 86, 91, 96-118, 124
+src/andaaz/sequence.py           32      1      8      1    95%   44
+src/andaaz/session.py           132      8     34      8    90%   81, 97, 106, 109, 117, 147, 160, 171
+src/andaaz/sound.py              72     11     18      2    83%   47, 69-88
+src/andaaz/speech.py             60      1     16      1    97%   103
+src/andaaz/strands_local.py     106      4     14      2    95%   63->62, 165-166, 172-173
+src/andaaz/subprocesses.py       35      1     18      1    96%   34
+src/andaaz/vault.py              74      2     26      2    96%   34, 77
+src/andaaz/voice.py              42      4     12      1    87%   47-49, 67
+src/andaaz/windows.py            76      1     30      1    98%   94
+-------------------------------------------------------------------------
+TOTAL                          3316    145   1010     86    94%
+
+13 files skipped due to complete coverage.
+Required test coverage of 90% reached. Total coverage: 93.97%
+580 passed in 14.69s
+make --no-print-directory coverage-totals
+.venv/bin/coverage json -o - | .venv/bin/python -c 'import json, sys; print(json.dumps(json.load(sys.stdin)["totals"], sort_keys=True))'
+{"covered_branches": 894, "covered_lines": 3171, "excluded_lines": 12, "missing_branches": 116, "missing_lines": 145, "num_branches": 1010, "num_partial_branches": 86, "num_statements": 3316, "percent_branches_covered": 88.51485148514851, "percent_branches_covered_display": "89", "percent_covered": 93.96671289875174, "percent_covered_display": "94", "percent_statements_covered": 95.62726176115802, "percent_statements_covered_display": "96"}

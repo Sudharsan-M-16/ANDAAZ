@@ -1,0 +1,13 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 3m .venv/bin/python -u -m scripts.product.anchor_transfer
+pasta small.en P/R [10, 11] [10, 10] joint [4, 6, 7] {} diff []
+pasta small P/R [9, 9] [9, 10] joint [3, 6, 7] {'outside_index': 1} diff []
+pasta large-v3 P/R [9, 9] [9, 10] joint [5, 5, 7] {'outside_index': 1} diff []
+eggplant small.en P/R [15, 15] [15, 15] joint [12, 12, 13] {} diff []
+eggplant small P/R [15, 16] [15, 15] joint [12, 12, 13] {} diff []
+eggplant large-v3 P/R [15, 15] [15, 15] joint [11, 12, 13] {} diff []
+noodles small.en P/R [16, 17] [16, 16] joint [4, 4, 4] {} diff []
+noodles small P/R [16, 19] [16, 16] joint [4, 4, 4] {} diff []
+noodles large-v3 P/R [12, 13] [12, 16] joint [3, 3, 3] {'outside_index': 4} diff []
+Named recordings 3 new calls 0 eligible []
+replay digest 6e4e70cabe9354b1598ea1ac1cf71cc9410e6577b4c973cbcc81803b1ac24012
+Replay wall, worker CPU, child CPU s 9.056 4.125 8.809 peak KiB 92420 74576

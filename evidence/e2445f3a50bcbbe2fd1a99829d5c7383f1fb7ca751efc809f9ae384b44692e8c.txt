@@ -1,0 +1,64 @@
+.venv/bin/python -m scripts.product.vision verify
+property-4b pasta 0 ok fresh 0 replay 2
+property-4b pasta 1 ok fresh 0 replay 4
+property-4b pasta 2 ok fresh 0 replay 5
+property-4b pasta 3 ok fresh 0 replay 6
+property-4b eggplant 0 ok fresh 0 replay 8
+property-4b eggplant 1 ok fresh 0 replay 10
+property-4b eggplant 2 ok fresh 0 replay 12
+property-4b eggplant 3 ok fresh 0 replay 14
+property-4b eggplant 4 ok fresh 0 replay 16
+property-4b eggplant 5 ok fresh 0 replay 18
+property-4b eggplant 6 ok fresh 0 replay 20
+property-4b eggplant 7 ok fresh 0 replay 22
+property-4b eggplant 8 ok fresh 0 replay 23
+property-4b noodles 0 ok fresh 0 replay 25
+property-4b noodles 1 ok fresh 0 replay 26
+property-4b noodles 2 ok fresh 0 replay 27
+property-4b noodles 3 ok fresh 0 replay 29
+property-4b be6c8eb80ca57fb1b8a78c73692445c7138e99e8762b4cf89ed027dbb9bf4bf0 fresh=0 cached=29 ms=90 python_max_rss_kib=50804
+property-8b pasta 0 ok fresh 0 replay 2
+property-8b pasta 1 ok fresh 0 replay 4
+property-8b pasta 2 ok fresh 0 replay 6
+property-8b pasta 3 ok fresh 0 replay 7
+property-8b eggplant 0 ok fresh 0 replay 9
+property-8b eggplant 1 ok fresh 0 replay 11
+property-8b eggplant 2 ok fresh 0 replay 13
+property-8b eggplant 3 ok fresh 0 replay 15
+property-8b eggplant 4 ok fresh 0 replay 17
+property-8b eggplant 5 ok fresh 0 replay 19
+property-8b eggplant 6 ok fresh 0 replay 21
+property-8b eggplant 7 ok fresh 0 replay 23
+property-8b eggplant 8 ok fresh 0 replay 25
+property-8b noodles 0 ok fresh 0 replay 27
+property-8b noodles 1 ok fresh 0 replay 28
+property-8b noodles 2 ok fresh 0 replay 29
+property-8b noodles 3 ok fresh 0 replay 31
+property-8b 9c7966c1193fa8c671d5b85236442ce2889ebac1dc79bcba1a509b26ef8c5e91 fresh=0 cached=31 ms=99 python_max_rss_kib=50932
+classic-8b pasta 0 ok fresh 0 replay 1
+classic-8b pasta 1 ok fresh 0 replay 2
+classic-8b pasta 2 ok fresh 0 replay 3
+classic-8b pasta 3 ok fresh 0 replay 4
+classic-8b eggplant 0 ok fresh 0 replay 5
+classic-8b eggplant 1 ok fresh 0 replay 6
+classic-8b eggplant 2 ok fresh 0 replay 7
+classic-8b eggplant 3 ok fresh 0 replay 8
+classic-8b eggplant 4 ok fresh 0 replay 9
+classic-8b eggplant 5 ok fresh 0 replay 10
+classic-8b eggplant 6 ok fresh 0 replay 11
+classic-8b eggplant 7 ok fresh 0 replay 12
+classic-8b eggplant 8 ok fresh 0 replay 13
+classic-8b noodles 0 ok fresh 0 replay 14
+classic-8b noodles 1 ok fresh 0 replay 15
+classic-8b noodles 2 ok fresh 0 replay 16
+classic-8b noodles 3 ok fresh 0 replay 17
+classic-8b dd80ec15666835d5c46d5463355516d2203e881ca9b3bbcf44cd25c404546ef9 fresh=0 cached=17 ms=66 python_max_rss_kib=50932
+.venv/bin/python -m scripts.product.score
+nearest {"abstained": 0, "abstained_hidden": 0, "abstained_no_relevant_candidate": 0, "attempted": 17, "displayed": 0, "exact": 8, "matched_visible": 16, "no_relevant_candidate": 5, "relevant": 10, "selected": 17, "selection_failure": 0, "supported": 0, "unsupported": 0, "useful": 0, "useful_exact": 0, "withheld_on_pick": 17, "within_2s": 15}
+first {"abstained": 0, "abstained_hidden": 0, "abstained_no_relevant_candidate": 0, "attempted": 17, "displayed": 0, "exact": 11, "matched_visible": 16, "no_relevant_candidate": 5, "relevant": 10, "selected": 17, "selection_failure": 0, "supported": 0, "unsupported": 0, "useful": 0, "useful_exact": 0, "withheld_on_pick": 17, "within_2s": 13}
+classic-4b {"abstained": 4, "abstained_hidden": 1, "abstained_no_relevant_candidate": 2, "attempted": 17, "displayed": 13, "exact": 10, "matched_visible": 16, "no_relevant_candidate": 5, "relevant": 10, "selected": 13, "selection_failure": 0, "supported": 3, "unsupported": 10, "useful": 2, "useful_exact": 2, "withheld_on_pick": 0, "within_2s": 12}
+property-4b {"abstained": 3, "abstained_hidden": 1, "abstained_no_relevant_candidate": 2, "attempted": 17, "displayed": 12, "exact": 11, "matched_visible": 16, "no_relevant_candidate": 5, "relevant": 11, "selected": 14, "selection_failure": 0, "supported": 7, "unsupported": 5, "useful": 7, "useful_exact": 6, "withheld_on_pick": 2, "within_2s": 13}
+property-4b-verified {"abstained": 3, "abstained_hidden": 1, "abstained_no_relevant_candidate": 2, "attempted": 17, "displayed": 10, "exact": 11, "matched_visible": 16, "no_relevant_candidate": 5, "relevant": 11, "selected": 14, "selection_failure": 0, "supported": 7, "unsupported": 3, "useful": 7, "useful_exact": 6, "withheld_on_pick": 4, "within_2s": 13}
+property-8b {"abstained": 3, "abstained_hidden": 1, "abstained_no_relevant_candidate": 3, "attempted": 17, "displayed": 14, "exact": 9, "matched_visible": 16, "no_relevant_candidate": 5, "relevant": 12, "selected": 14, "selection_failure": 0, "supported": 9, "unsupported": 5, "useful": 9, "useful_exact": 7, "withheld_on_pick": 0, "within_2s": 13}
+property-8b-verified {"abstained": 3, "abstained_hidden": 1, "abstained_no_relevant_candidate": 3, "attempted": 17, "displayed": 11, "exact": 9, "matched_visible": 16, "no_relevant_candidate": 5, "relevant": 12, "selected": 14, "selection_failure": 0, "supported": 8, "unsupported": 3, "useful": 8, "useful_exact": 6, "withheld_on_pick": 3, "within_2s": 13}
+classic-8b {"abstained": 2, "abstained_hidden": 1, "abstained_no_relevant_candidate": 2, "attempted": 17, "displayed": 15, "exact": 10, "matched_visible": 16, "no_relevant_candidate": 5, "relevant": 12, "selected": 15, "selection_failure": 0, "supported": 1, "unsupported": 14, "useful": 1, "useful_exact": 1, "withheld_on_pick": 0, "within_2s": 14}

@@ -1,0 +1,5 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 2m .venv/bin/python -m scripts.product.check_voice
+curry 122125 ms 2931 timestamps 1954007 samples 72b6a898a4947af556b07ca4661f026241b7eb9fdd9b547f18281f675839dfd8
+curry no speech detected before transcript assembly
+quesadilla 68041 ms 1633 timestamps 1088687 samples 9972a911fea21a8fd97b9f3d3c5acd92829e846fff738eb342a0c87f8d7a2100
+quesadilla no speech detected before transcript assembly

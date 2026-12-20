@@ -1,0 +1,11 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 120s .venv/bin/python -B -m scripts.product.statements_check
+Development pasta · cached small auto · 0 inference calls
+9 segments · 145 word spans · 5 cues · 0 omitted · 0 draft amounts · identical replay
+.venv/bin/pytest -q -s tests/statement_flow.py
+Checking recording timeline without model calls.
+Synthetic owner export · 360 px · guide and excerpt match · spoon
+Synthetic owner export · 1280 px · guide and excerpt match · spoon
+Synthetic owner export · 360 px · guide and excerpt match · teaspoon
+Synthetic owner export · 1280 px · guide and excerpt match · teaspoon
+.
+1 passed in 9.33s

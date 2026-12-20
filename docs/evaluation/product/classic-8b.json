@@ -1,0 +1,584 @@
+{
+  "arm": "classic-8b",
+  "grades": "fb83362bb7165428d9d2f8800317775a1ba5a81c11f6806bf03c863f67421795",
+  "records": [
+    {
+      "clip": "pasta",
+      "index": 0,
+      "selection": {
+        "key": "2905fce39fd28cd03c45892230ed0582fb546443c8d9556c6316c6259df9ce11",
+        "model": "qwen3-vl:8b-instruct",
+        "weights": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+        "stage": "classic",
+        "config": "e6cec4ffbf6002c05476162db58be25e4267dd650326f686d182be7ef54fccbb",
+        "turn": {
+          "started": "2026-12-18T16:43:25.623+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "d6297a03b880f17c115040dbbca629d1ccad15079c0361a94d9fcaf00592440f",
+          "image_sha256": [
+            "6d08e2794cf65cd6468558c0259d635c44365f1daca505b5ff415afa9eb81122",
+            "25647ef714d02946a64c864b8a30b9b2f1892646f51832e5881594087ca4627c",
+            "cdf0fa117e2d01dc33f9161cda083788f6ed26ad736a7f6e07f8dfd980766674"
+          ],
+          "raw_sha256": "ce2a894a7f5439e3c949f650a049deb700d516383cdc06b78a16cef30036c130",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3446,
+          "output_tokens": 36,
+          "elapsed_ms": 4885
+        },
+        "status": "ok",
+        "receipt_sha256": "cee8733e00f12fa5e13e84e2c1c44a617fa67735ecbde191f5c3593a2b4813e9"
+      },
+      "answer": "C",
+      "feature": "Bubbles cover the surface.",
+      "review": null,
+      "visible": null
+    },
+    {
+      "clip": "pasta",
+      "index": 1,
+      "selection": {
+        "key": "f0d2a24ccd169ab935828a7026b43ba31daf739a35e3fc65e0981f4c8e913870",
+        "model": "qwen3-vl:8b-instruct",
+        "weights": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+        "stage": "classic",
+        "config": "e6cec4ffbf6002c05476162db58be25e4267dd650326f686d182be7ef54fccbb",
+        "turn": {
+          "started": "2026-12-18T16:43:30.609+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "8cdda8fc6a828bbc8d3c4440a6dda7f5e793790637573c294c7406acc643fa2e",
+          "image_sha256": [
+            "83861473d852b4dbb65bea498a620e0e3c323ff43797fdbf45fa645b02406a97",
+            "86ce446c1d19500c073ebdf9a3440d95a0de17dafab1590bd3ab9a183b894f4d",
+            "59408e21868d89abc8f4685f24273d5e21af644460df0a01b494a15b634aa0e2"
+          ],
+          "raw_sha256": "53368880dd01e353beefb87c0925d4dfabf31b5482ec79c111110577ce38ec7d",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3417,
+          "output_tokens": 37,
+          "elapsed_ms": 5092
+        },
+        "status": "ok",
+        "receipt_sha256": "84c037d7e087d115bdac10ae6cc3841c5c51cdfcf7a0a77ff81103480f6e9d3d"
+      },
+      "answer": "C",
+      "feature": "A spoon is in the mixture.",
+      "review": null,
+      "visible": null
+    },
+    {
+      "clip": "pasta",
+      "index": 2,
+      "selection": {
+        "key": "3820df1cfcbbff41383e3466b9927c57cf532f974562bb7bc1632d864d758b5e",
+        "model": "qwen3-vl:8b-instruct",
+        "weights": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+        "stage": "classic",
+        "config": "e6cec4ffbf6002c05476162db58be25e4267dd650326f686d182be7ef54fccbb",
+        "turn": {
+          "started": "2026-12-18T16:43:35.795+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "a9e3b3c07881a95c19e373f6d3eb632dd6e3392ceb2c326601ffd29bfbc443a8",
+          "image_sha256": [
+            "f3867a55711f122720b41daae280b83d921d3d490103ee1167b1537cd651b958",
+            "0afd8f0b348cf5b25e0621c09f2f2759cd094dcb0e288d8a5c33af261c6937e9",
+            "8feafe07fb7ed93932538204951c51eb39dfb4e314138d2cc707d0ef5ac5312a"
+          ],
+          "raw_sha256": "ce2a894a7f5439e3c949f650a049deb700d516383cdc06b78a16cef30036c130",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3440,
+          "output_tokens": 36,
+          "elapsed_ms": 4743
+        },
+        "status": "ok",
+        "receipt_sha256": "a71bdda0e64bdd63f7522734e82b3208353f1b395452d9e7669ce6f92b9060b8"
+      },
+      "answer": "C",
+      "feature": "Bubbles cover the surface.",
+      "review": null,
+      "visible": null
+    },
+    {
+      "clip": "pasta",
+      "index": 3,
+      "selection": {
+        "key": "a29d46ec5d2d8f18c3cf63e4986606ec752b501b568332eb486f5e5505e93c84",
+        "model": "qwen3-vl:8b-instruct",
+        "weights": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+        "stage": "classic",
+        "config": "e6cec4ffbf6002c05476162db58be25e4267dd650326f686d182be7ef54fccbb",
+        "turn": {
+          "started": "2026-12-18T16:43:40.648+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "ace94a2cae078bfa4049aac9fed2d3120a0bccb998f2f74bd91397fb4f84f4cb",
+          "image_sha256": [
+            "72c9dfa2076c806e4bbd30e1716b1a0d050f0d4d69162bf8c9936cad25b368ef",
+            "2f1f4598f3a20433d260951c55d329a8f68caedcb65b981785cc664f39c60082",
+            "6a350ec12bafc087df97e15ece38caa2e379cfef8d58979dfaa19136cfeb92a3"
+          ],
+          "raw_sha256": "41d60ed2877e92d24412fd38e8ef0e83f7ddbabddb0472ea3ba55ada0780d844",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3420,
+          "output_tokens": 27,
+          "elapsed_ms": 5261
+        },
+        "status": "ok",
+        "receipt_sha256": "a9fe0063d1a73238492fe9783bf863e93f4e3144a19b95d1ae7e5446475d85aa"
+      },
+      "answer": "none",
+      "feature": null,
+      "review": null,
+      "visible": null
+    },
+    {
+      "clip": "eggplant",
+      "index": 0,
+      "selection": {
+        "key": "8211b3ddf5f406601fbfb29c57b3b2c2c50e7d6fef0194f49fa107d687cee118",
+        "model": "qwen3-vl:8b-instruct",
+        "weights": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+        "stage": "classic",
+        "config": "e6cec4ffbf6002c05476162db58be25e4267dd650326f686d182be7ef54fccbb",
+        "turn": {
+          "started": "2026-12-18T16:43:46.026+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "bbd771fbfc445a989512ee18f3860e9f0fe2aec366f621ef96ce85bc4330e427",
+          "image_sha256": [
+            "654f1ecb96fba07db367f586896f761b2fd2c1a4b3c8c80f050819a7d75a37b9",
+            "ed3fc2e66a12783e7fe7cc036ecb8420b32dd422761e84251368f0993be872a8",
+            "a7feabfac8268190896fbda04a582696b488cde3f74e3db5885376657fe63bd1"
+          ],
+          "raw_sha256": "e2c5709125c8b4ec2b3bf8d702fd5dd36dc4e28e3e320f3ff206ad6b25309f23",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3429,
+          "output_tokens": 38,
+          "elapsed_ms": 4765
+        },
+        "status": "ok",
+        "receipt_sha256": "434613c29ba75e8f98f9b1ab469dc0253c8fe592769ac265462150f92957279b"
+      },
+      "answer": "A",
+      "feature": "A stream of liquid enters the pot.",
+      "review": null,
+      "visible": null
+    },
+    {
+      "clip": "eggplant",
+      "index": 1,
+      "selection": {
+        "key": "6d7666440d4f98f2af02c6f6f8d970cb72c3efa1c2bb11c1f5d7e76fb7483b8c",
+        "model": "qwen3-vl:8b-instruct",
+        "weights": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+        "stage": "classic",
+        "config": "e6cec4ffbf6002c05476162db58be25e4267dd650326f686d182be7ef54fccbb",
+        "turn": {
+          "started": "2026-12-18T16:43:50.891+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "8c617f4b7a5fa9a9227646fc29546af4edcbb1a4e6bdaba14d5a40f00564ab0a",
+          "image_sha256": [
+            "bc9e8cb5366c35447a7483e9b3070faf0bf311f485f068d7ec3cdee422ad3d4d",
+            "bb501f6849235dda15c10cb480fcc4fd9fa1a6397d0e067668440371c4e73b92",
+            "f59178aa4ccb76c91146347432e0dc813233de89457b7155f8e72da9e7d8b5ac"
+          ],
+          "raw_sha256": "72f26408f40908659798e48c7299193a5b455bb36f2653e296787ba95cd49293",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3434,
+          "output_tokens": 39,
+          "elapsed_ms": 4909
+        },
+        "status": "ok",
+        "receipt_sha256": "51361ced2fbbd7efb000a57f76a7d85a058f0594c1f0f1236c2325a67f528a31"
+      },
+      "answer": "C",
+      "feature": "A mound of pudding sits in a dish.",
+      "review": null,
+      "visible": null
+    },
+    {
+      "clip": "eggplant",
+      "index": 2,
+      "selection": {
+        "key": "a0568437375d3ea543e0f6683ee91bba41e3a799bf62d2f8edaba0a5dc859e66",
+        "model": "qwen3-vl:8b-instruct",
+        "weights": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+        "stage": "classic",
+        "config": "e6cec4ffbf6002c05476162db58be25e4267dd650326f686d182be7ef54fccbb",
+        "turn": {
+          "started": "2026-12-18T16:43:55.899+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "8fa95f2614d9e28f5692e32a002041091da55ed37a48b8f2623e523511958c00",
+          "image_sha256": [
+            "dc27fdf3a43a047f5ba65ed81c1e44ccbcb1d0c93988e5314627a78b4533b4cb",
+            "dae3dc0c87d750d0b3c8b6f6c0a04ea762e16c1325e4362deecd7703ec4d1a30",
+            "046020f2ff5c948084587d94d85b4d18dc63d14df3f2413f70e0d8a69aa5c6dc"
+          ],
+          "raw_sha256": "630cc681878344368892f94c9245d2daeba9ea5faa8a1fb98437f1dc597f7803",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3424,
+          "output_tokens": 39,
+          "elapsed_ms": 5059
+        },
+        "status": "ok",
+        "receipt_sha256": "903f6ed5b7dfdc8a129fb57f32adaa3eb4ca042c8b78087bc7d112a7f0158016"
+      },
+      "answer": "A",
+      "feature": "Browned pieces are visible in the pan.",
+      "review": null,
+      "visible": null
+    },
+    {
+      "clip": "eggplant",
+      "index": 3,
+      "selection": {
+        "key": "b1b1aa0484512652df13eb3e6847a8031b3af88f6247f8c414a8cb5eddada725",
+        "model": "qwen3-vl:8b-instruct",
+        "weights": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+        "stage": "classic",
+        "config": "e6cec4ffbf6002c05476162db58be25e4267dd650326f686d182be7ef54fccbb",
+        "turn": {
+          "started": "2026-12-18T16:44:01.093+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "5500cf550d0c79b86e58c16b5861992b109970c18d2f273b009909606b317856",
+          "image_sha256": [
+            "41bfcf50bea484978d1d610ac3006780943310ce808116156261c9b3130d5bcd",
+            "19c247edfec40423cc698dfac3f2523f73d0600c65217532592a99fe540570ec",
+            "cda71fa19b65bcfc99c7628026a98e64e86542d6dec55956f9022e456ee0f668"
+          ],
+          "raw_sha256": "6fa2ae6c9a5a3574efddff64dc2af682aa34938731e46a4203ae6f04aec73f25",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3421,
+          "output_tokens": 39,
+          "elapsed_ms": 5239
+        },
+        "status": "ok",
+        "receipt_sha256": "35b6c71d090f964e044308bec2256cb2c06a1fcf85b95e552ac0c4eee3e36f27"
+      },
+      "answer": "B",
+      "feature": "Browned pieces are visible in the pan.",
+      "review": null,
+      "visible": null
+    },
+    {
+      "clip": "eggplant",
+      "index": 4,
+      "selection": {
+        "key": "c75a6cf8b10eaa9a25d37e80e436493e251f8a400b416449c5b68bd4b25954c6",
+        "model": "qwen3-vl:8b-instruct",
+        "weights": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+        "stage": "classic",
+        "config": "e6cec4ffbf6002c05476162db58be25e4267dd650326f686d182be7ef54fccbb",
+        "turn": {
+          "started": "2026-12-18T16:44:06.441+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "c58674a60340701eb6cdadb94f9d2716a99b753f1cb7ad57294e6881176a07cd",
+          "image_sha256": [
+            "43c270b29f83d51dad79b82b266f84dc6fb476925ffc88e6416c6eb93cffb3c8",
+            "f3efffd5db1dd4a57e3236322ac2411ba58b2a605a948566ed7116015994c0da",
+            "85b83efca1b5e4da9c80360fc452581e0a19159ce54f9cc967c81e08c6063956"
+          ],
+          "raw_sha256": "53368880dd01e353beefb87c0925d4dfabf31b5482ec79c111110577ce38ec7d",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3427,
+          "output_tokens": 37,
+          "elapsed_ms": 4895
+        },
+        "status": "ok",
+        "receipt_sha256": "e5b3143c926fe816f549090283fddd3db912384fa832cd8e9b41c614677a6c34"
+      },
+      "answer": "C",
+      "feature": "A spoon is in the mixture.",
+      "review": null,
+      "visible": null
+    },
+    {
+      "clip": "eggplant",
+      "index": 5,
+      "selection": {
+        "key": "bed10487914f7b57f75f256f0ad1c2e6e2e2043eac124ead38f1ed0f4c6fc3c0",
+        "model": "qwen3-vl:8b-instruct",
+        "weights": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+        "stage": "classic",
+        "config": "e6cec4ffbf6002c05476162db58be25e4267dd650326f686d182be7ef54fccbb",
+        "turn": {
+          "started": "2026-12-18T16:44:11.437+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "08bb338777bcfeca789da3462c8f9598020e5f1c6c4476a9bf186bc1fba92426",
+          "image_sha256": [
+            "233ccc6c820e6d58ed5b21af4bdac1f6444da3cee8bb39dcd833d035b2590c86",
+            "8fb68ecaa592fc945df8e698f0f10be2a04828c3672f83c52dc9427d0fddb3f7",
+            "6d2d98032fa1e7d3f8e053fbe2bc60405a120f34b869612d8f6000c148c9cfa2"
+          ],
+          "raw_sha256": "e2c5709125c8b4ec2b3bf8d702fd5dd36dc4e28e3e320f3ff206ad6b25309f23",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3419,
+          "output_tokens": 38,
+          "elapsed_ms": 5114
+        },
+        "status": "ok",
+        "receipt_sha256": "27c54dbc2a59b6b98bfe208aca194d996efb61b63ce33d4f52c5731852f8552b"
+      },
+      "answer": "A",
+      "feature": "A stream of liquid enters the pot.",
+      "review": null,
+      "visible": null
+    },
+    {
+      "clip": "eggplant",
+      "index": 6,
+      "selection": {
+        "key": "6c57ef0d07703ac9c35b3264fa9d4c530648a03e44222db3ae08b0d7b62d86fe",
+        "model": "qwen3-vl:8b-instruct",
+        "weights": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+        "stage": "classic",
+        "config": "e6cec4ffbf6002c05476162db58be25e4267dd650326f686d182be7ef54fccbb",
+        "turn": {
+          "started": "2026-12-18T16:44:16.652+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "09bb2a815f5358a86217641d47fa47f3f271c65fb64aa68a16908951c4bbaa3d",
+          "image_sha256": [
+            "62a11764b85c0bf9b99cab260dca1a01deac65c5c4a26147425f91b337e0d1e5",
+            "b546684d7f83f65ba56bb7d587dbfaf767be188cf3834d9412f96a3894717677",
+            "aefbaa22e68d26cb17fbdd1f257cc9e18d56402407f3ae03edbd8f37a37f3b82"
+          ],
+          "raw_sha256": "150f751cb572bc7f63bb50c44bd27dabcc06c6e1970b153417d3f32d9b5092ad",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3423,
+          "output_tokens": 38,
+          "elapsed_ms": 5078
+        },
+        "status": "ok",
+        "receipt_sha256": "05cd5fb4ef883926b3abf12305276ba99172832daa9ce728ad191be6a43cb184"
+      },
+      "answer": "C",
+      "feature": "A container is held over the pot.",
+      "review": null,
+      "visible": null
+    },
+    {
+      "clip": "eggplant",
+      "index": 7,
+      "selection": {
+        "key": "7e514271f7baab0a53f0b8fd1d8eaf20171a08f23aa7546ce0761c51a6d76ddf",
+        "model": "qwen3-vl:8b-instruct",
+        "weights": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+        "stage": "classic",
+        "config": "e6cec4ffbf6002c05476162db58be25e4267dd650326f686d182be7ef54fccbb",
+        "turn": {
+          "started": "2026-12-18T16:44:21.859+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "ce87564c511e04a9ad3f8df33940cfbb1a0de4d939c6247dfdee80faa781594b",
+          "image_sha256": [
+            "915d4daeeb77e3743437ffa00365a1bc0e50e43f640959beeea35bf6189b36ae",
+            "21351d6abea1f2669bbf9ac349e032e5255edcb0ff9638bb14a2bcf3591bc8e5",
+            "d1d7cb903599aeaebbe3d5dcebdcbdd337e635c5d51b319d212efdd6d6cd3da8"
+          ],
+          "raw_sha256": "8c516f821a0756223950413ba312f7f7a810f3067c2c2260cc22bd4fb4746180",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3422,
+          "output_tokens": 38,
+          "elapsed_ms": 5277
+        },
+        "status": "ok",
+        "receipt_sha256": "35f39d400905f504b26275a85bbeede8c0db208345b423da48941e157a3f89bb"
+      },
+      "answer": "C",
+      "feature": "A stream of liquid enters the pot.",
+      "review": null,
+      "visible": null
+    },
+    {
+      "clip": "eggplant",
+      "index": 8,
+      "selection": {
+        "key": "709e542cc5f80c920dd22974729fe171522317bac0c4593d85d58462130d5718",
+        "model": "qwen3-vl:8b-instruct",
+        "weights": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+        "stage": "classic",
+        "config": "e6cec4ffbf6002c05476162db58be25e4267dd650326f686d182be7ef54fccbb",
+        "turn": {
+          "started": "2026-12-18T16:44:27.239+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "7c2872a5f27621488783688f63a5fee6f56437600fc2e798bb3cdb26ff658159",
+          "image_sha256": [
+            "ad43f5f11c2f7ec4f810cb41b0c69a25f9ce7ee75723352398d7d538418fe229",
+            "59edd72089660f30e599edd2d215601fe05245d6e683e50053c83f22cdb5d034",
+            "13b6d79229013d989cc4af0c51b6acd77a6cd34a91a08f8062566c65a66fd820"
+          ],
+          "raw_sha256": "32807b371e8710981a8836ce2a1d32159e3243b0503322af69dc190c5b3c0611",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3427,
+          "output_tokens": 37,
+          "elapsed_ms": 4786
+        },
+        "status": "ok",
+        "receipt_sha256": "13de98eeac29298edfbca92b7a0aea90e755dfb0474c8705e18492fb807a4819"
+      },
+      "answer": "B",
+      "feature": "A spoon is in the mixture.",
+      "review": null,
+      "visible": null
+    },
+    {
+      "clip": "noodles",
+      "index": 0,
+      "selection": {
+        "key": "af43fe74e373044351eb9e39eb19c525807450d6d343bf471d7364b04334bc3f",
+        "model": "qwen3-vl:8b-instruct",
+        "weights": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+        "stage": "classic",
+        "config": "e6cec4ffbf6002c05476162db58be25e4267dd650326f686d182be7ef54fccbb",
+        "turn": {
+          "started": "2026-12-18T16:44:32.130+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "9a646b2982371b968624bea2efe51838363cf9ed37cd0701baa42e9d1f7644b2",
+          "image_sha256": [
+            "5d34366585ec73d8f81fc201b3f99897ee62a5813def5a9063a33b7a0682620c",
+            "7b4d209301d5dc9506a9989978aa256f1e2888b311b45b16444a6d3fae3809a5",
+            "15d38adc1b824328efa61a901b6c5ea7b76e1481e4cca8d7a0a7bc274dcefa57"
+          ],
+          "raw_sha256": "a4612c18e9ade3258ef6ba9132b8ee7557d059fc9bcb11c7562cc6a3f34cae5c",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3431,
+          "output_tokens": 38,
+          "elapsed_ms": 4881
+        },
+        "status": "ok",
+        "receipt_sha256": "a0316c4590eccfcee66b6bdc4ac887710415a28ea681a9c5250ef966d5978f10"
+      },
+      "answer": "A",
+      "feature": "A container is held over the pot.",
+      "review": null,
+      "visible": null
+    },
+    {
+      "clip": "noodles",
+      "index": 1,
+      "selection": {
+        "key": "7802c6e6e8aa05a5d3c58a242d0a9674cd3187f4b51e5d859c6b3a974b42e4ce",
+        "model": "qwen3-vl:8b-instruct",
+        "weights": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+        "stage": "classic",
+        "config": "e6cec4ffbf6002c05476162db58be25e4267dd650326f686d182be7ef54fccbb",
+        "turn": {
+          "started": "2026-12-18T16:44:37.105+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "6fb3b7befc2f80c1678ee15ea730f7491f0aa46cda101ccd3cecc4c96470f7a3",
+          "image_sha256": [
+            "253999c79261b770019951f5e3ae4cddf6fc18a4fe3f95f841c4c4db2c323a00",
+            "7dad05d5d5473cc7c227009ed7d505431f0c983441c40e8156e9b923f90e20cd",
+            "a145161eb15d6ca8a9cd73eb6795655cdbc7fdefda39f6ea19a568d83a8717bd"
+          ],
+          "raw_sha256": "41d60ed2877e92d24412fd38e8ef0e83f7ddbabddb0472ea3ba55ada0780d844",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3425,
+          "output_tokens": 27,
+          "elapsed_ms": 4440
+        },
+        "status": "ok",
+        "receipt_sha256": "be02758205b7d9531d75068670f1655f1fc53e7a53659c6ed09229c4ede4af3d"
+      },
+      "answer": "none",
+      "feature": null,
+      "review": null,
+      "visible": null
+    },
+    {
+      "clip": "noodles",
+      "index": 2,
+      "selection": {
+        "key": "31952cd7d54e3d1a88a4fa1a2e4901b0ac9e0e9316aaa11b680a577a13a7aad5",
+        "model": "qwen3-vl:8b-instruct",
+        "weights": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+        "stage": "classic",
+        "config": "e6cec4ffbf6002c05476162db58be25e4267dd650326f686d182be7ef54fccbb",
+        "turn": {
+          "started": "2026-12-18T16:44:41.658+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "d1403b2bee8a3574463c34e7545626074443ba85d8a3a1191188b162bf7b0727",
+          "image_sha256": [
+            "9b41faa37300a0fc1b381735f3a8f377e2e96b6bdcb8824b2b496a13147e1712",
+            "3462cd905be3b5c2bba7c7c35436f113d087968101eb01cc51ba881f27e2c226",
+            "1090c22c7ef00b689b9212864a5bdfa8bc3a04f986cbc8711ada72756da6e372"
+          ],
+          "raw_sha256": "db05b0d1aad5f430b530b77626b9becfbe5c21d05c59a454e170987661351c3c",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3448,
+          "output_tokens": 38,
+          "elapsed_ms": 5006
+        },
+        "status": "ok",
+        "receipt_sha256": "0bc189470cbb3864986115d754a85383780cb767811f3935309102c58d116351"
+      },
+      "answer": "A",
+      "feature": "A spoon holds a mound of grains.",
+      "review": null,
+      "visible": null
+    },
+    {
+      "clip": "noodles",
+      "index": 3,
+      "selection": {
+        "key": "2e787254a9a38468936f6a718627ceded4b69d4db7b00aae22ade85e86926dce",
+        "model": "qwen3-vl:8b-instruct",
+        "weights": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+        "stage": "classic",
+        "config": "e6cec4ffbf6002c05476162db58be25e4267dd650326f686d182be7ef54fccbb",
+        "turn": {
+          "started": "2026-12-18T16:44:46.760+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "e2293b33981f873be7df98163ea3e15aa44bbe8ea45add0d6c5283f0fcddde8e",
+          "image_sha256": [
+            "e1cca6c913b26710293f0975a86e200036cacd29d3d8e2c206223f6eb75b7715",
+            "34fc84f1827a00f177e5def5aeb80d1b12fecfb729a0cd1a09b40cb9d2a34df3",
+            "c23ca8970c8427ca0b2489c46aba3cba8ae33eb7fb955da83826606c57a305d4"
+          ],
+          "raw_sha256": "53368880dd01e353beefb87c0925d4dfabf31b5482ec79c111110577ce38ec7d",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3431,
+          "output_tokens": 37,
+          "elapsed_ms": 4847
+        },
+        "status": "ok",
+        "receipt_sha256": "9e32fc2ee57f068eba6777ecbc331af4a31e56f3ff23a690774808512bc62b48"
+      },
+      "answer": "C",
+      "feature": "A spoon is in the mixture.",
+      "review": null,
+      "visible": null
+    }
+  ]
+}

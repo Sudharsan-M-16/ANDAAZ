@@ -3,6 +3,7 @@
 import hashlib
 import json
 import re
+from html.parser import HTMLParser
 from pathlib import Path
 
 from andaaz.evidence import Result
@@ -59,6 +60,41 @@ def approved_media() -> dict[str, str]:
     }
 
 
+class Viewer(HTMLParser):
+    """Read the actual asset attributes, including single-quoted and decoded URLs."""
+
+    def __init__(self) -> None:
+        super().__init__()
+        self.assets: list[tuple[str, str]] = []
+        self.script = False
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if tag not in {"html", "head", "meta", "title", "body", "div", "link", "script"}:
+            raise ValueError("unrecognized viewer element")
+        expected = {"script": "src", "link": "href"}.get(tag)
+        self.script = tag == "script"
+        locations: list[str] = []
+        for key, value in attrs:
+            if key.startswith("on") or key in ("style", "http-equiv"):
+                raise ValueError("unrecognized viewer attribute")
+            if key in ("src", "href"):
+                if key != expected or not value:
+                    raise ValueError("unrecognized viewer location")
+                locations.append(value)
+        if expected:
+            if len(locations) != 1:
+                raise ValueError("missing or duplicate viewer location")
+            self.assets.append((tag, locations[0]))
+
+    def handle_data(self, data: str) -> None:
+        if self.script and data.strip():
+            raise ValueError("inline viewer code")
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag == "script":
+            self.script = False
+
+
 def verify(root: Path = ROOT) -> dict[str, str]:
     verify_archive()
     actual = files(root)
@@ -69,12 +105,21 @@ def verify(root: Path = ROOT) -> dict[str, str]:
     if "index.html" not in extras or len(extras) != 3:
         raise ValueError("unexpected asset count")
     html = (root / "index.html").read_text()
-    for suffix in ("css", "js"):
+    viewer = Viewer()
+    viewer.feed(html)
+    viewer.close()
+    bundles: list[tuple[str, str]] = []
+    for suffix, tag in (("css", "link"), ("js", "script")):
         paths = [p for p in extras if re.fullmatch(r"assets/index-[\w-]+\." + suffix, p)]
-        if len(paths) != 1 or f'"/{paths[0]}"' not in html:
+        if len(paths) != 1:
             raise ValueError("unrecognized viewer output")
-    if re.search(r'\b(?:href|src)="(?:https?:)?//', html):
-        raise ValueError("external asset in viewer")
+        bundles.append((tag, paths[0]))
+    # Original root-mounted kits and current relative builds each use one consistent base.
+    if not any(
+        sorted(viewer.assets) == [(tag, base + path) for tag, path in bundles]
+        for base in ("/", "./")
+    ):
+        raise ValueError("external or unrecognized asset in viewer")
     return actual
 
 

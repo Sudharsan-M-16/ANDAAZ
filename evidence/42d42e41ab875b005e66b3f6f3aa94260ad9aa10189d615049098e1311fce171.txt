@@ -1,0 +1,5 @@
+timeout 4m .venv/bin/python -m scripts.product.sequence_inputs
+pasta 11 operations 66 positions
+eggplant 15 operations 90 positions
+noodles 17 operations 102 positions
+replay digest 5713e400d33255cb7df08505eb338c60a2902e90757f8bb9299d9f9e9c1cdbea

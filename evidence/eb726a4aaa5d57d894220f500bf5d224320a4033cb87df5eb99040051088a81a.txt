@@ -1,0 +1,2 @@
+.venv/bin/python -m scripts.product.ordering prepare
+17 fixed BCA requests dc47be9f14303100474d4a09c761a76c768586ba12b4e3306eb6777dc82ff066

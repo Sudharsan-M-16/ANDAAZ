@@ -1,0 +1,12 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+____________ test_audio_gaps_keep_following_samples_on_video_clock _____________
+tests/test_audio_timeline.py:47: in test_audio_gaps_keep_following_samples_on_video_clock
+    audio = pcm(tmp_path / AUDIO, length)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/andaaz/speech.py:31: in pcm
+    raise ValueError("incorrect audio duration")
+E   ValueError: incorrect audio duration
+=========================== short test summary info ============================
+FAILED tests/test_audio_timeline.py::test_audio_gaps_keep_following_samples_on_video_clock
+1 failed in 2.59s

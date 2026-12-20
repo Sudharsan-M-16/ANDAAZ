@@ -1,0 +1,24 @@
+Original output SHA-256 e2736eafd2afd7641bf9ba58f8bba034f7d7a3db0b0c9f4d0b7922577c9adcd1
+Local paths replaced with [checkout] and [python].
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 4m .venv/bin/python -B -u -c 'from scripts.library import create; import subprocess; subprocess.run(["node","scripts/network-check.mjs",str(create("development"))],check=True,timeout=140)'
+Private library · recordings 3 lines 45 actions 43
+3 sources · 45 lines · 52 terms · 100 occurrences retained · phrase pairs 23 with 24 witnesses, broad 68 with 70
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.selectOption: Timeout 12000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('region', { name: 'Culinary connections' }).getByLabel('Recording', { exact: true })[22m
+
+    at [checkout]/scripts/network-check.mjs:103:54 {
+  name: 'TimeoutError'
+}
+
+Node.js v24.24.0
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "[python]/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node', 'scripts/network-check.mjs', 'artifacts/ultimate/books/library-81e0bee43efd7be6803a2beac09af0a8eb65388fd37c47e704ced41bb3651ddb.html']' returned non-zero exit status 1.
+make: *** [Makefile:5: network-check] Error 1

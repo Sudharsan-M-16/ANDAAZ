@@ -1,0 +1,8 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 200s .venv/bin/python -m scripts.library development --check
+1350 px 8 unresolved questions with 12 working source jumps.
+1350 px 3 clips, 43 action jumps, 258 checked stills, 3 word jumps. Offline, exports, captions, focus controls, follow, print and automated axe checks passed.
+360 px 8 unresolved questions with 12 working source jumps.
+360 px 3 clips, 6 action jumps, 36 checked stills, 3 word jumps. Offline, exports, captions, focus controls, follow, print and automated axe checks passed.
+Damaged library rejected, no network requests or page errors.
+Library digest 20755afd8b98cb7adc714cd01eb8ce3bf8b1487360aa6a88282e51a4c9e82f5a screens [["gallery-1350","59e418d0a8520dd8d8d1787f123451b6f39fde06d1f37e7db352ff6bb58ba4a6"],["source-1350","1f04a7d9db520f94a74ea7791be5900ac18c64a150a295a0e274ae79eb45823c"],["gallery-360","6764b7d8368e31adfc4e47367a054bf9efe187024cf9ee41380c0fe662aa20c0"],["source-360","89454c0ac1a1a9ceb01651fca4abe67cca546ec613e84ad7fb31847c04b23fdd"]]
+Private library · recordings 3 lines 45 actions 43

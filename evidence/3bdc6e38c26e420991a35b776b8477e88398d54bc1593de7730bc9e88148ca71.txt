@@ -1,0 +1,7 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 2m .venv/bin/python -u -m scripts.product.interrupt
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+SIGINT verified new images=3 saved cues=0 model calls=0
+SIGTERM verified new images=3 saved cues=0 model calls=0
+result.json abrupt exit=86 all 30 files byte-identical calls=0 1.503 s
+integrity.json abrupt exit=86 all 30 files byte-identical calls=0 1.528 s
+Unchanged source and four existing SDK turns. Two signals, two simulated power losses. No inference.

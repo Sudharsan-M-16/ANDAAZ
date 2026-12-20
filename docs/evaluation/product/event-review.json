@@ -1,0 +1,223 @@
+{
+  "origin": "provisional-ai",
+  "inventory": "07df9d9487ffaf45ddf7c6425df8b1e126078fe5ab0f8064ea38f477b9e58434",
+  "rubric": "Numbered 384x216 views in event-frames.json. Inclusive index ranges. A relevant view shows the referenced action, a distinctive phase, or a visible part of the described state. Conservative failures include weak context, obscured detail and unobservable conditions. No identities, quantities, heat, flavor, motion or completion inferred. Existing judgments for identical reference and time retained.",
+  "recordings": {
+    "pasta": [
+      [
+        0,
+        5,
+        true,
+        "Light chopped pieces spread across a glossy surface."
+      ],
+      [
+        6,
+        10,
+        true,
+        "Reddish stream and then red chunks entering pan."
+      ],
+      [
+        11,
+        11,
+        false,
+        "A dark gap is visible but the lower edge is blurred. Stirring contact unclear."
+      ],
+      [
+        12,
+        13,
+        true,
+        "Plate of contrasting seasonings held over sauce."
+      ],
+      [
+        14,
+        19,
+        true,
+        "Utensil and channel through a red mixture with herbs."
+      ],
+      [
+        20,
+        20,
+        true,
+        "A darker smooth mound beside the spoon contrasts with the loose pieces. Identity unknown."
+      ],
+      [
+        21,
+        21,
+        false,
+        "Mostly uniform surface. No clearly distinct added mass."
+      ]
+    ],
+    "eggplant": [
+      [
+        0,
+        2,
+        true,
+        "Narrow clear stream and pool."
+      ],
+      [
+        3,
+        10,
+        true,
+        "Falling chopped pieces and contrasting piles."
+      ],
+      [
+        11,
+        15,
+        true,
+        "Utensil among chopped pieces. No proof of browning."
+      ],
+      [
+        16,
+        16,
+        false,
+        "Scattered pieces alone. No clear tool contact."
+      ],
+      [
+        17,
+        22,
+        true,
+        "Large pale and purple chunks entering or resting on smaller pieces."
+      ],
+      [
+        23,
+        24,
+        true,
+        "Wooden implement among chunks."
+      ],
+      [
+        25,
+        25,
+        false,
+        "No powder visible yet."
+      ],
+      [
+        26,
+        32,
+        true,
+        "Falling or piled seasoning."
+      ],
+      [
+        33,
+        36,
+        true,
+        "Brown flakes entering above seasoned pieces. Identity unknown."
+      ],
+      [
+        37,
+        44,
+        true,
+        "Spatula among coated pieces."
+      ],
+      [
+        45,
+        51,
+        true,
+        "Clear stream onto chunks."
+      ],
+      [
+        52,
+        52,
+        false,
+        "No visible stream."
+      ],
+      [
+        53,
+        53,
+        true,
+        "Hand on transparent lid."
+      ],
+      [
+        54,
+        55,
+        false,
+        "Droplets on lid obscure food. Cannot check tenderness."
+      ],
+      [
+        56,
+        61,
+        true,
+        "White stream entering."
+      ],
+      [
+        62,
+        62,
+        false,
+        "Dial instead of liquid."
+      ],
+      [
+        63,
+        66,
+        true,
+        "Hand adjusting labeled dial. No heat claim."
+      ],
+      [
+        67,
+        68,
+        false,
+        "Food visible without controls."
+      ],
+      [
+        69,
+        69,
+        true,
+        "Small bubbles across the surface of the mixture. Cannot verify heat level."
+      ]
+    ],
+    "noodles": [
+      [
+        0,
+        5,
+        false,
+        "Pot visible without clear boiling."
+      ],
+      [
+        6,
+        8,
+        true,
+        "Hands and scissors at packet opening. Partial evidence for unpacking."
+      ],
+      [
+        9,
+        10,
+        false,
+        "Distant shot. Unpacking unclear."
+      ],
+      [
+        11,
+        18,
+        true,
+        "Water runs through sieve."
+      ],
+      [
+        19,
+        23,
+        false,
+        "Tool and strands already in pot. No visible transfer."
+      ],
+      [
+        24,
+        29,
+        false,
+        "No unambiguous bubbling."
+      ],
+      [
+        30,
+        33,
+        false,
+        "Distant pan. No visible transfer."
+      ],
+      [
+        34,
+        39,
+        false,
+        "Pan on a burner without a visible heat setting."
+      ],
+      [
+        40,
+        44,
+        true,
+        "Utensil among pale strands in pan."
+      ]
+    ]
+  }
+}

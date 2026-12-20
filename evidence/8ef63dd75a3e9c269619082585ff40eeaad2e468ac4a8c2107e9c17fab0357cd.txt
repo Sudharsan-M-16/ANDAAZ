@@ -1,0 +1,22 @@
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false HOME=/nonexistent timeout 3m .venv/bin/python -B -u -m scripts.product.fusion_trial score
+pasta 11 eligible 65 distinct pictures
+eggplant 15 eligible 83 distinct pictures
+noodles 17 eligible 98 distinct pictures
+43 reranked choices and counts reproduced · 258 source views · no new inference
+rerank joint 16 relevant 20 / 33 exact 18 near 25 hidden declines 8 extra picks 1 lost 0 gained 0
+silent joint 14 relevant 18 / 38 exact 18 near 26 hidden declines 5 extra picks 2 lost 3 gained 1
+fusion joint 15 relevant 19 / 38 exact 19 near 27 hidden declines 5 extra picks 2 lost 3 gained 2
+agreement joint 15 relevant 19 / 37 exact 19 near 26 hidden declines 6 extra picks 2 lost 3 gained 2
+replay digest 5c31f1a3c0842519b70653a21c015c5dcfe60c738fe13843bab0b1e52babff09
+elapsed ms 133 maximum RSS KiB 67616
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false HOME=/nonexistent timeout 3m .venv/bin/python -B -u -m scripts.product.fusion_trial replay
+pasta 11 eligible 65 distinct pictures
+eggplant 15 eligible 83 distinct pictures
+noodles 17 eligible 98 distinct pictures
+43 reranked choices and counts reproduced · 258 source views · no new inference
+rerank joint 16 relevant 20 / 33 exact 18 near 25 hidden declines 8 extra picks 1 lost 0 gained 0
+silent joint 14 relevant 18 / 38 exact 18 near 26 hidden declines 5 extra picks 2 lost 3 gained 1
+fusion joint 15 relevant 19 / 38 exact 19 near 27 hidden declines 5 extra picks 2 lost 3 gained 2
+agreement joint 15 relevant 19 / 37 exact 19 near 26 hidden declines 6 extra picks 2 lost 3 gained 2
+replay digest 5c31f1a3c0842519b70653a21c015c5dcfe60c738fe13843bab0b1e52babff09
+elapsed ms 136 maximum RSS KiB 67700

@@ -1,0 +1,14 @@
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false timeout 30m .venv/bin/python -B -u -m scripts.product.kitchen_set acquire
+Turpault and Serizel · DESED_synthetic v4.0 · CC BY 4.0 · Zenodo 6026841
+10 training mixtures checked
+20 training mixtures checked
+30 training mixtures checked
+40 training mixtures checked
+50 training mixtures checked
+60 training mixtures checked
+70 training mixtures checked
+80 training mixtures checked
+90 training mixtures checked
+DESED train 92 mixtures 144 event references
+unique foreground sources 151 recordists 98
+replay digest 1706b5b115020d5e090eb88e01d361ca51aa13744c59602540713c6eb9d4c130

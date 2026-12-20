@@ -1,0 +1,48 @@
+Local home path replaced with /workspace. Trailing spaces removed. Raw log retained privately.
+..FFFFFFF..                                                              [100%]
+=================================== FAILURES ===================================
+E   AssertionError: assert [('Add', 0)] == [('Add', 360)]
+
+      At index 0 diff: ('Add', 0) != ('Add', 360)
+      Use -v to get more diff
+/workspace/projects/andaaz/tests/test_locate.py:52: AssertionError: assert [('Add', 0)] == [('Add', 360)]
+E   AssertionError: assert [('Add', 0)] == [('Add', 360)]
+
+      At index 0 diff: ('Add', 0) != ('Add', 360)
+      Use -v to get more diff
+/workspace/projects/andaaz/tests/test_locate.py:52: AssertionError: assert [('Add', 0)] == [('Add', 360)]
+E   AssertionError: assert [('Add', 0)] == [('Add', 360)]
+
+      At index 0 diff: ('Add', 0) != ('Add', 360)
+      Use -v to get more diff
+/workspace/projects/andaaz/tests/test_locate.py:52: AssertionError: assert [('Add', 0)] == [('Add', 360)]
+E   AssertionError: assert [('Add', 0)] == [('Add', 360)]
+
+      At index 0 diff: ('Add', 0) != ('Add', 360)
+      Use -v to get more diff
+/workspace/projects/andaaz/tests/test_locate.py:52: AssertionError: assert [('Add', 0)] == [('Add', 360)]
+E   AssertionError: assert [('Add', 0)] == [('Add', 360)]
+
+      At index 0 diff: ('Add', 0) != ('Add', 360)
+      Use -v to get more diff
+/workspace/projects/andaaz/tests/test_locate.py:52: AssertionError: assert [('Add', 0)] == [('Add', 360)]
+E   AssertionError: assert [('Add', 0)] == [('Add', 360)]
+
+      At index 0 diff: ('Add', 0) != ('Add', 360)
+      Use -v to get more diff
+/workspace/projects/andaaz/tests/test_locate.py:52: AssertionError: assert [('Add', 0)] == [('Add', 360)]
+E   AssertionError: assert ['Stir', 'boil'] == ['boil']
+
+      At index 0 diff: 'Stir' != 'boil'
+      Left contains one more item: 'boil'
+      Use -v to get more diff
+/workspace/projects/andaaz/tests/test_locate.py:62: AssertionError: assert ['Stir', 'boil'] == ['boil']
+=========================== short test summary info ============================
+FAILED tests/test_locate.py::test_a_split_prefix_cannot_borrow_another_words_timestamp[ition]
+FAILED tests/test_locate.py::test_a_split_prefix_cannot_borrow_another_words_timestamp[ed]
+FAILED tests/test_locate.py::test_a_split_prefix_cannot_borrow_another_words_timestamp[-in]
+FAILED tests/test_locate.py::test_a_split_prefix_cannot_borrow_another_words_timestamp['s]
+FAILED tests/test_locate.py::test_a_split_prefix_cannot_borrow_another_words_timestamp[,then]
+FAILED tests/test_locate.py::test_a_split_prefix_cannot_borrow_another_words_timestamp[\u0b9a\u0bc7\u0bb0\u0bcd]
+FAILED tests/test_locate.py::test_an_incomplete_word_cannot_break_the_private_viewer
+7 failed, 4 passed in 0.21s

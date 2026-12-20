@@ -1,0 +1,35 @@
+Official HTTPS registry manifest SHA256 70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb qwen3-vl:8b-instruct
+0 s · stage, layer, 250MB blocks pulling  0
+2 s · stage, layer, 250MB blocks pulling sha256:a0c1f7c1356e 0
+14 s · stage, layer, 250MB blocks pulling sha256:a0c1f7c1356e 1
+26 s · stage, layer, 250MB blocks pulling sha256:a0c1f7c1356e 2
+38 s · stage, layer, 250MB blocks pulling sha256:a0c1f7c1356e 3
+49 s · stage, layer, 250MB blocks pulling sha256:a0c1f7c1356e 4
+61 s · stage, layer, 250MB blocks pulling sha256:a0c1f7c1356e 5
+72 s · stage, layer, 250MB blocks pulling sha256:a0c1f7c1356e 6
+83 s · stage, layer, 250MB blocks pulling sha256:a0c1f7c1356e 7
+95 s · stage, layer, 250MB blocks pulling sha256:a0c1f7c1356e 8
+107 s · stage, layer, 250MB blocks pulling sha256:a0c1f7c1356e 9
+118 s · stage, layer, 250MB blocks pulling sha256:a0c1f7c1356e 10
+129 s · stage, layer, 250MB blocks pulling sha256:a0c1f7c1356e 11
+140 s · stage, layer, 250MB blocks pulling sha256:a0c1f7c1356e 12
+152 s · stage, layer, 250MB blocks pulling sha256:a0c1f7c1356e 13
+164 s · stage, layer, 250MB blocks pulling sha256:a0c1f7c1356e 14
+175 s · stage, layer, 250MB blocks pulling sha256:a0c1f7c1356e 15
+187 s · stage, layer, 250MB blocks pulling sha256:a0c1f7c1356e 16
+198 s · stage, layer, 250MB blocks pulling sha256:a0c1f7c1356e 17
+210 s · stage, layer, 250MB blocks pulling sha256:a0c1f7c1356e 18
+221 s · stage, layer, 250MB blocks pulling sha256:a0c1f7c1356e 19
+232 s · stage, layer, 250MB blocks pulling sha256:a0c1f7c1356e 20
+233 s · stage, layer, 250MB blocks pulling sha256:85aa79666ee7 0
+245 s · stage, layer, 250MB blocks pulling sha256:85aa79666ee7 1
+255 s · stage, layer, 250MB blocks pulling sha256:85aa79666ee7 2
+266 s · stage, layer, 250MB blocks pulling sha256:85aa79666ee7 3
+278 s · stage, layer, 250MB blocks pulling sha256:85aa79666ee7 4
+285 s · stage, layer, 250MB blocks pulling sha256:7339fa418c9a 0
+285 s · stage, layer, 250MB blocks pulling sha256:f6417cb1e269 0
+285 s · stage, layer, 250MB blocks pulling sha256:f47408527d21 0
+285 s · stage, layer, 250MB blocks verifying  0
+298 s · stage, layer, 250MB blocks writing  0
+298 s · stage, layer, 250MB blocks success  0
+Verified 8B qwen3vl Q4_K_M Apache-2.0 70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb

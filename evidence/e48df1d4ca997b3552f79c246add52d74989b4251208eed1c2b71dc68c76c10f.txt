@@ -1,0 +1,3 @@
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false PATH="$(dirname "$(command -v node)"):/usr/bin:/bin" timeout 6m prlimit --as=6442450944 --cpu=780 --core=0 -- .venv/bin/python -B -u -m scripts.product.passages freeze
+Confirmed all 196 original rankings on 45 rows using cache only.
+Registered 242 spans fb1ca78b6c37c2f0ad054564e50c74eedfa9183dcc8a67e323a2725fa5905405

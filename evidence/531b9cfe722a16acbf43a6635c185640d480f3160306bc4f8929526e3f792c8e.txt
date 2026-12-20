@@ -1,0 +1,18 @@
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false timeout 15m prlimit --as=6442450944 --cpu=900 --core=0 -- .venv/bin/python -B -u -m scripts.product.agreement score
+ta 32 matched controls 249 / 489
+hi 32 matched controls 207 / 746
+locked 7f83fe0a7daccf2c3d11901d1192d4598539e89d7c2deeb7d74663c8146ed17f
+ta 32 paired recognitions and all three baselines verified
+hi 32 paired recognitions and all three baselines verified
+combined decoding ms 26130 new model calls 0
+ta wide 141 / 489 character edits 476
+ta agreement 145 / 489 character edits 480
+ta risk 142 / 489 character edits 478
+ta risk_agreement 141 / 489 character edits 474
+ta primary follow-up False
+hi wide 91 / 746 character edits 179
+hi agreement 92 / 746 character edits 175
+hi risk 90 / 746 character edits 178
+hi risk_agreement 90 / 746 character edits 177
+hi primary follow-up False
+replay digest b4215f3e3fb0bea288248fad6dea9ce12cdd1877f819bebb043f9b6a11084439

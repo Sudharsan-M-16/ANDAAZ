@@ -1,0 +1,30 @@
+Original output SHA-256 f65e4c367dd1363a013c6571b5d8ec6320c5a26acae66a74e31658ccae523de9
+Local paths replaced with [checkout] and [python].
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 6m .venv/bin/python -c 'from scripts.library import create; import subprocess; subprocess.run(["node","scripts/activity-check.mjs",str(create("development"))],check=True,timeout=300)'
+Inspection 1366 b4b16ac1e07993f33915c61623c7352ec96caaf9a623d57dc3234af56dfa3edb
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+1 !== 0
+
+    at verify (file://[checkout]/scripts/activity-check.mjs:29:10)
+    at async file://[checkout]/scripts/activity-check.mjs:86:9 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 1,
+  expected: 0,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.24.0
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "[python]/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node', 'scripts/activity-check.mjs', 'artifacts/ultimate/books/library-8465ecd2abcafda0627a5354f7e8448d2f7f6249b30d313ab5d61b87b7a0e09b.html']' returned non-zero exit status 1.
+Private library · recordings 3 lines 45 actions 43
+make: *** [Makefile:82: activity-check] Error 1

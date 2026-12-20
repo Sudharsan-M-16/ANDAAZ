@@ -1,0 +1,38 @@
+Original output SHA-256 0d40d856e3a38e1224bc6153099d35faaad4f3337999f57e140a93e99f3d7ff6
+Local paths redacted.
+timeout 18m bash scripts/product/rebuild.sh
+Locked product revision bd1a7836cde62f6b80c8f261137b6e592486b4ea
+Checkout first
+Running make setup
+Running make verify
+        stamp = sha256(raw).hexdigest()
+        for name, expected in (
+            ("freeze", key),
+            ("seal", stamp),
+            ("summary", assess(item, key)[0].model_dump_json()),
+            ("cases", cases_csv(assess(item, key)[1]).rstrip()),
+        ):
+            data = item.design.model_dump_json().encode() if name == "freeze" else raw
+            out = subprocess.run(
+                ["make", "-s", "compare-" + name, "FREEZE=" + key, "COMPARISON_SHA256=" + stamp],
+                input=data,
+                capture_output=True,
+                check=True,
+                timeout=12,
+            )
+>           assert out.stdout.decode().rstrip() == expected
+E           assert "make[2]: Ent...8my57k/first'" == 'b5710b27a884...5a8f1605b293f'
+E             
+E             + make[2]: Entering directory '[temporary]/first'
+E             - b5710b27a8845b11290b840f41f90883b8ec00070a378ac8c2a5a8f1605b293f
+E             + b5710b27a8845b11290b840f41f90883b8ec00070a378ac8c2a5a8f1605b293f
+E             ?                                                                 +
+E             + make[2]: Leaving directory '[temporary]/first'
+
+tests/test_comparison.py:301: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_comparison.py::test_make_targets_bind_the_same_bytes_through_all_stages
+1 failed, 1375 passed in 37.43s
+make[1]: *** [Makefile:686: test] Error 1
+make[1]: Leaving directory '[temporary]/first'
+make: *** [Makefile:101: clean-product-check] Error 1

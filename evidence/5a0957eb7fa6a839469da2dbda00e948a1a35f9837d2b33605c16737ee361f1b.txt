@@ -1,0 +1,16 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 180s .venv/bin/python -B -m scripts.product.frames_check
+5 attributed draft cards · matching independent replay · no invented visuals
+Licensed development pasta · small auto · 5 draft cues · identical replay
+30 display/model pairs · 1806767 bytes · {'READY': 5}
+0 visual claims · 0 model calls · 0 structured measurements
+.venv/bin/pytest -q -s tests/statement_flow.py
+Checking recording timeline without model calls.
+Synthetic owner export · 360 px · guide and excerpt match · spoon
+Synthetic owner export · 1280 px · guide and excerpt match · spoon
+Synthetic owner export · 360 px · guide and excerpt match · teaspoon
+Synthetic owner export · 1280 px · guide and excerpt match · teaspoon
+Synthetic dark clip · no eligible frame · identical ZIP verified
+Invalid span quarantined with V07 · second statement retained
+Withdrawal verified on disposable files · retained original · blocked re-entry
+.
+1 passed in 12.93s

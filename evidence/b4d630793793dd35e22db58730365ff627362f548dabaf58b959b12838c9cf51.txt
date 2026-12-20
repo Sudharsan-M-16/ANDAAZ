@@ -1,0 +1,4 @@
+81f7035b238d9a4b380352def7e734c1e709b1c6e6a583c653e8820569e53493  docs/evaluation/product/event-protocol.md
+7893f3e8acda90d5265cbb5ee57ecb19aee8568d7b21f21940dfe5a526e85f40  docs/evaluation/product/anchor-grades.json
+1060b850a7ebb4adb5c1a5895294ce2cd5d1ae23745551dce419a6a23cd199c4  docs/evaluation/product/navigation-clocks.json
+e689131b536daf6d20cee90bdeaa271e07e2d10ecf1acc04df6c935de8675243  docs/evaluation/rc2/development.json

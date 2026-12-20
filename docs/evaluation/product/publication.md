@@ -1,0 +1,35 @@
+# Winter Hacks · owner handoff for RC1
+
+**The public repository and its hosted test run were verified on 19 December 2026.** Use [Sudharsan-M-16/ANDAAZ](https://github.com/Sudharsan-M-16/ANDAAZ) for the repository field. No further push or visibility change is needed for the state checked here. YouTube playback and the competition submission remain unverified.
+
+## What changed
+
+At 03:55 UTC the [hosted run record](rc1-hosted.json) showed private access. At 09:24:30 UTC (14:54:30 IST), [anonymous requests](../../../evidence/937ac2006b0555e8f63cc225b7280fec7b1c74621909e4a9077ec9724745c34a.txt) returned HTTP 200 for the repository, [exact revision](https://github.com/Sudharsan-M-16/ANDAAZ/commit/2534408bcac706f5cac11abee1b6c70fe765fca6) and [annotated tag](https://github.com/Sudharsan-M-16/ANDAAZ/releases/tag/winter-hacks-2026-rc1). The observations do not identify who changed access or when. These checks only read public information.
+
+| Check | Observed result |
+| --- | --- |
+| Main and `winter-hacks-2026-rc1` | Both point to `2534408bcac706f5cac11abee1b6c70fe765fca6` |
+| Tree `9be2a098de5ca039a0f51060c8d660f67deae517` | 241/241 local file paths, modes and Git blob IDs matched the complete GitHub tree |
+| [Hosted push run](https://github.com/Sudharsan-M-16/ANDAAZ/actions/runs/50310212995) | Completed successfully on that same revision. No hosted result for the private development branch is implied. |
+| Personal information | [Eleven receipts](disclosure.md) in the public history contain local directory names. The separate source archive redacts them. |
+
+The earlier [package instructions](../../submission/README.md) describe the visibility observed when RC1 was assembled. Skip their publication commands. Keep `product/ultimate`, the experimental study and the preview film separate from the entry. On the development branch, `make product-public-rc1` repeats the [anonymous comparison](../../../scripts/product/public_rc1.py) if the remote changes. It requires a local copy of the release history and network access. It never authenticates or writes to GitHub.
+
+The [local gate](../../../evidence/8ee2b4e4be2eb21582c5b81b5c23b8567bf7e197a372429c58c15f75e5020272.txt) passed 366 Python tests and 29 frontend tests on the development branch. It checked both protected checkpoints, the film command, five judging criteria and the RC1 media digests. The [owner page browser checks](report.md#owner-review-page) covered four widths, 64 local links, exact keyboard selection of the four fields, Edge playback, every caption midpoint and the Chromium fallback. These results apply to the local checks. Public hosted CI is recorded separately above.
+
+## What a judge can download
+
+The [public tag ZIP](https://github.com/Sudharsan-M-16/ANDAAZ/archive/refs/tags/winter-hacks-2026-rc1.zip) provides source. The full film and the packaged player live separately. At 09:32 UTC the [anonymous archive comparison](../../../evidence/b928d9d06a7403212c4efc4c2197531b3f77afd680e3f7de332741a21ff884d5.txt) matched 241/241 file contents and the complete external attributes against a local Git archive of RC1. The test checked the embedded revision and all paths, including directories. It compared entries in memory without extracting or running downloaded code. The ZIP container can change with compression. Compare the contents. An [initial assertion](../../../evidence/c39b23db1718cb57bb3d4caa670faf2bc8f044d62025a874f7cfab8cd661e542.txt) incorrectly expected Unix directory mode bits where both archives instead set the DOS directory flag.
+
+For source setup, follow the [RC1 README](https://github.com/Sudharsan-M-16/ANDAAZ/blob/2534408bcac706f5cac11abee1b6c70fe765fca6/README.md#build-both-lessons-from-source). `make archive` rebuilds lessons from saved decisions after setup and source acquisition. [Both original media links](../../../evidence/20c355b7d5ae002ebd157b7229411fb36dd5ef6159733dd0ed26210e398cbf80.txt) returned HTTP 206 with matching total lengths and 4,096 matching bytes each. This sampled only the prefix remotely. Both local originals passed their full manifest checks. The [clean rebuild](../../release/README.md) separately covers saved-run reproduction.
+
+The [original YouTube titles and authors](../../../evidence/eaabc8a3f54387997a9c4dda0959e0ad6d20b1b3e45910538bfe01404083753c.txt) matched both source manifests through anonymous oEmbed metadata. The release description retains the creator links, Commons pages and license reference. These are the credited originals. The ANDAAZ **demo** has no supplied YouTube URL. Look up each command by its output digest in the [execution ledger](../../execution-ledger.jsonl).
+
+## Finish the entry
+
+1. Review the [historical disclosure](disclosure.md), [source permissions and AI credits](../../submission/credits.md) and original film. If any public information is unintended, resolve it with the owner before sharing the entry further. Editing the current revision cannot erase public history.
+2. Confirm the correct WeMakeDevs account, Winter Hacks check-in, age 18 or older, current Indian university enrollment, solo team and AWS Builder Center student verification. The [rules](https://www.wemakedevs.org/aws/winter/rules) permit general student verification before or after submission. The Amazon interview track has separate conditions, including earlier verification. Neither outcome is guaranteed.
+3. On this workstation, open `artifacts/product/ANDAAZ-review.html` in Edge. Choose **Prepare submission**, then **Show submission text**. Select each field and press Ctrl+C. The title, repository address and description come from [youtube.txt](../../submission/youtube.txt). The form text comes from [writeup.md](../../submission/writeup.md). The repository field also matches the signed-out receipt. Keep every credit and the AI assistance disclosure. This offline page sends nothing and never reads the clipboard.
+4. Upload `artifacts/submission/ANDAAZ.mp4` to YouTube as public or unlisted. Use `thumbnail.jpg` and `ANDAAZ.en.srt` in the same folder. The [reviewed film](../../release/film.md) runs 173.2 seconds with 37 caption cues. Its SHA-256 is `94873928ee868ee8b55ccd196639a4adf771b0d6bead89de22c667e612c2b670`.
+5. In a signed-out window check that the link opens and the whole video plays with intelligible sound, readable English captions, credits and working links. Check the two local Strands calls at 1:36.48–1:58.64. Both select the pour at 30.750 seconds. Check the Jollof limitation at 2:18. Native captions and controls can overlap a paused command. Compare the result with the local **Captions below video** option and both full-size captures. Check the upload in landscape or full screen with captions on and off. The local checks cannot establish YouTube playback.
+6. Use the [Winter Hacks form](https://www.wemakedevs.org/aws/winter) once with the public repository URL, checked YouTube link and short writeup. Aim for **20 December at 18:00 IST**, ahead of the Sunday midnight IST deadline. Confirm the actual form and save its receipt, time, links and revision privately. No submission is recorded here.

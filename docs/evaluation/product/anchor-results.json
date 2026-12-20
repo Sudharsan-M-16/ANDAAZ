@@ -1,0 +1,2557 @@
+{
+  "manifest": "4f1c0a0565e22a1f482e989fdd96405e5e88addae4588e7ab74584c2ab5719e3",
+  "trials": [
+    {
+      "model": null,
+      "mode": "lexicon",
+      "cases": [
+        {
+          "clip": "pasta",
+          "counts": {
+            "references": 10,
+            "proposed": 12,
+            "correct": 10,
+            "extra": 2,
+            "missed": 0,
+            "reachable": 10,
+            "semantic_and_exact": 10,
+            "semantic_and_near": 10,
+            "time_only": 10
+          },
+          "selected": [
+            4,
+            19,
+            30,
+            34,
+            54,
+            62,
+            68,
+            70,
+            89,
+            103,
+            117,
+            139
+          ],
+          "extras": [
+            30,
+            54
+          ],
+          "references": [
+            {
+              "reference": 0,
+              "word": 4,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 4,
+              "reachable": true
+            },
+            {
+              "reference": 1,
+              "word": 19,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 19,
+              "reachable": true
+            },
+            {
+              "reference": 2,
+              "word": 34,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 34,
+              "reachable": true
+            },
+            {
+              "reference": 3,
+              "word": 62,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 62,
+              "reachable": true
+            },
+            {
+              "reference": 4,
+              "word": 68,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 68,
+              "reachable": true
+            },
+            {
+              "reference": 5,
+              "word": 70,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 70,
+              "reachable": true
+            },
+            {
+              "reference": 6,
+              "word": 89,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 89,
+              "reachable": true
+            },
+            {
+              "reference": 7,
+              "word": 103,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 103,
+              "reachable": true
+            },
+            {
+              "reference": 8,
+              "word": 117,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 117,
+              "reachable": true
+            },
+            {
+              "reference": 9,
+              "word": 139,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 139,
+              "reachable": true
+            }
+          ],
+          "status": "ok",
+          "rejected": [],
+          "trace": null
+        },
+        {
+          "clip": "eggplant",
+          "counts": {
+            "references": 15,
+            "proposed": 19,
+            "correct": 15,
+            "extra": 4,
+            "missed": 0,
+            "reachable": 15,
+            "semantic_and_exact": 15,
+            "semantic_and_near": 15,
+            "time_only": 15
+          },
+          "selected": [
+            11,
+            27,
+            40,
+            62,
+            64,
+            69,
+            70,
+            82,
+            89,
+            98,
+            102,
+            109,
+            111,
+            122,
+            127,
+            131,
+            136,
+            138,
+            167
+          ],
+          "extras": [
+            11,
+            98,
+            138,
+            167
+          ],
+          "references": [
+            {
+              "reference": 0,
+              "word": 27,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 27,
+              "reachable": true
+            },
+            {
+              "reference": 1,
+              "word": 40,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 40,
+              "reachable": true
+            },
+            {
+              "reference": 2,
+              "word": 62,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 62,
+              "reachable": true
+            },
+            {
+              "reference": 3,
+              "word": 64,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 64,
+              "reachable": true
+            },
+            {
+              "reference": 4,
+              "word": 69,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 69,
+              "reachable": true
+            },
+            {
+              "reference": 5,
+              "word": 70,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 70,
+              "reachable": true
+            },
+            {
+              "reference": 6,
+              "word": 82,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 82,
+              "reachable": true
+            },
+            {
+              "reference": 7,
+              "word": 89,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 89,
+              "reachable": true
+            },
+            {
+              "reference": 8,
+              "word": 102,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 102,
+              "reachable": true
+            },
+            {
+              "reference": 9,
+              "word": 109,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 109,
+              "reachable": true
+            },
+            {
+              "reference": 10,
+              "word": 111,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 111,
+              "reachable": true
+            },
+            {
+              "reference": 11,
+              "word": 122,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 122,
+              "reachable": true
+            },
+            {
+              "reference": 12,
+              "word": 127,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 127,
+              "reachable": true
+            },
+            {
+              "reference": 13,
+              "word": 131,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 131,
+              "reachable": true
+            },
+            {
+              "reference": 14,
+              "word": 136,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 136,
+              "reachable": true
+            }
+          ],
+          "status": "ok",
+          "rejected": [],
+          "trace": null
+        },
+        {
+          "clip": "noodles",
+          "counts": {
+            "references": 16,
+            "proposed": 20,
+            "correct": 14,
+            "extra": 6,
+            "missed": 2,
+            "reachable": 14,
+            "semantic_and_exact": 14,
+            "semantic_and_near": 14,
+            "time_only": 14
+          },
+          "selected": [
+            65,
+            75,
+            82,
+            89,
+            103,
+            114,
+            117,
+            155,
+            167,
+            172,
+            175,
+            187,
+            195,
+            200,
+            204,
+            211,
+            218,
+            246,
+            278,
+            285
+          ],
+          "extras": [
+            117,
+            172,
+            175,
+            187,
+            204,
+            285
+          ],
+          "references": [
+            {
+              "reference": 0,
+              "word": 65,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 65,
+              "reachable": true
+            },
+            {
+              "reference": 1,
+              "word": 75,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 75,
+              "reachable": true
+            },
+            {
+              "reference": 2,
+              "word": 82,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 82,
+              "reachable": true
+            },
+            {
+              "reference": 3,
+              "word": 89,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 89,
+              "reachable": true
+            },
+            {
+              "reference": 4,
+              "word": 103,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 103,
+              "reachable": true
+            },
+            {
+              "reference": 5,
+              "word": 114,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 114,
+              "reachable": true
+            },
+            {
+              "reference": 6,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": false
+            },
+            {
+              "reference": 7,
+              "word": 155,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 155,
+              "reachable": true
+            },
+            {
+              "reference": 8,
+              "word": 167,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 167,
+              "reachable": true
+            },
+            {
+              "reference": 9,
+              "word": 195,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 187,
+              "reachable": true
+            },
+            {
+              "reference": 10,
+              "word": 200,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 195,
+              "reachable": true
+            },
+            {
+              "reference": 11,
+              "word": 211,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 211,
+              "reachable": true
+            },
+            {
+              "reference": 12,
+              "word": 218,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 218,
+              "reachable": true
+            },
+            {
+              "reference": 13,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": false
+            },
+            {
+              "reference": 14,
+              "word": 246,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 246,
+              "reachable": true
+            },
+            {
+              "reference": 15,
+              "word": 278,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 278,
+              "reachable": true
+            }
+          ],
+          "status": "ok",
+          "rejected": [],
+          "trace": null
+        }
+      ],
+      "counts": {
+        "references": 41,
+        "proposed": 51,
+        "correct": 39,
+        "extra": 12,
+        "missed": 2,
+        "reachable": 39,
+        "semantic_and_exact": 39,
+        "semantic_and_near": 39,
+        "time_only": 39,
+        "failures": 0
+      }
+    },
+    {
+      "model": "qwen3-vl:4b-instruct",
+      "mode": "lexicon",
+      "cases": [
+        {
+          "clip": "pasta",
+          "counts": {
+            "references": 10,
+            "proposed": 12,
+            "correct": 10,
+            "extra": 2,
+            "missed": 0,
+            "reachable": 10,
+            "semantic_and_exact": 10,
+            "semantic_and_near": 10,
+            "time_only": 10
+          },
+          "selected": [
+            4,
+            19,
+            30,
+            34,
+            54,
+            62,
+            68,
+            70,
+            89,
+            103,
+            117,
+            139
+          ],
+          "extras": [
+            30,
+            54
+          ],
+          "references": [
+            {
+              "reference": 0,
+              "word": 4,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 4,
+              "reachable": true
+            },
+            {
+              "reference": 1,
+              "word": 19,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 19,
+              "reachable": true
+            },
+            {
+              "reference": 2,
+              "word": 34,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 34,
+              "reachable": true
+            },
+            {
+              "reference": 3,
+              "word": 62,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 62,
+              "reachable": true
+            },
+            {
+              "reference": 4,
+              "word": 68,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 68,
+              "reachable": true
+            },
+            {
+              "reference": 5,
+              "word": 70,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 70,
+              "reachable": true
+            },
+            {
+              "reference": 6,
+              "word": 89,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 89,
+              "reachable": true
+            },
+            {
+              "reference": 7,
+              "word": 103,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 103,
+              "reachable": true
+            },
+            {
+              "reference": 8,
+              "word": 117,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 117,
+              "reachable": true
+            },
+            {
+              "reference": 9,
+              "word": 139,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 139,
+              "reachable": true
+            }
+          ],
+          "status": "ok",
+          "rejected": [],
+          "trace": {
+            "key": "f5c4d3a1c49e540c87c422647b96753703b0dc31e793566b4f26e663e3b8cf04",
+            "model": "qwen3-vl:4b-instruct",
+            "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+            "stage": "anchors",
+            "config": "56b05398c29396e9d2d2f9ea735ef2e2a4719f854126f8d154d44d7e044f8392",
+            "turn": {
+              "started": "2026-12-18T17:42:19.027+00:00",
+              "agent": "strands.agent.agent.Agent",
+              "adapter": "strands.models.ollama.OllamaModel",
+              "quote_sha256": "73b3b1882a27fd16c9dee9c627a5c55780dc10728093eb5e47c5db7ee15a6fdf",
+              "image_sha256": [],
+              "raw_sha256": "589ad837e4daaf1fff39c5bf1f5b0a89841255d70aee0d274cb3ee46cb3b8cab",
+              "stop": "end_turn",
+              "cycles": 1,
+              "input_tokens": 458,
+              "output_tokens": 72,
+              "elapsed_ms": 8548
+            },
+            "status": "ok",
+            "receipt_sha256": "7fb9a90a393d18a08d40f5910d935727b048521f8727ff61bd04ba33ef696748"
+          }
+        },
+        {
+          "clip": "eggplant",
+          "counts": {
+            "references": 15,
+            "proposed": 16,
+            "correct": 15,
+            "extra": 1,
+            "missed": 0,
+            "reachable": 15,
+            "semantic_and_exact": 15,
+            "semantic_and_near": 15,
+            "time_only": 15
+          },
+          "selected": [
+            27,
+            40,
+            62,
+            64,
+            69,
+            70,
+            82,
+            89,
+            102,
+            109,
+            111,
+            122,
+            127,
+            131,
+            136,
+            138
+          ],
+          "extras": [
+            138
+          ],
+          "references": [
+            {
+              "reference": 0,
+              "word": 27,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 27,
+              "reachable": true
+            },
+            {
+              "reference": 1,
+              "word": 40,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 40,
+              "reachable": true
+            },
+            {
+              "reference": 2,
+              "word": 62,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 62,
+              "reachable": true
+            },
+            {
+              "reference": 3,
+              "word": 64,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 64,
+              "reachable": true
+            },
+            {
+              "reference": 4,
+              "word": 69,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 69,
+              "reachable": true
+            },
+            {
+              "reference": 5,
+              "word": 70,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 70,
+              "reachable": true
+            },
+            {
+              "reference": 6,
+              "word": 82,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 82,
+              "reachable": true
+            },
+            {
+              "reference": 7,
+              "word": 89,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 89,
+              "reachable": true
+            },
+            {
+              "reference": 8,
+              "word": 102,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 102,
+              "reachable": true
+            },
+            {
+              "reference": 9,
+              "word": 109,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 109,
+              "reachable": true
+            },
+            {
+              "reference": 10,
+              "word": 111,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 111,
+              "reachable": true
+            },
+            {
+              "reference": 11,
+              "word": 122,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 122,
+              "reachable": true
+            },
+            {
+              "reference": 12,
+              "word": 127,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 127,
+              "reachable": true
+            },
+            {
+              "reference": 13,
+              "word": 131,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 131,
+              "reachable": true
+            },
+            {
+              "reference": 14,
+              "word": 136,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 136,
+              "reachable": true
+            }
+          ],
+          "status": "ok",
+          "rejected": [],
+          "trace": {
+            "key": "2a14cfb0017f04026861ff6cc55b78e43970c206f3e80d8bdd6486fd965cd45a",
+            "model": "qwen3-vl:4b-instruct",
+            "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+            "stage": "anchors",
+            "config": "56b05398c29396e9d2d2f9ea735ef2e2a4719f854126f8d154d44d7e044f8392",
+            "turn": {
+              "started": "2026-12-18T17:42:27.615+00:00",
+              "agent": "strands.agent.agent.Agent",
+              "adapter": "strands.models.ollama.OllamaModel",
+              "quote_sha256": "704963cbd58ede48f877fff7405d95243b74e25bda4fa48b08c8aa673ecb536c",
+              "image_sha256": [],
+              "raw_sha256": "eee8bd48a121ea047a47b480d9b12c1a160863eab5465bd9b26dcfe68cd19df3",
+              "stop": "end_turn",
+              "cycles": 1,
+              "input_tokens": 539,
+              "output_tokens": 98,
+              "elapsed_ms": 1316
+            },
+            "status": "ok",
+            "receipt_sha256": "b74464548de57ce5268dd6fa1d9cdfd2493adf4c2d2cd36da3aeb7afa029b398"
+          }
+        },
+        {
+          "clip": "noodles",
+          "counts": {
+            "references": 16,
+            "proposed": 20,
+            "correct": 14,
+            "extra": 6,
+            "missed": 2,
+            "reachable": 14,
+            "semantic_and_exact": 14,
+            "semantic_and_near": 14,
+            "time_only": 14
+          },
+          "selected": [
+            65,
+            75,
+            82,
+            89,
+            103,
+            114,
+            117,
+            155,
+            167,
+            172,
+            175,
+            187,
+            195,
+            200,
+            204,
+            211,
+            218,
+            246,
+            278,
+            285
+          ],
+          "extras": [
+            117,
+            172,
+            175,
+            187,
+            204,
+            285
+          ],
+          "references": [
+            {
+              "reference": 0,
+              "word": 65,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 65,
+              "reachable": true
+            },
+            {
+              "reference": 1,
+              "word": 75,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 75,
+              "reachable": true
+            },
+            {
+              "reference": 2,
+              "word": 82,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 82,
+              "reachable": true
+            },
+            {
+              "reference": 3,
+              "word": 89,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 89,
+              "reachable": true
+            },
+            {
+              "reference": 4,
+              "word": 103,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 103,
+              "reachable": true
+            },
+            {
+              "reference": 5,
+              "word": 114,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 114,
+              "reachable": true
+            },
+            {
+              "reference": 6,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": false
+            },
+            {
+              "reference": 7,
+              "word": 155,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 155,
+              "reachable": true
+            },
+            {
+              "reference": 8,
+              "word": 167,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 167,
+              "reachable": true
+            },
+            {
+              "reference": 9,
+              "word": 195,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 187,
+              "reachable": true
+            },
+            {
+              "reference": 10,
+              "word": 200,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 195,
+              "reachable": true
+            },
+            {
+              "reference": 11,
+              "word": 211,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 211,
+              "reachable": true
+            },
+            {
+              "reference": 12,
+              "word": 218,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 218,
+              "reachable": true
+            },
+            {
+              "reference": 13,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": false
+            },
+            {
+              "reference": 14,
+              "word": 246,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 246,
+              "reachable": true
+            },
+            {
+              "reference": 15,
+              "word": 278,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 278,
+              "reachable": true
+            }
+          ],
+          "status": "ok",
+          "rejected": [],
+          "trace": {
+            "key": "cad78e9b19105974770622aa3d1daf8d993bc401e8b486b8e9d64ac60f32b0fe",
+            "model": "qwen3-vl:4b-instruct",
+            "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+            "stage": "anchors",
+            "config": "56b05398c29396e9d2d2f9ea735ef2e2a4719f854126f8d154d44d7e044f8392",
+            "turn": {
+              "started": "2026-12-18T17:42:29.011+00:00",
+              "agent": "strands.agent.agent.Agent",
+              "adapter": "strands.models.ollama.OllamaModel",
+              "quote_sha256": "c31de66d4596c60f1ff24b0ea1792a905ebdb8731fc124406b3fabef2d9efaa5",
+              "image_sha256": [],
+              "raw_sha256": "891b2252f6d4609ae0ee9bd5938ff385c357d2e4455fa68ab69ac301a3f780ef",
+              "stop": "end_turn",
+              "cycles": 1,
+              "input_tokens": 709,
+              "output_tokens": 126,
+              "elapsed_ms": 1716
+            },
+            "status": "ok",
+            "receipt_sha256": "8fe2e9e03819536fd3f53490934b573944a4f2c19598d9fbf32c253037633aa7"
+          }
+        }
+      ],
+      "counts": {
+        "references": 41,
+        "proposed": 48,
+        "correct": 39,
+        "extra": 9,
+        "missed": 2,
+        "reachable": 39,
+        "semantic_and_exact": 39,
+        "semantic_and_near": 39,
+        "time_only": 39,
+        "failures": 0
+      }
+    },
+    {
+      "model": "qwen3-vl:4b-instruct",
+      "mode": "all",
+      "cases": [
+        {
+          "clip": "pasta",
+          "counts": {
+            "references": 10,
+            "proposed": 0,
+            "correct": 0,
+            "extra": 0,
+            "missed": 10,
+            "reachable": 10,
+            "semantic_and_exact": 0,
+            "semantic_and_near": 0,
+            "time_only": 0
+          },
+          "selected": [],
+          "extras": [],
+          "references": [
+            {
+              "reference": 0,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 1,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 2,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 3,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 4,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 5,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 6,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 7,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 8,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 9,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            }
+          ],
+          "status": "invalid",
+          "rejected": [],
+          "trace": {
+            "key": "5c07fdfa186159beeeff1afc0bbf6bca9402db291a85aa25bc4ba3a35c5dd943",
+            "model": "qwen3-vl:4b-instruct",
+            "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+            "stage": "anchors",
+            "config": "56b05398c29396e9d2d2f9ea735ef2e2a4719f854126f8d154d44d7e044f8392",
+            "turn": {
+              "started": "2026-12-18T17:42:30.764+00:00",
+              "agent": "strands.agent.agent.Agent",
+              "adapter": "strands.models.ollama.OllamaModel",
+              "quote_sha256": "1c897a590d3304868ec2bc04d575cec21005b3fb912db3264d7dd0e6eedf86f4",
+              "image_sha256": [],
+              "raw_sha256": null,
+              "stop": "incomplete",
+              "cycles": 0,
+              "input_tokens": null,
+              "output_tokens": null,
+              "elapsed_ms": 1828
+            },
+            "status": "invalid",
+            "receipt_sha256": "65b0d2636f38492243c32f740222220e0cce0c59e7497ff1685ca222f995e1c4"
+          }
+        },
+        {
+          "clip": "eggplant",
+          "counts": {
+            "references": 15,
+            "proposed": 0,
+            "correct": 0,
+            "extra": 0,
+            "missed": 15,
+            "reachable": 15,
+            "semantic_and_exact": 0,
+            "semantic_and_near": 0,
+            "time_only": 0
+          },
+          "selected": [],
+          "extras": [],
+          "references": [
+            {
+              "reference": 0,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 1,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 2,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 3,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 4,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 5,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 6,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 7,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 8,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 9,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 10,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 11,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 12,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 13,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 14,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            }
+          ],
+          "status": "invalid",
+          "rejected": [],
+          "trace": {
+            "key": "86b5b3f42fc0fa107ee03cfa12a82a5df47bef4351a5d4edd879e384af92d3a0",
+            "model": "qwen3-vl:4b-instruct",
+            "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+            "stage": "anchors",
+            "config": "56b05398c29396e9d2d2f9ea735ef2e2a4719f854126f8d154d44d7e044f8392",
+            "turn": {
+              "started": "2026-12-18T17:42:32.629+00:00",
+              "agent": "strands.agent.agent.Agent",
+              "adapter": "strands.models.ollama.OllamaModel",
+              "quote_sha256": "7edcf27fb9b09a96dce2aa5e0263d26b923749282362e6f8613eab1cf43169cd",
+              "image_sha256": [],
+              "raw_sha256": null,
+              "stop": "incomplete",
+              "cycles": 0,
+              "input_tokens": null,
+              "output_tokens": null,
+              "elapsed_ms": 1898
+            },
+            "status": "invalid",
+            "receipt_sha256": "e99bad73307d4f8c39d59f71cda09840ed3ee5a8f0df9e72032dbdf9d47a0e85"
+          }
+        },
+        {
+          "clip": "noodles",
+          "counts": {
+            "references": 16,
+            "proposed": 0,
+            "correct": 0,
+            "extra": 0,
+            "missed": 16,
+            "reachable": 16,
+            "semantic_and_exact": 0,
+            "semantic_and_near": 0,
+            "time_only": 0
+          },
+          "selected": [],
+          "extras": [],
+          "references": [
+            {
+              "reference": 0,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 1,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 2,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 3,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 4,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 5,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 6,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 7,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 8,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 9,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 10,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 11,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 12,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 13,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 14,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 15,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            }
+          ],
+          "status": "invalid",
+          "rejected": [],
+          "trace": {
+            "key": "6cc9d5de0eabe14f43cd259e15d2b19eb28848f7961baa87fdbf31da1f451ad1",
+            "model": "qwen3-vl:4b-instruct",
+            "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+            "stage": "anchors",
+            "config": "56b05398c29396e9d2d2f9ea735ef2e2a4719f854126f8d154d44d7e044f8392",
+            "turn": {
+              "started": "2026-12-18T17:42:34.578+00:00",
+              "agent": "strands.agent.agent.Agent",
+              "adapter": "strands.models.ollama.OllamaModel",
+              "quote_sha256": "b3fde78f7eef2e6348ab7fae112968188b3914f784653bd9af295d4993573ba6",
+              "image_sha256": [],
+              "raw_sha256": null,
+              "stop": "incomplete",
+              "cycles": 0,
+              "input_tokens": null,
+              "output_tokens": null,
+              "elapsed_ms": 2130
+            },
+            "status": "invalid",
+            "receipt_sha256": "e1126bfbe4e9cffdd8a5b73304a9a9d12927eabd5189acebc506363ee3c36e8c"
+          }
+        }
+      ],
+      "counts": {
+        "references": 41,
+        "proposed": 0,
+        "correct": 0,
+        "extra": 0,
+        "missed": 41,
+        "reachable": 41,
+        "semantic_and_exact": 0,
+        "semantic_and_near": 0,
+        "time_only": 0,
+        "failures": 3
+      }
+    },
+    {
+      "model": "qwen3-vl:8b-instruct",
+      "mode": "lexicon",
+      "cases": [
+        {
+          "clip": "pasta",
+          "counts": {
+            "references": 10,
+            "proposed": 12,
+            "correct": 10,
+            "extra": 2,
+            "missed": 0,
+            "reachable": 10,
+            "semantic_and_exact": 10,
+            "semantic_and_near": 10,
+            "time_only": 10
+          },
+          "selected": [
+            4,
+            19,
+            30,
+            34,
+            54,
+            62,
+            68,
+            70,
+            89,
+            103,
+            117,
+            139
+          ],
+          "extras": [
+            30,
+            54
+          ],
+          "references": [
+            {
+              "reference": 0,
+              "word": 4,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 4,
+              "reachable": true
+            },
+            {
+              "reference": 1,
+              "word": 19,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 19,
+              "reachable": true
+            },
+            {
+              "reference": 2,
+              "word": 34,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 34,
+              "reachable": true
+            },
+            {
+              "reference": 3,
+              "word": 62,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 62,
+              "reachable": true
+            },
+            {
+              "reference": 4,
+              "word": 68,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 68,
+              "reachable": true
+            },
+            {
+              "reference": 5,
+              "word": 70,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 70,
+              "reachable": true
+            },
+            {
+              "reference": 6,
+              "word": 89,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 89,
+              "reachable": true
+            },
+            {
+              "reference": 7,
+              "word": 103,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 103,
+              "reachable": true
+            },
+            {
+              "reference": 8,
+              "word": 117,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 117,
+              "reachable": true
+            },
+            {
+              "reference": 9,
+              "word": 139,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 139,
+              "reachable": true
+            }
+          ],
+          "status": "ok",
+          "rejected": [],
+          "trace": {
+            "key": "5ddcbd3da076c24252b3e5c7464d1fae8f67d318738fa5522f4da70ceb5d0ea1",
+            "model": "qwen3-vl:8b-instruct",
+            "weights": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+            "stage": "anchors",
+            "config": "56b05398c29396e9d2d2f9ea735ef2e2a4719f854126f8d154d44d7e044f8392",
+            "turn": {
+              "started": "2026-12-18T17:42:36.757+00:00",
+              "agent": "strands.agent.agent.Agent",
+              "adapter": "strands.models.ollama.OllamaModel",
+              "quote_sha256": "73b3b1882a27fd16c9dee9c627a5c55780dc10728093eb5e47c5db7ee15a6fdf",
+              "image_sha256": [],
+              "raw_sha256": "64a8f9bca57a9e8b13162b4958fa4e3f5e6186389572dcb862630846ac9c3a4b",
+              "stop": "end_turn",
+              "cycles": 1,
+              "input_tokens": 458,
+              "output_tokens": 57,
+              "elapsed_ms": 18182
+            },
+            "status": "ok",
+            "receipt_sha256": "d4ef6eebcdf8366ab835b8194780a127d2cd4c25633621a040c759244b4f77e8"
+          }
+        },
+        {
+          "clip": "eggplant",
+          "counts": {
+            "references": 15,
+            "proposed": 17,
+            "correct": 15,
+            "extra": 2,
+            "missed": 0,
+            "reachable": 15,
+            "semantic_and_exact": 15,
+            "semantic_and_near": 15,
+            "time_only": 15
+          },
+          "selected": [
+            27,
+            40,
+            62,
+            64,
+            69,
+            70,
+            82,
+            89,
+            98,
+            102,
+            109,
+            111,
+            122,
+            127,
+            131,
+            136,
+            138
+          ],
+          "extras": [
+            98,
+            138
+          ],
+          "references": [
+            {
+              "reference": 0,
+              "word": 27,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 27,
+              "reachable": true
+            },
+            {
+              "reference": 1,
+              "word": 40,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 40,
+              "reachable": true
+            },
+            {
+              "reference": 2,
+              "word": 62,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 62,
+              "reachable": true
+            },
+            {
+              "reference": 3,
+              "word": 64,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 64,
+              "reachable": true
+            },
+            {
+              "reference": 4,
+              "word": 69,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 69,
+              "reachable": true
+            },
+            {
+              "reference": 5,
+              "word": 70,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 70,
+              "reachable": true
+            },
+            {
+              "reference": 6,
+              "word": 82,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 82,
+              "reachable": true
+            },
+            {
+              "reference": 7,
+              "word": 89,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 89,
+              "reachable": true
+            },
+            {
+              "reference": 8,
+              "word": 102,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 102,
+              "reachable": true
+            },
+            {
+              "reference": 9,
+              "word": 109,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 109,
+              "reachable": true
+            },
+            {
+              "reference": 10,
+              "word": 111,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 111,
+              "reachable": true
+            },
+            {
+              "reference": 11,
+              "word": 122,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 122,
+              "reachable": true
+            },
+            {
+              "reference": 12,
+              "word": 127,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 127,
+              "reachable": true
+            },
+            {
+              "reference": 13,
+              "word": 131,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 131,
+              "reachable": true
+            },
+            {
+              "reference": 14,
+              "word": 136,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 136,
+              "reachable": true
+            }
+          ],
+          "status": "ok",
+          "rejected": [],
+          "trace": {
+            "key": "af8893d5de08c67837b834b396c3d98984192e1531a587c9d52a4fb219f59566",
+            "model": "qwen3-vl:8b-instruct",
+            "weights": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+            "stage": "anchors",
+            "config": "56b05398c29396e9d2d2f9ea735ef2e2a4719f854126f8d154d44d7e044f8392",
+            "turn": {
+              "started": "2026-12-18T17:42:54.981+00:00",
+              "agent": "strands.agent.agent.Agent",
+              "adapter": "strands.models.ollama.OllamaModel",
+              "quote_sha256": "704963cbd58ede48f877fff7405d95243b74e25bda4fa48b08c8aa673ecb536c",
+              "image_sha256": [],
+              "raw_sha256": "37e7614e55ecd17e1adc5e456a719ffb18ee9d497eb3ea4c1f1157a89ed4ad4a",
+              "stop": "end_turn",
+              "cycles": 1,
+              "input_tokens": 539,
+              "output_tokens": 83,
+              "elapsed_ms": 2793
+            },
+            "status": "ok",
+            "receipt_sha256": "61e4c4f99b6ad86a3bbaf43b3805bdb874b54f34d978de87cc9b90573fe24c1b"
+          }
+        },
+        {
+          "clip": "noodles",
+          "counts": {
+            "references": 16,
+            "proposed": 20,
+            "correct": 14,
+            "extra": 6,
+            "missed": 2,
+            "reachable": 14,
+            "semantic_and_exact": 14,
+            "semantic_and_near": 14,
+            "time_only": 14
+          },
+          "selected": [
+            65,
+            75,
+            82,
+            89,
+            103,
+            114,
+            117,
+            155,
+            167,
+            172,
+            175,
+            187,
+            195,
+            200,
+            204,
+            211,
+            218,
+            246,
+            278,
+            285
+          ],
+          "extras": [
+            117,
+            172,
+            175,
+            187,
+            204,
+            285
+          ],
+          "references": [
+            {
+              "reference": 0,
+              "word": 65,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 65,
+              "reachable": true
+            },
+            {
+              "reference": 1,
+              "word": 75,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 75,
+              "reachable": true
+            },
+            {
+              "reference": 2,
+              "word": 82,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 82,
+              "reachable": true
+            },
+            {
+              "reference": 3,
+              "word": 89,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 89,
+              "reachable": true
+            },
+            {
+              "reference": 4,
+              "word": 103,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 103,
+              "reachable": true
+            },
+            {
+              "reference": 5,
+              "word": 114,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 114,
+              "reachable": true
+            },
+            {
+              "reference": 6,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": false
+            },
+            {
+              "reference": 7,
+              "word": 155,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 155,
+              "reachable": true
+            },
+            {
+              "reference": 8,
+              "word": 167,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 167,
+              "reachable": true
+            },
+            {
+              "reference": 9,
+              "word": 195,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 187,
+              "reachable": true
+            },
+            {
+              "reference": 10,
+              "word": 200,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 195,
+              "reachable": true
+            },
+            {
+              "reference": 11,
+              "word": 211,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 211,
+              "reachable": true
+            },
+            {
+              "reference": 12,
+              "word": 218,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 218,
+              "reachable": true
+            },
+            {
+              "reference": 13,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": false
+            },
+            {
+              "reference": 14,
+              "word": 246,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 246,
+              "reachable": true
+            },
+            {
+              "reference": 15,
+              "word": 278,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 278,
+              "reachable": true
+            }
+          ],
+          "status": "ok",
+          "rejected": [],
+          "trace": {
+            "key": "7cef6a6ed037432b22468b21cff9cebc41a67722e8dd5ac32362bbda4b62b901",
+            "model": "qwen3-vl:8b-instruct",
+            "weights": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+            "stage": "anchors",
+            "config": "56b05398c29396e9d2d2f9ea735ef2e2a4719f854126f8d154d44d7e044f8392",
+            "turn": {
+              "started": "2026-12-18T17:42:57.816+00:00",
+              "agent": "strands.agent.agent.Agent",
+              "adapter": "strands.models.ollama.OllamaModel",
+              "quote_sha256": "c31de66d4596c60f1ff24b0ea1792a905ebdb8731fc124406b3fabef2d9efaa5",
+              "image_sha256": [],
+              "raw_sha256": "891b2252f6d4609ae0ee9bd5938ff385c357d2e4455fa68ab69ac301a3f780ef",
+              "stop": "end_turn",
+              "cycles": 1,
+              "input_tokens": 709,
+              "output_tokens": 126,
+              "elapsed_ms": 4255
+            },
+            "status": "ok",
+            "receipt_sha256": "eb9698b935d801eff3efce2934b37cf6f320f7505e364e952206662427e0a8d3"
+          }
+        }
+      ],
+      "counts": {
+        "references": 41,
+        "proposed": 49,
+        "correct": 39,
+        "extra": 10,
+        "missed": 2,
+        "reachable": 39,
+        "semantic_and_exact": 39,
+        "semantic_and_near": 39,
+        "time_only": 39,
+        "failures": 0
+      }
+    },
+    {
+      "model": "qwen3-vl:8b-instruct",
+      "mode": "all",
+      "cases": [
+        {
+          "clip": "pasta",
+          "counts": {
+            "references": 10,
+            "proposed": 13,
+            "correct": 9,
+            "extra": 4,
+            "missed": 1,
+            "reachable": 10,
+            "semantic_and_exact": 9,
+            "semantic_and_near": 9,
+            "time_only": 9
+          },
+          "selected": [
+            19,
+            28,
+            34,
+            59,
+            62,
+            68,
+            70,
+            89,
+            94,
+            103,
+            117,
+            136,
+            139
+          ],
+          "extras": [
+            28,
+            59,
+            94,
+            136
+          ],
+          "references": [
+            {
+              "reference": 0,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 1,
+              "word": 19,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 19,
+              "reachable": true
+            },
+            {
+              "reference": 2,
+              "word": 34,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 34,
+              "reachable": true
+            },
+            {
+              "reference": 3,
+              "word": 62,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 59,
+              "reachable": true
+            },
+            {
+              "reference": 4,
+              "word": 68,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 68,
+              "reachable": true
+            },
+            {
+              "reference": 5,
+              "word": 70,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 70,
+              "reachable": true
+            },
+            {
+              "reference": 6,
+              "word": 89,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 89,
+              "reachable": true
+            },
+            {
+              "reference": 7,
+              "word": 103,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 94,
+              "reachable": true
+            },
+            {
+              "reference": 8,
+              "word": 117,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 117,
+              "reachable": true
+            },
+            {
+              "reference": 9,
+              "word": 139,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 136,
+              "reachable": true
+            }
+          ],
+          "status": "ok",
+          "rejected": [],
+          "trace": {
+            "key": "20dd51e760ca107471a87efdc1f1d1ce9e45c7c5fdd3badd92d780f9d230d36c",
+            "model": "qwen3-vl:8b-instruct",
+            "weights": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+            "stage": "anchors",
+            "config": "56b05398c29396e9d2d2f9ea735ef2e2a4719f854126f8d154d44d7e044f8392",
+            "turn": {
+              "started": "2026-12-18T17:43:02.117+00:00",
+              "agent": "strands.agent.agent.Agent",
+              "adapter": "strands.models.ollama.OllamaModel",
+              "quote_sha256": "1c897a590d3304868ec2bc04d575cec21005b3fb912db3264d7dd0e6eedf86f4",
+              "image_sha256": [],
+              "raw_sha256": "14499efb6565866dfe887f8aef61e131217eb24f4173bd456a173e2665c04712",
+              "stop": "end_turn",
+              "cycles": 1,
+              "input_tokens": 1069,
+              "output_tokens": 79,
+              "elapsed_ms": 2949
+            },
+            "status": "ok",
+            "receipt_sha256": "dd42bd0d1063ec00db9bc4acebbcd1776d64e37c3db5bfa4d87e4edfe9a2a5c3"
+          }
+        },
+        {
+          "clip": "eggplant",
+          "counts": {
+            "references": 15,
+            "proposed": 11,
+            "correct": 8,
+            "extra": 3,
+            "missed": 7,
+            "reachable": 15,
+            "semantic_and_exact": 8,
+            "semantic_and_near": 8,
+            "time_only": 11
+          },
+          "selected": [
+            37,
+            40,
+            63,
+            70,
+            71,
+            89,
+            102,
+            109,
+            111,
+            131,
+            138
+          ],
+          "extras": [
+            37,
+            63,
+            71
+          ],
+          "references": [
+            {
+              "reference": 0,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": 37,
+              "reachable": true
+            },
+            {
+              "reference": 1,
+              "word": 40,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 40,
+              "reachable": true
+            },
+            {
+              "reference": 2,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 3,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": 63,
+              "reachable": true
+            },
+            {
+              "reference": 4,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": 71,
+              "reachable": true
+            },
+            {
+              "reference": 5,
+              "word": 70,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 70,
+              "reachable": true
+            },
+            {
+              "reference": 6,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 7,
+              "word": 89,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 89,
+              "reachable": true
+            },
+            {
+              "reference": 8,
+              "word": 102,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 102,
+              "reachable": true
+            },
+            {
+              "reference": 9,
+              "word": 109,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 109,
+              "reachable": true
+            },
+            {
+              "reference": 10,
+              "word": 111,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 111,
+              "reachable": true
+            },
+            {
+              "reference": 11,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 12,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 13,
+              "word": 131,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 131,
+              "reachable": true
+            },
+            {
+              "reference": 14,
+              "word": 138,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 138,
+              "reachable": true
+            }
+          ],
+          "status": "ok",
+          "rejected": [],
+          "trace": {
+            "key": "b3bc80d57f637f05ba7701351a0a4f299acff38517638908600f9903455760de",
+            "model": "qwen3-vl:8b-instruct",
+            "weights": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+            "stage": "anchors",
+            "config": "56b05398c29396e9d2d2f9ea735ef2e2a4719f854126f8d154d44d7e044f8392",
+            "turn": {
+              "started": "2026-12-18T17:43:05.111+00:00",
+              "agent": "strands.agent.agent.Agent",
+              "adapter": "strands.models.ollama.OllamaModel",
+              "quote_sha256": "7edcf27fb9b09a96dce2aa5e0263d26b923749282362e6f8613eab1cf43169cd",
+              "image_sha256": [],
+              "raw_sha256": "4fb36f2fcd5606073ece2e4ebc42e8018c5a3ce1237247c452fe79894845a70d",
+              "stop": "end_turn",
+              "cycles": 1,
+              "input_tokens": 1220,
+              "output_tokens": 70,
+              "elapsed_ms": 2761
+            },
+            "status": "ok",
+            "receipt_sha256": "e4a44f9bb6290093da4b875fe40d416a63ffb9132bd4bd3a16a096842527df06"
+          }
+        },
+        {
+          "clip": "noodles",
+          "counts": {
+            "references": 16,
+            "proposed": 14,
+            "correct": 7,
+            "extra": 7,
+            "missed": 9,
+            "reachable": 16,
+            "semantic_and_exact": 7,
+            "semantic_and_near": 7,
+            "time_only": 10
+          },
+          "selected": [
+            72,
+            82,
+            93,
+            103,
+            135,
+            167,
+            195,
+            214,
+            218,
+            248,
+            250,
+            265,
+            278,
+            284
+          ],
+          "extras": [
+            72,
+            93,
+            135,
+            214,
+            250,
+            265,
+            284
+          ],
+          "references": [
+            {
+              "reference": 0,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 1,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": 72,
+              "reachable": true
+            },
+            {
+              "reference": 2,
+              "word": 82,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 82,
+              "reachable": true
+            },
+            {
+              "reference": 3,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": 93,
+              "reachable": true
+            },
+            {
+              "reference": 4,
+              "word": 103,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 103,
+              "reachable": true
+            },
+            {
+              "reference": 5,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 6,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 7,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 8,
+              "word": 167,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 167,
+              "reachable": true
+            },
+            {
+              "reference": 9,
+              "word": 195,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 10,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": 195,
+              "reachable": true
+            },
+            {
+              "reference": 11,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": 214,
+              "reachable": true
+            },
+            {
+              "reference": 12,
+              "word": 218,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 218,
+              "reachable": true
+            },
+            {
+              "reference": 13,
+              "word": null,
+              "exact_speech": false,
+              "temporal_speech": false,
+              "time_only_match": null,
+              "reachable": true
+            },
+            {
+              "reference": 14,
+              "word": 248,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 248,
+              "reachable": true
+            },
+            {
+              "reference": 15,
+              "word": 278,
+              "exact_speech": true,
+              "temporal_speech": true,
+              "time_only_match": 278,
+              "reachable": true
+            }
+          ],
+          "status": "ok",
+          "rejected": [],
+          "trace": {
+            "key": "a3439caa062937f09904f737f4304b17169d9db9a62bfb1ac1c3e969e8f6c6eb",
+            "model": "qwen3-vl:8b-instruct",
+            "weights": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+            "stage": "anchors",
+            "config": "56b05398c29396e9d2d2f9ea735ef2e2a4719f854126f8d154d44d7e044f8392",
+            "turn": {
+              "started": "2026-12-18T17:43:07.916+00:00",
+              "agent": "strands.agent.agent.Agent",
+              "adapter": "strands.models.ollama.OllamaModel",
+              "quote_sha256": "b3fde78f7eef2e6348ab7fae112968188b3914f784653bd9af295d4993573ba6",
+              "image_sha256": [],
+              "raw_sha256": "a6ae4850cd0f4ecf9f51acb428fab4e29329168afc194a0b118a6a1e7e681615",
+              "stop": "end_turn",
+              "cycles": 1,
+              "input_tokens": 2142,
+              "output_tokens": 91,
+              "elapsed_ms": 3988
+            },
+            "status": "ok",
+            "receipt_sha256": "f2d55440432a20f1075d1e0464d332135622ffea14a2302a2f0600a6e0f3daeb"
+          }
+        }
+      ],
+      "counts": {
+        "references": 41,
+        "proposed": 38,
+        "correct": 24,
+        "extra": 14,
+        "missed": 17,
+        "reachable": 41,
+        "semantic_and_exact": 24,
+        "semantic_and_near": 24,
+        "time_only": 30,
+        "failures": 0
+      }
+    }
+  ]
+}

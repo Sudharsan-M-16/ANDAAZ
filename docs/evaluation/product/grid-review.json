@@ -1,0 +1,499 @@
+{
+  "origin": "provisional-ai",
+  "inventory": "839137a8224cbc6c0a3ebe37c633d4080e23159b1a31845bd282624412a722c2",
+  "rubric": "Inclusive indices into the new cells for each recording. Same action-in-context rubric as event-review.json. The AI developer inspected every numbered still against its target without new selector assignments. Prior development results known. No claim about the identity of ingredients, outcomes, heat or quantities.",
+  "recordings": {
+    "pasta": [
+      [
+        0,
+        15,
+        true,
+        "Small pale pieces scattered across the glossy pan."
+      ],
+      [
+        16,
+        16,
+        false,
+        "Pan and pieces blurred during the shift."
+      ],
+      [
+        17,
+        19,
+        true,
+        "Small pieces distinct again around the spoon."
+      ],
+      [
+        20,
+        27,
+        true,
+        "Red stream or falling chunks above the pan."
+      ],
+      [
+        28,
+        35,
+        true,
+        "A separate mound of diced red pieces remains visible."
+      ],
+      [
+        36,
+        37,
+        false,
+        "Spoon tip blurred or out of frame. No clear stirring contact."
+      ],
+      [
+        38,
+        38,
+        true,
+        "Speckled additions in the small dish held over the pan."
+      ],
+      [
+        39,
+        39,
+        false,
+        "Moving dish obscures the falling material."
+      ],
+      [
+        40,
+        46,
+        true,
+        "Separate pile of dark green flecks on the red mixture."
+      ],
+      [
+        47,
+        49,
+        false,
+        "No clear utensil at the exposed channel."
+      ],
+      [
+        50,
+        50,
+        false,
+        "Strong motion blur across the mixture."
+      ],
+      [
+        51,
+        51,
+        true,
+        "Utensil against the red pieces and an exposed channel."
+      ],
+      [
+        52,
+        52,
+        false,
+        "Tool largely outside the frame."
+      ],
+      [
+        53,
+        54,
+        true,
+        "Spoon crossing the herbs and the exposed trail."
+      ],
+      [
+        55,
+        56,
+        false,
+        "No clear utensil contact at the lower edge."
+      ],
+      [
+        57,
+        60,
+        true,
+        "Utensil, red folds, green flecks and a clear gap."
+      ],
+      [
+        61,
+        62,
+        false,
+        "Tool is cut off or blurred at the edge."
+      ],
+      [
+        63,
+        63,
+        true,
+        "Spoon tip, green flecks and open channel."
+      ],
+      [
+        64,
+        65,
+        false,
+        "Utensil nearly absent."
+      ],
+      [
+        66,
+        66,
+        false,
+        "Blurred tool over visible flecks."
+      ],
+      [
+        67,
+        67,
+        true,
+        "Spoon near upper edge with displaced folds and clear channel."
+      ],
+      [
+        68,
+        68,
+        false,
+        "Tool mostly out of view."
+      ],
+      [
+        69,
+        70,
+        true,
+        "Separate smooth dark red mound amid red pieces."
+      ],
+      [
+        71,
+        72,
+        false,
+        "Spoon and folds mask any distinct added mass."
+      ],
+      [
+        73,
+        76,
+        true,
+        "Compact smooth red shape near lower right."
+      ],
+      [
+        77,
+        78,
+        false,
+        "Blurred spoon covers the darker region."
+      ],
+      [
+        79,
+        81,
+        true,
+        "Distinct darker mound still visible with a narrow streak."
+      ],
+      [
+        82,
+        82,
+        false,
+        "Blurred without a clear separate shape."
+      ],
+      [
+        83,
+        92,
+        true,
+        "Distinct pale blocks among red pieces."
+      ],
+      [
+        93,
+        97,
+        false,
+        "Blur or cropping prevents a clear view of the blocks."
+      ],
+      [
+        98,
+        108,
+        true,
+        "Pale blocks remain distinct in the red mixture."
+      ]
+    ],
+    "eggplant": [
+      [
+        0,
+        11,
+        true,
+        "Narrow clear stream or final drops landing on a shiny pool."
+      ],
+      [
+        12,
+        12,
+        true,
+        "Separate shiny pool on the otherwise empty pan."
+      ],
+      [
+        13,
+        24,
+        true,
+        "Distinct chopped pink and white pieces dropping or gathered in the pan."
+      ],
+      [
+        25,
+        38,
+        true,
+        "Contrasting pale pieces or green leaves layered on the chopped pile."
+      ],
+      [
+        39,
+        49,
+        true,
+        "Wooden utensil among chopped pieces and leaves. No odor or degree of browning established."
+      ],
+      [
+        50,
+        51,
+        false,
+        "Tool barely visible at the edge, no clear contact or brown state."
+      ],
+      [
+        52,
+        55,
+        true,
+        "Large pale and purple pieces falling or newly clustered."
+      ],
+      [
+        56,
+        57,
+        true,
+        "Wooden utensil against the cubes."
+      ],
+      [
+        58,
+        59,
+        false,
+        "No clear powder or contrasting topping yet."
+      ],
+      [
+        60,
+        63,
+        true,
+        "Falling ochre powder and a small mound over the cubes."
+      ],
+      [
+        64,
+        81,
+        true,
+        "Golden or white powder falling and forming separate piles on the cubes."
+      ],
+      [
+        82,
+        91,
+        true,
+        "Thin brown flakes falling or gathered above the cubes. Identity unknown."
+      ],
+      [
+        92,
+        95,
+        true,
+        "Wooden tool among the cubes and loose fragments."
+      ],
+      [
+        96,
+        98,
+        false,
+        "Utensil above the pile, contact unclear."
+      ],
+      [
+        99,
+        102,
+        true,
+        "Wooden utensil among coated cubes."
+      ],
+      [
+        103,
+        103,
+        false,
+        "Tip held away from the cubes."
+      ],
+      [
+        104,
+        112,
+        true,
+        "Utensil in contact with clustered pieces."
+      ],
+      [
+        113,
+        119,
+        true,
+        "Clear stream between pieces."
+      ],
+      [
+        120,
+        120,
+        false,
+        "Liquid present but no visible pour."
+      ],
+      [
+        121,
+        121,
+        false,
+        "Lid edge entering but grip indistinct."
+      ],
+      [
+        122,
+        126,
+        true,
+        "Hand on the lid above the pan."
+      ],
+      [
+        127,
+        133,
+        false,
+        "Lid or condensation only. No hand on knob."
+      ],
+      [
+        134,
+        141,
+        false,
+        "Condensation prevents examination of contents."
+      ],
+      [
+        142,
+        148,
+        false,
+        "Dark pieces and spoon without clear visible deformation to support tenderness."
+      ],
+      [
+        149,
+        157,
+        true,
+        "Opaque white stream on the darker mixture."
+      ],
+      [
+        158,
+        159,
+        true,
+        "Fingers gripping a dial. No temperature inferred."
+      ],
+      [
+        160,
+        160,
+        true,
+        "Fingers remain on the control."
+      ],
+      [
+        161,
+        165,
+        true,
+        "Small surface bubbles near the edge, duration unknown."
+      ],
+      [
+        166,
+        166,
+        false,
+        "Serving shot with no visible simmer."
+      ]
+    ],
+    "noodles": [
+      [
+        0,
+        11,
+        false,
+        "Pot with no clear bubbling."
+      ],
+      [
+        12,
+        15,
+        true,
+        "Hands and scissors at the top of the packet."
+      ],
+      [
+        16,
+        21,
+        true,
+        "Scissors and hand at the top seam."
+      ],
+      [
+        22,
+        23,
+        false,
+        "Upper packet cropped, opening unclear."
+      ],
+      [
+        24,
+        26,
+        true,
+        "Hands working on the packet opening in the wide shot."
+      ],
+      [
+        27,
+        38,
+        false,
+        "Strainer at sink without a visible transfer into it."
+      ],
+      [
+        39,
+        47,
+        true,
+        "Stream entering strainer with water below."
+      ],
+      [
+        48,
+        56,
+        true,
+        "Stream clearly meets the strainer held above the sink."
+      ],
+      [
+        57,
+        79,
+        true,
+        "Flow through the pale contents with water draining below."
+      ],
+      [
+        80,
+        82,
+        true,
+        "Water flows through pale contents of the strainer."
+      ],
+      [
+        83,
+        84,
+        false,
+        "Wide shot overexposes the contents and draining water."
+      ],
+      [
+        85,
+        94,
+        false,
+        "Strands and utensil already in the pot. No clear transfer."
+      ],
+      [
+        95,
+        105,
+        false,
+        "Stirring and a disturbed surface are visible without clear boiling."
+      ],
+      [
+        106,
+        114,
+        false,
+        "Cook holds a pan in a wide shot. Transfer into it not visible."
+      ],
+      [
+        115,
+        123,
+        false,
+        "Pan near the burner, no interaction with a heat control visible."
+      ],
+      [
+        124,
+        130,
+        true,
+        "Wooden tool in contact with pale strands."
+      ],
+      [
+        131,
+        132,
+        false,
+        "Utensil above the strands with no clear contact."
+      ],
+      [
+        133,
+        139,
+        true,
+        "Tool among strands, including strands across the stirring edge."
+      ],
+      [
+        140,
+        140,
+        false,
+        "Raised utensil, no clear contact."
+      ],
+      [
+        141,
+        142,
+        true,
+        "Visible utensil among the pale strands."
+      ],
+      [
+        143,
+        144,
+        false,
+        "Camera framed away from the pan."
+      ]
+    ]
+  }
+}

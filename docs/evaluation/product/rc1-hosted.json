@@ -1,0 +1,139 @@
+{
+  "observed_utc": "2026-12-19T03:55:09Z",
+  "source": "GitHub connector read-only repository, commit, workflow and job queries",
+  "repository": "Sudharsan-M-16/ANDAAZ",
+  "default_branch": "main",
+  "tip": "2534408bcac706f5cac11abee1b6c70fe765fca6",
+  "visibility": "private",
+  "query": {
+    "repo_full_name": "Sudharsan-M-16/ANDAAZ",
+    "commit_sha": "2534408bcac706f5cac11abee1b6c70fe765fca6",
+    "event": "push"
+  },
+  "runs": [
+    {
+      "id": 50310212995,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "job": {
+    "id": 155186277465,
+    "run_id": 50310212995,
+    "name": "Engineering quality gates",
+    "status": "completed",
+    "conclusion": "success",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1
+      },
+      {
+        "name": "Checkout repository",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 2
+      },
+      {
+        "name": "Install uv",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3
+      },
+      {
+        "name": "Install pinned Python",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 4
+      },
+      {
+        "name": "Install locked dependencies",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 5
+      },
+      {
+        "name": "Install pinned Node.js",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 6
+      },
+      {
+        "name": "Install locked frontend",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7
+      },
+      {
+        "name": "Install system media dependencies",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 8
+      },
+      {
+        "name": "Run quality gates",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 9
+      },
+      {
+        "name": "Measure test coverage",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 10
+      },
+      {
+        "name": "Verify package build",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 11
+      },
+      {
+        "name": "Install Chromium for browser smoke",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 12
+      },
+      {
+        "name": "Browser smoke",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 13
+      },
+      {
+        "name": "Network dependency vulnerability audits",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 14
+      },
+      {
+        "name": "Post Install pinned Node.js",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 26
+      },
+      {
+        "name": "Post Install uv",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 27
+      },
+      {
+        "name": "Post Checkout repository",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 28
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 29
+      }
+    ]
+  },
+  "url": "https://github.com/Sudharsan-M-16/ANDAAZ/actions/runs/50310212995/job/155186277465",
+  "scope": "Latest attempt returned for the RC1 push. No claim about this experimental branch, anonymous access, release packaging, deployment or organizer acceptance."
+}

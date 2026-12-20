@@ -1,0 +1,8 @@
+.venv/bin/python -m scripts.product.lookup freeze
+Totals {'literal': {'queries': 32, 'hits': 16, 'positives': 56, 'recovered': 26}, 'concept': {'queries': 32, 'hits': 31, 'positives': 56, 'recovered': 54}, 'lost': 0, 'tasks': 28, 'answered': 10, 'correct': 27, 'refusals': 17, 'correctRefusals': 17, 'locations': 7, 'correctLocations': 7, 'stated': 4, 'correctMeasures': 3, 'citations': 16, 'correctCitations': 16, 'unsupported': 0, 'invalid': 0}
+pasta {'queries': 10, 'hits': 10, 'positives': 10, 'recovered': 10} answers 8 / 9
+eggplant {'queries': 13, 'hits': 12, 'positives': 27, 'recovered': 26} answers 11 / 11
+noodles {'queries': 9, 'hits': 9, 'positives': 19, 'recovered': 18} answers 8 / 8
+Failed answer IDs [2]
+Missed probe IDs [19, 28]
+{'node': 'v24.24.0', 'queries': 1600, 'p95Ms': 0.007596999999996967, 'indexMs': 2.0955239999999975, 'maxMs': 0.29730600000000607, 'peakRssKiB': 86236}

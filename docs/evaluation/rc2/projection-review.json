@@ -1,0 +1,112 @@
+{
+  "origin": "provisional-ai",
+  "version": "contact-and-stream-v1",
+  "pasta": [
+    [
+      2625,
+      "contact",
+      true,
+      "A wooden utensil meets the chopped mixture."
+    ],
+    [
+      30000,
+      "contact",
+      false,
+      "Only a cropped handle at the border. Contact cannot be verified."
+    ],
+    [
+      null,
+      null,
+      null,
+      "Abstention."
+    ],
+    [
+      null,
+      null,
+      null,
+      "Abstention."
+    ]
+  ],
+  "eggplant": [
+    [
+      15375,
+      "stream",
+      true,
+      "There is a thin vertical stream entering a pool."
+    ],
+    [
+      25875,
+      null,
+      null,
+      "Unsupported pudding label, no projection."
+    ],
+    [
+      29000,
+      null,
+      null,
+      "Browning not established, no projection."
+    ],
+    [
+      33250,
+      null,
+      null,
+      "Browning not established, no projection."
+    ],
+    [
+      47500,
+      "contact",
+      true,
+      "A wooden utensil touches the cut pieces."
+    ],
+    [
+      50375,
+      "stream",
+      true,
+      "A clear stream falls between the pieces."
+    ],
+    [
+      54625,
+      null,
+      null,
+      "The hand holds a lid. A container claim has no projection."
+    ],
+    [
+      62375,
+      "stream",
+      true,
+      "A light stream is landing on the mixture."
+    ],
+    [
+      66500,
+      "contact",
+      true,
+      "Visible utensil contact, irrespective of topical relevance to the heat cue."
+    ]
+  ],
+  "noodles": [
+    [
+      null,
+      null,
+      null,
+      "Abstention."
+    ],
+    [
+      null,
+      null,
+      null,
+      "Abstention."
+    ],
+    [
+      67750,
+      "contact",
+      false,
+      "The spoon is above the cooking vessel."
+    ],
+    [
+      75875,
+      "contact",
+      false,
+      "The utensil and a pan are held apart."
+    ]
+  ]
+}

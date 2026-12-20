@@ -1,0 +1,47 @@
+{
+  "pasta": {
+    "identity": {
+      "source": "4c1dd7f9563fcea85c3e5d7f05339ef39b3a8880003965a0edadc2391f468e09",
+      "video": "3903e8f7e67483773bd536843be7d658654fe78c03c00b1cb8da7907303bd60e",
+      "start": 0,
+      "end": 59000
+    },
+    "audio": "278710611eff2424387c8b85b004dd5bed65b52e414f9b2bf77f5b22a1ef5a19",
+    "reference_sha256": "1edfa4ea66b2bcd4ace28b8371dd17fb8de472f7686e048d3f8059e1620a77cc",
+    "origin": "provisional-ai",
+    "references": 10,
+    "visible": 7,
+    "measures": 3,
+    "unknown": 4
+  },
+  "eggplant": {
+    "identity": {
+      "source": "b496694fff4f2af3ae791e5a30bbf9fdc4b9d28b94a66df2596880553cb93d58",
+      "video": "138ec65a98530451a81b0f9db7af4a308d0d2fd8bedcdfcad407a4a198b86da5",
+      "start": 0,
+      "end": 84000
+    },
+    "audio": "a91445bf7191220a5892e56a143e22e086c43e9677ff370d4a2e88bc31a5feeb",
+    "reference_sha256": "90a290db101966a1ea7d298b711be682751ac928f4677b0fb8880956f3041ccd",
+    "origin": "provisional-ai",
+    "references": 15,
+    "visible": 14,
+    "measures": 4,
+    "unknown": 5
+  },
+  "noodles": {
+    "identity": {
+      "source": "0f56eeb8462f6ae498f2bb55f62efb19ab917693be5a644e497d635b4cac8618",
+      "video": "bfd2ad89d38e780a724d382d8928612e51998083ab1c309ac24407dd73607218",
+      "start": 52000,
+      "end": 172000
+    },
+    "audio": "24ba98cf3c0ca4ea19a180d61e0c5436fe33a35a4f1796047bac473e6fbb99f4",
+    "reference_sha256": "bbd3cb72cfec193f01178c46342be651e78174c47136cda20b1bbd3879571a3a",
+    "origin": "provisional-ai",
+    "references": 16,
+    "visible": 10,
+    "measures": 2,
+    "unknown": 2
+  }
+}

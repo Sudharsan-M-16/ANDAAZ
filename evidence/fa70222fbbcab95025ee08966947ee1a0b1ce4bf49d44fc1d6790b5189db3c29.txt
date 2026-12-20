@@ -1,0 +1,8 @@
+cd artifacts/product/intake && ../../../.venv/bin/python scripts/ingest.py smoke
+1366 px · 12 word markers · checked first, middle and last against source lines
+1366 px · local file · playback, transcript, 4 cue controls · zero HTTP requests
+360 px · 12 word markers · checked first, middle and last against source lines
+360 px · local file · playback, transcript, 4 cue controls · zero HTTP requests
+Altered embedded video rejected
+Altered embedded word index rejected
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK

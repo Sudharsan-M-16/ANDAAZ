@@ -1,0 +1,6 @@
+Original log SHA-256 f4ed1f029206e33524ca30fd2ef138858c989a2197087762101f41cdb4c733ae
+Trailing whitespace stripped from echoed command.
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false timeout 5m .venv/bin/python -B -u -m scripts.product.related_check
+5 real CLI queries · identical to 5 frozen result lists · no query echoes or stored codes
+360 px offline · 25/25 bound quotes · 5/5 exact first jumps · focus returned · bad link refused · axe clean
+1280 px offline · 25/25 bound quotes · 5/5 exact first jumps · focus returned · bad link refused · axe clean

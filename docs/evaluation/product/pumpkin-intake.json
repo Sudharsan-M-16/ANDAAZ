@@ -1,0 +1,16 @@
+{
+  "status": "excluded_pending_independent_review",
+  "reported_by": "owner",
+  "reported_spoken_cooking_instructions": 0,
+  "report_basis": "Owner reported hearing no stage instructions in the viewed recording. Scope of playback and independence unconfirmed.",
+  "worksheet_assistance": "Codex recorded the owner's screening report separately.",
+  "independent": false,
+  "eligible_for_scoring": false,
+  "rows": [],
+  "manifest": {
+    "source": "4c24a66320a017ee77c3ca08dfd0a60ad96d5565e0c91a9c55cbe60483e823bf",
+    "video": "d830cf0e8df3d8681eb8b7d4cd2eb06cd4ce7f68ed058ffd7818d2f80d0f25ae",
+    "start": 74000,
+    "end": 164000
+  }
+}

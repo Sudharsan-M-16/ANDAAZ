@@ -1,0 +1,10 @@
+.venv/bin/pytest -q tests/test_agreement.py tests/test_ctc.py
+..........................                                               [100%]
+26 passed in 0.36s
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false timeout 15m prlimit --as=6442450944 --cpu=900 --core=0 -- .venv/bin/python -B -u -m scripts.product.agreement freeze
+ta 32 matched controls 249 / 489
+hi 32 matched controls 207 / 746
+locked 7f83fe0a7daccf2c3d11901d1192d4598539e89d7c2deeb7d74663c8146ed17f
+ta 32 paired recognitions and all three baselines verified
+hi 32 paired recognitions and all three baselines verified
+replay digest 69935c219696c978bfe4387bdd6f4d249e87041c219d8a4083b6e45940474dbb

@@ -1,0 +1,21 @@
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false timeout 5m prlimit --as=4294967296 --cpu=440 --core=0 -- .venv/bin/python -B -u -m scripts.product.acoustic_trial run
+yamnet.onnx 16093603 1510041dce24a2e9e84ec546807ac408ae496da6d1ed41bc3ccba649623f8e19
+yamnet_class_map.csv 14096 cdf24d193e196d9e95912a2667051ae203e92a2ba09449218ccb40ef787c6df2
+LICENSE-DATASET.md 1599 ebee1f320405cc09abfcc3c77e14fbc3adb9734d53f2ef5274d35eddcbb476f1
+labels/dev.csv 3295716 ce4ab5f01baa5a52b0ec892edaf137a7560743fce3a70155f8bf975c197ded1b
+metadata/collection/collection_dev.csv 1323379 0a210e172dedf8ed4117cb43912c6ec08046c61000ba348d11d216dbe62bd3f9
+metadata/dev_clips_info_FSD50K.json 22494560 b31a2eb130aea6d545d4b48511b24dfd0120420567a8d1066c52d54968bb3735
+WAV clips 156 new model calls 156 reused 0
+yamnet.onnx 16093603 1510041dce24a2e9e84ec546807ac408ae496da6d1ed41bc3ccba649623f8e19
+yamnet_class_map.csv 14096 cdf24d193e196d9e95912a2667051ae203e92a2ba09449218ccb40ef787c6df2
+Original model time in microseconds total, middle pair, p95, max 2710928 [14194, 14319] 41264 46949
+replay digest 5544c211f1e74171f5e96def5cfd7db0e85b03f15d882e799666f0fe1225a30e
+Time-indexed windows 3480 PCM samples 27323758
+none TP/FP/FN 0/0/16 0/0/23 0/0/34
+direct TP/FP/FN 2/1/14 17/4/6 6/0/28
+sensitive TP/FP/FN 5/4/11 19/19/4 21/18/13
+related TP/FP/FN 2/3/14 17/4/6 6/0/28
+neighbors TP/FP/FN 5/5/11 14/3/9 15/6/19
+agreement TP/FP/FN 2/1/14 16/5/7 12/5/22
+union TP/FP/FN 6/6/10 18/4/5 21/6/13
+Wall, worker and child CPU seconds 11.39 14.94 8.372 peak KiB 241884 241884

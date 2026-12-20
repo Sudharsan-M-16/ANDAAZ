@@ -1,0 +1,46 @@
+Original output SHA-256 fc9a7a9a4af5187924ff061579bdc2192931b09b6cc2087c4a99067c65311fb2
+Local checkout path replaced with [checkout].
+cd frontend && npm test -- src/books/
+
+> andaaz-ui@0.1.0 test
+> vitest run src/books/
+
+
+ RUN  v4.1.12 [checkout]/frontend
+
+
+ Test Files  1 passed (1)
+      Tests  31 passed (31)
+   Start at  13:06:06
+   Duration  220ms (transform 77ms, setup 0ms, import 98ms, tests 43ms, environment 0ms)
+
+.venv/bin/python -m scripts.product.bindings
+Software probes only 61 {'single-en': {'correct': 3, 'n': 3}, 'single-ta': {'correct': 1, 'n': 1}, 'single-ta-en': {'correct': 1, 'n': 1}, 'single-hi': {'correct': 1, 'n': 1}, 'compound-en': {'correct': 17, 'n': 17}, 'compound-ta': {'correct': 2, 'n': 2}, 'compound-hi': {'correct': 2, 'n': 2}, 'compound-ta-en': {'correct': 2, 'n': 2}, 'decline-en': {'correct': 29, 'n': 29}, 'decline-ta': {'correct': 1, 'n': 1}, 'decline-hi': {'correct': 1, 'n': 1}, 'decline-ta-en': {'correct': 1, 'n': 1}}
+Failed [] incorrect affirmative []
+Bound references 87 / 87 role errors 0 / 122
+Secondary recording references {'pasta': [4, 4], 'eggplant': [2, 2], 'noodles': [6, 6]} original lookup outcomes preserved
+Software probe profiling {'queries': 1830, 'p95Ms': 0.0566260000000085, 'peakRssKiB': 85824, 'node': 'v24.24.0'}
+.venv/bin/python -m scripts.product.lookup
+Totals {'literal': {'queries': 32, 'hits': 16, 'positives': 56, 'recovered': 26}, 'concept': {'queries': 32, 'hits': 31, 'positives': 56, 'recovered': 55}, 'lost': 0, 'tasks': 28, 'answered': 10, 'correct': 27, 'refusals': 17, 'correctRefusals': 17, 'locations': 7, 'correctLocations': 7, 'stated': 4, 'correctMeasures': 3, 'citations': 16, 'correctCitations': 16, 'unsupported': 0, 'invalid': 0}
+pasta {'queries': 10, 'hits': 10, 'positives': 10, 'recovered': 10} answers 8 / 9
+eggplant {'queries': 13, 'hits': 12, 'positives': 27, 'recovered': 26} answers 11 / 11
+noodles {'queries': 9, 'hits': 9, 'positives': 19, 'recovered': 19} answers 8 / 8
+Failed answer IDs [2]
+Missed probe IDs [19]
+{'node': 'v24.24.0', 'queries': 1600, 'p95Ms': 0.009940999999997757, 'indexMs': 2.5621319999999983, 'maxMs': 0.24604699999999013, 'peakRssKiB': 86488}
+Lost concept hits []
+.venv/bin/python tests/indic_probes.py
+Software cases only ad8a8d9000b3ffe357dba55cfcb0c3bb978529b14a837d3e8570923779f420a4 7d2ad87e09e0694e9e263b49819184993921d6e96c00bbb4e11025834ef7b752
+{"groups": {"ta": {"actions": 11, "match": 11, "lookup": 9, "found": 9, "measures": 5, "exact": 5, "unknown": 6, "refused": 6}, "hi": {"actions": 13, "match": 13, "lookup": 11, "found": 11, "measures": 6, "exact": 6, "unknown": 8, "refused": 8}, "ta-en": {"actions": 6, "match": 6, "lookup": 5, "found": 5, "measures": 4, "exact": 4, "unknown": 11, "refused": 11}}, "failures": {"actions": [], "lookup": [], "answers": [], "unsupported": [], "references": [], "draft": []}}
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 200s .venv/bin/python -m scripts.library development --check
+1350 px 3 clips, 43 action jumps, 258 checked stills, 3 word jumps. Offline, exports, captions, focus controls, follow, print and automated axe checks passed.
+360 px 3 clips, 6 action jumps, 36 checked stills, 3 word jumps. Offline, exports, captions, focus controls, follow, print and automated axe checks passed.
+Damaged library rejected, no network requests or page errors.
+Library digest 20755afd8b98cb7adc714cd01eb8ce3bf8b1487360aa6a88282e51a4c9e82f5a screens [["gallery-1350","59e418d0a8520dd8d8d1787f123451b6f39fde06d1f37e7db352ff6bb58ba4a6"],["source-1350","aaeca7b1d6c35a39ae8b54467951466f1e12bb80703dc7cb96bacc921341f5d2"],["gallery-360","6764b7d8368e31adfc4e47367a054bf9efe187024cf9ee41380c0fe662aa20c0"],["source-360","412233ba35efb3b7926d8cb2fcc28866a65a389421d4e6dd28c1c818c7944b28"]]
+Private library · recordings 3 lines 45 actions 43
+cd artifacts/product/intake && HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 200s ../../../.venv/bin/python -m scripts.library current --check
+1350 px 1 clips, 11 action jumps, 66 checked stills, 1 word jumps. Offline, exports, captions, focus controls, follow, print and automated axe checks passed.
+360 px 1 clips, 2 action jumps, 12 checked stills, 1 word jumps. Offline, exports, captions, focus controls, follow, print and automated axe checks passed.
+Damaged library rejected, no network requests or page errors.
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Private library · recordings 1 lines 9 actions 11

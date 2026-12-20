@@ -1,0 +1,44 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 2m .venv/bin/python -m scripts.product.quiet verify
+curry 122125 ms 2931 timestamps 1954007 samples 72b6a898a4947af556b07ca4661f026241b7eb9fdd9b547f18281f675839dfd8
+curry negative above floor True spans 0 passed transcript cached
+quesadilla 68041 ms 1633 timestamps 1088687 samples 9972a911fea21a8fd97b9f3d3c5acd92829e846fff738eb342a0c87f8d7a2100
+quesadilla negative above floor True spans 0 passed transcript cached
+pasta en above floor True spans 13 speech control cached
+eggplant en above floor True spans 16 speech control cached
+noodles en above floor True spans 15 speech control cached
+00c5cd9456edf9 ta above floor True spans 1 speech control cached
+0168758b3b7984 ta above floor True spans 1 speech control cached
+028216efd607a1 ta above floor True spans 1 speech control cached
+02b98bbe10baf6 ta above floor True spans 1 speech control cached
+03f98eda3da589 ta above floor True spans 1 speech control cached
+050ff040efcb16 ta above floor True spans 2 speech control cached
+0534dc9f00262d ta above floor True spans 1 speech control cached
+0548b55baeb3f2 ta above floor True spans 1 speech control cached
+05756895883306 ta above floor True spans 2 speech control cached
+060a88148be695 ta above floor True spans 1 speech control cached
+0624984f1c7ae3 ta above floor True spans 2 speech control cached
+0737f362fe8ec0 ta above floor True spans 2 speech control cached
+07533ecd826df3 ta above floor True spans 1 speech control cached
+07c2a9ffc50258 ta above floor True spans 1 speech control cached
+07fafcfeb497ab ta above floor True spans 1 speech control cached
+08c617547c9c4a ta above floor True spans 2 speech control cached
+08e3d486e7beea ta above floor True spans 2 speech control cached
+0b5d0b4f66af24 ta above floor True spans 1 speech control cached
+0c0a01b2ae6dcd ta above floor True spans 1 speech control cached
+0c97c80fd26dc7 ta above floor True spans 1 speech control cached
+0cd2375965babf ta above floor True spans 1 speech control cached
+0e3b9249043051 ta above floor True spans 2 speech control cached
+0e7df5a9caa5c7 ta above floor True spans 1 speech control cached
+0e9cef23624305 ta above floor True spans 1 speech control cached
+0ec9ec76972949 ta above floor True spans 1 speech control cached
+0eef810bb3c17b ta above floor True spans 1 speech control cached
+1282d95c71e6fc ta above floor True spans 2 speech control cached
+130b1612314252 ta above floor True spans 1 speech control cached
+13232d066db765 ta above floor True spans 2 speech control cached
+13c7655391971d ta above floor True spans 1 speech control cached
+1421481c84b0ea ta above floor True spans 1 speech control cached
+145b18fefde85f ta above floor True spans 1 speech control cached
+negative {'total': 2, 'above_floor': 2, 'admitted': 0, 'vad_ms': 508}
+en {'total': 3, 'above_floor': 3, 'admitted': 3, 'vad_ms': 328}
+ta {'total': 32, 'above_floor': 32, 'admitted': 32, 'vad_ms': 505}
+baseline decoder ms 9248 process peak KiB 1141540 vision calls 0

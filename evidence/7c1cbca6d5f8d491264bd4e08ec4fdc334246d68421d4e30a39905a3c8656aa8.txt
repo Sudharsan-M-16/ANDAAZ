@@ -1,0 +1,28 @@
+Original output SHA-256 ff701db915e191d3a85da22a11157eb2482f48edd5b6f3d0ae97d254260ffcb4
+Local paths redacted.
+timeout 18m bash scripts/product/rebuild.sh
+Locked product revision bd1a7836cde62f6b80c8f261137b6e592486b4ea
+Checkout first
+Running make setup
+Running make verify
+1376 passed in 40.33s
+ Test Files  11 passed (11)
+      Tests  94 passed (94)
+OFFLINE VERIFICATION PASSED; network audits and browser smoke are separate
+Running make proxy-check selection-check
+3 passed in 15.59s
+Two isolated runs · three simulated replies · no actual model request
+1 passed in 56.11s
+Running uv build --offline
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "[temporary]/first/scripts/product/rebuild.py", line 57, in <module>
+    main()
+  File "[temporary]/first/scripts/product/rebuild.py", line 48, in main
+    paths = artifacts(Path.cwd())
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "[temporary]/first/scripts/product/rebuild.py", line 43, in artifacts
+    raise ValueError("incomplete product build")
+ValueError: incomplete product build
+make: *** [Makefile:101: clean-product-check] Error 1

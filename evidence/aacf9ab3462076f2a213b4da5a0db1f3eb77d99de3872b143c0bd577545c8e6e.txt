@@ -1,0 +1,17 @@
+...F.                                                                    [100%]
+=================================== FAILURES ===================================
+___________ test_declared_half_open_interval_and_continuous_overlap ____________
+
+    def test_declared_half_open_interval_and_continuous_overlap() -> None:
+        cases: list[nav.Row] = [dict(reference=0, speech_ms=[500, 750], target_ms=[[100, 500]])]
+        observed = nav.evaluate([B], {5: (500,)}, {0: B}, cases, 1)
+        assert observed["cases"][0]["error_ms"] == 1
+        played = nav.replay([B], {0: B}, cases)
+>       assert played["cases"][0]["word"] == B.word
+E       assert 0 == 5
+E        +  where 5 = Marker(word=5, line=0, start=500, end=750, left=0, right=2700, clause=False).word
+
+tests/test_navigation.py:80: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_navigation.py::test_declared_half_open_interval_and_continuous_overlap
+1 failed, 4 passed in 0.40s

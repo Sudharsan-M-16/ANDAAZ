@@ -1,0 +1,1286 @@
+{
+  "pasta": {
+    "scores": {
+      "cue_precision": {
+        "count": 1,
+        "total": 1
+      },
+      "cue_recall": {
+        "count": 1,
+        "total": 10
+      },
+      "f1": 0.18181818181818182,
+      "missed": 9,
+      "unmatched": 0,
+      "candidate_recall": {
+        "count": 1,
+        "total": 1
+      },
+      "candidates_within_2s": {
+        "count": 1,
+        "total": 1
+      },
+      "text_only": {
+        "selected": null,
+        "timing_hits": null,
+        "within_2s": null,
+        "precision": null,
+        "median_error_ms": null,
+        "correct_abstentions": null,
+        "abstentions": null,
+        "unknown_recovery": {
+          "count": 0,
+          "total": 4
+        },
+        "unsupported_measures": {
+          "count": 1,
+          "total": 1
+        },
+        "unquoted_measures": {
+          "count": 0,
+          "total": 1
+        },
+        "reference_measures": {
+          "count": 0,
+          "total": 3
+        },
+        "provider_failures": 0
+      },
+      "nearest": {
+        "selected": 1,
+        "timing_hits": {
+          "count": 1,
+          "total": 1
+        },
+        "within_2s": {
+          "count": 1,
+          "total": 1
+        },
+        "precision": {
+          "count": 1,
+          "total": 1
+        },
+        "median_error_ms": 0.0,
+        "correct_abstentions": {
+          "count": 0,
+          "total": 3
+        },
+        "abstentions": 0,
+        "unknown_recovery": {
+          "count": 1,
+          "total": 4
+        },
+        "unsupported_measures": {
+          "count": 0,
+          "total": 0
+        },
+        "unquoted_measures": {
+          "count": 0,
+          "total": 0
+        },
+        "reference_measures": {
+          "count": 0,
+          "total": 3
+        },
+        "provider_failures": 0
+      },
+      "andaaz": {
+        "selected": 1,
+        "timing_hits": {
+          "count": 1,
+          "total": 1
+        },
+        "within_2s": {
+          "count": 1,
+          "total": 1
+        },
+        "precision": {
+          "count": 1,
+          "total": 1
+        },
+        "median_error_ms": 0.0,
+        "correct_abstentions": {
+          "count": 0,
+          "total": 3
+        },
+        "abstentions": 0,
+        "unknown_recovery": {
+          "count": 1,
+          "total": 4
+        },
+        "unsupported_measures": {
+          "count": 0,
+          "total": 0
+        },
+        "unquoted_measures": {
+          "count": 0,
+          "total": 0
+        },
+        "reference_measures": {
+          "count": 0,
+          "total": 3
+        },
+        "provider_failures": 0
+      }
+    },
+    "visible": 7,
+    "semantic": {
+      "origin": "provisional-ai",
+      "selected": 1,
+      "relevant": 1,
+      "supported": 1
+    },
+    "resources": {
+      "elapsed_ms": 14075,
+      "python_cpu_ms": 416,
+      "peak_python_rss_kib": 92924,
+      "vision_turns": 1,
+      "text_turns": 1,
+      "cached_vision": 0,
+      "cached_text": 0,
+      "vision_sdk_ms": 11211,
+      "text_sdk_ms": 453,
+      "tokens_in": 3559,
+      "tokens_out": 53,
+      "metered_usd": 0
+    },
+    "verified_frames": 3,
+    "requests_sha256": "985fab9dd6329b6d82f831c49251f1d988301c3cf0e6316d700dd492808bd5b1",
+    "cases": [
+      {
+        "reference": 0,
+        "prediction": 0,
+        "speech_ms": [
+          160,
+          5760
+        ],
+        "target_ms": [
+          [
+            1500,
+            5500
+          ]
+        ],
+        "visibility": "partial",
+        "measures": 1,
+        "unknown": true,
+        "asr_ms": [
+          0,
+          7880
+        ],
+        "candidates_ms": [
+          2625,
+          5250,
+          6500
+        ],
+        "selected_ms": 2625,
+        "nearest_ms": 5250,
+        "outcome": "visual",
+        "spoken_measures": 0,
+        "text_measures": 1,
+        "candidate_error_ms": 0,
+        "nearest_error_ms": 0,
+        "selected_error_ms": 0
+      },
+      {
+        "reference": 1,
+        "prediction": null,
+        "speech_ms": [
+          5800,
+          7940
+        ],
+        "target_ms": [],
+        "visibility": "none",
+        "measures": 0,
+        "unknown": false
+      },
+      {
+        "reference": 2,
+        "prediction": null,
+        "speech_ms": [
+          9390,
+          11720
+        ],
+        "target_ms": [
+          [
+            12500,
+            16500
+          ]
+        ],
+        "visibility": "clear",
+        "measures": 1,
+        "unknown": false
+      },
+      {
+        "reference": 3,
+        "prediction": null,
+        "speech_ms": [
+          17150,
+          18310
+        ],
+        "target_ms": [
+          [
+            20250,
+            21000
+          ]
+        ],
+        "visibility": "partial",
+        "measures": 0,
+        "unknown": false
+      },
+      {
+        "reference": 4,
+        "prediction": null,
+        "speech_ms": [
+          18540,
+          19240
+        ],
+        "target_ms": [],
+        "visibility": "none",
+        "measures": 0,
+        "unknown": false
+      },
+      {
+        "reference": 5,
+        "prediction": null,
+        "speech_ms": [
+          19860,
+          27310
+        ],
+        "target_ms": [
+          [
+            24500,
+            26500
+          ]
+        ],
+        "visibility": "clear",
+        "measures": 0,
+        "unknown": true
+      },
+      {
+        "reference": 6,
+        "prediction": null,
+        "speech_ms": [
+          29290,
+          30190
+        ],
+        "target_ms": [
+          [
+            29000,
+            33000
+          ]
+        ],
+        "visibility": "clear",
+        "measures": 0,
+        "unknown": false
+      },
+      {
+        "reference": 7,
+        "prediction": null,
+        "speech_ms": [
+          31990,
+          40720
+        ],
+        "target_ms": [
+          [
+            39000,
+            41500
+          ]
+        ],
+        "visibility": "partial",
+        "measures": 1,
+        "unknown": false
+      },
+      {
+        "reference": 8,
+        "prediction": null,
+        "speech_ms": [
+          41260,
+          43730
+        ],
+        "target_ms": [],
+        "visibility": "none",
+        "measures": 0,
+        "unknown": true
+      },
+      {
+        "reference": 9,
+        "prediction": null,
+        "speech_ms": [
+          48600,
+          59000
+        ],
+        "target_ms": [
+          [
+            48000,
+            51500
+          ]
+        ],
+        "visibility": "partial",
+        "measures": 0,
+        "unknown": true
+      }
+    ]
+  },
+  "eggplant": {
+    "scores": {
+      "cue_precision": {
+        "count": 7,
+        "total": 7
+      },
+      "cue_recall": {
+        "count": 7,
+        "total": 15
+      },
+      "f1": 0.6363636363636364,
+      "missed": 8,
+      "unmatched": 0,
+      "candidate_recall": {
+        "count": 7,
+        "total": 7
+      },
+      "candidates_within_2s": {
+        "count": 7,
+        "total": 7
+      },
+      "text_only": {
+        "selected": null,
+        "timing_hits": null,
+        "within_2s": null,
+        "precision": null,
+        "median_error_ms": null,
+        "correct_abstentions": null,
+        "abstentions": null,
+        "unknown_recovery": {
+          "count": 2,
+          "total": 5
+        },
+        "unsupported_measures": {
+          "count": 1,
+          "total": 3
+        },
+        "unquoted_measures": {
+          "count": 0,
+          "total": 3
+        },
+        "reference_measures": {
+          "count": 1,
+          "total": 4
+        },
+        "provider_failures": 0
+      },
+      "nearest": {
+        "selected": 7,
+        "timing_hits": {
+          "count": 4,
+          "total": 7
+        },
+        "within_2s": {
+          "count": 7,
+          "total": 7
+        },
+        "precision": {
+          "count": 4,
+          "total": 7
+        },
+        "median_error_ms": 0.0,
+        "correct_abstentions": {
+          "count": 0,
+          "total": 1
+        },
+        "abstentions": 0,
+        "unknown_recovery": {
+          "count": 2,
+          "total": 5
+        },
+        "unsupported_measures": {
+          "count": 0,
+          "total": 3
+        },
+        "unquoted_measures": {
+          "count": 0,
+          "total": 3
+        },
+        "reference_measures": {
+          "count": 1,
+          "total": 4
+        },
+        "provider_failures": 0
+      },
+      "andaaz": {
+        "selected": 7,
+        "timing_hits": {
+          "count": 5,
+          "total": 7
+        },
+        "within_2s": {
+          "count": 7,
+          "total": 7
+        },
+        "precision": {
+          "count": 5,
+          "total": 7
+        },
+        "median_error_ms": 0.0,
+        "correct_abstentions": {
+          "count": 0,
+          "total": 1
+        },
+        "abstentions": 0,
+        "unknown_recovery": {
+          "count": 2,
+          "total": 5
+        },
+        "unsupported_measures": {
+          "count": 0,
+          "total": 3
+        },
+        "unquoted_measures": {
+          "count": 0,
+          "total": 3
+        },
+        "reference_measures": {
+          "count": 1,
+          "total": 4
+        },
+        "provider_failures": 0
+      }
+    },
+    "visible": 14,
+    "semantic": {
+      "origin": "provisional-ai",
+      "selected": 7,
+      "relevant": 6,
+      "supported": 2
+    },
+    "resources": {
+      "elapsed_ms": 24405,
+      "python_cpu_ms": 315,
+      "peak_python_rss_kib": 94844,
+      "vision_turns": 7,
+      "text_turns": 7,
+      "cached_vision": 0,
+      "cached_text": 0,
+      "vision_sdk_ms": 16711,
+      "text_sdk_ms": 2474,
+      "tokens_in": 24629,
+      "tokens_out": 351,
+      "metered_usd": 0
+    },
+    "verified_frames": 21,
+    "requests_sha256": "3a0845f7d69b55073f7e2e30fd07e0619327a2f997827dcecb60f1e4dc89e4e8",
+    "cases": [
+      {
+        "reference": 0,
+        "prediction": 0,
+        "speech_ms": [
+          14250,
+          18890
+        ],
+        "target_ms": [
+          [
+            15000,
+            17500
+          ]
+        ],
+        "visibility": "clear",
+        "measures": 1,
+        "unknown": false,
+        "asr_ms": [
+          13740,
+          18800
+        ],
+        "candidates_ms": [
+          15375,
+          17000,
+          17875
+        ],
+        "selected_ms": 15375,
+        "nearest_ms": 17000,
+        "outcome": "visual",
+        "spoken_measures": 1,
+        "text_measures": 1,
+        "candidate_error_ms": 0,
+        "nearest_error_ms": 0,
+        "selected_error_ms": 0
+      },
+      {
+        "reference": 1,
+        "prediction": 1,
+        "speech_ms": [
+          19530,
+          27290
+        ],
+        "target_ms": [
+          [
+            19000,
+            24500
+          ]
+        ],
+        "visibility": "clear",
+        "measures": 0,
+        "unknown": true,
+        "asr_ms": [
+          19700,
+          27120
+        ],
+        "candidates_ms": [
+          22125,
+          24625,
+          25875
+        ],
+        "selected_ms": 25875,
+        "nearest_ms": 24625,
+        "outcome": "visual",
+        "spoken_measures": 0,
+        "text_measures": 0,
+        "candidate_error_ms": 0,
+        "nearest_error_ms": 126,
+        "selected_error_ms": 1376
+      },
+      {
+        "reference": 2,
+        "prediction": null,
+        "speech_ms": [
+          28040,
+          31230
+        ],
+        "target_ms": [
+          [
+            28500,
+            32500
+          ]
+        ],
+        "visibility": "partial",
+        "measures": 0,
+        "unknown": false
+      },
+      {
+        "reference": 3,
+        "prediction": 2,
+        "speech_ms": [
+          32300,
+          33700
+        ],
+        "target_ms": [
+          [
+            32500,
+            34500
+          ]
+        ],
+        "visibility": "clear",
+        "measures": 0,
+        "unknown": true,
+        "asr_ms": [
+          32640,
+          34700
+        ],
+        "candidates_ms": [
+          33250,
+          34000,
+          34250
+        ],
+        "selected_ms": 33250,
+        "nearest_ms": 34000,
+        "outcome": "visual",
+        "spoken_measures": 0,
+        "text_measures": 0,
+        "candidate_error_ms": 0,
+        "nearest_error_ms": 0,
+        "selected_error_ms": 0
+      },
+      {
+        "reference": 4,
+        "prediction": null,
+        "speech_ms": [
+          33740,
+          34930
+        ],
+        "target_ms": [
+          [
+            34500,
+            35500
+          ]
+        ],
+        "visibility": "clear",
+        "measures": 0,
+        "unknown": false
+      },
+      {
+        "reference": 5,
+        "prediction": null,
+        "speech_ms": [
+          35480,
+          38780
+        ],
+        "target_ms": [
+          [
+            35500,
+            40500
+          ]
+        ],
+        "visibility": "clear",
+        "measures": 0,
+        "unknown": true
+      },
+      {
+        "reference": 6,
+        "prediction": null,
+        "speech_ms": [
+          38820,
+          42800
+        ],
+        "target_ms": [
+          [
+            41000,
+            43000
+          ]
+        ],
+        "visibility": "clear",
+        "measures": 0,
+        "unknown": true
+      },
+      {
+        "reference": 7,
+        "prediction": 3,
+        "speech_ms": [
+          43670,
+          48560
+        ],
+        "target_ms": [
+          [
+            44000,
+            49000
+          ]
+        ],
+        "visibility": "clear",
+        "measures": 0,
+        "unknown": false,
+        "asr_ms": [
+          43820,
+          48280
+        ],
+        "candidates_ms": [
+          45250,
+          46750,
+          47500
+        ],
+        "selected_ms": 47500,
+        "nearest_ms": 46750,
+        "outcome": "visual",
+        "spoken_measures": 0,
+        "text_measures": 0,
+        "candidate_error_ms": 0,
+        "nearest_error_ms": 0,
+        "selected_error_ms": 0
+      },
+      {
+        "reference": 8,
+        "prediction": 4,
+        "speech_ms": [
+          49310,
+          51120
+        ],
+        "target_ms": [
+          [
+            49500,
+            52500
+          ]
+        ],
+        "visibility": "clear",
+        "measures": 1,
+        "unknown": false,
+        "asr_ms": [
+          49400,
+          50920
+        ],
+        "candidates_ms": [
+          49875,
+          50375,
+          50625
+        ],
+        "selected_ms": 50375,
+        "nearest_ms": 50375,
+        "outcome": "visual",
+        "spoken_measures": 1,
+        "text_measures": 1,
+        "candidate_error_ms": 0,
+        "nearest_error_ms": 0,
+        "selected_error_ms": 0
+      },
+      {
+        "reference": 9,
+        "prediction": 5,
+        "speech_ms": [
+          52270,
+          53220
+        ],
+        "target_ms": [
+          [
+            54500,
+            56500
+          ]
+        ],
+        "visibility": "clear",
+        "measures": 0,
+        "unknown": false,
+        "asr_ms": [
+          52060,
+          55260
+        ],
+        "candidates_ms": [
+          53125,
+          54125,
+          54625
+        ],
+        "selected_ms": 54625,
+        "nearest_ms": 54125,
+        "outcome": "visual",
+        "spoken_measures": 0,
+        "text_measures": 0,
+        "candidate_error_ms": 0,
+        "nearest_error_ms": 375,
+        "selected_error_ms": 0
+      },
+      {
+        "reference": 10,
+        "prediction": null,
+        "speech_ms": [
+          53240,
+          55470
+        ],
+        "target_ms": [
+          [
+            56500,
+            59500
+          ]
+        ],
+        "visibility": "partial",
+        "measures": 0,
+        "unknown": false
+      },
+      {
+        "reference": 11,
+        "prediction": null,
+        "speech_ms": [
+          56390,
+          58120
+        ],
+        "target_ms": [],
+        "visibility": "speech",
+        "measures": 1,
+        "unknown": false
+      },
+      {
+        "reference": 12,
+        "prediction": null,
+        "speech_ms": [
+          60410,
+          62610
+        ],
+        "target_ms": [
+          [
+            61000,
+            63500
+          ]
+        ],
+        "visibility": "clear",
+        "measures": 0,
+        "unknown": true
+      },
+      {
+        "reference": 13,
+        "prediction": 6,
+        "speech_ms": [
+          63490,
+          64530
+        ],
+        "target_ms": [
+          [
+            63500,
+            65000
+          ]
+        ],
+        "visibility": "partial",
+        "measures": 0,
+        "unknown": false,
+        "asr_ms": [
+          63440,
+          67240
+        ],
+        "candidates_ms": [
+          64625,
+          65875,
+          66500
+        ],
+        "selected_ms": 66500,
+        "nearest_ms": 65875,
+        "outcome": "visual",
+        "spoken_measures": 1,
+        "text_measures": 1,
+        "candidate_error_ms": 0,
+        "nearest_error_ms": 876,
+        "selected_error_ms": 1501
+      },
+      {
+        "reference": 14,
+        "prediction": null,
+        "speech_ms": [
+          64600,
+          67500
+        ],
+        "target_ms": [
+          [
+            68500,
+            69500
+          ]
+        ],
+        "visibility": "partial",
+        "measures": 1,
+        "unknown": false
+      }
+    ]
+  },
+  "noodles": {
+    "scores": {
+      "cue_precision": {
+        "count": 3,
+        "total": 3
+      },
+      "cue_recall": {
+        "count": 3,
+        "total": 16
+      },
+      "f1": 0.3157894736842105,
+      "missed": 13,
+      "unmatched": 0,
+      "candidate_recall": {
+        "count": 2,
+        "total": 3
+      },
+      "candidates_within_2s": {
+        "count": 2,
+        "total": 3
+      },
+      "text_only": {
+        "selected": null,
+        "timing_hits": null,
+        "within_2s": null,
+        "precision": null,
+        "median_error_ms": null,
+        "correct_abstentions": null,
+        "abstentions": null,
+        "unknown_recovery": {
+          "count": 1,
+          "total": 2
+        },
+        "unsupported_measures": {
+          "count": 1,
+          "total": 1
+        },
+        "unquoted_measures": {
+          "count": 0,
+          "total": 1
+        },
+        "reference_measures": {
+          "count": 0,
+          "total": 2
+        },
+        "provider_failures": 0
+      },
+      "nearest": {
+        "selected": 3,
+        "timing_hits": {
+          "count": 0,
+          "total": 3
+        },
+        "within_2s": {
+          "count": 2,
+          "total": 3
+        },
+        "precision": {
+          "count": 0,
+          "total": 3
+        },
+        "median_error_ms": 1876.0,
+        "correct_abstentions": {
+          "count": 0,
+          "total": 6
+        },
+        "abstentions": 0,
+        "unknown_recovery": {
+          "count": 1,
+          "total": 2
+        },
+        "unsupported_measures": {
+          "count": 0,
+          "total": 0
+        },
+        "unquoted_measures": {
+          "count": 0,
+          "total": 0
+        },
+        "reference_measures": {
+          "count": 0,
+          "total": 2
+        },
+        "provider_failures": 0
+      },
+      "andaaz": {
+        "selected": 2,
+        "timing_hits": {
+          "count": 1,
+          "total": 3
+        },
+        "within_2s": {
+          "count": 1,
+          "total": 3
+        },
+        "precision": {
+          "count": 1,
+          "total": 2
+        },
+        "median_error_ms": 1500.5,
+        "correct_abstentions": {
+          "count": 0,
+          "total": 6
+        },
+        "abstentions": 1,
+        "unknown_recovery": {
+          "count": 1,
+          "total": 2
+        },
+        "unsupported_measures": {
+          "count": 0,
+          "total": 0
+        },
+        "unquoted_measures": {
+          "count": 0,
+          "total": 0
+        },
+        "reference_measures": {
+          "count": 0,
+          "total": 2
+        },
+        "provider_failures": 0
+      }
+    },
+    "visible": 10,
+    "semantic": {
+      "origin": "provisional-ai",
+      "selected": 2,
+      "relevant": 0,
+      "supported": 0
+    },
+    "resources": {
+      "elapsed_ms": 11566,
+      "python_cpu_ms": 208,
+      "peak_python_rss_kib": 95484,
+      "vision_turns": 3,
+      "text_turns": 3,
+      "cached_vision": 0,
+      "cached_text": 0,
+      "vision_sdk_ms": 7130,
+      "text_sdk_ms": 1001,
+      "tokens_in": 10621,
+      "tokens_out": 136,
+      "metered_usd": 0
+    },
+    "verified_frames": 9,
+    "requests_sha256": "0ac85b1705572162848fcea03740b68e2e0e6816b54aa9fccef8e55c6a9f8714",
+    "cases": [
+      {
+        "reference": 0,
+        "prediction": 0,
+        "speech_ms": [
+          25680,
+          28470
+        ],
+        "target_ms": [
+          [
+            26000,
+            29000
+          ]
+        ],
+        "visibility": "partial",
+        "measures": 0,
+        "unknown": true,
+        "asr_ms": [
+          26820,
+          33020
+        ],
+        "candidates_ms": [
+          28875,
+          30875,
+          31875
+        ],
+        "selected_ms": null,
+        "nearest_ms": 30875,
+        "outcome": "abstain",
+        "spoken_measures": 0,
+        "text_measures": 0,
+        "candidate_error_ms": 0,
+        "nearest_error_ms": 1876,
+        "selected_error_ms": null
+      },
+      {
+        "reference": 1,
+        "prediction": null,
+        "speech_ms": [
+          29030,
+          32260
+        ],
+        "target_ms": [
+          [
+            29500,
+            32500
+          ]
+        ],
+        "visibility": "partial",
+        "measures": 0,
+        "unknown": true
+      },
+      {
+        "reference": 2,
+        "prediction": null,
+        "speech_ms": [
+          32590,
+          34310
+        ],
+        "target_ms": [
+          [
+            39250,
+            41250
+          ]
+        ],
+        "visibility": "partial",
+        "measures": 0,
+        "unknown": false
+      },
+      {
+        "reference": 3,
+        "prediction": null,
+        "speech_ms": [
+          35140,
+          38330
+        ],
+        "target_ms": [
+          [
+            41500,
+            44500
+          ]
+        ],
+        "visibility": "clear",
+        "measures": 0,
+        "unknown": false
+      },
+      {
+        "reference": 4,
+        "prediction": null,
+        "speech_ms": [
+          39020,
+          44460
+        ],
+        "target_ms": [
+          [
+            42000,
+            47500
+          ]
+        ],
+        "visibility": "clear",
+        "measures": 1,
+        "unknown": false
+      },
+      {
+        "reference": 5,
+        "prediction": null,
+        "speech_ms": [
+          44630,
+          47170
+        ],
+        "target_ms": [],
+        "visibility": "speech",
+        "measures": 0,
+        "unknown": false
+      },
+      {
+        "reference": 6,
+        "prediction": null,
+        "speech_ms": [
+          54690,
+          57220
+        ],
+        "target_ms": [],
+        "visibility": "none",
+        "measures": 0,
+        "unknown": false
+      },
+      {
+        "reference": 7,
+        "prediction": null,
+        "speech_ms": [
+          58110,
+          61630
+        ],
+        "target_ms": [
+          [
+            62000,
+            64750
+          ]
+        ],
+        "visibility": "partial",
+        "measures": 0,
+        "unknown": false
+      },
+      {
+        "reference": 8,
+        "prediction": 1,
+        "speech_ms": [
+          62180,
+          65270
+        ],
+        "target_ms": [
+          [
+            62000,
+            64750
+          ]
+        ],
+        "visibility": "partial",
+        "measures": 0,
+        "unknown": false,
+        "asr_ms": [
+          64740,
+          74140
+        ],
+        "candidates_ms": [
+          67750,
+          71000,
+          72500
+        ],
+        "selected_ms": 67750,
+        "nearest_ms": 71000,
+        "outcome": "visual",
+        "spoken_measures": 0,
+        "text_measures": 1,
+        "candidate_error_ms": 3001,
+        "nearest_error_ms": 6251,
+        "selected_error_ms": 3001
+      },
+      {
+        "reference": 9,
+        "prediction": null,
+        "speech_ms": [
+          70780,
+          73040
+        ],
+        "target_ms": [],
+        "visibility": "none",
+        "measures": 0,
+        "unknown": false
+      },
+      {
+        "reference": 10,
+        "prediction": 2,
+        "speech_ms": [
+          73050,
+          74660
+        ],
+        "target_ms": [
+          [
+            75500,
+            77500
+          ]
+        ],
+        "visibility": "partial",
+        "measures": 0,
+        "unknown": false,
+        "asr_ms": [
+          74140,
+          79420
+        ],
+        "candidates_ms": [
+          75875,
+          77625,
+          78500
+        ],
+        "selected_ms": 75875,
+        "nearest_ms": 77625,
+        "outcome": "visual",
+        "spoken_measures": 0,
+        "text_measures": 0,
+        "candidate_error_ms": 0,
+        "nearest_error_ms": 126,
+        "selected_error_ms": 0
+      },
+      {
+        "reference": 11,
+        "prediction": null,
+        "speech_ms": [
+          76940,
+          79300
+        ],
+        "target_ms": [
+          [
+            77000,
+            79500
+          ]
+        ],
+        "visibility": "partial",
+        "measures": 0,
+        "unknown": false
+      },
+      {
+        "reference": 12,
+        "prediction": null,
+        "speech_ms": [
+          79820,
+          82520
+        ],
+        "target_ms": [
+          [
+            79000,
+            83000
+          ]
+        ],
+        "visibility": "clear",
+        "measures": 0,
+        "unknown": false
+      },
+      {
+        "reference": 13,
+        "prediction": null,
+        "speech_ms": [
+          82560,
+          89060
+        ],
+        "target_ms": [],
+        "visibility": "speech",
+        "measures": 0,
+        "unknown": false
+      },
+      {
+        "reference": 14,
+        "prediction": null,
+        "speech_ms": [
+          89490,
+          96210
+        ],
+        "target_ms": [],
+        "visibility": "speech",
+        "measures": 0,
+        "unknown": false
+      },
+      {
+        "reference": 15,
+        "prediction": null,
+        "speech_ms": [
+          104210,
+          108720
+        ],
+        "target_ms": [],
+        "visibility": "speech",
+        "measures": 1,
+        "unknown": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+.venv/bin/python -m scripts.product.wide verify
+pasta 0 ok fresh 0 cached 2
+pasta 1 ok fresh 0 cached 4
+pasta 2 ok fresh 0 cached 5
+pasta 3 ok fresh 0 cached 6
+eggplant 0 ok fresh 0 cached 8
+eggplant 1 ok fresh 0 cached 10
+eggplant 2 ok fresh 0 cached 12
+eggplant 3 ok fresh 0 cached 14
+eggplant 4 ok fresh 0 cached 16
+eggplant 5 ok fresh 0 cached 18
+eggplant 6 ok fresh 0 cached 20
+eggplant 7 ok fresh 0 cached 22
+eggplant 8 ok fresh 0 cached 24
+noodles 0 ok fresh 0 cached 26
+noodles 1 ok fresh 0 cached 28
+noodles 2 ok fresh 0 cached 30
+noodles 3 ok fresh 0 cached 32
+nearest {'attempted': 17, 'matched_visible': 16, 'selected': 17, 'exact': 10, 'within_2s': 14, 'relevant': 10, 'displayed': 0, 'supported': 0, 'unsupported': 0, 'withheld_on_pick': 17, 'useful': 0, 'useful_exact': 0, 'abstained': 0, 'abstained_hidden': 0, 'abstained_no_relevant_candidate': 0, 'no_relevant_candidate': 3, 'selection_failure': 0}
+proposed {'attempted': 17, 'matched_visible': 16, 'selected': 15, 'exact': 12, 'within_2s': 14, 'relevant': 11, 'displayed': 15, 'supported': 8, 'unsupported': 7, 'withheld_on_pick': 0, 'useful': 7, 'useful_exact': 5, 'abstained': 2, 'abstained_hidden': 1, 'abstained_no_relevant_candidate': 1, 'no_relevant_candidate': 3, 'selection_failure': 0}
+checked {'attempted': 17, 'matched_visible': 16, 'selected': 15, 'exact': 12, 'within_2s': 14, 'relevant': 11, 'displayed': 10, 'supported': 7, 'unsupported': 3, 'withheld_on_pick': 5, 'useful': 7, 'useful_exact': 5, 'abstained': 2, 'abstained_hidden': 1, 'abstained_no_relevant_candidate': 1, 'no_relevant_candidate': 3, 'selection_failure': 0}

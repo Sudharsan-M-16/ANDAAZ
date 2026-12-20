@@ -1,0 +1,20 @@
+Original output SHA-256 4dc0c010e20b7d8dad5ceb629cfe09368a50d5949d4f9221b6ac6776bfaaba66
+Local paths redacted in this copy.
+.venv/bin/pytest -q tests/test_statements.py tests/test_v1.py tests/test_dictation.py
+
+==================================== ERRORS ====================================
+__________________ ERROR collecting tests/test_statements.py ___________________
+ImportError while importing test module '[checkout]/tests/test_statements.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+../../.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_statements.py:8: in <module>
+    from andaaz.statements import derive
+E   ModuleNotFoundError: No module named 'andaaz.statements'
+=========================== short test summary info ============================
+ERROR tests/test_statements.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.34s
+make: *** [Makefile:10: statements-test] Error 2

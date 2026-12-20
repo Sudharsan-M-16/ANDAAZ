@@ -1,0 +1,7 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 4m .venv/bin/python tests/owner_viewer.py
+320 px · 3 complete measurement lines, including an uncued line · keyboard playback and filter reset
+320 px · original, confirmed test edit and withdrawal · no serious or critical axe findings on confirmation
+1366 px · 3 complete measurement lines, including an uncued line · keyboard playback and filter reset
+1366 px · original, confirmed test edit and withdrawal · no serious or critical axe findings on confirmation
+Damaged review blocked · no HTTP requests in workflow
+Test-only journal. Missing review refused. Plain export and source unchanged.

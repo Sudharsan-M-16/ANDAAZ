@@ -1,0 +1,9 @@
+.venv/bin/python -m scripts.product.inventory score
+Execution {'4b': {'turns': 20, 'failures': 0, 'ms': 24408, 'median_ms': 763.5, 'available_input_tokens': 26780, 'available_output_tokens': 281}, '8b': {'turns': 20, 'failures': 0, 'ms': 49257, 'median_ms': 1723.5, 'available_input_tokens': 26780, 'available_output_tokens': 434}}
+4b-4b supported 5 / 6 useful_exact 4 lost 2 followup False
+4b-8b supported 7 / 11 useful_exact 6 lost 0 followup False
+4b-intersection supported 5 / 6 useful_exact 4 lost 2 followup False
+8b-4b supported 5 / 5 useful_exact 4 lost 4 followup False
+8b-8b supported 8 / 11 useful_exact 6 lost 1 followup False
+8b-intersection supported 5 / 5 useful_exact 4 lost 4 followup False
+7508ef22c16faea721b8f98b5b5cfe457eca13ed511824008c04e7c0ca1cffcf

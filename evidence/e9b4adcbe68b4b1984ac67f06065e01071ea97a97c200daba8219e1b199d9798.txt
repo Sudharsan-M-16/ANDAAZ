@@ -1,0 +1,33 @@
+Original output SHA-256 76bb6d267e8dfb1ee78163eb7020a9fb69d3edcceb6d0a4172169f83f09b99e7
+Local paths redacted in this copy.
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 5m .venv/bin/python -m scripts.product.draft_smoke check
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+ASR 9 lines 150 clocks 11 mentions
+DRAFT 9 lines 145 clocks 10 mentions
+Source 4c1dd7f9563fcea85c3e5d7f05339ef39b3a8880003965a0edadc2391f468e09 proxy e6a9dc594d24ced5fc8ac54264048d0a7cb1158d150e8783854182b2c7c5b6ed audio 09c091631459e3bf9bd4a4e11b6435186f41e0022ecf6b8aa2eb21b8f34d5eff
+Request 86c83d00b52eddbcd1466768e7b5d21bd9f21734a5e385c0683172d6b3b81629 config e2f9d70f9b08e7186e8d562871836e44c8f6bde1a7420178445fb449415ae2c6 receipt 6260b327c0c22ccd8551d4e0f4652eafca746e29d411e3f241c50a1b2af8b9ef RSS KiB 55096
+Replayed receipt and repeated archive 55cf13b3019fa2d1ea98aace5c6743a19a0779887aac00f6549c245c7f03fbae
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.waitFor: Timeout 9000ms exceeded.
+Call log:
+[2m  - waiting for locator('.questions .answer blockquote').last() to be visible[22m
+
+    at [checkout]/scripts/draft-check.mjs:33:62 {
+  name: 'TimeoutError'
+}
+
+Node.js v24.24.0
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "[checkout]/scripts/product/draft_smoke.py", line 87, in <module>
+    smoke(sys.argv[1])
+  File "[checkout]/scripts/product/draft_smoke.py", line 82, in smoke
+    subprocess.run(["node", "scripts/draft-check.mjs", str(file)], timeout=55, check=True)
+  File "[python]/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node', 'scripts/draft-check.mjs', '[local-file]']' returned non-zero exit status 1.
+make: *** [Makefile:119: draft-check] Error 1

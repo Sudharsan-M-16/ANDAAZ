@@ -1,0 +1,9 @@
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false timeout 15m .venv/bin/python -B -u -m scripts.product.ctc_assets acquire
+sulabhkatiyar/indicconformer-120m-onnx 16f1697d0631c9bb88e371fca24577efe0aa8617 public CC BY 4.0, registry scan completed without flags
+Fetching verified source sulabhkatiyar/indicconformer-120m-onnx/resolve/16f1697d0631c9bb88e371fca24577efe0aa8617/hi/model.onnx
+Fetching verified source sulabhkatiyar/indicconformer-120m-onnx/resolve/16f1697d0631c9bb88e371fca24577efe0aa8617/ta/model.onnx
+Fetching verified source sulabhkatiyar/indicconformer-120m-onnx/resolve/16f1697d0631c9bb88e371fca24577efe0aa8617/hi/vocab.json
+fb362cae38fd183546d92a614bab2dcb6098702d53efb8e2f6fe850cda43e0d1 hi/model.onnx
+5770cfa60b7c528cb51c1c863e07ee2e3f47d66005ffb587399caea3f6338cad ta/model.onnx
+69fb197067f139f7961e70fed986274f366c7d1c26f777aada635f6237b75d43 hi/vocab.json
+69fb197067f139f7961e70fed986274f366c7d1c26f777aada635f6237b75d43 ta/vocab.json

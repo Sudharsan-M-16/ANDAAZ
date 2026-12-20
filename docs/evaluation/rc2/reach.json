@@ -1,0 +1,478 @@
+{
+  "partition": "post hoc, provisional-ai development",
+  "visible": {
+    "rc1": {
+      "exact": 7,
+      "undetected": 20,
+      "wrong_selection": 2,
+      "abstain": 1,
+      "no_decoded_frame": 1
+    },
+    "trial": {
+      "exact": 10,
+      "undetected": 15,
+      "abstain": 2,
+      "wrong_selection": 2,
+      "outside_speech": 1,
+      "no_decoded_frame": 1
+    }
+  },
+  "fixed_position_controls": {
+    "rc1": {
+      "picks": 11,
+      "matched_visible": 11,
+      "A_exact": 9,
+      "A_within_2s": 10,
+      "B_exact": 5,
+      "B_within_2s": 10,
+      "C_exact": 4,
+      "C_within_2s": 9
+    },
+    "trial": {
+      "picks": 17,
+      "matched_visible": 16,
+      "A_exact": 11,
+      "A_within_2s": 13,
+      "B_exact": 8,
+      "B_within_2s": 15,
+      "C_exact": 8,
+      "C_within_2s": 14
+    }
+  },
+  "cases": [
+    {
+      "system": "rc1",
+      "clip": "pasta",
+      "reference": 0,
+      "prediction": 0,
+      "stage": "exact"
+    },
+    {
+      "system": "rc1",
+      "clip": "pasta",
+      "reference": 2,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "rc1",
+      "clip": "pasta",
+      "reference": 3,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "rc1",
+      "clip": "pasta",
+      "reference": 5,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "rc1",
+      "clip": "pasta",
+      "reference": 6,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "rc1",
+      "clip": "pasta",
+      "reference": 7,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "rc1",
+      "clip": "pasta",
+      "reference": 9,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "trial",
+      "clip": "pasta",
+      "reference": 0,
+      "prediction": 0,
+      "stage": "exact"
+    },
+    {
+      "system": "trial",
+      "clip": "pasta",
+      "reference": 2,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "trial",
+      "clip": "pasta",
+      "reference": 3,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "trial",
+      "clip": "pasta",
+      "reference": 5,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "trial",
+      "clip": "pasta",
+      "reference": 6,
+      "prediction": 1,
+      "stage": "exact"
+    },
+    {
+      "system": "trial",
+      "clip": "pasta",
+      "reference": 7,
+      "prediction": 2,
+      "stage": "abstain"
+    },
+    {
+      "system": "trial",
+      "clip": "pasta",
+      "reference": 9,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "rc1",
+      "clip": "eggplant",
+      "reference": 0,
+      "prediction": 0,
+      "stage": "exact"
+    },
+    {
+      "system": "rc1",
+      "clip": "eggplant",
+      "reference": 1,
+      "prediction": 1,
+      "stage": "wrong_selection"
+    },
+    {
+      "system": "rc1",
+      "clip": "eggplant",
+      "reference": 2,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "rc1",
+      "clip": "eggplant",
+      "reference": 3,
+      "prediction": 2,
+      "stage": "exact"
+    },
+    {
+      "system": "rc1",
+      "clip": "eggplant",
+      "reference": 4,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "rc1",
+      "clip": "eggplant",
+      "reference": 5,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "rc1",
+      "clip": "eggplant",
+      "reference": 6,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "rc1",
+      "clip": "eggplant",
+      "reference": 7,
+      "prediction": 3,
+      "stage": "exact"
+    },
+    {
+      "system": "rc1",
+      "clip": "eggplant",
+      "reference": 8,
+      "prediction": 4,
+      "stage": "exact"
+    },
+    {
+      "system": "rc1",
+      "clip": "eggplant",
+      "reference": 9,
+      "prediction": 5,
+      "stage": "exact"
+    },
+    {
+      "system": "rc1",
+      "clip": "eggplant",
+      "reference": 10,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "rc1",
+      "clip": "eggplant",
+      "reference": 12,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "rc1",
+      "clip": "eggplant",
+      "reference": 13,
+      "prediction": 6,
+      "stage": "wrong_selection"
+    },
+    {
+      "system": "rc1",
+      "clip": "eggplant",
+      "reference": 14,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "trial",
+      "clip": "eggplant",
+      "reference": 0,
+      "prediction": 0,
+      "stage": "exact"
+    },
+    {
+      "system": "trial",
+      "clip": "eggplant",
+      "reference": 1,
+      "prediction": 1,
+      "stage": "wrong_selection"
+    },
+    {
+      "system": "trial",
+      "clip": "eggplant",
+      "reference": 2,
+      "prediction": 2,
+      "stage": "exact"
+    },
+    {
+      "system": "trial",
+      "clip": "eggplant",
+      "reference": 3,
+      "prediction": 3,
+      "stage": "exact"
+    },
+    {
+      "system": "trial",
+      "clip": "eggplant",
+      "reference": 4,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "trial",
+      "clip": "eggplant",
+      "reference": 5,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "trial",
+      "clip": "eggplant",
+      "reference": 6,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "trial",
+      "clip": "eggplant",
+      "reference": 7,
+      "prediction": 4,
+      "stage": "exact"
+    },
+    {
+      "system": "trial",
+      "clip": "eggplant",
+      "reference": 8,
+      "prediction": 5,
+      "stage": "exact"
+    },
+    {
+      "system": "trial",
+      "clip": "eggplant",
+      "reference": 9,
+      "prediction": 6,
+      "stage": "exact"
+    },
+    {
+      "system": "trial",
+      "clip": "eggplant",
+      "reference": 10,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "trial",
+      "clip": "eggplant",
+      "reference": 12,
+      "prediction": 7,
+      "stage": "exact"
+    },
+    {
+      "system": "trial",
+      "clip": "eggplant",
+      "reference": 13,
+      "prediction": 8,
+      "stage": "wrong_selection"
+    },
+    {
+      "system": "trial",
+      "clip": "eggplant",
+      "reference": 14,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "rc1",
+      "clip": "noodles",
+      "reference": 0,
+      "prediction": 0,
+      "stage": "abstain"
+    },
+    {
+      "system": "rc1",
+      "clip": "noodles",
+      "reference": 1,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "rc1",
+      "clip": "noodles",
+      "reference": 2,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "rc1",
+      "clip": "noodles",
+      "reference": 3,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "rc1",
+      "clip": "noodles",
+      "reference": 4,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "rc1",
+      "clip": "noodles",
+      "reference": 7,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "rc1",
+      "clip": "noodles",
+      "reference": 8,
+      "prediction": 1,
+      "stage": "no_decoded_frame"
+    },
+    {
+      "system": "rc1",
+      "clip": "noodles",
+      "reference": 10,
+      "prediction": 2,
+      "stage": "exact"
+    },
+    {
+      "system": "rc1",
+      "clip": "noodles",
+      "reference": 11,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "rc1",
+      "clip": "noodles",
+      "reference": 12,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "trial",
+      "clip": "noodles",
+      "reference": 0,
+      "prediction": 0,
+      "stage": "abstain"
+    },
+    {
+      "system": "trial",
+      "clip": "noodles",
+      "reference": 1,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "trial",
+      "clip": "noodles",
+      "reference": 2,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "trial",
+      "clip": "noodles",
+      "reference": 3,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "trial",
+      "clip": "noodles",
+      "reference": 4,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "trial",
+      "clip": "noodles",
+      "reference": 7,
+      "prediction": 1,
+      "stage": "outside_speech"
+    },
+    {
+      "system": "trial",
+      "clip": "noodles",
+      "reference": 8,
+      "prediction": 2,
+      "stage": "no_decoded_frame"
+    },
+    {
+      "system": "trial",
+      "clip": "noodles",
+      "reference": 10,
+      "prediction": 3,
+      "stage": "exact"
+    },
+    {
+      "system": "trial",
+      "clip": "noodles",
+      "reference": 11,
+      "prediction": null,
+      "stage": "undetected"
+    },
+    {
+      "system": "trial",
+      "clip": "noodles",
+      "reference": 12,
+      "prediction": null,
+      "stage": "undetected"
+    }
+  ]
+}

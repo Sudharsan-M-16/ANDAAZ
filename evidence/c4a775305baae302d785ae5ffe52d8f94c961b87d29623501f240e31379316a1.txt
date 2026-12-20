@@ -1,0 +1,12 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 50m .venv/bin/python -m scripts.product.transfer run large-v3
+large-v3 hi_in 8 fresh 8 cached 0
+large-v3 hi_in 16 fresh 16 cached 0
+large-v3 hi_in 24 fresh 24 cached 0
+large-v3 hi_in 32 fresh 32 cached 0
+large-v3 hi_in {'word_edits': 207, 'words': 746, 'codepoint_edits': 429, 'codepoints': 3053, 'exact': 0, 'empty': 0, 'elapsed_ms': 470890, 'duration_ms': 372720, 'errors': 0, 'cases': 32, 'wer95': [0.219638, 0.351351]}
+large-v3 en_us 8 fresh 40 cached 0
+large-v3 en_us 16 fresh 48 cached 0
+large-v3 en_us 24 fresh 56 cached 0
+large-v3 en_us 32 fresh 64 cached 0
+large-v3 en_us {'word_edits': 23, 'words': 733, 'codepoint_edits': 66, 'codepoints': 3554, 'exact': 19, 'empty': 0, 'elapsed_ms': 198642, 'duration_ms': 300940, 'errors': 0, 'cases': 32, 'wer95': [0.01752, 0.046605]}
+report 608f16cf353c9d97699b5cc56be187d90b5641277b3490c2908ecb328fdb3103

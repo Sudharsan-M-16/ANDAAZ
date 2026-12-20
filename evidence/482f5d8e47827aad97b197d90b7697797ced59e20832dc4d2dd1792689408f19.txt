@@ -1,0 +1,6 @@
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false timeout 5m prlimit --as=6442450944 --cpu=880 --core=0 -- .venv/bin/python -B -u -m scripts.product.dual_trial freeze
+pasta 11 eligible 65 distinct pictures
+eggplant 15 eligible 83 distinct pictures
+noodles 17 eligible 98 distinct pictures
+replay digest 9a66678cf7134787dc01d360b0d3d5c0a3c81469e50c7d371707921daf14b4a3
+Frozen 43 operations and 246 distinct views. No model calls.

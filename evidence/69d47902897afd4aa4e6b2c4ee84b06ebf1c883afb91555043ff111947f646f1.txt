@@ -1,0 +1,12 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 timeout 5m .venv/bin/python -B -m scripts.product.indic_check check
+ta 32 matched controls 249 / 489
+hi 32 matched controls 207 / 746
+locked 7f83fe0a7daccf2c3d11901d1192d4598539e89d7c2deeb7d74663c8146ed17f
+ta 3/3 source regions 3 lines 0 cues, no measurements 3862ee6d5dfb227513615b6a446bccb259b0d29dbb7060054200c9a83d381a26
+ta 360 px 3 line seeks · unreviewed draft · measurement refused · no external requests
+ta 1280 px 3 line seeks · unreviewed draft · measurement refused · no external requests
+Offline replay 253f6c4a772f74c85062f48e19c15d87b65f74d20b266ccf589981972c80afd4
+hi 3/3 source regions 3 lines 0 cues, no measurements b6665cc35c3e7414193c85a2c6f50de08007d767f6614099e24c36524918c837
+hi 360 px 3 line seeks · unreviewed draft · measurement refused · no external requests
+hi 1280 px 3 line seeks · unreviewed draft · measurement refused · no external requests
+Offline replay 1f5fda23f80758152ce79cac8d22c2af40de09b39cb1201f7ef978f90b48380b

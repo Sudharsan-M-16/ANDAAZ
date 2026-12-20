@@ -1,0 +1,9 @@
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false timeout 8m prlimit --as=4294967296 --cpu=470 --core=0 -- .venv/bin/python -B -u -m scripts.product.presence_trial replay
+yamnet.onnx 16093603 1510041dce24a2e9e84ec546807ac408ae496da6d1ed41bc3ccba649623f8e19
+yamnet_class_map.csv 14096 cdf24d193e196d9e95912a2667051ae203e92a2ba09449218ccb40ef787c6df2
+92 unchanged local recordings and receipts, zero model calls
+verified all prior controls and 92 exclusion sets
+fixed presence {'tp': 58, 'fp': 32, 'fn': 52, 'precision': 0.644444, 'recall': 0.527273, 'f1': 0.58} intervals {'tp': 33, 'fp': 75, 'fn': 111, 'precision': 0.305556, 'recall': 0.229167, 'f1': 0.261905} absent alarms 25 lost 9 follow False eligible False
+primary presence {'tp': 74, 'fp': 86, 'fn': 36, 'precision': 0.4625, 'recall': 0.672727, 'f1': 0.548148} intervals {'tp': 37, 'fp': 111, 'fn': 107, 'precision': 0.25, 'recall': 0.256944, 'f1': 0.253425} absent alarms 45 lost 5 follow False eligible False
+replay digest 505b7379b7b5d6dda0e7fa107f4bb1ea0d4de37b6c8fe2e33d41a20005d32668
+wall ms 6790

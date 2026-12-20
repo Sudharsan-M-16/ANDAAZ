@@ -1,0 +1,6 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 4m .venv/bin/python -m scripts.product.grid
+pasta old/new/all pairs, unique images 57 109 166 166
+eggplant old/new/all pairs, unique images 153 167 320 320
+noodles old/new/all pairs, unique images 99 145 244 194
+replay digest 839137a8224cbc6c0a3ebe37c633d4080e23159b1a31845bd282624412a722c2
+wall / worker CPU / child CPU seconds 8.964 0.807 12.589 peak KiB 165992 165992 inventory 839137a8224cbc6c0a3ebe37c633d4080e23159b1a31845bd282624412a722c2

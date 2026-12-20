@@ -1,0 +1,11 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 3m .venv/bin/python -u -m scripts.product.link_score
+pasta small within gains [4] regressions {}
+pasta small both gains [4] regressions {}
+pasta large-v3 within gains [4] regressions {}
+pasta large-v3 both gains [4] regressions {}
+noodles large-v3 within gains [3] regressions {}
+noodles large-v3 across gains [6, 9, 13] regressions {}
+noodles large-v3 both gains [3, 6, 9, 13] regressions {}
+Control replays 9 new model calls 0 recovered across variants {'within': 3, 'across': 3, 'both': 6} eligible ['within', 'across', 'both']
+replay digest b1ac622206f315a8e15e7d098ce433e6ae0a811cb9d001f9b5cdad55f27d5a90
+Wall and worker and child CPU seconds 9.411 4.51 8.813 peak KiB 82280 79528

@@ -1,0 +1,20 @@
+Original output SHA-256 d8c15587e064faa0553da44b8ea358c7e65e29f2d15c8cad67a368e7ac9df5e7
+Local paths redacted in this copy.
+.venv/bin/pytest -q tests/test_inspection.py tests/test_selection.py tests/test_vector_runtime.py tests/test_dictation.py tests/test_listening.py tests/test_editions.py tests/test_library.py tests/test_links.py tests/test_observations.py
+........................................................................ [ 50%]
+........................................................................ [100%]
+144 passed in 2.02s
+cd frontend && npm test -- src/books/editHistory.test.tsx
+
+> andaaz-ui@0.1.0 test
+> vitest run src/books/editHistory.test.tsx
+
+
+ RUN  v4.1.12 [checkout]/frontend
+
+
+ Test Files  1 passed (1)
+      Tests  6 passed (6)
+   Start at  12:22:18
+   Duration  134ms (transform 41ms, setup 0ms, import 51ms, tests 3ms, environment 0ms)
+

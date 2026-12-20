@@ -1,0 +1,46 @@
+timeout 150s node scripts/product/navigation.mjs
+marker 1 line 1 requested_ms 740 observed_seek_ms 740 end_minus_one_ms 5319
+presented_in_window 110 first_ms 750 last_ms 5292 before 1 after 1 early_pts_ms 32 late_pts_ms 13
+marker 2 line 2 requested_ms 5960 observed_seek_ms 5960 end_minus_one_ms 11399
+presented_in_window 130 first_ms 6000 last_ms 11375 before 1 after 1 early_pts_ms 2 late_pts_ms 17
+marker 3 line 2 requested_ms 7640 observed_seek_ms 7640 end_minus_one_ms 11399
+presented_in_window 90 first_ms 7667 last_ms 11375 before 1 after 1 early_pts_ms 15 late_pts_ms 17
+marker 4 line 2 requested_ms 9740 observed_seek_ms 9740 end_minus_one_ms 11399
+presented_in_window 40 first_ms 9750 last_ms 11375 before 0 after 1 early_pts_ms 0 late_pts_ms 17
+marker 5 line 3 requested_ms 14940 observed_seek_ms 14940 end_minus_one_ms 15859
+presented_in_window 22 first_ms 14958 last_ms 15833 before 1 after 0 early_pts_ms 23 late_pts_ms 0
+marker 6 line 4 requested_ms 17500 observed_seek_ms 17500 end_minus_one_ms 23359
+presented_in_window 141 first_ms 17500 last_ms 23333 before 0 after 1 early_pts_ms 0 late_pts_ms 15
+marker 7 line 4 requested_ms 18860 observed_seek_ms 18860 end_minus_one_ms 23359
+presented_in_window 108 first_ms 18875 last_ms 23333 before 1 after 1 early_pts_ms 27 late_pts_ms 15
+marker 8 line 4 requested_ms 20160 observed_seek_ms 20160 end_minus_one_ms 23359
+presented_in_window 77 first_ms 20167 last_ms 23333 before 1 after 0 early_pts_ms 35 late_pts_ms 0
+marker 9 line 6 requested_ms 29140 observed_seek_ms 29140 end_minus_one_ms 37659
+presented_in_window 204 first_ms 29167 last_ms 37625 before 1 after 1 early_pts_ms 15 late_pts_ms 7
+marker 10 line 6 requested_ms 34980 observed_seek_ms 34980 end_minus_one_ms 37659
+presented_in_window 64 first_ms 35000 last_ms 37625 before 1 after 1 early_pts_ms 22 late_pts_ms 7
+marker 11 line 7 requested_ms 41500 observed_seek_ms 41500 end_minus_one_ms 44119
+presented_in_window 63 first_ms 41500 last_ms 44083 before 0 after 1 early_pts_ms 0 late_pts_ms 5
+marker 12 line 9 requested_ms 53860 observed_seek_ms 53860 end_minus_one_ms 58779
+presented_in_window 118 first_ms 53875 last_ms 58750 before 0 after 0 early_pts_ms 0 late_pts_ms 0
+Verified all 12 word shortcuts on the 59.125 s private export. Keyboard, 1x, 360 px, no HTTP requests.
+timeout 150s node scripts/product/navigation.mjs --lines
+row 1 line 1 requested_ms 0 observed_seek_ms 0 end_minus_one_ms 5319
+presented_in_window 128 first_ms 0 last_ms 5292 before 0 after 1 early_pts_ms 0 late_pts_ms 13
+row 2 line 2 requested_ms 5320 observed_seek_ms 5320 end_minus_one_ms 11399
+presented_in_window 146 first_ms 5333 last_ms 11375 before 0 after 0 early_pts_ms 0 late_pts_ms 0
+row 3 line 3 requested_ms 11860 observed_seek_ms 11860 end_minus_one_ms 15859
+presented_in_window 96 first_ms 11875 last_ms 15833 before 1 after 1 early_pts_ms 27 late_pts_ms 15
+row 4 line 4 requested_ms 16880 observed_seek_ms 16880 end_minus_one_ms 23359
+presented_in_window 155 first_ms 16917 last_ms 23333 before 1 after 0 early_pts_ms 5 late_pts_ms 0
+row 5 line 5 requested_ms 23980 observed_seek_ms 23980 end_minus_one_ms 27479
+presented_in_window 84 first_ms 24000 last_ms 27458 before 0 after 0 early_pts_ms 0 late_pts_ms 0
+row 6 line 6 requested_ms 29140 observed_seek_ms 29140 end_minus_one_ms 37659
+presented_in_window 204 first_ms 29167 last_ms 37625 before 1 after 1 early_pts_ms 15 late_pts_ms 7
+row 7 line 7 requested_ms 38080 observed_seek_ms 38080 end_minus_one_ms 44119
+presented_in_window 144 first_ms 38083 last_ms 44083 before 1 after 0 early_pts_ms 38 late_pts_ms 0
+row 8 line 8 requested_ms 47820 observed_seek_ms 47820 end_minus_one_ms 51139
+presented_in_window 80 first_ms 47833 last_ms 51125 before 0 after 0 early_pts_ms 0 late_pts_ms 0
+row 9 line 9 requested_ms 52000 observed_seek_ms 52000 end_minus_one_ms 58779
+presented_in_window 163 first_ms 52000 last_ms 58750 before 0 after 1 early_pts_ms 0 late_pts_ms 12
+Verified all 9 transcript lines on the 59.125 s private export. Keyboard, 1x, 360 px, no HTTP requests.

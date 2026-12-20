@@ -1,0 +1,14 @@
+test "$(git rev-parse 'winter-hacks-2026-rc1^{tag}')" = 7a49d091026db253177b08ebed5cc5d345441efc
+test "$(git rev-parse 'winter-hacks-2026-rc1^{commit}')" = 2534408bcac706f5cac11abee1b6c70fe765fca6
+git merge-base --is-ancestor e573f43c08611d3489d14953a1501ded4e131055 HEAD
+git diff --quiet e573f43c08611d3489d14953a1501ded4e131055 -- frontend/public data evals schemas docs/submission docs/release docs/evaluation scripts/film scripts/rc2 tests/test_rc2.py uv.lock pyproject.toml ':(exclude)docs/evaluation/product/**'
+git diff --quiet --no-renames --diff-filter=DMRTUXB winter-hacks-2026-rc1 -- evidence
+cd artifacts/submission && printf '%s\n' \
+   '743ca008053af17850104e35dcc67a9668dfab7cec20d5fd3b6a8be127a01877  ANDAAZ-Winter-Hacks-2534408bcac7.zip' \
+   '94873928ee868ee8b55ccd196639a4adf771b0d6bead89de22c667e612c2b670  ANDAAZ.mp4' \
+   'b7e0edbce797d2c61b551158ce2c10b03499c5843b99c5b8909d9d01230675a7  ANDAAZ.en.srt' \
+   '05888c81240379dec711c93e7560af091cc3ed132b41b6cdac30fefe27e55107  thumbnail.jpg' | sha256sum --check
+ANDAAZ-Winter-Hacks-2534408bcac7.zip: OK
+ANDAAZ.mp4: OK
+ANDAAZ.en.srt: OK
+thumbnail.jpg: OK

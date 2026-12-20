@@ -1,0 +1,11 @@
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false timeout 5m prlimit --as=6442450944 --cpu=880 --core=0 -- .venv/bin/python -B -u -m scripts.product.dual_trial run
+pasta 11 eligible 65 distinct pictures
+eggplant 15 eligible 83 distinct pictures
+noodles 17 eligible 98 distinct pictures
+text new/hits/inference µs 80 0 2451855
+pasta 11 operations 65 views. Wall s 2.316
+eggplant 15 operations 83 views. Wall s 2.681
+noodles 17 operations 98 views. Wall s 3.242
+image new/hits/inference µs 246 0 8065658
+replay digest 6d063f61f481efc5e09bb6282819311c6439f293d13dc1e68aa315cc9c500dda
+worker wall / CPU / completed child CPU s 15.203 40.022 6.88 peak worker KiB 1224004 peak child KiB 149852

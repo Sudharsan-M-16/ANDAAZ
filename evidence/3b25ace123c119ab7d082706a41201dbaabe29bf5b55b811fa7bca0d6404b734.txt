@@ -1,0 +1,19 @@
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false timeout 30m .venv/bin/python -B -u -m scripts.product.soundbank metadata
+Turpault and Serizel · DESED_synthetic v4.0 · CC BY 4.0 · Zenodo 6026841
+381 candidate training mixtures
+verified 25
+verified 50
+verified 75
+verified 100
+verified 125
+verified 150
+verified 175
+verified 200
+verified 225
+verified 250
+verified 275
+verified 300
+verified 325
+verified 350
+verified 375
+verified all 381 source records. No inference.

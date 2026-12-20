@@ -1,4 +1,5 @@
 const paths = {
+  search: 'M16 16 21 21M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0',
   source: 'M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14',
   cue: 'M3 5h3v3H3zM10 6.5h11M3 11h3v3H3zM10 12.5h11M3 17h3v3H3zM10 18.5h11',
   transcript: 'M3 5h18M3 10h14M3 15h18M3 20h10',

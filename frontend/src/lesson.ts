@@ -84,6 +84,14 @@ export function earlierFrame(moment: Moment) {
       previous.source_sha256 === target.source_sha256) return previous;
 }
 
+export function inspectionPairs(moment: Moment) {
+  const source = moment.candidates[0]?.source_sha256;
+  return moment.candidates.flatMap((a, i) => moment.candidates.slice(i + 1)
+    .filter(b => a.at_ms < b.at_ms && a.sha256 !== b.sha256 &&
+      a.source_sha256 === source && b.source_sha256 === source)
+    .map(b => [a, b] as const));
+}
+
 export type Folder = keyof typeof checksums;
 export function folderOf(lesson: Lesson): Folder {
   return lesson.source.role === 'evaluation' ? 'held-out' : 'lesson';
@@ -106,7 +114,7 @@ function integrity(digest: string) {
 export class MissingLesson extends Error {}
 
 export async function openLesson(folder: Folder, signal: AbortSignal) {
-  const response = await fetch('/' + folder + '/result.json', { signal, cache: 'no-store', redirect: 'error' });
+  const response = await fetch('./' + folder + '/result.json', { signal, cache: 'no-store', redirect: 'error' });
   if (response.status === 404 || response.headers.get('Content-Type')?.includes('text/html')) throw new MissingLesson();
   check(response.ok);
   const bytes = await response.arrayBuffer();
@@ -123,7 +131,7 @@ export async function openLesson(folder: Folder, signal: AbortSignal) {
 export async function verifyMedia(lesson: Lesson, signal: AbortSignal): Promise<Playback> {
   const folder = folderOf(lesson);
   async function checked(path: string, digest: string) {
-    const response = await fetch('/' + folder + '/' + path, {
+    const response = await fetch('./' + folder + '/' + path, {
       integrity: integrity(digest),
       cache: 'no-store', redirect: 'error', signal,
     });

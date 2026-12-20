@@ -1,4 +1,4 @@
-"""Private, revision-checked owner annotations. Never changes the evidence or the player."""
+"""Private owner annotations. Never change the archived evidence or public lessons."""
 
 import fcntl
 import hashlib
@@ -16,6 +16,7 @@ from pydantic import Field, field_validator
 from andaaz.contracts import Digest, Record, Spoken
 from andaaz.evidence import MAX_CUES, Result
 from andaaz.local import LocalLesson
+from andaaz.session import private_directory
 
 Note = Annotated[
     str,
@@ -64,6 +65,22 @@ class Entry(Change):
     checksum: Digest
 
 
+class Decision(Record):
+    cue: int = Field(ge=1, le=MAX_CUES)
+    utterance_index: int = Field(ge=0, lt=200)
+    revision: int = Field(ge=1, le=1000)
+    checksum: Digest
+    amount: Measurement | None
+
+
+class ReviewSnapshot(Record):
+    version: Literal["owner-view-v1"] = "owner-view-v1"
+    result_sha256: Digest
+    source_sha256: Digest
+    revision: int = Field(ge=1, le=1000)
+    decisions: tuple[Decision, ...] = Field(min_length=1, max_length=MAX_CUES)
+
+
 def _hash(record: Record) -> str:
     return hashlib.sha256(record.model_dump_json().encode()).hexdigest()
 
@@ -78,10 +95,9 @@ class Journal:
 
     @contextmanager
     def _stream(self, *, write: bool) -> Generator[BinaryIO]:
-        if write:
-            self.path.parent.mkdir(parents=True, mode=0o700, exist_ok=True)
         flags = os.O_RDWR | os.O_CREAT | os.O_APPEND if write else os.O_RDONLY
-        fd = os.open(self.path, flags | os.O_NOFOLLOW | os.O_NONBLOCK, 0o600)
+        with private_directory(self.path.parent, create=write) as home:
+            fd = os.open(self.path.name, flags | os.O_NOFOLLOW | os.O_NONBLOCK, 0o600, dir_fd=home)
         with os.fdopen(fd, "a+b" if write else "rb") as file:
             details = os.fstat(fd)
             if (
@@ -138,6 +154,8 @@ class Journal:
                 raise ValueError("journal integrity check failed")
             seen.add(item.edit.request_id)
             entries.append(item)
+        if os.fstat(file.fileno()).st_mode & 0o077:
+            raise ValueError("expected owner-only file permissions")
         return entries
 
     def history(self) -> tuple[Entry, ...]:
@@ -147,12 +165,34 @@ class Journal:
         except FileNotFoundError:
             return ()
 
+    def snapshot(self) -> ReviewSnapshot:
+        """Export only the last checked decision per cue, bound to a private result."""
+        if not isinstance(self.result, LocalLesson):
+            raise ValueError("private lessons only")
+        entries = self.history()
+        if not entries:
+            raise ValueError("no owner decisions")
+        active = {e.edit.cue: e for e in entries}
+        return ReviewSnapshot(
+            source_sha256=self.result.source.sha256,
+            result_sha256=self.identity,
+            revision=len(entries),
+            decisions=tuple(
+                Decision(
+                    cue=cue,
+                    utterance_index=e.utterance_index,
+                    revision=e.revision,
+                    checksum=e.checksum,
+                    amount=e.edit.amount,
+                )
+                for cue, e in sorted(active.items())
+            ),
+        )
+
     def apply(self, edit: Edit) -> Entry:
         edit = Edit.model_validate_json(edit.model_dump_json())
         with self._stream(write=True) as file:
             entries = self._read(file)
-            if os.fstat(file.fileno()).st_mode & 0o077:
-                raise ValueError("expected owner-only file permissions")
             for entry in entries:
                 if entry.edit.request_id == edit.request_id:
                     if edit != entry.edit:
@@ -184,6 +224,6 @@ class Journal:
                     else "Left unknown"
                 )
                 lines.append(
-                    f"  r{entry.revision} · {label} · {edit.reviewer} · {entry.created_at} · {edit.reason} · {edit.request_id}"
+                    f"  r{entry.revision} · record {entry.checksum[:12]} · {label} · {edit.reviewer} · {entry.created_at} · {edit.reason} · {edit.request_id}"
                 )
         return "\n".join(lines)

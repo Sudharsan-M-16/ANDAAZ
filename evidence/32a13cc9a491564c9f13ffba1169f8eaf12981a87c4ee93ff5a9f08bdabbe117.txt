@@ -1,0 +1,24 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 bash scripts/product/profile.sh ordering
+pasta 0 ok fresh
+pasta 1 ok fresh
+pasta 2 ok fresh
+pasta 3 ok fresh
+eggplant 0 ok fresh
+eggplant 1 ok fresh
+eggplant 2 ok fresh
+eggplant 3 ok fresh
+eggplant 4 ok fresh
+eggplant 5 ok fresh
+eggplant 6 ok fresh
+eggplant 7 ok fresh
+eggplant 8 ok fresh
+noodles 0 ok fresh
+noodles 1 ok fresh
+noodles 2 ok fresh
+noodles 3 ok fresh
+fresh 17 cached 0 wall_ms 43078 python_max_rss_kib 93420
+rotated {'attempted': 17, 'matched_visible': 16, 'selected': 14, 'exact': 10, 'within_2s': 13, 'relevant': 11, 'displayed': 11, 'supported': 7, 'unsupported': 4, 'withheld_on_pick': 3, 'useful': 7, 'useful_exact': 6, 'abstained': 3, 'abstained_hidden': 1, 'abstained_no_relevant_candidate': 2, 'no_relevant_candidate': 5, 'selection_failure': 0}
+consistent {'attempted': 17, 'matched_visible': 16, 'selected': 8, 'exact': 6, 'within_2s': 7, 'relevant': 6, 'displayed': 6, 'supported': 2, 'unsupported': 4, 'withheld_on_pick': 2, 'useful': 2, 'useful_exact': 2, 'abstained': 9, 'abstained_hidden': 1, 'abstained_no_relevant_candidate': 3, 'no_relevant_candidate': 5, 'selection_failure': 0}
+summary 22db6d966767cd4f2de0aa0eb52c3e94d142f96f62b27ade78f1373d55236afc
+GPU samples 84 initial MiB 0 peak MiB 4477
+592eb0c5af1dfe74e89193dc238fde04044c409d3ea22d2a172f936bcaf7e4ab  artifacts/product/ordering-gpu-RiOUHi.csv

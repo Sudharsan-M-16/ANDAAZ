@@ -1,0 +1,779 @@
+{
+  "provider": {
+    "route": "strands-agents 1.70.0 / Ollama",
+    "model": "qwen3-vl:4b-instruct",
+    "digest": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+    "prompt_version": "visible-state-v1",
+    "config_sha256": "3775c5cfe06b1333a2d1ceb7671159816239a30fd436f44a62d136d5da4f6e10"
+  },
+  "modality": "three labelled JPEGs and original quote",
+  "paired_control": "quote only",
+  "time_unit": "ms",
+  "records": [
+    {
+      "recording": "pasta",
+      "rc1_index": 0,
+      "trial_index": 0,
+      "trial_reuse": true,
+      "candidates_ms": [
+        2625,
+        5250,
+        6500
+      ],
+      "outcome": "visual",
+      "selected_id": "A",
+      "vision_key": "e4fff370ae258a8806c2c0b6e67a213b2c8502d31d023cc28c2e33d3fcbfc721",
+      "vision": {
+        "started": "2026-12-18T15:19:51.622+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "d6297a03b880f17c115040dbbca629d1ccad15079c0361a94d9fcaf00592440f",
+        "image_sha256": [
+          "6d08e2794cf65cd6468558c0259d635c44365f1daca505b5ff415afa9eb81122",
+          "25647ef714d02946a64c864b8a30b9b2f1892646f51832e5881594087ca4627c",
+          "cdf0fa117e2d01dc33f9161cda083788f6ed26ad736a7f6e07f8dfd980766674"
+        ],
+        "raw_sha256": "78370a5a436a03e49ddd5363552db69829ac4dd4304aafa19d1ae587b543ce07",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 3446,
+        "output_tokens": 37,
+        "elapsed_ms": 11211
+      },
+      "text_key": "04c537cb5e6426017659d2001f64386a370c5ebae1638e5501e5bcf439ef399b",
+      "text": {
+        "started": "2026-12-18T15:20:02.836+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "d6297a03b880f17c115040dbbca629d1ccad15079c0361a94d9fcaf00592440f",
+        "image_sha256": [],
+        "raw_sha256": "0a13d435e91e8c675d83d3b225568701e02ee26ca693a4278d115d23e54df85f",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 113,
+        "output_tokens": 16,
+        "elapsed_ms": 453
+      }
+    },
+    {
+      "recording": "pasta",
+      "rc1_index": null,
+      "trial_index": 1,
+      "trial_reuse": false,
+      "candidates_ms": [
+        29375,
+        30000,
+        30625
+      ],
+      "outcome": "visual",
+      "selected_id": "B",
+      "vision_key": "db108a2a7b9fb6554f4b3077c3577f8335d35912451dd6b87290f3b64ac904e3",
+      "vision": {
+        "started": "2026-12-18T15:35:12.702+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "8cdda8fc6a828bbc8d3c4440a6dda7f5e793790637573c294c7406acc643fa2e",
+        "image_sha256": [
+          "83861473d852b4dbb65bea498a620e0e3c323ff43797fdbf45fa645b02406a97",
+          "86ce446c1d19500c073ebdf9a3440d95a0de17dafab1590bd3ab9a183b894f4d",
+          "59408e21868d89abc8f4685f24273d5e21af644460df0a01b494a15b634aa0e2"
+        ],
+        "raw_sha256": "32807b371e8710981a8836ce2a1d32159e3243b0503322af69dc190c5b3c0611",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 3417,
+        "output_tokens": 37,
+        "elapsed_ms": 10765
+      },
+      "text_key": "a7b7a3f5ef32655f9d6d0b95db34f294879422cbd6a822a0093901845a15acd0",
+      "text": {
+        "started": "2026-12-18T15:35:23.471+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "8cdda8fc6a828bbc8d3c4440a6dda7f5e793790637573c294c7406acc643fa2e",
+        "image_sha256": [],
+        "raw_sha256": "d19f507058b6fa116d2d43a022fc36d1a431e3db0f712870ab34372b92f9b24d",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 84,
+        "output_tokens": 9,
+        "elapsed_ms": 285
+      }
+    },
+    {
+      "recording": "pasta",
+      "rc1_index": null,
+      "trial_index": 2,
+      "trial_reuse": false,
+      "candidates_ms": [
+        34000,
+        37125,
+        40375
+      ],
+      "outcome": "abstain",
+      "selected_id": null,
+      "vision_key": "82612426923864bad81919c4c9d0f99cb2278864a76442799ce76222ebe7ddd3",
+      "vision": {
+        "started": "2026-12-18T15:35:24.104+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "a9e3b3c07881a95c19e373f6d3eb632dd6e3392ceb2c326601ffd29bfbc443a8",
+        "image_sha256": [
+          "f3867a55711f122720b41daae280b83d921d3d490103ee1167b1537cd651b958",
+          "0afd8f0b348cf5b25e0621c09f2f2759cd094dcb0e288d8a5c33af261c6937e9",
+          "8feafe07fb7ed93932538204951c51eb39dfb4e314138d2cc707d0ef5ac5312a"
+        ],
+        "raw_sha256": "41d60ed2877e92d24412fd38e8ef0e83f7ddbabddb0472ea3ba55ada0780d844",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 3440,
+        "output_tokens": 27,
+        "elapsed_ms": 2151
+      },
+      "text_key": "eae72ba7d7f3a31fbec29ac9bd33c47ba3cc8f097634c8da5d24f21bf28a5421",
+      "text": {
+        "started": "2026-12-18T15:35:26.257+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "a9e3b3c07881a95c19e373f6d3eb632dd6e3392ceb2c326601ffd29bfbc443a8",
+        "image_sha256": [],
+        "raw_sha256": "af0539d36f7e6d0d75b0c797d4f7b7e61bdecc3a2a2ca6924ba6cd4fc5c22fd9",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 107,
+        "output_tokens": 17,
+        "elapsed_ms": 357
+      }
+    },
+    {
+      "recording": "pasta",
+      "rc1_index": null,
+      "trial_index": 3,
+      "trial_reuse": false,
+      "candidates_ms": [
+        42000,
+        43000,
+        44000
+      ],
+      "outcome": "abstain",
+      "selected_id": null,
+      "vision_key": "43cb526304baa3b1a4b74a74c7d235f1a01bcaa3d064af69460be858c2f945ae",
+      "vision": {
+        "started": "2026-12-18T15:35:26.961+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "ace94a2cae078bfa4049aac9fed2d3120a0bccb998f2f74bd91397fb4f84f4cb",
+        "image_sha256": [
+          "72c9dfa2076c806e4bbd30e1716b1a0d050f0d4d69162bf8c9936cad25b368ef",
+          "2f1f4598f3a20433d260951c55d329a8f68caedcb65b981785cc664f39c60082",
+          "6a350ec12bafc087df97e15ece38caa2e379cfef8d58979dfaa19136cfeb92a3"
+        ],
+        "raw_sha256": "41d60ed2877e92d24412fd38e8ef0e83f7ddbabddb0472ea3ba55ada0780d844",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 3420,
+        "output_tokens": 27,
+        "elapsed_ms": 2102
+      },
+      "text_key": "1ccf6518bca9e17c8c2942f181a33314621605430816d3b240390f0e0e72108a",
+      "text": {
+        "started": "2026-12-18T15:35:29.066+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "ace94a2cae078bfa4049aac9fed2d3120a0bccb998f2f74bd91397fb4f84f4cb",
+        "image_sha256": [],
+        "raw_sha256": "6d5299ee1d02f718bdbd69f79c4fdc2ce52c2d284b0882a92cb97a2eb792af49",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 87,
+        "output_tokens": 17,
+        "elapsed_ms": 383
+      }
+    },
+    {
+      "recording": "eggplant",
+      "rc1_index": 0,
+      "trial_index": 0,
+      "trial_reuse": true,
+      "candidates_ms": [
+        15375,
+        17000,
+        17875
+      ],
+      "outcome": "visual",
+      "selected_id": "A",
+      "vision_key": "3ece188271d354e39de7a12d31eb811443f213e0696e599cf9fbcd2d0bc997e7",
+      "vision": {
+        "started": "2026-12-18T15:20:06.392+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "bbd771fbfc445a989512ee18f3860e9f0fe2aec366f621ef96ce85bc4330e427",
+        "image_sha256": [
+          "654f1ecb96fba07db367f586896f761b2fd2c1a4b3c8c80f050819a7d75a37b9",
+          "ed3fc2e66a12783e7fe7cc036ecb8420b32dd422761e84251368f0993be872a8",
+          "a7feabfac8268190896fbda04a582696b488cde3f74e3db5885376657fe63bd1"
+        ],
+        "raw_sha256": "e2c5709125c8b4ec2b3bf8d702fd5dd36dc4e28e3e320f3ff206ad6b25309f23",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 3429,
+        "output_tokens": 38,
+        "elapsed_ms": 2544
+      },
+      "text_key": "89fff9a48a1ce936cfba3b95d00aca340653a4074674ba7688b04d4f4f08591e",
+      "text": {
+        "started": "2026-12-18T15:20:08.938+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "bbd771fbfc445a989512ee18f3860e9f0fe2aec366f621ef96ce85bc4330e427",
+        "image_sha256": [],
+        "raw_sha256": "6e921fd1dbdb77dab0e010d570afbd4f96356b4352e00f3fa69b6cf3fea144af",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 96,
+        "output_tokens": 16,
+        "elapsed_ms": 407
+      }
+    },
+    {
+      "recording": "eggplant",
+      "rc1_index": 1,
+      "trial_index": 1,
+      "trial_reuse": true,
+      "candidates_ms": [
+        22125,
+        24625,
+        25875
+      ],
+      "outcome": "visual",
+      "selected_id": "C",
+      "vision_key": "12510cde6fd9904bc36477be9eda26df379e9a61dc95fab58343befc904599b9",
+      "vision": {
+        "started": "2026-12-18T15:20:09.691+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "8c617f4b7a5fa9a9227646fc29546af4edcbb1a4e6bdaba14d5a40f00564ab0a",
+        "image_sha256": [
+          "bc9e8cb5366c35447a7483e9b3070faf0bf311f485f068d7ec3cdee422ad3d4d",
+          "bb501f6849235dda15c10cb480fcc4fd9fa1a6397d0e067668440371c4e73b92",
+          "f59178aa4ccb76c91146347432e0dc813233de89457b7155f8e72da9e7d8b5ac"
+        ],
+        "raw_sha256": "72f26408f40908659798e48c7299193a5b455bb36f2653e296787ba95cd49293",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 3434,
+        "output_tokens": 39,
+        "elapsed_ms": 2364
+      },
+      "text_key": "7ddbc438b8942ec1c8e973c11e79bf19d2db39ff235cc732578359269708cbf6",
+      "text": {
+        "started": "2026-12-18T15:20:12.057+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "8c617f4b7a5fa9a9227646fc29546af4edcbb1a4e6bdaba14d5a40f00564ab0a",
+        "image_sha256": [],
+        "raw_sha256": "d19f507058b6fa116d2d43a022fc36d1a431e3db0f712870ab34372b92f9b24d",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 101,
+        "output_tokens": 9,
+        "elapsed_ms": 322
+      }
+    },
+    {
+      "recording": "eggplant",
+      "rc1_index": null,
+      "trial_index": 2,
+      "trial_reuse": false,
+      "candidates_ms": [
+        29000,
+        30000,
+        31125
+      ],
+      "outcome": "visual",
+      "selected_id": "A",
+      "vision_key": "ac47114d801c3a46de2bb6d447e661318ee870cdc8af67e814ed2873a201e68c",
+      "vision": {
+        "started": "2026-12-18T15:35:33.277+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "8fa95f2614d9e28f5692e32a002041091da55ed37a48b8f2623e523511958c00",
+        "image_sha256": [
+          "dc27fdf3a43a047f5ba65ed81c1e44ccbcb1d0c93988e5314627a78b4533b4cb",
+          "dae3dc0c87d750d0b3c8b6f6c0a04ea762e16c1325e4362deecd7703ec4d1a30",
+          "046020f2ff5c948084587d94d85b4d18dc63d14df3f2413f70e0d8a69aa5c6dc"
+        ],
+        "raw_sha256": "630cc681878344368892f94c9245d2daeba9ea5faa8a1fb98437f1dc597f7803",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 3424,
+        "output_tokens": 39,
+        "elapsed_ms": 2493
+      },
+      "text_key": "303db3cadb5548cd14daeb253f1ff49e8ff9d17576b705dbfb926eeb700c17c8",
+      "text": {
+        "started": "2026-12-18T15:35:35.773+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "8fa95f2614d9e28f5692e32a002041091da55ed37a48b8f2623e523511958c00",
+        "image_sha256": [],
+        "raw_sha256": "d19f507058b6fa116d2d43a022fc36d1a431e3db0f712870ab34372b92f9b24d",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 91,
+        "output_tokens": 9,
+        "elapsed_ms": 296
+      }
+    },
+    {
+      "recording": "eggplant",
+      "rc1_index": 2,
+      "trial_index": 3,
+      "trial_reuse": true,
+      "candidates_ms": [
+        33250,
+        34000,
+        34250
+      ],
+      "outcome": "visual",
+      "selected_id": "A",
+      "vision_key": "bd016fb629d298def1259ce2847289af8e7f4e1fc9a47341b2b6772034f0357f",
+      "vision": {
+        "started": "2026-12-18T15:20:12.726+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "5500cf550d0c79b86e58c16b5861992b109970c18d2f273b009909606b317856",
+        "image_sha256": [
+          "41bfcf50bea484978d1d610ac3006780943310ce808116156261c9b3130d5bcd",
+          "19c247edfec40423cc698dfac3f2523f73d0600c65217532592a99fe540570ec",
+          "cda71fa19b65bcfc99c7628026a98e64e86542d6dec55956f9022e456ee0f668"
+        ],
+        "raw_sha256": "630cc681878344368892f94c9245d2daeba9ea5faa8a1fb98437f1dc597f7803",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 3421,
+        "output_tokens": 39,
+        "elapsed_ms": 2348
+      },
+      "text_key": "1f77b272d51d9fadf303ca997d131f9a31fe21fb9c646ef88eff36a57fef76b7",
+      "text": {
+        "started": "2026-12-18T15:20:15.076+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "5500cf550d0c79b86e58c16b5861992b109970c18d2f273b009909606b317856",
+        "image_sha256": [],
+        "raw_sha256": "d19f507058b6fa116d2d43a022fc36d1a431e3db0f712870ab34372b92f9b24d",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 88,
+        "output_tokens": 9,
+        "elapsed_ms": 312
+      }
+    },
+    {
+      "recording": "eggplant",
+      "rc1_index": 3,
+      "trial_index": 4,
+      "trial_reuse": true,
+      "candidates_ms": [
+        45250,
+        46750,
+        47500
+      ],
+      "outcome": "visual",
+      "selected_id": "C",
+      "vision_key": "093e806fd778d0714ed4c0d7c70294f2efe8edf0f1336e4b16cfde495cb2f775",
+      "vision": {
+        "started": "2026-12-18T15:20:15.735+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "c58674a60340701eb6cdadb94f9d2716a99b753f1cb7ad57294e6881176a07cd",
+        "image_sha256": [
+          "43c270b29f83d51dad79b82b266f84dc6fb476925ffc88e6416c6eb93cffb3c8",
+          "f3efffd5db1dd4a57e3236322ac2411ba58b2a605a948566ed7116015994c0da",
+          "85b83efca1b5e4da9c80360fc452581e0a19159ce54f9cc967c81e08c6063956"
+        ],
+        "raw_sha256": "53368880dd01e353beefb87c0925d4dfabf31b5482ec79c111110577ce38ec7d",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 3427,
+        "output_tokens": 37,
+        "elapsed_ms": 2336
+      },
+      "text_key": "401ce16035feba51c6999dffa3f915d6f2f72e05f0f0060fcb0475e2df048e04",
+      "text": {
+        "started": "2026-12-18T15:20:18.072+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "c58674a60340701eb6cdadb94f9d2716a99b753f1cb7ad57294e6881176a07cd",
+        "image_sha256": [],
+        "raw_sha256": "d19f507058b6fa116d2d43a022fc36d1a431e3db0f712870ab34372b92f9b24d",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 94,
+        "output_tokens": 9,
+        "elapsed_ms": 317
+      }
+    },
+    {
+      "recording": "eggplant",
+      "rc1_index": 4,
+      "trial_index": 5,
+      "trial_reuse": true,
+      "candidates_ms": [
+        49875,
+        50375,
+        50625
+      ],
+      "outcome": "visual",
+      "selected_id": "B",
+      "vision_key": "7a6d73bb5d968af0c2fa79d06075922efdd40d6cf5f194380cbc9b61219deeed",
+      "vision": {
+        "started": "2026-12-18T15:20:18.787+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "08bb338777bcfeca789da3462c8f9598020e5f1c6c4476a9bf186bc1fba92426",
+        "image_sha256": [
+          "233ccc6c820e6d58ed5b21af4bdac1f6444da3cee8bb39dcd833d035b2590c86",
+          "8fb68ecaa592fc945df8e698f0f10be2a04828c3672f83c52dc9427d0fddb3f7",
+          "6d2d98032fa1e7d3f8e053fbe2bc60405a120f34b869612d8f6000c148c9cfa2"
+        ],
+        "raw_sha256": "466c7fcfed2b67cbb7d22fc298dad16199fffb2fe469ef23f5ba232e559aeddf",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 3419,
+        "output_tokens": 38,
+        "elapsed_ms": 2346
+      },
+      "text_key": "a6118656a2eb8c3658018043bf7783f184049aa97bf7a94f1874b6e4db590572",
+      "text": {
+        "started": "2026-12-18T15:20:21.134+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "08bb338777bcfeca789da3462c8f9598020e5f1c6c4476a9bf186bc1fba92426",
+        "image_sha256": [],
+        "raw_sha256": "5ed1f891e10ec52726b4ae240a2df84acc3bd134e482e4deb550d89166586d7c",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 86,
+        "output_tokens": 17,
+        "elapsed_ms": 408
+      }
+    },
+    {
+      "recording": "eggplant",
+      "rc1_index": 5,
+      "trial_index": 6,
+      "trial_reuse": true,
+      "candidates_ms": [
+        53125,
+        54125,
+        54625
+      ],
+      "outcome": "visual",
+      "selected_id": "C",
+      "vision_key": "d8aa0d72b97403e4005d5c1a2ee1c7840a02a342784a961fd4d4ef91083f211f",
+      "vision": {
+        "started": "2026-12-18T15:20:21.890+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "09bb2a815f5358a86217641d47fa47f3f271c65fb64aa68a16908951c4bbaa3d",
+        "image_sha256": [
+          "62a11764b85c0bf9b99cab260dca1a01deac65c5c4a26147425f91b337e0d1e5",
+          "b546684d7f83f65ba56bb7d587dbfaf767be188cf3834d9412f96a3894717677",
+          "aefbaa22e68d26cb17fbdd1f257cc9e18d56402407f3ae03edbd8f37a37f3b82"
+        ],
+        "raw_sha256": "150f751cb572bc7f63bb50c44bd27dabcc06c6e1970b153417d3f32d9b5092ad",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 3423,
+        "output_tokens": 38,
+        "elapsed_ms": 2385
+      },
+      "text_key": "fd3692c1515c0237df38e332e0972e88f91087ea1adc527ca23421dd5cf236e1",
+      "text": {
+        "started": "2026-12-18T15:20:24.277+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "09bb2a815f5358a86217641d47fa47f3f271c65fb64aa68a16908951c4bbaa3d",
+        "image_sha256": [],
+        "raw_sha256": "d19f507058b6fa116d2d43a022fc36d1a431e3db0f712870ab34372b92f9b24d",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 90,
+        "output_tokens": 9,
+        "elapsed_ms": 314
+      }
+    },
+    {
+      "recording": "eggplant",
+      "rc1_index": null,
+      "trial_index": 7,
+      "trial_reuse": false,
+      "candidates_ms": [
+        60875,
+        61625,
+        62375
+      ],
+      "outcome": "visual",
+      "selected_id": "C",
+      "vision_key": "2cc6dc5c31836ee0a4bf89e2f8b8360ff3723810b5fcf858cc940d4eb325f8b3",
+      "vision": {
+        "started": "2026-12-18T15:35:37.802+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "ce87564c511e04a9ad3f8df33940cfbb1a0de4d939c6247dfdee80faa781594b",
+        "image_sha256": [
+          "915d4daeeb77e3743437ffa00365a1bc0e50e43f640959beeea35bf6189b36ae",
+          "21351d6abea1f2669bbf9ac349e032e5255edcb0ff9638bb14a2bcf3591bc8e5",
+          "d1d7cb903599aeaebbe3d5dcebdcbdd337e635c5d51b319d212efdd6d6cd3da8"
+        ],
+        "raw_sha256": "8c516f821a0756223950413ba312f7f7a810f3067c2c2260cc22bd4fb4746180",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 3422,
+        "output_tokens": 38,
+        "elapsed_ms": 2368
+      },
+      "text_key": "19c5fb46d2593943cfa7c19c1324f1d341921a6e6790e6ee9b2e2d93ab7f57be",
+      "text": {
+        "started": "2026-12-18T15:35:40.172+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "ce87564c511e04a9ad3f8df33940cfbb1a0de4d939c6247dfdee80faa781594b",
+        "image_sha256": [],
+        "raw_sha256": "d19f507058b6fa116d2d43a022fc36d1a431e3db0f712870ab34372b92f9b24d",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 89,
+        "output_tokens": 9,
+        "elapsed_ms": 290
+      }
+    },
+    {
+      "recording": "eggplant",
+      "rc1_index": 6,
+      "trial_index": 8,
+      "trial_reuse": true,
+      "candidates_ms": [
+        64625,
+        65875,
+        66500
+      ],
+      "outcome": "visual",
+      "selected_id": "C",
+      "vision_key": "3c49a3f5f96dd016c30320f1a00ee1b0ae9accb559b630fb735d26add9492e81",
+      "vision": {
+        "started": "2026-12-18T15:20:24.938+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "7c2872a5f27621488783688f63a5fee6f56437600fc2e798bb3cdb26ff658159",
+        "image_sha256": [
+          "ad43f5f11c2f7ec4f810cb41b0c69a25f9ce7ee75723352398d7d538418fe229",
+          "59edd72089660f30e599edd2d215601fe05245d6e683e50053c83f22cdb5d034",
+          "13b6d79229013d989cc4af0c51b6acd77a6cd34a91a08f8062566c65a66fd820"
+        ],
+        "raw_sha256": "53368880dd01e353beefb87c0925d4dfabf31b5482ec79c111110577ce38ec7d",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 3427,
+        "output_tokens": 37,
+        "elapsed_ms": 2388
+      },
+      "text_key": "d5b61062844d2315fe8e66319f83910d6f21110f691f1458a42946e76371d076",
+      "text": {
+        "started": "2026-12-18T15:20:27.328+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "7c2872a5f27621488783688f63a5fee6f56437600fc2e798bb3cdb26ff658159",
+        "image_sha256": [],
+        "raw_sha256": "373cd112d2bfa017037ed3ef08ecef2c20e2e8e15792c2051a61fc553e197bc4",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 94,
+        "output_tokens": 16,
+        "elapsed_ms": 394
+      }
+    },
+    {
+      "recording": "noodles",
+      "rc1_index": 0,
+      "trial_index": 0,
+      "trial_reuse": true,
+      "candidates_ms": [
+        28875,
+        30875,
+        31875
+      ],
+      "outcome": "abstain",
+      "selected_id": null,
+      "vision_key": "29580a6868e19733de085f0a10a74889163fd7736b781f186337263ada799660",
+      "vision": {
+        "started": "2026-12-18T15:20:30.465+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "9a646b2982371b968624bea2efe51838363cf9ed37cd0701baa42e9d1f7644b2",
+        "image_sha256": [
+          "5d34366585ec73d8f81fc201b3f99897ee62a5813def5a9063a33b7a0682620c",
+          "7b4d209301d5dc9506a9989978aa256f1e2888b311b45b16444a6d3fae3809a5",
+          "15d38adc1b824328efa61a901b6c5ea7b76e1481e4cca8d7a0a7bc274dcefa57"
+        ],
+        "raw_sha256": "41d60ed2877e92d24412fd38e8ef0e83f7ddbabddb0472ea3ba55ada0780d844",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 3431,
+        "output_tokens": 27,
+        "elapsed_ms": 2419
+      },
+      "text_key": "4935656434c6c88e72be342f0eeb263a5e38e712c9b2cd7a1333103f4d1d5d8f",
+      "text": {
+        "started": "2026-12-18T15:20:32.886+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "9a646b2982371b968624bea2efe51838363cf9ed37cd0701baa42e9d1f7644b2",
+        "image_sha256": [],
+        "raw_sha256": "d19f507058b6fa116d2d43a022fc36d1a431e3db0f712870ab34372b92f9b24d",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 98,
+        "output_tokens": 9,
+        "elapsed_ms": 306
+      }
+    },
+    {
+      "recording": "noodles",
+      "rc1_index": null,
+      "trial_index": 1,
+      "trial_reuse": false,
+      "candidates_ms": [
+        59000,
+        60125,
+        61375
+      ],
+      "outcome": "abstain",
+      "selected_id": null,
+      "vision_key": "3edbbc02da40b12362c018a745f108aac704045c0931d923ae23b6f3c37cf084",
+      "vision": {
+        "started": "2026-12-18T15:35:43.687+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "6fb3b7befc2f80c1678ee15ea730f7491f0aa46cda101ccd3cecc4c96470f7a3",
+        "image_sha256": [
+          "253999c79261b770019951f5e3ae4cddf6fc18a4fe3f95f841c4c4db2c323a00",
+          "7dad05d5d5473cc7c227009ed7d505431f0c983441c40e8156e9b923f90e20cd",
+          "a145161eb15d6ca8a9cd73eb6795655cdbc7fdefda39f6ea19a568d83a8717bd"
+        ],
+        "raw_sha256": "41d60ed2877e92d24412fd38e8ef0e83f7ddbabddb0472ea3ba55ada0780d844",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 3425,
+        "output_tokens": 27,
+        "elapsed_ms": 2258
+      },
+      "text_key": "c320581034a8a8319f04574e9cfd41f7899222534c78353c63c3b106cbd33505",
+      "text": {
+        "started": "2026-12-18T15:35:45.950+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "6fb3b7befc2f80c1678ee15ea730f7491f0aa46cda101ccd3cecc4c96470f7a3",
+        "image_sha256": [],
+        "raw_sha256": "d19f507058b6fa116d2d43a022fc36d1a431e3db0f712870ab34372b92f9b24d",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 92,
+        "output_tokens": 9,
+        "elapsed_ms": 307
+      }
+    },
+    {
+      "recording": "noodles",
+      "rc1_index": 1,
+      "trial_index": 2,
+      "trial_reuse": true,
+      "candidates_ms": [
+        67750,
+        71000,
+        72500
+      ],
+      "outcome": "visual",
+      "selected_id": "A",
+      "vision_key": "72b80b745f72c68cd9ce2fe1a05ac04f51886dc9465e0a184bfbf1ed38d63570",
+      "vision": {
+        "started": "2026-12-18T15:20:33.538+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "d1403b2bee8a3574463c34e7545626074443ba85d8a3a1191188b162bf7b0727",
+        "image_sha256": [
+          "9b41faa37300a0fc1b381735f3a8f377e2e96b6bdcb8824b2b496a13147e1712",
+          "3462cd905be3b5c2bba7c7c35436f113d087968101eb01cc51ba881f27e2c226",
+          "1090c22c7ef00b689b9212864a5bdfa8bc3a04f986cbc8711ada72756da6e372"
+        ],
+        "raw_sha256": "78370a5a436a03e49ddd5363552db69829ac4dd4304aafa19d1ae587b543ce07",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 3448,
+        "output_tokens": 37,
+        "elapsed_ms": 2343
+      },
+      "text_key": "c247ba8701ba8725118075698eb41008062c8d6ce806d46fe7b6d2823b8e5d51",
+      "text": {
+        "started": "2026-12-18T15:20:35.885+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "d1403b2bee8a3574463c34e7545626074443ba85d8a3a1191188b162bf7b0727",
+        "image_sha256": [],
+        "raw_sha256": "4b39417de8524ecd844739ac27f8f380e53248811b230b891b7def2ca0e506d3",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 115,
+        "output_tokens": 17,
+        "elapsed_ms": 396
+      }
+    },
+    {
+      "recording": "noodles",
+      "rc1_index": 2,
+      "trial_index": 3,
+      "trial_reuse": true,
+      "candidates_ms": [
+        75875,
+        77625,
+        78500
+      ],
+      "outcome": "visual",
+      "selected_id": "A",
+      "vision_key": "0c813a34e7755b966bfcfd84d9fed864dad2987a6245f7517729812e29cab260",
+      "vision": {
+        "started": "2026-12-18T15:20:36.628+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "e2293b33981f873be7df98163ea3e15aa44bbe8ea45add0d6c5283f0fcddde8e",
+        "image_sha256": [
+          "e1cca6c913b26710293f0975a86e200036cacd29d3d8e2c206223f6eb75b7715",
+          "34fc84f1827a00f177e5def5aeb80d1b12fecfb729a0cd1a09b40cb9d2a34df3",
+          "c23ca8970c8427ca0b2489c46aba3cba8ae33eb7fb955da83826606c57a305d4"
+        ],
+        "raw_sha256": "78370a5a436a03e49ddd5363552db69829ac4dd4304aafa19d1ae587b543ce07",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 3431,
+        "output_tokens": 37,
+        "elapsed_ms": 2368
+      },
+      "text_key": "b161bdc928d38a38e52883c8c7421862be74a9b9ff32645068bdbf60fac63422",
+      "text": {
+        "started": "2026-12-18T15:20:38.998+00:00",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "quote_sha256": "e2293b33981f873be7df98163ea3e15aa44bbe8ea45add0d6c5283f0fcddde8e",
+        "image_sha256": [],
+        "raw_sha256": "d19f507058b6fa116d2d43a022fc36d1a431e3db0f712870ab34372b92f9b24d",
+        "stop": "end_turn",
+        "cycles": 1,
+        "input_tokens": 98,
+        "output_tokens": 9,
+        "elapsed_ms": 299
+      }
+    }
+  ]
+}

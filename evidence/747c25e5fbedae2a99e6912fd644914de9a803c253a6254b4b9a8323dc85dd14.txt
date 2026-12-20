@@ -1,0 +1,10 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 4m .venv/bin/python -B -u -c 'from scripts.library import create; import subprocess; subprocess.run(["node","scripts/recipe-check.mjs",str(create("development"))],check=True,timeout=140)'
+Private library · recordings 3 lines 45 actions 43
+360 px · source 1 · lines/actions/ingredients/occurrences/unambiguous 5/11/12/15/0 · JSON 03fda2a62df491efc04c77f9e41400bcd65209471fe0aee89a67556952fc7481
+360 px · source 2 · lines/actions/ingredients/occurrences/unambiguous 18/15/17/21/1 · JSON 9614861cb1be6cb5104b12c7296a67950e024610dba7a52add3dd7f6a2cede4c
+360 px · source 3 · lines/actions/ingredients/occurrences/unambiguous 22/17/5/10/0 · JSON 14971d1c09d84dc7e6001cff6e64a5069aaa08538577d1d0eea4c0da7fe1b9c4
+360 px · 45/45 line, 43/43 action and 43 distinct ingredient-line jumps · non-action follow, 3 print PDFs, axe, keyboard and offline checks passed.
+1280 px · source 1 · lines/actions/ingredients/occurrences/unambiguous 5/11/12/15/0 · JSON 03fda2a62df491efc04c77f9e41400bcd65209471fe0aee89a67556952fc7481
+1280 px · source 2 · lines/actions/ingredients/occurrences/unambiguous 18/15/17/21/1 · JSON 9614861cb1be6cb5104b12c7296a67950e024610dba7a52add3dd7f6a2cede4c
+1280 px · source 3 · lines/actions/ingredients/occurrences/unambiguous 22/17/5/10/0 · JSON 14971d1c09d84dc7e6001cff6e64a5069aaa08538577d1d0eea4c0da7fe1b9c4
+1280 px · 45/45 line, 43/43 action and 43 distinct ingredient-line jumps · non-action follow, 3 print PDFs, axe, keyboard and offline checks passed.

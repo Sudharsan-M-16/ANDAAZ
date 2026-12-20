@@ -1,0 +1,7 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 10m .venv/bin/python -m scripts.rc2.profile
+pasta · 10 references · fresh · 150 words · 5 segments · 5 lines · 1 >12s · 1 retained · 0 truncated
+ASR 7456 ms · CPU 40637 ms · peak 917352 KiB · b99fbe1b55de7330c9388de5458884f9cb8643e23c9e9a00993ca91d2a024b49
+eggplant · 15 references · fresh · 171 words · 18 segments · 15 lines · 0 >12s · 7 retained · 0 truncated
+ASR 7970 ms · CPU 45861 ms · peak 1063696 KiB · 1bfee917142d7766a5df28d00b27fdf0747f203e1237ee6d527074bd75617da3
+noodles · 16 references · fresh · 324 words · 22 segments · 14 lines · 0 >12s · 3 retained · 0 truncated
+ASR 14646 ms · CPU 86327 ms · peak 1238408 KiB · f3eb0d2d9a17e3df3c1ef47e554e328f550f1fac0ff6a08847d6b8756b6f994a

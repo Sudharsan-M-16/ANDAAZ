@@ -1,0 +1,10 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 3m .venv/bin/python -m scripts.product.screen_audio run
+appam 47833 ms 1148 timestamps 765328 samples 0d75500845ad047c69c1b2d72f7106ab727886c1acb4391f1aef826f8268a48c
+comrel 60083 ms 1442 timestamps 961312 samples 62c6f00cc9b680a9e0aea432dd3d9cec750effe6019faa63eefe50e42f506bfa
+fresh 5 retained 34 errors 0 python_peak_rss_kib 1461160
+Tamil English signals 0 of 32
+pasta True en english-signal 1523 None
+eggplant True en english-signal 889 None
+noodles True en english-signal 877 None
+appam False None no-voice 135 None
+comrel True en english-signal 7295 {'lines': 9, 'cues': 0, 'truncated': 0, 'measures': 0, 'markers': 0}

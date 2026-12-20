@@ -1,0 +1,63 @@
+.venv/bin/python -m scripts.rc2.ablate
+mode,grid,matched,predicted,total,visible,matched_visible,candidates,candidates_2s,nearest,nearest_2s,amounts,truncated
+rc1,rc1,11,11,41,31,11,10,10,5,10,1,0
+rc1,center,11,11,41,31,11,10,11,7,10,1,0
+rc1,edges,11,11,41,31,11,10,11,7,10,1,0
+long,rc1,13,13,41,31,12,11,11,5,11,1,0
+long,center,13,13,41,31,12,11,12,7,11,1,0
+long,edges,13,13,41,31,12,10,12,7,11,1,0
+sentence,rc1,15,15,41,31,13,11,13,6,12,1,0
+sentence,center,15,15,41,31,13,11,13,7,12,1,0
+sentence,edges,15,15,41,31,13,10,13,7,12,1,0
+action,rc1,16,16,41,31,14,11,13,8,12,1,0
+action,center,16,16,41,31,14,11,13,9,12,1,0
+action,edges,16,16,41,31,14,11,14,9,12,1,0
+rescue,rc1,18,18,41,31,15,13,14,8,14,1,1
+rescue,center,18,18,41,31,15,13,14,10,13,1,1
+rescue,edges,18,18,41,31,15,13,15,10,13,1,1
+expanded,rc1,19,20,41,31,16,13,15,10,15,1,2
+expanded,center,19,20,41,31,16,13,15,11,14,1,2
+expanded,edges,19,20,41,31,16,13,16,11,14,1,2
+mode,grid,matched,predicted,total,visible,matched_visible,candidates,candidates_2s,nearest,nearest_2s,amounts,truncated
+guarded,rc1,16,16,41,31,15,13,15,8,15,1,1
+guarded,center,16,16,41,31,15,13,15,10,13,1,1
+guarded,edges,16,16,41,31,15,14,15,10,13,1,1
+joined,rc1,18,18,41,31,15,13,15,9,14,1,2
+joined,center,18,18,41,31,15,13,15,10,13,1,2
+joined,edges,18,18,41,31,15,13,15,10,13,1,2
+mode,grid,matched,predicted,total,visible,matched_visible,candidates,candidates_2s,nearest,nearest_2s,amounts,truncated
+protected,rc1,17,17,41,31,16,13,15,8,15,1,1
+protected,center,17,17,41,31,16,13,16,10,13,1,1
+protected,edges,17,17,41,31,16,14,16,10,13,1,1
+.venv/bin/python -c 'from scripts.rc2.trial import lock; lock()'
+Mugu · all seven original requests preserved
+pasta · 4 requests · 1 unchanged · 0 truncated · 657991cfb2e7c9967cbcd78f10624b1b0aab7a168db0427e110cca02ed9090a5
+eggplant · 9 requests · 7 unchanged · 1 truncated · 6ab6369d81b0be6557a0f62acaa1b7c8a17e5d02cd63dfe58e33a40dd2a579fb
+noodles · 4 requests · 3 unchanged · 0 truncated · b526f00830035c398b8a91ebadce2964d37958b14c6b5652615803a6237aba48
+.venv/bin/pytest -q tests/test_rc2.py
+................................................                         [100%]
+48 passed in 0.31s
+.venv/bin/python -m scripts.rc2.counts
+{"cues": 17, "emitted_v1": 3, "emitted_with_highlights": 5, "outside_frozen_grammar": 2, "proposed_highlights": 2, "reference_hits_v1": 1, "reference_hits_with_highlights": 3, "reference_measures": 9, "supported_new_highlights": 2, "unknowns_wrongly_cleared_by_replacement": 1, "unquoted_with_highlights": 0}
+.venv/bin/python -m scripts.rc2.trace
+17 unique visual turns and 17 text controls · 11 reused pairs · 34 validated uncached SDK calls · ca2f6d008846cf565704bc046f24bc2e8ebec40ec2a7854a17083592e7c10255
+.venv/bin/python -m scripts.rc2.compare
+matched 1/1 predictions, 1/10 references · candidates 1/1 · nearest 1/1 · vision 1/1 · within 2s 1/1 · provisional relevance 1/1 · supported descriptions 1/1
+matched 4/4 predictions, 4/10 references · candidates 3/3 · nearest 2/3 · vision 2/3 · within 2s 2/3 · provisional relevance 2/2 · supported descriptions 1/2
+matched 7/7 predictions, 7/15 references · candidates 7/7 · nearest 4/7 · vision 5/7 · within 2s 7/7 · provisional relevance 6/7 · supported descriptions 2/7
+matched 9/9 predictions, 9/15 references · candidates 9/9 · nearest 6/9 · vision 7/9 · within 2s 9/9 · provisional relevance 8/9 · supported descriptions 2/9
+matched 3/3 predictions, 3/16 references · candidates 2/3 · nearest 0/3 · vision 1/3 · within 2s 1/3 · provisional relevance 0/2 · supported descriptions 0/2
+matched 4/4 predictions, 4/16 references · candidates 2/4 · nearest 0/4 · vision 1/4 · within 2s 1/4 · provisional relevance 0/2 · supported descriptions 0/2
+unmerged_nearest 12/41 matched · 7/11 exact · 11 with slack · 12 picks
+rc1_text_only 11/41 matched · no visual output
+rc1_nearest 11/41 matched · 5/11 exact · 10 with slack · 11 picks
+rc1_andaaz 11/41 matched · 7/11 exact · 9 with slack · 10 picks
+rc1_agreement 11/41 matched · 1/11 exact · 1 with slack · 1 picks
+trial_text_only 17/41 matched · no visual output
+trial_nearest 17/41 matched · 8/16 exact · 15 with slack · 17 picks
+trial_andaaz 17/41 matched · 10/16 exact · 12 with slack · 13 picks
+trial_agreement 17/41 matched · 2/16 exact · 2 with slack · 2 picks
+{"rc1": {"cached_text": 0, "cached_vision": 0, "frames_checked": 33, "metered_usd": 0, "new_sdk_ms": 38980, "new_tokens_in": 38809, "new_tokens_out": 540, "new_turns": 22, "partial_wall_ms": 50046, "python_cpu_ms": 939, "python_peak_rss_kib": 95484}, "trial": {"cached_text": 11, "cached_vision": 11, "frames_checked": 51, "metered_usd": 0, "new_sdk_ms": 24055, "new_tokens_in": 21098, "new_tokens_out": 265, "new_turns": 12, "partial_wall_ms": 37013, "python_cpu_ms": 772, "python_peak_rss_kib": 95220}}
+.venv/bin/python -m scripts.rc2.camera_report
+{"abstain": 4, "attempted": 17, "checks": 9, "correct": 6, "failed_checks": 0, "input_tokens": 10386, "lost_supported": 0, "original_correct": 3, "output_tokens": 153, "projected": 9, "projection_correct": 6, "relevant_and_supported": 5, "rendered": 6, "sdk_wall_ms": 8369, "selected": 13, "withheld": 7}
+Mugu vocabulary coverage {"new_model_calls": 0, "representable": 2, "selected": 6}

@@ -1,0 +1,4 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 4m .venv/bin/python -B -u -c 'from scripts.library import create; import subprocess; subprocess.run(["node","scripts/questions-check.mjs",str(create("development"))],check=True,timeout=140)'
+Private library · recordings 3 lines 45 actions 43
+360 px · 88/88 rendered as scored, 45 refusals, 83 source jumps including 12 fallback links. Offline keyboard and axe passed.
+1280 px · 88/88 rendered as scored, 45 refusals, 83 source jumps including 12 fallback links. Offline keyboard and axe passed.

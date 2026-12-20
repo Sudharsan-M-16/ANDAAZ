@@ -1,0 +1,67 @@
+{
+  "origin": "provisional-ai",
+  "inputs": "5713e400d33255cb7df08505eb338c60a2902e90757f8bb9299d9f9e9c1cdbea",
+  "notes": "One row per recording and operation in the exact order of the input manifest. Six whitespace-separated cells A1 through C2. + denotes visible relevance to this operation, regardless of temporal grade. - means no supported property in the available vocabulary. Hidden or extra operations never count as relevant. Cross-checked against all earlier exact decisions. Original RGB views inspected before JPEG pairing, no model outputs used.",
+  "symbols": {
+    "p": "pieces",
+    "s": "stream",
+    "l": "lid",
+    "d": "dial",
+    "k": "packet",
+    "w": "sieve",
+    "r": "powder",
+    "t": "tool",
+    "b": "bubbles"
+  },
+  "recordings": {
+    "pasta": [
+      "tp+ tp+ tp+ p+ p+ p+",
+      "tp p p p tp sp",
+      "tp p p stp+ p+ tp+",
+      "stp tp tp tp tp p",
+      "tp tp tp tp p tp",
+      "tp tp p tp - tp",
+      "tp p -+ -+ tp+ tp",
+      "tp+ tp+ tp+ tp+ p+ tp+",
+      "tp tp p p p p",
+      "tp p p tp tp tp",
+      "tp+ p+ p+ p+ tp+ p+"
+    ],
+    "eggplant": [
+      "- s+ s+ -+ p p",
+      "- p+ p+ p+ p+ p+",
+      "tp+ tp+ tp+ tp+ p tp",
+      "tp p+ p+ p+ p+ pr+",
+      "p tp+ tp+ tp+ pr pr",
+      "tp pr+ pr+ pr+ pr+ pr",
+      "pr pr pr+ pr+ pr+ tpr",
+      "pr pr pr+ tpr+ tpr+ tpr+",
+      "tpr spr+ spr+ spr+ p -",
+      "spr p p p lp+ p",
+      "spr p p lp - tp",
+      "- - - - tp sp",
+      "tp sp+ sp+ sp+ d tp",
+      "sp d+ d+ d+ tp tp",
+      "d p tp tp pb+ p"
+    ],
+    "noodles": [
+      "- - - - k k",
+      "- k+ k+ k+ k k",
+      "k k k - - -",
+      "k - - - - sw+",
+      "- - sw+ sw+ sw+ sw+",
+      "sw sw sw sw - -",
+      "- - - - - -",
+      "- - - t - -",
+      "- t - - - -",
+      "- - - - - -",
+      "- - - - - -",
+      "- - - - - t",
+      "- - - t t -",
+      "t+ t+ t+ - - -",
+      "t - - - - -",
+      "- - - - - t",
+      "- - - - - t"
+    ]
+  }
+}

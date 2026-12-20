@@ -1,0 +1,26 @@
+Original output SHA-256 f883f0c3f77204a2d79675e4c58955da8dd3882a3be33a1edd88717675201097
+Local paths redacted in this copy.
+.venv/bin/pyright
+[checkout]/scripts/requirements.py
+  [checkout]/scripts/requirements.py:229:9 - error: Type of "append" is partially unknown
+    Type of "append" is "(object: Unknown, /) -> None" (reportUnknownMemberType)
+  [checkout]/scripts/requirements.py:230:23 - error: Argument type is partially unknown
+    Argument corresponds to parameter "iterable" in function "join"
+    Argument type is "list[Unknown]" (reportUnknownArgumentType)
+[checkout]/tests/test_retire.py
+  [checkout]/tests/test_retire.py:252:21 - error: "_remove" is private and used outside of the module in which it is declared (reportPrivateUsage)
+  [checkout]/tests/test_retire.py:256:9 - error: Type of "append" is partially unknown
+    Type of "append" is "(object: Unknown, /) -> None" (reportUnknownMemberType)
+  [checkout]/tests/test_retire.py:257:16 - error: Argument type is partially unknown
+    Argument corresponds to parameter "obj" in function "len"
+    Argument type is "list[Unknown]" (reportUnknownArgumentType)
+  [checkout]/tests/test_retire.py:263:43 - error: Argument type is partially unknown
+    Argument corresponds to parameter "name" in function "setattr"
+    Argument type is "(_: Unknown) -> str" (reportUnknownArgumentType)
+  [checkout]/tests/test_retire.py:263:50 - error: Type of parameter "_" is unknown (reportUnknownLambdaType)
+  [checkout]/tests/test_retire.py:268:16 - error: Argument type is partially unknown
+    Argument corresponds to parameter "obj" in function "len"
+    Argument type is "list[Unknown]" (reportUnknownArgumentType)
+  [checkout]/tests/test_retire.py:280:19 - error: "_remaining" is private and used outside of the module in which it is declared (reportPrivateUsage)
+9 errors, 0 warnings, 0 informations
+make: *** [Makefile:489: typecheck] Error 1

@@ -1,0 +1,10 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 6m .venv/bin/python -u -c 'from scripts.library import create; import subprocess; f=str(create("development")); [subprocess.run(["node","scripts/activity-"+name+".mjs",f],check=True,timeout=260) for name in ("faults","check")]'
+Private library · recordings 3 lines 45 actions 43
+Injected decoder fault dropped { decoders: 2, visible: 6, errors: 0 }
+Injected decoder fault wrong { decoders: 2, visible: 0, errors: 1 }
+Injected decoder fault cancel { decoders: 2, visible: 6, errors: 0 }
+Inspection 1366 b4b16ac1e07993f33915c61623c7352ec96caaf9a623d57dc3234af56dfa3edb
+1366 px, mentions 43 time 258 activity 258 bracket images 114 keyboard seeks 152
+Inspection 360 5328fd44def68eef7c806ff4845a0b4ead414e410a8ac2982e617cdf15ba6dd8
+360 px, mentions 6 time 36 activity 36 bracket images 36 keyboard seeks 48
+Same study schedules, verified decoder positions, outside-line labels, no axe findings in selector, no network requests. Library 0fd1a5669be86798d18e5f751aaf0cbb49887f3ab3d5da615ab7047cfaf0a91e

@@ -1,0 +1,60 @@
+env -i PATH=/usr/bin:/bin:/usr/lib/wsl/lib LANG=C.UTF-8 HOME=/nonexistent HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 bash scripts/product/profile.sh activity
+pasta 11 eligible 65 distinct pictures
+eggplant 15 eligible 83 distinct pictures
+noodles 17 eligible 98 distinct pictures
+pasta 11 actions 56 positions
+eggplant 15 actions 75 positions
+noodles 17 actions 91 positions
+Verified 43 earlier failed turns, original images and input digests
+Registered ffccfa79849e12e6b4409ccc2583ba6dd9246a7b1ddf167b57e1c3e4dc967ca7
+pasta 1 new ok 5051 ms
+pasta 2 new ok 4264 ms
+pasta 3 new ok 4700 ms
+pasta 4 new ok 4684 ms
+pasta 5 new ok 4639 ms
+pasta 6 new ok 4336 ms
+pasta 7 new ok 4654 ms
+pasta 8 new ok 4679 ms
+pasta 9 new ok 4249 ms
+pasta 10 new ok 4358 ms
+pasta 11 new ok 4706 ms
+eggplant 1 new ok 4694 ms
+eggplant 2 new ok 4747 ms
+eggplant 3 new ok 4711 ms
+eggplant 4 new ok 4755 ms
+eggplant 5 new ok 4679 ms
+eggplant 6 new ok 4678 ms
+eggplant 7 new ok 4722 ms
+eggplant 8 new ok 4659 ms
+eggplant 9 new ok 4660 ms
+eggplant 10 new ok 4714 ms
+eggplant 11 new ok 4721 ms
+eggplant 12 new ok 4389 ms
+eggplant 13 new ok 4715 ms
+eggplant 14 new ok 4555 ms
+eggplant 15 new ok 4785 ms
+noodles 1 new ok 4696 ms
+noodles 2 new ok 4304 ms
+noodles 3 new ok 4761 ms
+noodles 4 new ok 4755 ms
+noodles 5 new ok 4786 ms
+noodles 6 new ok 4392 ms
+noodles 7 new ok 4768 ms
+noodles 8 new ok 4849 ms
+noodles 9 new ok 4757 ms
+noodles 10 new ok 4768 ms
+noodles 11 new ok 4440 ms
+noodles 12 new ok 4769 ms
+noodles 13 new ok 4845 ms
+noodles 14 new ok 4978 ms
+noodles 15 new ok 4873 ms
+noodles 16 new ok 4489 ms
+noodles 17 new ok 4500 ms
+wall s 200.714 CPU seconds 1.73 client peak KiB 145876
+replay digest 6f2798a314c3f33354b29fb04612a6b763b0e4f3de1ba62efc6985ac9ca26779
+direct {'proposed': 43, 'visible': 31, 'hidden': 10, 'extra': 2, 'selected': 31, 'hidden_selected': 0, 'extra_selected': 2, 'failed': 0, 'abstained': 12, 'hidden_abstained': 10, 'visible_abstained': 2, 'exact': 15, 'near': 23, 'relevant': 15, 'joint': 12, 'described': 0, 'supported': 0, 'unsupported': 0, 'useful': 0, 'invalid_reference': 0, 'ungraded': 8} eligible False
+agreement {'proposed': 43, 'visible': 31, 'hidden': 10, 'extra': 2, 'selected': 14, 'hidden_selected': 0, 'extra_selected': 1, 'failed': 0, 'abstained': 29, 'hidden_abstained': 10, 'visible_abstained': 18, 'exact': 11, 'near': 12, 'relevant': 12, 'joint': 11, 'described': 0, 'supported': 0, 'unsupported': 0, 'useful': 0, 'invalid_reference': 0, 'ungraded': 0} eligible False
+extend {'proposed': 43, 'visible': 31, 'hidden': 10, 'extra': 2, 'selected': 35, 'hidden_selected': 2, 'extra_selected': 2, 'failed': 0, 'abstained': 8, 'hidden_abstained': 8, 'visible_abstained': 0, 'exact': 18, 'near': 25, 'relevant': 20, 'joint': 16, 'described': 0, 'supported': 0, 'unsupported': 0, 'useful': 0, 'invalid_reference': 0, 'ungraded': 1} eligible False
+replay digest a6b12d1485a09fe77a62f8d66c7a134032ed9038153293ce79fa85522bec00fc
+GPU samples 412 initial MiB 5055 peak MiB 5055
+57df07ab907db371019423f7ed5ce35687dfa8e070a186352b3b05f57e0406d7  artifacts/product/activity-gpu-SecEOU.csv

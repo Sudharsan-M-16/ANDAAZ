@@ -1,0 +1,23 @@
+.venv/bin/pytest -q tests/test_clearance.py tests/test_demo_scope.py tests/test_v1_public.py tests/test_candidate.py tests/test_run_documents.py tests/test_proof.py
+........................................................................ [ 38%]
+........................................................................ [ 76%]
+............................................                             [100%]
+188 passed in 0.54s
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false HOME=/nonexistent timeout 45s .venv/bin/pytest -q -s tests/demo_flow.py
+....All images checked for application metadata and comments. WebM tags limited to codec and duration.
+27 reviewed derivatives · 7 cards · 21 views · verified temporary contents
+Disposable directory absent after review. No approval retained.
+.......Reproducible ZIP, exclusive create, exact withdrawal, stale replay blocked. Other file retained.
+...
+14 passed in 1.12s
+timeout 95s .venv/bin/pytest -q -s tests/demo_browser.py
+360 offline · 28 keyboard seeks within 10 ms of requested player time · 11 captions · playback · no external requests · axe clean
+1280 nested path · 28 keyboard seeks within 10 ms of requested player time · 11 captions · playback · no external requests · axe clean
+320 nested path · 28 keyboard seeks within 10 ms of requested player time · 11 captions · playback · no external requests · axe clean
+1366 offline · 28 keyboard seeks within 10 ms of requested player time · 11 captions · playback · no external requests · axe clean
+All 27 routes returned 404 after verified withdrawal. Temporary preview absent.
+.
+1 passed in 10.10s
+.venv/bin/pytest -q tests/test_record.py tests/test_receipt_check.py tests/test_harness.py
+.......................................................................  [100%]
+71 passed in 2.30s

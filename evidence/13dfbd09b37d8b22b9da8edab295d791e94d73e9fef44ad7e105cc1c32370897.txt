@@ -1,0 +1,83 @@
+Original output SHA-256 6293a30926bef8149ad1fd5253dfe0ba9cbbfd52fd2ba728f09088fa302569b5
+Local paths replaced with [checkout] and [python].
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 6m .venv/bin/python -u -c 'from scripts.library import create; import subprocess; f=str(create("development")); [subprocess.run(["node","scripts/activity-"+name+".mjs",f],check=True,timeout=260) for name in ("faults","check")]'
+Private library · recordings 3 lines 45 actions 43
+Injected decoder fault dropped { decoders: 2, visible: 6, errors: 0 }
+Injected decoder fault wrong { decoders: 2, visible: 0, errors: 1 }
+Injected decoder fault cancel { decoders: 2, visible: 6, errors: 0 }
+Inspection 1366 b4b16ac1e07993f33915c61623c7352ec96caaf9a623d57dc3234af56dfa3edb
+1366 px, mentions 43 time 258 activity 258 bracket images 114 keyboard seeks 152
+Inspection 360 5328fd44def68eef7c806ff4845a0b4ead414e410a8ac2982e617cdf15ba6dd8
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  [
+    [
++     500,
+-     13875,
+      false
+    ],
+    [
++     1250,
+-     15500,
+      false
+    ],
+    [
++     2625,
+-     16750,
+      false
+    ],
+    [
++     4000,
+-     18125,
+      false
+    ],
+    [
++     5250,
++     false
+-     19375,
+-     true
+    ],
+    [
++     7625,
++     false
+-     21750,
+-     true
+    ]
+  ]
+
+    at verify (file://[checkout]/scripts/activity-check.mjs:36:10)
+    at async file://[checkout]/scripts/activity-check.mjs:71:9 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [
+    [ 500, false ],
+    [ 1250, false ],
+    [ 2625, false ],
+    [ 4000, false ],
+    [ 5250, false ],
+    [ 7625, false ]
+  ],
+  expected: [
+    [ 13875, false ],
+    [ 15500, false ],
+    [ 16750, false ],
+    [ 18125, false ],
+    [ 19375, true ],
+    [ 21750, true ]
+  ],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.24.0
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "[python]/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node', 'scripts/activity-check.mjs', 'artifacts/ultimate/books/library-0fd1a5669be86798d18e5f751aaf0cbb49887f3ab3d5da615ab7047cfaf0a91e.html']' returned non-zero exit status 1.
+make: *** [Makefile:82: activity-check] Error 1

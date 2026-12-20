@@ -1,0 +1,10 @@
+Checking recording timeline without model calls.
+Synthetic owner export · 360 px · guide and excerpt match · spoon
+Synthetic owner export · 1280 px · guide and excerpt match · spoon
+Synthetic owner export · 360 px · guide and excerpt match · teaspoon
+Synthetic owner export · 1280 px · guide and excerpt match · teaspoon
+Synthetic dark clip · no eligible frame · identical ZIP verified
+Invalid span quarantined with V07 · second statement retained
+Withdrawal verified on disposable files · retained original · blocked re-entry
+.
+1 passed in 19.95s

@@ -1,0 +1,5 @@
+Software probes only 61 {'single-en': {'correct': 3, 'n': 3}, 'single-ta': {'correct': 1, 'n': 1}, 'single-ta-en': {'correct': 1, 'n': 1}, 'single-hi': {'correct': 1, 'n': 1}, 'compound-en': {'correct': 17, 'n': 17}, 'compound-ta': {'correct': 2, 'n': 2}, 'compound-hi': {'correct': 2, 'n': 2}, 'compound-ta-en': {'correct': 2, 'n': 2}, 'decline-en': {'correct': 29, 'n': 29}, 'decline-ta': {'correct': 1, 'n': 1}, 'decline-hi': {'correct': 1, 'n': 1}, 'decline-ta-en': {'correct': 1, 'n': 1}}
+Failed [] incorrect affirmative []
+Bound references 87 / 87 role errors 0 / 122
+Secondary recording references {'pasta': [4, 4], 'eggplant': [2, 2], 'noodles': [6, 6]} original lookup outcomes preserved
+Software probe profiling {'queries': 1830, 'p95Ms': 0.05679400000001067, 'peakRssKiB': 85952, 'node': 'v24.24.0'}

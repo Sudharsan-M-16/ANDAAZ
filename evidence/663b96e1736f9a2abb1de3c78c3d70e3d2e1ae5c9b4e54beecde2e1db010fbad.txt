@@ -1,0 +1,13 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 4m .venv/bin/python -m scripts.product.motion_study
+pasta 11 eligible 65 distinct pictures
+eggplant 15 eligible 83 distinct pictures
+noodles 17 eligible 98 distinct pictures
+pasta 472 frames 0 abrupt 11 mentions scan/total/client CPU seconds 1.283 1.288 0.084
+eggplant 672 frames 30 abrupt 15 mentions scan/total/client CPU seconds 2.108 2.115 0.105
+noodles 960 frames 23 abrupt 17 mentions scan/total/client CPU seconds 1.928 1.937 0.124
+Before contact sheets, client and max child KiB 77552 74332 children CPU s 8.786 model calls 0
+replay digest f82441ebbf2ea597bd7a43567aa68491bd0ec1df01638757df8e0c33ebdc7435
+pasta review 35 reference-time pairs 35 unique new frames
+eggplant review 83 reference-time pairs 83 unique new frames
+noodles review 54 reference-time pairs 49 unique new frames
+replay digest cda2637def2b1560652c18b8615e90ac1196f492b132f3cc73625258fc27a4da

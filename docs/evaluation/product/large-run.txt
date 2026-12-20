@@ -1,0 +1,19 @@
+Local log of make product-large. Raw SHA-256 e0167e4e94af56c47976e16b177baba2b07312746665a77125411bb338330e4d
+Wrapper status lost on session interruption. Check with make product-large-check.
+In the original console the comparison key small means the challenger (here large-v3). The model revision in large-results.json identifies it.
+
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 75m .venv/bin/python -m scripts.product.language run large
+ta 8 fresh 8 replay 0
+ta 16 fresh 16 replay 0
+ta 24 fresh 24 replay 0
+ta 32 fresh 32 replay 0
+ta {'word_edits': 249, 'words': 489, 'codepoint_edits': 545, 'codepoints': 3959, 'exact': 1, 'empty': 0, 'samples': 32, 'elapsed_ms': 530903, 'duration_ms': 396020, 'errors': 0, 'language_ta': 32}
+auto 8 fresh 40 replay 0
+auto 16 fresh 48 replay 0
+auto 24 fresh 56 replay 0
+auto 32 fresh 64 replay 0
+auto {'word_edits': 252, 'words': 489, 'codepoint_edits': 753, 'codepoints': 3959, 'exact': 1, 'empty': 0, 'samples': 32, 'elapsed_ms': 728072, 'duration_ms': 396020, 'errors': 0, 'language_ta': 30}
+pasta cached small.en {'lines': 5, 'words': 150, 'unusable_words': 1, 'long_segments': 1, 'hits': 12, 'hits_long': 3, 'quote_tokens': 129, 'overlap': 127, 'full_match': 7, 'measures': 3, 'literal': 3, 'digit_equivalent': 3} small {'lines': 9, 'words': 147, 'unusable_words': 0, 'long_segments': 0, 'hits': 12, 'hits_long': 0, 'quote_tokens': 129, 'overlap': 125, 'full_match': 6, 'measures': 3, 'literal': 3, 'digit_equivalent': 3}
+eggplant cached small.en {'lines': 18, 'words': 171, 'unusable_words': 1, 'long_segments': 0, 'hits': 19, 'hits_long': 0, 'quote_tokens': 119, 'overlap': 116, 'full_match': 12, 'measures': 4, 'literal': 1, 'digit_equivalent': 4} small {'lines': 19, 'words': 171, 'unusable_words': 4, 'long_segments': 0, 'hits': 20, 'hits_long': 0, 'quote_tokens': 119, 'overlap': 116, 'full_match': 12, 'measures': 4, 'literal': 1, 'digit_equivalent': 4}
+noodles cached small.en {'lines': 22, 'words': 324, 'unusable_words': 1, 'long_segments': 0, 'hits': 20, 'hits_long': 0, 'quote_tokens': 160, 'overlap': 159, 'full_match': 15, 'measures': 2, 'literal': 2, 'digit_equivalent': 2} small {'lines': 23, 'words': 339, 'unusable_words': 15, 'long_segments': 0, 'hits': 19, 'hits_long': 0, 'quote_tokens': 160, 'overlap': 159, 'full_match': 15, 'measures': 2, 'literal': 2, 'digit_equivalent': 2}
+fresh 67 cached 0 Python peak RSS KiB 5110384

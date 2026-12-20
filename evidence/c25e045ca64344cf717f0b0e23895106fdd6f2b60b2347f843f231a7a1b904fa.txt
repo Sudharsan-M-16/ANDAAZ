@@ -1,0 +1,5 @@
+.venv/bin/python -m scripts.product.sheets
+pasta 22 candidate-reference pairs 22 decoded frames 3 retained
+eggplant 70 candidate-reference pairs 70 decoded frames 7 retained
+noodles 45 candidate-reference pairs 44 decoded frames 1 retained
+replay digest 07df9d9487ffaf45ddf7c6425df8b1e126078fe5ab0f8064ea38f477b9e58434

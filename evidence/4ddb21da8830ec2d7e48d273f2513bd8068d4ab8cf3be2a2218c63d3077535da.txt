@@ -1,0 +1,4 @@
+.venv/bin/pytest -q tests/test_allowance.py tests/test_interrupt.py tests/test_ingest_product.py tests/test_alignment.py tests/test_retire.py
+........................................................................ [ 73%]
+..........................                                               [100%]
+98 passed in 9.35s

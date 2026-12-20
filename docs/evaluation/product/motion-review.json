@@ -1,0 +1,278 @@
+{
+  "origin": "provisional-ai",
+  "schedule": "f82441ebbf2ea597bd7a43567aa68491bd0ec1df01638757df8e0c33ebdc7435",
+  "inventory": "cda2637def2b1560652c18b8615e90ac1196f492b132f3cc73625258fc27a4da",
+  "notes": "AI developer inspected all new in-interval pairs by sheet ID and action without policy assignments. Inclusive independent indices per clip. Prior grades retained. A visible part can illustrate action context. No identity, temperature, tenderness or amount is established.",
+  "recordings": {
+    "pasta": [
+      [
+        0,
+        5,
+        true,
+        "Light chopped pieces against a shiny pan."
+      ],
+      [
+        6,
+        11,
+        true,
+        "Red stream or pieces falling into the pan."
+      ],
+      [
+        12,
+        16,
+        true,
+        "Distinct mound of red pieces still separate from the smaller pale bits."
+      ],
+      [
+        17,
+        17,
+        false,
+        "Blurred tool, no clear contact."
+      ],
+      [
+        18,
+        18,
+        true,
+        "Broad wooden tool in contact with the red pieces."
+      ],
+      [
+        19,
+        19,
+        false,
+        "Dark gap without a clear utensil."
+      ],
+      [
+        20,
+        24,
+        true,
+        "Plate over pan and falling fragments or a fresh green pile."
+      ],
+      [
+        25,
+        28,
+        true,
+        "Visible utensil and channels or folds through green and red mixture."
+      ],
+      [
+        29,
+        29,
+        false,
+        "Blurred stirring view without a distinct smooth addition."
+      ],
+      [
+        30,
+        32,
+        true,
+        "Compact smooth dark red material distinct from surrounding mixture. Identity unresolved."
+      ],
+      [
+        33,
+        34,
+        true,
+        "Distinct pale blocks in red mixture. Identity unresolved."
+      ]
+    ],
+    "eggplant": [
+      [
+        0,
+        3,
+        true,
+        "Narrow clear stream and shiny pool."
+      ],
+      [
+        4,
+        13,
+        true,
+        "Chopped pink and pale pieces dropping or in distinct piles."
+      ],
+      [
+        14,
+        17,
+        true,
+        "Spoon among the chopped mixture and leaves."
+      ],
+      [
+        18,
+        18,
+        false,
+        "Channel visible but no clear utensil or brown state."
+      ],
+      [
+        19,
+        26,
+        true,
+        "Edge of wooden tool against mixed chopped pieces. No smell inference."
+      ],
+      [
+        27,
+        27,
+        false,
+        "Blurred pale object at the edge."
+      ],
+      [
+        28,
+        31,
+        true,
+        "Purple-skinned and pale pieces falling or newly grouped in pan."
+      ],
+      [
+        32,
+        32,
+        true,
+        "Distinct pile of new large pale and purple cubes."
+      ],
+      [
+        33,
+        36,
+        true,
+        "Broad wooden utensil among cubes."
+      ],
+      [
+        37,
+        44,
+        true,
+        "Falling powder or distinct contrasting granular piles on top."
+      ],
+      [
+        45,
+        46,
+        true,
+        "Thin brown fragments falling or newly mounded. Identity unknown."
+      ],
+      [
+        47,
+        48,
+        true,
+        "Wooden tool in clustered pieces with patchy coating."
+      ],
+      [
+        49,
+        50,
+        false,
+        "Tool near edge, contact insufficiently clear."
+      ],
+      [
+        51,
+        57,
+        true,
+        "Wooden utensil among the dusted pieces. No assertion of uniformity."
+      ],
+      [
+        58,
+        63,
+        true,
+        "Clear stream entering among pieces."
+      ],
+      [
+        64,
+        65,
+        true,
+        "Clear stream among pieces."
+      ],
+      [
+        66,
+        67,
+        true,
+        "Hand gripping lid over the pan."
+      ],
+      [
+        68,
+        70,
+        false,
+        "Condensation obscures the food."
+      ],
+      [
+        71,
+        74,
+        false,
+        "Dark glossy pieces and a tool, with insufficient evidence of tenderness."
+      ],
+      [
+        75,
+        78,
+        true,
+        "Opaque white stream entering pan."
+      ],
+      [
+        79,
+        80,
+        true,
+        "Fingers on a dial. No temperature inferred."
+      ],
+      [
+        81,
+        81,
+        false,
+        "Only the mixed liquids, with no visible dial."
+      ],
+      [
+        82,
+        82,
+        true,
+        "Small bubbles on surface, with no evidence of duration."
+      ]
+    ],
+    "noodles": [
+      [
+        0,
+        5,
+        false,
+        "Pot without clear boiling."
+      ],
+      [
+        6,
+        9,
+        true,
+        "Hands and scissors at the packet. Only the opening stage is visible."
+      ],
+      [
+        10,
+        13,
+        false,
+        "Distant view of sieve. No clear transfer."
+      ],
+      [
+        14,
+        18,
+        true,
+        "Stream into the strainer."
+      ],
+      [
+        19,
+        27,
+        true,
+        "Running water with visible flow through the strainer."
+      ],
+      [
+        28,
+        34,
+        false,
+        "Utensil and strands already in pot. No visible transfer."
+      ],
+      [
+        35,
+        39,
+        false,
+        "No clear boiling visible."
+      ],
+      [
+        40,
+        42,
+        false,
+        "Distant view of pan without clear transfer."
+      ],
+      [
+        43,
+        47,
+        false,
+        "Pan on burner without visible heat control."
+      ],
+      [
+        48,
+        53,
+        true,
+        "Tool among pale strands."
+      ]
+    ]
+  }
+}

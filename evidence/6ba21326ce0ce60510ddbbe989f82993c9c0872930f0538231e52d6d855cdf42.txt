@@ -1,0 +1,17 @@
+Filmed Strands command verified against both SDK turns, JPEG order and source times.
+1920x1080 · 25 fps · H.264 + AAC stereo · 173.2 s · 4330 frames
+38 timed captions · ≤18 characters/s · 1280x720 thumbnail
+Full audio + picture decode passed · -19.6 LUFS · -2.3 dB true peak
+Recorded SDK start at 99.4 s · mean absolute luma difference 1.797/255
+Recorded SDK first at 107.8 s · mean absolute luma difference 0.687/255
+Recorded SDK reverse at 111.1 s · mean absolute luma difference 1.877/255
+Recorded SDK exit at 115.3 s · mean absolute luma difference 0.988/255
+Player 5.96 s → film 31.8 s · mean absolute luma difference 1.697/255
+Player 11.64 s → film 37.48 s · mean absolute luma difference 1.604/255
+Player 18.16 s → film 44 s · mean absolute luma difference 1.704/255
+Player 21.72 s → film 57.8 s · mean absolute luma difference 1.797/255
+Player 27.52 s → film 63.6 s · mean absolute luma difference 1.776/255
+Player 32.6 s → film 69.2 s · mean absolute luma difference 1.671/255
+Player 36.4 s → film 73 s · mean absolute luma difference 1.818/255
+Player 40.92 s → film 85 s · mean absolute luma difference 1.965/255
+Verified private preview 8dbc15c19493a45ccc1af779817053a134cc5b0f5b99d0cc3667354ba3d41d33

@@ -1,0 +1,7 @@
+timeout 6m bash scripts/clean-check.sh unit
+Clean tracked snapshot e0c8c9c184d4952189487c52e3664e6c7654ad9d
+Locked setup from offline dependency caches passed
+582 passed in 15.04s
+ Test Files  9 passed (9)
+      Tests  80 passed (80)
+TM21 passed in a local clone. No hosted CI claim.

@@ -1,0 +1,554 @@
+{
+  "origin": "provisional-ai",
+  "rows": [
+    {
+      "clip": "pasta",
+      "index": 0,
+      "quote_sha256": "d6297a03b880f17c115040dbbca629d1ccad15079c0361a94d9fcaf00592440f",
+      "frames": [
+        {
+          "at": 1500,
+          "sha256": "3204c6379ee5faa752cc25481a45586c3e6c311e6fc7378cade90dda13d21230",
+          "relevant": true,
+          "marks": [
+            "pieces"
+          ]
+        },
+        {
+          "at": 4875,
+          "sha256": "b173745469a4272a89fd1e9cf7a14698e3be1b1ff4c472d1bc79986b9dddd4ae",
+          "relevant": true,
+          "marks": [
+            "pieces"
+          ]
+        },
+        {
+          "at": 8250,
+          "sha256": "4808dfb87ad7ae3456053bc97352e65a5b9f3f772e1f0e617ae77394f651665f",
+          "relevant": true,
+          "marks": [
+            "pieces"
+          ]
+        }
+      ]
+    },
+    {
+      "clip": "pasta",
+      "index": 1,
+      "quote_sha256": "8cdda8fc6a828bbc8d3c4440a6dda7f5e793790637573c294c7406acc643fa2e",
+      "frames": [
+        {
+          "at": 28625,
+          "sha256": "64937c83b60312878cf95ca28999bf38830f0596829ad4ca1789ed3e7935bf57",
+          "relevant": true,
+          "marks": [
+            "pieces",
+            "contact",
+            "spoon"
+          ]
+        },
+        {
+          "at": 30250,
+          "sha256": "2ae1c8f1c7c55ec53aad4d7950867a6a7eaace6958e430b0e734915a5d7470f6",
+          "relevant": true,
+          "marks": [
+            "pieces",
+            "trail"
+          ]
+        },
+        {
+          "at": 31875,
+          "sha256": "0ca1e6a210e8da7cfef995ffd0f1fc1fd71e6f0ef8dd1d37e65a7168fb2f4dab",
+          "relevant": true,
+          "marks": [
+            "pieces",
+            "trail"
+          ]
+        }
+      ]
+    },
+    {
+      "clip": "pasta",
+      "index": 2,
+      "quote_sha256": "a9e3b3c07881a95c19e373f6d3eb632dd6e3392ceb2c326601ffd29bfbc443a8",
+      "frames": [
+        {
+          "at": 32000,
+          "sha256": "79b64465f0c4ae9f88f1979d50dd9b3c101da5c3368696360e95235d42dc9d0e",
+          "relevant": false,
+          "marks": [
+            "pieces",
+            "trail"
+          ]
+        },
+        {
+          "at": 36125,
+          "sha256": "cf7ef87dc68edd91b961ca93df682e8b454f46d28dd05acdd41d66fa5a389b92",
+          "relevant": false,
+          "marks": [
+            "pieces",
+            "trail"
+          ]
+        },
+        {
+          "at": 40250,
+          "sha256": "8d1536b701312682638f8b8799b927a3258617c1d1c125a0fb51b9b375284b04",
+          "relevant": true,
+          "marks": [
+            "mound",
+            "trail"
+          ]
+        }
+      ]
+    },
+    {
+      "clip": "pasta",
+      "index": 3,
+      "quote_sha256": "ace94a2cae078bfa4049aac9fed2d3120a0bccb998f2f74bd91397fb4f84f4cb",
+      "frames": [
+        {
+          "at": 41000,
+          "sha256": "05f3dd73a3b215b4fd911daac05a17b7c86918bba4282563c94b075b3506a4be",
+          "relevant": false,
+          "marks": [
+            "mound",
+            "trail"
+          ]
+        },
+        {
+          "at": 43000,
+          "sha256": "2f1f4598f3a20433d260951c55d329a8f68caedcb65b981785cc664f39c60082",
+          "relevant": false,
+          "marks": [
+            "trail"
+          ]
+        },
+        {
+          "at": 45000,
+          "sha256": "6ba0b042544106e8ac6971b4160561997e2e7f7a28db02269bfd6950a9e7dadb",
+          "relevant": false,
+          "marks": [
+            "trail"
+          ]
+        }
+      ]
+    },
+    {
+      "clip": "eggplant",
+      "index": 0,
+      "quote_sha256": "bbd771fbfc445a989512ee18f3860e9f0fe2aec366f621ef96ce85bc4330e427",
+      "frames": [
+        {
+          "at": 14000,
+          "sha256": "375d2d26b6d41ceffb4082421ef43eb09bdba1867fecff1b7f8c7935edc25732",
+          "relevant": false,
+          "marks": []
+        },
+        {
+          "at": 16625,
+          "sha256": "58e6f08a3061ced86ab8a589c25ad2a7deeb95c63507e808c1fd46070a1458c6",
+          "relevant": true,
+          "marks": [
+            "stream",
+            "pool"
+          ]
+        },
+        {
+          "at": 19375,
+          "sha256": "1e7ccca115e6fa9d8c0e30c3f535dd16016c90086bfa573d6b5f1fd95888aef0",
+          "relevant": false,
+          "marks": [
+            "pieces"
+          ]
+        }
+      ]
+    },
+    {
+      "clip": "eggplant",
+      "index": 1,
+      "quote_sha256": "8c617f4b7a5fa9a9227646fc29546af4edcbb1a4e6bdaba14d5a40f00564ab0a",
+      "frames": [
+        {
+          "at": 20375,
+          "sha256": "8372ea6224c91099ba5f9e611c20434d1d5557d9fb21041611a6ee365204e32c",
+          "relevant": true,
+          "marks": [
+            "pieces",
+            "mound"
+          ]
+        },
+        {
+          "at": 23750,
+          "sha256": "7f18dc5b735f88b145ccad01a6157ce163b4a00c4e38ce73a2e01435f01a81b1",
+          "relevant": true,
+          "marks": [
+            "pieces",
+            "mound"
+          ]
+        },
+        {
+          "at": 27250,
+          "sha256": "69011b6bc49c3a16b0cf6dc58144aef2ef19dbd2e4b995d80f90439e2f275dd6",
+          "relevant": true,
+          "marks": [
+            "pieces",
+            "mound"
+          ]
+        }
+      ]
+    },
+    {
+      "clip": "eggplant",
+      "index": 2,
+      "quote_sha256": "8fa95f2614d9e28f5692e32a002041091da55ed37a48b8f2623e523511958c00",
+      "frames": [
+        {
+          "at": 28000,
+          "sha256": "5a84efcc7a3c5a9a58bffe9e94112f002e837fae25df53dc2a55f685f616187a",
+          "relevant": false,
+          "marks": [
+            "pieces",
+            "mound"
+          ]
+        },
+        {
+          "at": 30000,
+          "sha256": "dae3dc0c87d750d0b3c8b6f6c0a04ea762e16c1325e4362deecd7703ec4d1a30",
+          "relevant": true,
+          "marks": [
+            "pieces",
+            "contact",
+            "spoon"
+          ]
+        },
+        {
+          "at": 32125,
+          "sha256": "92bfd4760289736a637c6f20923620715cee1f2fdbc37939df74261a09c13f05",
+          "relevant": true,
+          "marks": [
+            "pieces",
+            "contact",
+            "spoon"
+          ]
+        }
+      ]
+    },
+    {
+      "clip": "eggplant",
+      "index": 3,
+      "quote_sha256": "5500cf550d0c79b86e58c16b5861992b109970c18d2f273b009909606b317856",
+      "frames": [
+        {
+          "at": 32500,
+          "sha256": "239b84e99d5ac7965a6d512f297cb436cb56cda14881ab56e65f306e6b45b8d5",
+          "relevant": true,
+          "marks": [
+            "pieces"
+          ]
+        },
+        {
+          "at": 34125,
+          "sha256": "65af65dfeaed233b7652c52cf55bbec0cde6c3779a9422b0bec102ebb046571c",
+          "relevant": true,
+          "marks": [
+            "pieces"
+          ]
+        },
+        {
+          "at": 35750,
+          "sha256": "d9faa22dfa595f360fbd41e9fd9324b3f0233b84cd0dc2b72f20ef139d375a70",
+          "relevant": true,
+          "marks": [
+            "pieces"
+          ]
+        }
+      ]
+    },
+    {
+      "clip": "eggplant",
+      "index": 4,
+      "quote_sha256": "c58674a60340701eb6cdadb94f9d2716a99b753f1cb7ad57294e6881176a07cd",
+      "frames": [
+        {
+          "at": 44000,
+          "sha256": "59632243fff71a8fedb3651e8d60e279b6b505d1aafbe6dccf07f714b2779ef6",
+          "relevant": true,
+          "marks": [
+            "pieces",
+            "powder",
+            "contact",
+            "spoon"
+          ]
+        },
+        {
+          "at": 46500,
+          "sha256": "a3e0fe8d74100e3ffdb72585c442247aa1f5c1095ebe773cfa9b14d5cad7b62e",
+          "relevant": true,
+          "marks": [
+            "pieces",
+            "powder",
+            "contact",
+            "spoon"
+          ]
+        },
+        {
+          "at": 49000,
+          "sha256": "78fb6a9d28969227ec9ca6ff0b007db6b1282721ff60a846c180572f0fbcb64e",
+          "relevant": true,
+          "marks": [
+            "pieces",
+            "powder",
+            "contact",
+            "spoon"
+          ]
+        }
+      ]
+    },
+    {
+      "clip": "eggplant",
+      "index": 5,
+      "quote_sha256": "08bb338777bcfeca789da3462c8f9598020e5f1c6c4476a9bf186bc1fba92426",
+      "frames": [
+        {
+          "at": 49125,
+          "sha256": "c02718fef5d6ce5988c8932a9c0a8ef7e47a6ef45cb8a8fa99e7e337b65192ec",
+          "relevant": false,
+          "marks": [
+            "pieces",
+            "powder",
+            "contact",
+            "spoon"
+          ]
+        },
+        {
+          "at": 50625,
+          "sha256": "6d2d98032fa1e7d3f8e053fbe2bc60405a120f34b869612d8f6000c148c9cfa2",
+          "relevant": true,
+          "marks": [
+            "stream",
+            "pieces",
+            "powder"
+          ]
+        },
+        {
+          "at": 52125,
+          "sha256": "b0ac0a31b4cc7302c4b4d87b42020b2223f20f1e0465c0092b8d2e66db2c5de3",
+          "relevant": true,
+          "marks": [
+            "stream",
+            "pieces",
+            "powder",
+            "pool"
+          ]
+        }
+      ]
+    },
+    {
+      "clip": "eggplant",
+      "index": 6,
+      "quote_sha256": "09bb2a815f5358a86217641d47fa47f3f271c65fb64aa68a16908951c4bbaa3d",
+      "frames": [
+        {
+          "at": 52000,
+          "sha256": "0579071fbebf69014461a9fe7b9cd7ea0ac03b8ac19ca7e7d0256813b7c9bb31",
+          "relevant": false,
+          "marks": [
+            "stream",
+            "pieces",
+            "powder",
+            "pool"
+          ]
+        },
+        {
+          "at": 54125,
+          "sha256": "b546684d7f83f65ba56bb7d587dbfaf767be188cf3834d9412f96a3894717677",
+          "relevant": false,
+          "marks": [
+            "pieces"
+          ]
+        },
+        {
+          "at": 56250,
+          "sha256": "e68c83a54eff20276ac1c69a2ee9190b6662b3dcb4946faeb0550ede85f58a7f",
+          "relevant": true,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "clip": "eggplant",
+      "index": 7,
+      "quote_sha256": "ce87564c511e04a9ad3f8df33940cfbb1a0de4d939c6247dfdee80faa781594b",
+      "frames": [
+        {
+          "at": 60000,
+          "sha256": "86cfb18de93b49b8bbabb07f5c000520056512602920cc88aa24ed60edbb0243",
+          "relevant": false,
+          "marks": [
+            "pieces",
+            "contact",
+            "spoon"
+          ]
+        },
+        {
+          "at": 61750,
+          "sha256": "4bfe545a97930bd2aa345ed7cca970f9b01065ec4ea361a4b829269d505167fc",
+          "relevant": true,
+          "marks": [
+            "stream",
+            "pieces",
+            "pool"
+          ]
+        },
+        {
+          "at": 63500,
+          "sha256": "a928e7d824dbf9812dd293ac041b118fb2419c1381f3c7d1dcfb48b8deff4e58",
+          "relevant": false,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "clip": "eggplant",
+      "index": 8,
+      "quote_sha256": "7c2872a5f27621488783688f63a5fee6f56437600fc2e798bb3cdb26ff658159",
+      "frames": [
+        {
+          "at": 63500,
+          "sha256": "a928e7d824dbf9812dd293ac041b118fb2419c1381f3c7d1dcfb48b8deff4e58",
+          "relevant": true,
+          "marks": []
+        },
+        {
+          "at": 65750,
+          "sha256": "81a90bacab3baff0bae2845b72a08c5f4f1688012291d3567960608bdebb1681",
+          "relevant": false,
+          "marks": [
+            "pieces",
+            "streaks",
+            "contact",
+            "spoon"
+          ]
+        },
+        {
+          "at": 68000,
+          "sha256": "78f745156b51a322ff5a5259551c487e113a57badd12da07aaca29e84e48454a",
+          "relevant": false,
+          "marks": [
+            "pieces",
+            "streaks"
+          ]
+        }
+      ]
+    },
+    {
+      "clip": "noodles",
+      "index": 0,
+      "quote_sha256": "9a646b2982371b968624bea2efe51838363cf9ed37cd0701baa42e9d1f7644b2",
+      "frames": [
+        {
+          "at": 27250,
+          "sha256": "e75f7a12d375ab3834fb8dc4397c86994fdc8518af66929ef97dbf01cec494bd",
+          "relevant": false,
+          "marks": [
+            "pool"
+          ]
+        },
+        {
+          "at": 30375,
+          "sha256": "4bcf036865522d1981b2423fbd67062bddc1c41514e513dc87d290e57392bae6",
+          "relevant": true,
+          "marks": [
+            "packet"
+          ]
+        },
+        {
+          "at": 33500,
+          "sha256": "091471cc8c7d8d25ddb6447deba24b49bb2fc1f5c4ac1b903a7def25ee4951ac",
+          "relevant": true,
+          "marks": [
+            "packet"
+          ]
+        }
+      ]
+    },
+    {
+      "clip": "noodles",
+      "index": 1,
+      "quote_sha256": "6fb3b7befc2f80c1678ee15ea730f7491f0aa46cda101ccd3cecc4c96470f7a3",
+      "frames": [
+        {
+          "at": 57875,
+          "sha256": "d451f442b06941f6f39ee494be4e8a19a6c178265d9a416814048e924a89e11b",
+          "relevant": false,
+          "marks": []
+        },
+        {
+          "at": 60000,
+          "sha256": "87e05e704f78a2014f397a84a3199235ede516adc8261b68cf4b4380c768d5de",
+          "relevant": false,
+          "marks": []
+        },
+        {
+          "at": 62250,
+          "sha256": "816996dc118d684a655c7ccee5479cfd625f2cb155afa4950393679fe7e66931",
+          "relevant": false,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "clip": "noodles",
+      "index": 2,
+      "quote_sha256": "d1403b2bee8a3574463c34e7545626074443ba85d8a3a1191188b162bf7b0727",
+      "frames": [
+        {
+          "at": 65750,
+          "sha256": "7a272df596eed9d48bceb3e1e77e2d595b5655bad4d64549c9860098e0c455f0",
+          "relevant": false,
+          "marks": []
+        },
+        {
+          "at": 69875,
+          "sha256": "598c00f7ea9f806479c6c60d0bff02f5a3ff694e526ace47986e2bb6ee8e6e82",
+          "relevant": false,
+          "marks": []
+        },
+        {
+          "at": 74000,
+          "sha256": "95b2053085af674fe8ef3775768338414a85f6aade91df2f4abf9c972be75c13",
+          "relevant": false,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "clip": "noodles",
+      "index": 3,
+      "quote_sha256": "e2293b33981f873be7df98163ea3e15aa44bbe8ea45add0d6c5283f0fcddde8e",
+      "frames": [
+        {
+          "at": 74500,
+          "sha256": "e311a1801561d2b94c812594bd27cea3d7e4c4179ea26a6a260df609d8dc1965",
+          "relevant": false,
+          "marks": []
+        },
+        {
+          "at": 77250,
+          "sha256": "655379ac7560c51e0bd8e51edc573536533640a2a6b4465d026d1b3e69dc1fa9",
+          "relevant": false,
+          "marks": []
+        },
+        {
+          "at": 80000,
+          "sha256": "f0527039e24e5f6a2f2180ad56a75c95c5661a8495fe672046bb2ced0f791965",
+          "relevant": true,
+          "marks": [
+            "contact",
+            "spoon"
+          ]
+        }
+      ]
+    }
+  ]
+}

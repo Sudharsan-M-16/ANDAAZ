@@ -1,0 +1,3 @@
+.venv/bin/python scripts/requirements.py
+269 mapped entries. D26-39 and TM01-32 source cells and dependencies verified.
+{'BLOCKED': 13, 'NOT_APPLICABLE': 19, 'PARTIAL': 168, 'VERIFIED_FAIL': 13, 'VERIFIED_PASS': 56}

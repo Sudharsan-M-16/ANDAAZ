@@ -1,0 +1,39 @@
+cd frontend && npm run smoke
+
+> andaaz-ui@0.1.0 smoke
+> playwright test
+
+
+Running 17 tests using 3 workers
+
+(node:333795) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:333802) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:333801) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:333795) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:333801) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:333802) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 e2e/smoke.spec.ts:13:1 › a checkout without a local lesson exposes honest readiness and no media controls (467ms)
+  ✓   4 e2e/smoke.spec.ts:24:1 › malformed data cannot render an unverified lesson (190ms)
+  ✓   5 e2e/smoke.spec.ts:39:5 › withholds the lesson on a checksum mismatch in clip.webm (306ms)
+  ✓   2 e2e/product.spec.ts:25:3 › a line without a moment never borrows another quote or picture (945ms)
+  ✓   6 e2e/smoke.spec.ts:39:5 › withholds the lesson on a checksum mismatch in frame-*.jpg (291ms)
+  ✓   8 e2e/smoke.spec.ts:39:5 › withholds the lesson on a checksum mismatch in captions.vtt (215ms)
+  ✓   9 e2e/smoke.spec.ts:39:5 › withholds the lesson on a checksum mismatch in frame-17750.jpg (272ms)
+  ✓   3 e2e/archive.spec.ts:20:5 › keyboard archive, evidence and candidate navigation at 360 (4.1s)
+  ✓  10 e2e/smoke.spec.ts:51:3 › plays the real clip and seeks every cue and selected frame (3.6s)
+  ✓  12 e2e/smoke.spec.ts:143:3 › phone navigation returns to the video without horizontal overflow (799ms)
+  ✓   7 e2e/product.spec.ts:47:5 › locate an unindexed line, play one line and check all pairs at 1366 (6.1s)
+  ✓  11 e2e/archive.spec.ts:20:5 › keyboard archive, evidence and candidate navigation at 1380 (3.5s)
+  ✓  14 e2e/archive.spec.ts:130:3 › field test keeps the 119 s source offset out of clip-local controls (2.5s)
+  ✓  15 e2e/archive.spec.ts:173:3 › a damaged optional excerpt never renders or takes away the original (602ms)
+  ✓  13 e2e/product.spec.ts:47:5 › locate an unindexed line, play one line and check all pairs at 360 (5.5s)
+  ✓  16 e2e/product.spec.ts:47:5 › locate an unindexed line, play one line and check all pairs at 320 (5.4s)
+  ✓  17 e2e/product.spec.ts:140:3 › archive line links apply the second source offset and reject missing rows (1.1s)
+
+  17 passed (20.0s)

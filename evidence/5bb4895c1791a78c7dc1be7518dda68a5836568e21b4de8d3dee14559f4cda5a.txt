@@ -1,0 +1,9 @@
+timeout 10m .venv/bin/python -m scripts.product.transfer fetch
+Fetching verified source datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/hi_in/dev.tsv
+Fetching verified source datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/hi_in/audio/dev.tar.gz
+hi_in {'dev.tsv': 'cea87c57a37a0d38ed0afce30e68a35ad7b3945414648430fee09a54ca7b72ba', 'audio/dev.tar.gz': '9adbca6d6fc70e40c121910941bcd7c8906eee60b402b6d21b4bd160e20030c7'}
+Fetching verified source datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/en_us/dev.tsv
+Fetching verified source datasets/google/fleurs/resolve/70bb2e84b976b7e960aa89f1c648e09c59f894dd/data/en_us/audio/dev.tar.gz
+en_us {'dev.tsv': '9d57ee7e91e9d4c92edb39f6bbea668ef8dc2a3ff96eb510d5580b2ad05d17ec', 'audio/dev.tar.gz': '2658fda72f199e12676ecac9415094667a4e14e149b146e568ea00b2a2f0954c'}
+timeout 10m .venv/bin/python -m scripts.product.transfer freeze
+lock 22ca5110483a092dfe4d7beb7c4c7214d5b396501a40a58a730f9ec5ba4059bf

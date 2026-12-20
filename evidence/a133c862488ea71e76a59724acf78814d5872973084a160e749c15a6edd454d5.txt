@@ -1,0 +1,8 @@
+360 start 99.4 native cue 25 read 82 characters
+360 first 107.8 native cue 27 read 50 characters
+360 success 115.3 native cue 29 read 56 characters
+360 comparison 134 native cue 32 read 81 characters
+1366 start 99.4 native cue 25 read 82 characters
+1366 first 107.8 native cue 27 read 50 characters
+1366 success 115.3 native cue 29 read 56 characters
+1366 comparison 134 native cue 32 read 81 characters

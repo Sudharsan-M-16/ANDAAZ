@@ -1,0 +1,14 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 6m .venv/bin/python -u -m scripts.product.mixed check
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Development derivative 138ec65a98530451a81b0f9db7af4a308d0d2fd8bedcdfcad407a4a198b86da5 proxy bec8e4698a3c3e863e9b25094768c0d4c406d9808c2ea5a7acd9d82427e7a4b6 request 93ca7af15f6be5496da481fa2ff5164544dd538671e206e74edfd1b09229bfa5 revision 536b0662742c02347bc0e980a01041f333bce120 config e2f9d70f9b08e7186e8d562871836e44c8f6bde1a7420178445fb449415ae2c6 receipt 93f10b78250e46842ca9a2a359959b0606faa75ac28f2292a438a8fad27a626c
+Draft lines 18 mentions 15 recorded ms 8944 process peak KiB 87476
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Private library · recordings 2 lines 27 actions 26
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Local snapshot 8d17a1a3b63e310031e926d7cbdaec9771da579b3335a0a56fca018b8cebef10 26419496 bytes
+Order mismatch refused. Restored both recordings from snapshot alone. d6a1cde975dbfd130e4eb2fde45e16d9109b6c9ce31a206bc71fe245e254174b
+360 px, 2 restored sources found by Hindi lookup, 2 original words and timing checks, draft number rejected
+1250 px, 2 restored sources found by Hindi lookup, 2 original words and timing checks, draft number rejected

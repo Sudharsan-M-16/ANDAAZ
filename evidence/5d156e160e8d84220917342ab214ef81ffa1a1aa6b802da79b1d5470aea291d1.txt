@@ -1,0 +1,33 @@
+Original output SHA-256 b958a9c6e60c493a85ed3735fff88bf6fcee66d92a0a6ab15741f3dc76e84887
+Local checkout path replaced with [checkout].
+cd frontend && npm test -- src/books/
+
+> andaaz-ui@0.1.0 test
+> vitest run src/books/
+
+
+ RUN  v4.1.12 [checkout]/frontend
+
+ ❯ src/books/recipe.test.tsx (0 test)
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/books/recipe.test.tsx [ src/books/recipe.test.tsx ]
+Error: Cannot find module './recipe' imported from [checkout]/frontend/src/books/recipe.test.tsx
+ ❯ src/books/recipe.test.tsx:4:1
+      2| import {indexBooks} from './retrieval';
+      3| import {bound,type Chapter} from './catalog';
+      4| import {recipe} from './recipe';
+       | ^
+      5|
+      6| function transcript(...lines:string[]):Chapter{
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 3 passed (4)
+      Tests  41 passed (41)
+   Start at  17:52:30
+   Duration  231ms (transform 328ms, setup 0ms, import 321ms, tests 75ms, environment 0ms)
+
+make: *** [Makefile:183: library-language-test] Error 1

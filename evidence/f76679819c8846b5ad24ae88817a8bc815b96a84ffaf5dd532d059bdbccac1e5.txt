@@ -1,0 +1,12 @@
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false timeout 3m .venv/bin/python -B -m scripts.product.audibility_check
+curry below volume gate True previous voice admission False
+quesadilla below volume gate False previous voice admission False
+pasta below volume gate False previous voice admission True
+eggplant below volume gate False previous voice admission True
+noodles below volume gate False previous voice admission True
+English development ASR intervals 45 {'KEEP': 45}
+ta 32 matched controls 249 / 489
+hi 32 matched controls 207 / 746
+locked 7f83fe0a7daccf2c3d11901d1192d4598539e89d7c2deeb7d74663c8146ed17f
+ta read sentences below volume gate 0 of 32
+hi read sentences below volume gate 0 of 32

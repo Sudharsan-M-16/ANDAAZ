@@ -1,0 +1,18 @@
+.venv/bin/python -m pytest -q tests/test_interrupt.py tests/test_ingest_product.py tests/test_local.py tests/test_retire.py --tb=no
+.......................................................................  [100%]
+71 passed in 13.28s
+.venv/bin/pytest -q tests/test_selection.py tests/test_local_choice.py tests/test_inspection.py tests/test_claims.py tests/test_allowance.py tests/test_retire.py tests/test_run_documents.py
+........................................................................ [ 26%]
+........................................................................ [ 52%]
+........................................................................ [ 79%]
+........................................................                 [100%]
+272 passed in 2.83s
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 2m .venv/bin/python -u -m scripts.product.interrupt
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Original stages unavailable for this earlier job.
+13735 input tokens · 119 output tokens · 3 declined · 0 invalid saved cues · Local only, 0 cloud requests, USD 0 cloud cost.
+SIGINT verified new images=3 saved cues=0 model calls=0
+SIGTERM verified new images=3 saved cues=0 model calls=0
+result.json abrupt exit=86 all 30 files byte-identical calls=0 1.920 s
+integrity.json abrupt exit=86 all 30 files byte-identical calls=0 1.957 s
+Unchanged source and four existing SDK turns. Two signals, two simulated power losses. No inference.

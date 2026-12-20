@@ -1,0 +1,7 @@
+.venv/bin/pytest -q tests/test_operations.py tests/test_discovery.py tests/test_windows.py tests/test_sequence.py
+..............................                                           [100%]
+30 passed in 0.40s
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 2m .venv/bin/python -m scripts.product.sequence_trial validate
+pasta 11 eligible 65 distinct pictures
+eggplant 15 eligible 83 distinct pictures
+noodles 17 eligible 98 distinct pictures

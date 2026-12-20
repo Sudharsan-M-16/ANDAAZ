@@ -1,0 +1,7 @@
+.venv/bin/python tests/indic_probes.py
+Software cases only ad8a8d9000b3ffe357dba55cfcb0c3bb978529b14a837d3e8570923779f420a4 7d2ad87e09e0694e9e263b49819184993921d6e96c00bbb4e11025834ef7b752
+{"groups": {"ta": {"actions": 11, "match": 11, "lookup": 9, "found": 9, "measures": 5, "exact": 5, "unknown": 6, "refused": 6}, "hi": {"actions": 13, "match": 13, "lookup": 11, "found": 11, "measures": 6, "exact": 6, "unknown": 8, "refused": 8}, "ta-en": {"actions": 6, "match": 6, "lookup": 5, "found": 5, "measures": 4, "exact": 4, "unknown": 11, "refused": 11}}, "failures": {"actions": [], "lookup": [], "answers": [], "unsupported": [], "references": [], "draft": []}}
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 100s .venv/bin/python -c 'from scripts.library import create; import subprocess; subprocess.run(["node","tests/indic_browser.mjs",str(create("development"))],check=True,timeout=60)'
+Distinct glyph rasters · system 1 reader 6 of 6
+360px offline · 2 cross-script lookups, 2 spoken citations, both licenses, zero network requests · artifacts/ultimate/books/indic-lookup-31cb256e6d7b.png
+Private library · recordings 3 lines 45 actions 43

@@ -1,5 +1,6 @@
 import { useRef } from 'react';
 import { Icon } from './Icons';
+import { LibrarySearch } from './Transcript';
 import { amountUnknown, clock, folderOf, selectedFrame } from './lesson';
 import type { Playback } from './lesson';
 import proof from '../../docs/evaluation/strands-proof.json';
@@ -53,6 +54,7 @@ export function Archive({ first, second, issue }: Collection & { issue: string }
       {second ? <Recording playback={second} cover={104.625} /> :
         <p className="optional" role="status">{issue ? 'Second recording unavailable. ' + issue : 'Checking the second recording…'}</p>}
     </section>
+    <LibrarySearch first={first} second={second} />
     <footer>
       <p>Adapted teaching excerpts · Automatic transcripts and AI selections can be wrong.</p>
       <a href="#evidence">How the frames were chosen <Icon name="forward" size={15} /></a>

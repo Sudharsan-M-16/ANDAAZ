@@ -1,0 +1,10 @@
+.venv/bin/python -m pytest -q tests/test_interrupt.py tests/test_ingest_product.py tests/test_local.py tests/test_retire.py --tb=no
+FFFFF........................................                            [100%]
+=========================== short test summary info ============================
+FAILED tests/test_interrupt.py::test_stop_before_transcription - Failed: unex...
+FAILED tests/test_interrupt.py::test_interrupted_asr_is_never_reissued - Fail...
+FAILED tests/test_interrupt.py::test_pause_after_frames_before_provider[False]
+FAILED tests/test_interrupt.py::test_pause_after_frames_before_provider[True]
+FAILED tests/test_interrupt.py::test_power_loss_before_rename[none] - ValueEr...
+5 failed, 40 passed in 3.48s
+make: *** [Makefile:5: interrupt-test] Error 1

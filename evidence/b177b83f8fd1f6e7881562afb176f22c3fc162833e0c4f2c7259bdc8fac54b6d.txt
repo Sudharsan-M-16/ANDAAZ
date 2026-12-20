@@ -1,0 +1,19 @@
+Original output SHA-256 1dd6b1c0628ca21b6da4940780a01a8ddaa6a9c598b7d29bbbfccf08d1ab8af0
+Local checkout path replaced with [checkout].
+.venv/bin/python -m pytest -q tests/test_links.py tests/test_operations.py tests/test_discovery.py tests/test_anchor_transfer.py tests/test_library.py tests/test_motion.py
+...............................................                          [100%]
+47 passed in 1.16s
+cd frontend && npm run test -- src/books/retrieval.test.tsx
+
+> andaaz-ui@0.1.0 test
+> vitest run src/books/retrieval.test.tsx
+
+
+ RUN  v4.1.12 [checkout]/frontend
+
+
+ Test Files  1 passed (1)
+      Tests  33 passed (33)
+   Start at  15:23:38
+   Duration  264ms (transform 91ms, setup 0ms, import 126ms, tests 44ms, environment 0ms)
+

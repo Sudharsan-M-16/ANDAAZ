@@ -1,0 +1,9 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 12m .venv/bin/python -m scripts.rc2.trial
+Mugu · all seven original requests preserved
+pasta · 4 requests · 1 unchanged · 0 truncated · 657991cfb2e7c9967cbcd78f10624b1b0aab7a168db0427e110cca02ed9090a5
+eggplant · 9 requests · 7 unchanged · 1 truncated · 6ab6369d81b0be6557a0f62acaa1b7c8a17e5d02cd63dfe58e33a40dd2a579fb
+noodles · 4 requests · 3 unchanged · 0 truncated · b526f00830035c398b8a91ebadce2964d37958b14c6b5652615803a6237aba48
+{"route":"strands-agents 1.70.0 / Ollama","model":"qwen3-vl:4b-instruct","digest":"84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318","prompt_version":"visible-state-v1","config_sha256":"3775c5cfe06b1333a2d1ceb7671159816239a30fd436f44a62d136d5da4f6e10"}
+pasta · 4 pairs · 6 new SDK turns · 1 vision and 1 text hits · 16043 ms in SDK · 19442 ms elapsed · 3966ac906a3047a3e6848cb065172d00bf21625e5576514f5d29723360980caa
+eggplant · 9 pairs · 4 new SDK turns · 7 vision and 7 text hits · 5447 ms in SDK · 11344 ms elapsed · d01d55961613e7f3f72c151c9abbbaa9d00cf27cd22b2eb829dae6909d3d2116
+noodles · 4 pairs · 2 new SDK turns · 3 vision and 3 text hits · 2565 ms in SDK · 6227 ms elapsed · def3e4d9c723e8f8723628b98c6456caa53c63a696367b8ed49724152f2581cf

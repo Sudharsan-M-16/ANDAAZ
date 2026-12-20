@@ -1,0 +1,19 @@
+Original output SHA-256 80f74d4d808725b4b1a510f30830a8138fae44aca9e789e3f25f3416b192caea
+Public copy. Local checkout paths redacted.
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 16m .venv/bin/python -m scripts.rc2.intake
+expected permission.json. Check authorization, recording, weights and loopback provider. See docs/private.md.
+Authorized for local processing · 59179 ms
+Checkpoint work-9a05ae53-1440-4bce-a352-cd2b2d3a54c2
+Preparing private video and verifying every decoded timestamp
+Input or evidence check failed. Check authorization, recording, weights and loopback provider. See docs/private.md.
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "[checkout]/scripts/rc2/intake.py", line 85, in <module>
+    run()
+  File "[checkout]/scripts/rc2/intake.py", line 71, in run
+    step(work, "process", "Ready. Run make local-viewer.")
+  File "[checkout]/scripts/rc2/intake.py", line 28, in step
+    raise ValueError(f"unexpected {action} outcome ({process.returncode})")
+ValueError: unexpected process outcome (2)
+make: *** [Makefile:21: research-intake] Error 1

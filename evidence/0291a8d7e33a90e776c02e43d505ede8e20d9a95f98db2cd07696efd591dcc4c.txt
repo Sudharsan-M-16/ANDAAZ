@@ -1,0 +1,5 @@
+.venv/bin/pytest -q tests/test_record.py tests/test_receipt_check.py tests/test_harness.py
+..................................................................       [100%]
+66 passed in 2.15s
+.venv/bin/python scripts/receipt_check.py
+516 linked entries · 493 distinct outputs · 17 historical pattern matches in first 165 entries · zero matches in 351 subsequent entries.

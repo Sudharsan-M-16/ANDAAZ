@@ -1,0 +1,20 @@
+Original output SHA-256 522729e42396884bbf28797a2cbc058c20fad169d1e2e5b2319eafe035508146
+Local paths redacted in this copy.
+.venv/bin/pytest -q tests/test_passages.py tests/test_meaning.py tests/test_related.py
+
+==================================== ERRORS ====================================
+___________________ ERROR collecting tests/test_passages.py ____________________
+ImportError while importing test module '[checkout]/tests/test_passages.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+../../.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_passages.py:7: in <module>
+    from andaaz.passages import PassageIndex,pieces
+E   ModuleNotFoundError: No module named 'andaaz.passages'
+=========================== short test summary info ============================
+ERROR tests/test_passages.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.32s
+make: *** [Makefile:5: passages-test] Error 2

@@ -1,0 +1,4 @@
+.venv/bin/pytest -q tests/test_audibility.py tests/test_ingest_product.py tests/test_local.py tests/test_interrupt.py tests/test_voice.py tests/test_indic.py tests/test_dictation.py tests/test_add_clip.py tests/test_editions.py tests/test_retire.py tests/test_audio_timeline.py
+........................................................................ [ 60%]
+...............................................                          [100%]
+119 passed in 16.62s

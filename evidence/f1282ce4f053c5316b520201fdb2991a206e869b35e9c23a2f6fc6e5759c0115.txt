@@ -1,0 +1,9 @@
+.venv/bin/python -m scripts.product.phrases
+control pasta hits 0 literal 0 digit-equivalent 0
+control eggplant hits 4 literal 1 digit-equivalent 4
+control noodles hits 0 literal 0 digit-equivalent 0
+control {'literal': {'operations': 41, 'lines': 45, 'reference_measures': 9, 'hits': 4, 'correct': 1, 'extra': 3, 'missing': 8, 'context_only': 0}, 'digits': {'operations': 41, 'lines': 45, 'reference_measures': 9, 'hits': 4, 'correct': 4, 'extra': 0, 'missing': 5, 'context_only': 0}}
+lookup pasta hits 3 literal 3 digit-equivalent 3
+lookup eggplant hits 4 literal 1 digit-equivalent 4
+lookup noodles hits 2 literal 2 digit-equivalent 2
+lookup {'literal': {'operations': 41, 'lines': 45, 'reference_measures': 9, 'hits': 9, 'correct': 6, 'extra': 3, 'missing': 3, 'context_only': 3}, 'digits': {'operations': 41, 'lines': 45, 'reference_measures': 9, 'hits': 9, 'correct': 9, 'extra': 0, 'missing': 0, 'context_only': 3}}

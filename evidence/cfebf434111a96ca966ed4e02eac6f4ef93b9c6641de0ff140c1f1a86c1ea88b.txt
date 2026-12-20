@@ -1,0 +1,8 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 3m .venv/bin/python -m scripts.product.intake verify
+Authorized for local processing · 59125 ms
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Already processed. Verified saved output. Zero new model calls.
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Already processed. Verified saved output. Zero new model calls.
+SDK cycles 4 decisions ['abstain', 'visual', 'abstain', 'abstain'] word anchors 12
+1419 decoded PTS verified. Original source 4c1dd7f9563fcea85c3e5d7f05339ef39b3a8880003965a0edadc2391f468e09 unchanged. Local integrity 4c4bbc54def1bff0957d91c20018058024780a796f0d97655303d5f59a3493e0

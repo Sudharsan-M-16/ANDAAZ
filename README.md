@@ -1,6 +1,28 @@
-# ANDAAZ
+# ANDAAZ Ultimate
+
+Turn a cooking recording into a searchable, multilingual collection of source passages, measured ingredients and visual checkpoints. Follow the exact words and timestamps or leave uncertain details unresolved.
+
+**Development snapshot** · [Open the local guide](docs/private.md) · [Explore the library](docs/library.md) · [Check the 35 targets](docs/evaluation/product/ultimate-distances.md) · [Frozen competition release](https://github.com/Sudharsan-M-16/ANDAAZ/tree/winter-hacks-2026-rc1)
+
+The competition submission stays on RC1. The Ultimate results use development inputs. Some acceptance checks require local recordings, models or independent reviewers. The repository does not include the private working directory. Live AWS inference is disabled.
+
+This source snapshot omits private development history. Two failed commands have public copies with checkout paths removed. Each retains its original output digest. Their references, the receipt chain and its pinned digest reflect those two substitutions. Successful receipts are unchanged. See [the original RC1 exposure review](docs/evaluation/product/disclosure.md) for historical paths already present in RC1.
 
 **Learn the moment, not just the recipe.**
+
+> **Development notes** · [Release decision and architecture](docs/evaluation/product/report.md) · [33 quality decisions](docs/evaluation/product/quality.md) · [Separate preview](docs/evaluation/product/build.md)
+>
+> Keep the Winter Hacks submission at `winter-hacks-2026-rc1` (`2534408`).
+> The experiments and the private preview have no independent promotion result.
+> Use the original kit and film together. Do not publish this branch as RC1.
+> On the production machine open `artifacts/product/ANDAAZ-review.html` in Edge
+> to play the original film, compare the three development recordings and
+> filter the quality matrix. **Prepare submission** contains the verified RC1
+> text. [Public RC1 and owner checklist](docs/evaluation/product/publication.md)
+> · [Offline page checks](docs/evaluation/product/report.md#owner-review-page)
+> · [Private transcript and measurement exports](docs/evaluation/product/statements.md)
+> · [Review individual cue cards offline](docs/evaluation/product/card-reader.md)
+> · [Review, play and withdraw the licensed offline lesson](docs/evaluation/product/demo-scope.md)
 
 A first-time cook preparing a winter gathering hears “stir in the sugar.”
 What did that look like? How much sugar? ANDAAZ lets the learner replay the
@@ -138,6 +160,12 @@ the mandatory Strands proof, saved study check and production build.
 and the exact approved asset inventory. `make screenshots` captures both
 desktop and phone layouts. `make edge-check` uses local Windows Node and Edge.
 `make security-audit` queries current advisory databases separately.
+
+`make mounted-check` tests a signed-out production build below a folder, delayed
+loading, range requests and an empty-cue fixture. It uses the local development
+lesson, FFmpeg and Chromium. The [playback report](docs/evaluation/product/mounted.md)
+describes the two tested widths. Keep a trailing slash before hash links such as
+`/family/recipes/#lesson/2`. Existing frozen previews require their recorded revision.
 
 On a Git checkout with warm dependency caches, verified originals and a
 built candidate, `make clean-check` makes a temporary local clone and

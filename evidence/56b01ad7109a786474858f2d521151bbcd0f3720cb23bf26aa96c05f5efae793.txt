@@ -1,0 +1,8 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 10m .venv/bin/python -u -m scripts.product.import_smoke run
+Import fresh 13.856 s peak child KiB 1041856
+Digest 291ce773e333c8c8e0905bbbcfcf0f6a0ff35e6890dfe3de7d6d6ee82eb43d14 audio 09c091631459e3bf9bd4a4e11b6435186f41e0022ecf6b8aa2eb21b8f34d5eff config e2f9d70f9b08e7186e8d562871836e44c8f6bde1a7420178445fb449415ae2c6
+auto lines 9 clocks 145 / 146 setup+decode ms 6283
+Provisional terms {'tp': 9, 'fp': 1, 'fn': 1, 'precision': [9, 10], 'recall': [9, 10], 'f1': [18, 20]} [0, 1, 2, 4, 5, 6, None, 7, 8, 9] extra indices [3]
+en lines 9 clocks 145 / 146 setup+decode ms 6112
+Provisional terms {'tp': 9, 'fp': 1, 'fn': 1, 'precision': [9, 10], 'recall': [9, 10], 'f1': [18, 20]} [0, 1, 2, 4, 5, 6, None, 7, 8, 9] extra indices [3]
+Same text True same word clocks True

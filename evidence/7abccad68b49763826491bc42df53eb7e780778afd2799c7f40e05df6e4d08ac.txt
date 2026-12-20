@@ -1,0 +1,12 @@
+.venv/bin/pytest -q tests/test_brackets.py tests/test_sequence.py tests/test_visibility.py tests/test_grid.py
+.................................                                        [100%]
+33 passed in 0.32s
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false HOME=/nonexistent timeout 4m .venv/bin/python -B -u -m scripts.product.bracket_trial freeze
+pasta 11 eligible 65 distinct pictures
+eggplant 15 eligible 83 distinct pictures
+noodles 17 eligible 98 distinct pictures
+pasta 11 actions 176 distinct positions
+eggplant 15 actions 208 distinct positions
+noodles 17 actions 261 distinct positions
+replay digest 7f2d8a9c0525d9d9d177ad4df55f5d817c4b4ec67c613283233e6966bfe718aa
+wall s 18.288 CPU s 1.088 child CPU s 22.642 peak KiB 195024 195024

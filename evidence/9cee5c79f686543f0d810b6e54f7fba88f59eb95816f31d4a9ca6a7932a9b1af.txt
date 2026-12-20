@@ -1,0 +1,26 @@
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false timeout 15m prlimit --as=4294967296 --cpu=850 --core=0 -- .venv/bin/python -B -u -m scripts.product.kitchen_trial replay
+10 training mixtures checked
+20 training mixtures checked
+30 training mixtures checked
+40 training mixtures checked
+50 training mixtures checked
+60 training mixtures checked
+70 training mixtures checked
+80 training mixtures checked
+90 training mixtures checked
+DESED train 92 mixtures 144 event references
+unique foreground sources 151 recordists 98
+replay digest 1706b5b115020d5e090eb88e01d361ca51aa13744c59602540713c6eb9d4c130
+yamnet.onnx 16093603 1510041dce24a2e9e84ec546807ac408ae496da6d1ed41bc3ccba649623f8e19
+yamnet_class_map.csv 14096 cdf24d193e196d9e95912a2667051ae203e92a2ba09449218ccb40ef787c6df2
+92 successful of 92 mixtures 0 new calls 6985106 original model microseconds
+iou direct {'tp': 8, 'fp': 47, 'fn': 136, 'precision': 0.145455, 'recall': 0.055556, 'f1': 0.080402} absent alarms 11 new 0
+iou dense {'tp': 5, 'fp': 133, 'fn': 139, 'precision': 0.036232, 'recall': 0.034722, 'f1': 0.035461} absent alarms 16 new 7
+iou learned {'tp': 12, 'fp': 263, 'fn': 132, 'precision': 0.043636, 'recall': 0.083333, 'f1': 0.057279} absent alarms 43 new 34
+iou union {'tp': 14, 'fp': 288, 'fn': 130, 'precision': 0.046358, 'recall': 0.097222, 'f1': 0.06278} absent alarms 47 new 37
+collar direct {'tp': 1, 'fp': 54, 'fn': 143, 'precision': 0.018182, 'recall': 0.006944, 'f1': 0.01005} absent alarms 11 new 0
+collar dense {'tp': 2, 'fp': 136, 'fn': 142, 'precision': 0.014493, 'recall': 0.013889, 'f1': 0.014184} absent alarms 16 new 7
+collar learned {'tp': 3, 'fp': 272, 'fn': 141, 'precision': 0.010909, 'recall': 0.020833, 'f1': 0.01432} absent alarms 43 new 34
+collar union {'tp': 5, 'fp': 297, 'fn': 139, 'precision': 0.016556, 'recall': 0.034722, 'f1': 0.022422} absent alarms 47 new 37
+replay digest 268466c18c5113fec4012bd82a5292ed1ee7b1b788e4d5202ba3b38f71b6f3da
+wall ms 17095 CPU ms 12169 child CPU ms 5653 peak KiB 275008 171244

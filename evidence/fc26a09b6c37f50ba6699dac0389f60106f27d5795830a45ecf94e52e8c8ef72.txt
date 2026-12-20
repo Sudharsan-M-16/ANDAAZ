@@ -1,0 +1,29 @@
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false PATH="$(dirname "$(command -v node)"):/usr/bin:/bin:/usr/lib/wsl/lib" HOME=/nonexistent NODE_OPTIONS=--max-old-space-size=384 timeout 3m .venv/bin/python -B -u -m scripts.product.expansion_trial replay
+Confirmed all 196 original rankings on 45 rows using cache only.
+New batches 0 · distinct phrases 242 · encode µs 842081
+196/196 short-passage lists reproduced using the product index and cached vectors
+45 lines 91 distinct local inputs c3b9c5a25f5e2773ff3a48cf1230a4357d061b09bb52f6ffc8f9f1acb0c76052
+processed 10 fresh 0 latest ok
+processed 20 fresh 0 latest ok
+processed 30 fresh 0 latest ok
+processed 40 fresh 0 latest ok
+processed 50 fresh 0 latest ok
+processed 59 fresh 0 latest invalid
+processed 60 fresh 0 latest ok
+processed 70 fresh 0 latest ok
+processed 80 fresh 0 latest ok
+processed 90 fresh 0 latest ok
+processed 91 fresh 0 latest ok
+240 distinct phrases 0 new batches 588737 original encoding us
+{'status': {'ok': 90, 'invalid': 1}, 'tokens_in': 17743, 'tokens_out': 6872, 'model_ms': 156392} vector setup wall ms 7
+replay digest b9cd507353bd795b4297b89d30ac3db74f42fb0028d637c611cbd1a235102bd9
+Confirmed all 196 original rankings on 45 rows using cache only.
+New batches 0 · distinct phrases 242 · encode µs 842081
+background probes 241 threshold 0.9012509574275995 failed turns 1 warm p95 us 5667
+short archive 45 first 26 single 53 absent declined 0 empty 0 eligible None
+phrases archive 31 first 24 single 49 absent declined 0 empty 0 eligible False
+blend archive 42 first 25 single 55 absent declined 0 empty 0 eligible False
+protected archive 45 first 26 single 54 absent declined 0 empty 0 eligible False
+selective archive 5 first 3 single 5 absent declined 0 empty 12 eligible False
+replay digest 9f08b1730e2d0d4b90fb07689236bf2052b5d763106b04cbc9b372a01699a842
+wall ms 808 client cpu ms 661 peak KiB 60012

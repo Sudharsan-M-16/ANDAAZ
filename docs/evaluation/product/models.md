@@ -1,0 +1,5 @@
+# Local model selection
+
+The installed [Qwen3-VL 4B](https://ollama.com/library/qwen3-vl:4b-instruct) and local English ASR are the [existing route](../aws-execution.md). Mistral is a text model in this inventory and cannot substitute for the visual control. No paid provider or account operations.
+
+The [upstream 8B model](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct) and [Ollama tag](https://ollama.com/library/qwen3-vl:8b-instruct) were reviewed before acquisition. Official [HTTPS registry manifest](https://registry.ollama.ai/v2/library/qwen3-vl/manifests/8b-instruct) SHA-256 `70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb`, matching the displayed tag prefix. GGUF Q4_K_M plus projector, params and Apache 2.0 license. The [local pull API](https://docs.ollama.com/api/pull) verifies the model layers. Check full local manifest digest and vision capability before any trial. No arbitrary model code or remote inference. The local 4070 reports 8,188 MiB. Load one model at a time with the small fixed context, monitor memory and retain the original default.

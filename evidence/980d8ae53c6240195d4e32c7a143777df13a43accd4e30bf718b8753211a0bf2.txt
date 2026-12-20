@@ -1,0 +1,9 @@
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false PATH="$(dirname "$(command -v node)"):/usr/bin:/bin" timeout 6m prlimit --as=6442450944 --cpu=780 --core=0 -- .venv/bin/python -B -u -m scripts.product.passages replay
+Confirmed all 196 original rankings on 45 rows using cache only.
+New batches 0 · distinct phrases 242 · encode µs 842081
+fill archive, local, archive legacy, local legacy, absent 28 46 53 55 12 language {'en': 12, 'hi': 6, 'ta': 3, 'ta-en': 7} delta pp [0.0, 0.0]
+whole archive, local, archive legacy, local legacy, absent 37 51 53 55 12 language {'en': 12, 'hi': 12, 'ta': 6, 'ta-en': 7} delta pp [0.0, 30.0]
+short archive, local, archive legacy, local legacy, absent 45 53 53 55 12 language {'en': 12, 'hi': 13, 'ta': 8, 'ta-en': 12} delta pp [13.3333, 43.3333]
+adjusted archive, local, archive legacy, local legacy, absent 44 49 53 55 12 language {'en': 11, 'hi': 12, 'ta': 9, 'ta-en': 12} delta pp [13.3333, 40.0]
+combined archive, local, archive legacy, local legacy, absent 41 53 53 55 12 language {'en': 12, 'hi': 11, 'ta': 7, 'ta-en': 11} delta pp [10.0, 33.3333]
+Eligible for navigation short {'cpu_us': 7293405, 'index_us': 976345, 'load_us': 1922549, 'peak_kib': 1476264, 'query_p95_us': 5191, 'wall_us': 3136478}

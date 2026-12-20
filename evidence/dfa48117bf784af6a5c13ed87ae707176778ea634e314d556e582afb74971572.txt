@@ -1,0 +1,28 @@
+Original output SHA-256 1669183697418484a837cac84b4d72d93315f8cd0d12e3a07dc6253b0375e18a
+Private path prefixes replaced with [checkout] and [fixture-directory].
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 200s .venv/bin/python -m scripts.library development --check
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ 'transcript-extract-3'
+- 'transcript-extract-1'
+                      ^
+
+    at download (file://[checkout]/scripts/library-check.mjs:57:10)
+    at async file://[checkout]/scripts/library-check.mjs:131:18 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 'transcript-extract-3',
+  expected: 'transcript-extract-1',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.24.0
+Library stopped. Verify authorization, checksums, space and the reader build.
+Private library · recordings 3 lines 45 actions 43
+make: *** [Makefile:170: library-development-check] Error 2

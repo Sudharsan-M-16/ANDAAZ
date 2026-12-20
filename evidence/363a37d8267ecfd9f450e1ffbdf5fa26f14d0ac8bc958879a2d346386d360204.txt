@@ -1,0 +1,18 @@
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false timeout 8m prlimit --as=4294967296 --cpu=470 --core=0 -- .venv/bin/python -B -u -m scripts.product.continuity_trial replay
+yamnet.onnx 16093603 1510041dce24a2e9e84ec546807ac408ae496da6d1ed41bc3ccba649623f8e19
+yamnet_class_map.csv 14096 cdf24d193e196d9e95912a2667051ae203e92a2ba09449218ccb40ef787c6df2
+92 unchanged local recordings and receipts, zero model calls
+inner training sets 2715 validation pairs 6926 minimum training 28
+all original direct and learned proposals reproduced
+iou direct {'tp': 8, 'fp': 47, 'fn': 136, 'precision': 0.145455, 'recall': 0.055556, 'f1': 0.080402} absent alarms 11 new 0
+iou learned {'tp': 12, 'fp': 263, 'fn': 132, 'precision': 0.043636, 'recall': 0.083333, 'f1': 0.057279} absent alarms 43 new 34
+iou continuity {'tp': 28, 'fp': 82, 'fn': 116, 'precision': 0.254545, 'recall': 0.194444, 'f1': 0.220472} absent alarms 34 new 25
+iou fixed {'tp': 33, 'fp': 119, 'fn': 111, 'precision': 0.217105, 'recall': 0.229167, 'f1': 0.222973} absent alarms 51 new 42
+iou primary {'tp': 42, 'fp': 157, 'fn': 102, 'precision': 0.211055, 'recall': 0.291667, 'f1': 0.244898} absent alarms 75 new 67
+collar direct {'tp': 1, 'fp': 54, 'fn': 143, 'precision': 0.018182, 'recall': 0.006944, 'f1': 0.01005} absent alarms 11 new 0
+collar learned {'tp': 3, 'fp': 272, 'fn': 141, 'precision': 0.010909, 'recall': 0.020833, 'f1': 0.01432} absent alarms 43 new 34
+collar continuity {'tp': 16, 'fp': 94, 'fn': 128, 'precision': 0.145455, 'recall': 0.111111, 'f1': 0.125984} absent alarms 34 new 25
+collar fixed {'tp': 16, 'fp': 136, 'fn': 128, 'precision': 0.105263, 'recall': 0.111111, 'f1': 0.108108} absent alarms 51 new 42
+collar primary {'tp': 24, 'fp': 175, 'fn': 120, 'precision': 0.120603, 'recall': 0.166667, 'f1': 0.139942} absent alarms 75 new 67
+replay digest 69723b0542eb18f2fe3098234d9a71ebdc008d8b44bae06eb61267951a28bd96
+wall ms 33970 cpu ms 29060 child cpu ms 5667 peak KiB 302352

@@ -1,0 +1,6 @@
+.venv/bin/pytest -q tests/test_editions.py tests/test_library.py tests/test_ingest_product.py tests/test_local.py
+.........................................                                [100%]
+41 passed in 6.84s
+timeout 5m .venv/bin/pytest -q tests/edition_flow.py
+...                                                                      [100%]
+3 passed in 18.69s

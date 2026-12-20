@@ -1,0 +1,35 @@
+timeout 18m python3 -m scripts.product.rebuild check
+Locked product revision 801bbf7eaabc289821e2b675b9311f6c0c84297a
+Checkout first
+Running make setup
+Running make verify
+1388 passed in 39.89s
+ Test Files  11 passed (11)
+      Tests  94 passed (94)
+OFFLINE VERIFICATION PASSED; network audits and browser smoke are separate
+Running make proxy-check selection-check
+3 passed in 14.85s
+Two isolated runs · three simulated replies · no actual model request
+1 passed in 55.14s
+Running uv build --offline
+Checkout second
+Running make setup
+Running make build
+Running make coverage branch-floor
+1388 passed in 43.95s
+{"covered_branches": 1915, "covered_lines": 6220, "excluded_lines": 12, "missing_branches": 81, "missing_lines": 84, "num_branches": 1996, "num_partial_branches": 81, "num_statements": 6304, "percent_branches_covered": 95.94188376753507, "percent_branches_covered_display": "96", "percent_covered": 98.01204819277109, "percent_covered_display": "98", "percent_statements_covered": 98.66751269035532, "percent_statements_covered_display": "99"}
+.venv/bin/coverage json -o - | .venv/bin/python -c 'import json, sys; from scripts.product.rebuild import branch_floor; t=json.load(sys.stdin)["totals"]; branch_floor(t["covered_branches"],t["num_branches"]); print("Python package branch target reached")'
+Running uv build --offline
+{
+  "cards.css": "dc34f88cae145536199dc4c3d3c6265a5a94ba50eeb6b8e34d44ebdadc0a5e3f",
+  "cards.js": "ecf93d9683784965261a47d1379f5bc99b913ff4062627ebcebbc320aa2e83c1",
+  "dist/.gitignore": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+  "dist/andaaz-0.1.0-py3-none-any.whl": "b3f2da4beb437bd3f77146ea946c426eb88c9f9a01713bb59adb9b187705c2bd",
+  "dist/andaaz-0.1.0.tar.gz": "90928195dabcdde80b7801d40b26faa18bd0b46cee9ffc5894a9fb73d9b4e838",
+  "frontend/dist/assets/index-YRp8otU3.js": "c27eb7909b7fc611f69a846421e96314b6c5658fe178308b611ee7fa30b00371",
+  "frontend/dist/assets/index-Z1SATY2T.css": "a9953eab6839a9e059a12df9b82b95e81364bc8864c8de71d6c58ed2225fd831",
+  "frontend/dist/index.html": "f0026a58cee3a1abd7ed6ee98e1b6598fa8277eae6a51f7f0a8ff3ad8bf57cf6",
+  "library.css": "9ef2bf042ceb9e1d721c35101e5c8d0379f9d7cf47d0ac0ea44969f7016b370a",
+  "library.js": "5ee810f77501fa05df6d34a3c4fbd6fbe16af1cf1732299795f4a55dfbc240f0"
+}
+Both checkout builds matched byte for byte. Both Git states clean. No model request.

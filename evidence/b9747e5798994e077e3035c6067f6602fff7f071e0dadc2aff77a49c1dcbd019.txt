@@ -1,0 +1,32 @@
+Original output SHA-256 3906c017886ebc25c736b2e8b72ac0b62cfa9fc058a7bd6da730f9f3e5dcabc2
+Local paths redacted in this copy.
+.venv/bin/pytest -q -s tests/selection_flow.py
+Disposable clip · preview, refusal, repair, replay, rerun, source change and withdrawal verified
+Two isolated runs · three simulated replies · no actual model request
+.
+1 passed in 56.52s
+.venv/bin/pytest -q tests/test_inspection.py tests/test_selection.py tests/test_vector_runtime.py tests/test_dictation.py tests/test_listening.py tests/test_editions.py tests/test_library.py tests/test_links.py tests/test_observations.py
+........................................................................ [ 50%]
+........................................................................ [100%]
+144 passed in 2.61s
+cd frontend && npm test -- src/books/editHistory.test.tsx
+
+> andaaz-ui@0.1.0 test
+> vitest run src/books/editHistory.test.tsx
+
+
+ RUN  v4.1.12 [checkout]/frontend
+
+
+ Test Files  1 passed (1)
+      Tests  6 passed (6)
+   Start at  13:46:40
+   Duration  145ms (transform 47ms, setup 0ms, import 57ms, tests 3ms, environment 0ms)
+
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 4m .venv/bin/python tests/owner_viewer.py
+320 px · 3 complete measurement lines, including an uncued line · keyboard playback and filter reset
+320 px · original, confirmed test edit and withdrawal · no serious or critical axe findings on confirmation
+1366 px · 3 complete measurement lines, including an uncued line · keyboard playback and filter reset
+1366 px · original, confirmed test edit and withdrawal · no serious or critical axe findings on confirmation
+Damaged review blocked · no HTTP requests in workflow
+Test-only journal. Missing review refused. Plain export and source unchanged.

@@ -1,0 +1,7 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false timeout 5m .venv/bin/python -B -u -m scripts.product.related_check passages 
+Confirmed all 196 original rankings on 45 rows using cache only.
+New batches 0 · distinct phrases 242 · encode µs 842081
+196/196 short-passage lists reproduced using the product index and cached vectors
+5 real CLI queries · identical to 5 frozen result lists · no query echoes or stored codes
+360 px offline · 25/25 bound quotes · 5/5 exact first jumps · focus returned · bad link refused · axe clean
+1280 px offline · 25/25 bound quotes · 5/5 exact first jumps · focus returned · bad link refused · axe clean

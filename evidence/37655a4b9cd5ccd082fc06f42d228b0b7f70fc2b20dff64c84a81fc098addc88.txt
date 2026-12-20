@@ -1,0 +1,17 @@
+git diff --quiet 2534408bcac706f5cac11abee1b6c70fe765fca6 -- src/andaaz/strands_local.py src/andaaz/alignment.py src/andaaz/contracts.py src/andaaz/proof.py scripts/check_film.py uv.lock
+timeout 45s env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HOME=/nonexistent AWS_EC2_METADATA_DISABLED=true OTEL_SDK_DISABLED=true ANDAAZ_OFFLINE_WIRE_CHECK=1 .venv/bin/python -m pytest -q -s --tb=short tests/product_transport.py
+OFFLINE. SDK serialization only. No connection, inference or returned model answer.
+strands-agents 1.70.0 / Ollama 0.6.5 HTTPX 0.29.0 qwen3-vl:4b-instruct
+1 forward [17750, 19125, 19750] ms timeout serialized SHA-256 e06b0251def238cff40220dbdc03c85ad4b6e0a9712b81ba3bf7ec47024632c6
+2 forward [26625, 29375, 30750] ms timeout serialized SHA-256 3ad1e224bf6f8ada6c1b07acacd7e63a459d5de8f4c2df1816942d3fce436e3b
+2 reversed [30750, 29375, 26625] ms provider_error serialized SHA-256 2398dc57de0a378eaed8c7d8c4e49830344cb358a1deea07a234221f4af10dc1
+3 forward [34250, 35750, 36375] ms timeout serialized SHA-256 844e7a63e2533c68637ae83ae1b59f1c1b86daf40eb0c0079bc6b8fc6bd7b0bf
+4 forward [40500, 41500, 42125] ms timeout serialized SHA-256 cb74f96965a1c2a5d79057c9576d683db56a40c46dfd5a0523f64bb99b90579c
+5 forward [45625, 47000, 47750] ms timeout serialized SHA-256 f8dc8d539ead581701d18a996e8f97481f125727197b7eacd53df13cb47d7dc4
+6 forward [52000, 54625, 55875] ms timeout serialized SHA-256 f04de529f01ca9a5e399f2ff20939f28792bfcef16c26508f57ee803aab2a2dd
+7 forward [60250, 61875, 62750] ms timeout serialized SHA-256 6d81f6195e09ce5b60389912a60b1a34af002aed4a299dc1a9e495c060ace380
+Installed Python call order for each input Agent.invoke_async -> OllamaModel.stream -> OllamaModel.format_request -> AsyncClient.chat
+Both in-memory probes with displaced image bytes rejected.
+7 unique recorded inputs plus 1 recorded reverse order. Each transport stopped once, zero cache writes.
+.
+1 passed in 0.62s

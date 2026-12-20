@@ -1,0 +1,9 @@
+timeout 8m .venv/bin/python -u -m scripts.product.dual_assets acquire
+google/siglip2-base-patch16-224 75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2 Apache-2.0, public, registry scan complete, no files flagged
+onnx-community/siglip2-base-patch16-224-ONNX dedd1e35000301332db9d8d769b3c0f9d5af72ad Apache-2.0, public, registry scan complete, no files flagged
+Fetching verified source onnx-community/siglip2-base-patch16-224-ONNX/resolve/dedd1e35000301332db9d8d769b3c0f9d5af72ad/onnx/vision_model_int8.onnx
+onnx/vision_model_int8.onnx 94553333 0dd31785a2713f1113ef2272472165c69d580473dae38d7b47568ac587795e70
+Fetching verified source onnx-community/siglip2-base-patch16-224-ONNX/resolve/dedd1e35000301332db9d8d769b3c0f9d5af72ad/onnx/text_model_int8.onnx
+onnx/text_model_int8.onnx 283438275 3a0603d3a00c05a80a6ded4743c16aaac7b1e62cdcc7e362e7ce418659b96400
+Fetching verified source onnx-community/siglip2-base-patch16-224-ONNX/resolve/dedd1e35000301332db9d8d769b3c0f9d5af72ad/tokenizer.json
+tokenizer.json 34363039 cb9140fae3ac5122c972d37adf83e1248471a38147ad76f8215c8872c6fd8322

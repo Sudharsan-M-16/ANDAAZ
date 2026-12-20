@@ -1,0 +1,16 @@
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false PATH="$(dirname "$(command -v node)"):/usr/bin:/bin" timeout 6m prlimit --as=6442450944 --cpu=780 --core=0 -- .venv/bin/python -B -u -m scripts.product.meaning_trial replay
+lines 45 distinct for 45 rows · 6 batches · recorded 209635 µs
+cooking 103 distinct for 104 rows · 103 batches · recorded 421136 µs
+clean 426 distinct for 426 rows · 54 batches · recorded 2823457 µs
+recognized 167 distinct for 192 rows · 21 batches · recorded 1336205 µs
+New batches 0 · p95 µs 5003 {'init_us': 0, 'elapsed_us': 819106, 'cpu_us': 751705, 'peak_kib': 58024}
+single legacy [55, 39, 55] / 56 lost 0
+single related [0, 46, 46] / 60 lost 0
+archive legacy [53, 31, 53] / 56 lost 0
+archive related [0, 28, 28] / 60 lost 0
+Absent 12 /12 · exploratory True automatic False
+clean top 5 90 804 / 804
+paired top 5 16 180 / 180
+small top 5 12 175 / 180
+large-v3 top 5 17 178 / 180
+Evidence fe4dd6fa2482d04d622661bd9958f3ffe18ed8b3d7343599440cb2637d23d609

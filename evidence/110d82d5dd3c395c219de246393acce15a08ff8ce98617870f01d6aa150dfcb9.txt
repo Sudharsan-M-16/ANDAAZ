@@ -1,0 +1,55 @@
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HOME=/nonexistent HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 2m .venv/bin/python -m scripts.product.visibility_trial score
+pasta 11 eligible 65 distinct pictures
+eggplant 15 eligible 83 distinct pictures
+noodles 17 eligible 98 distinct pictures
+Registered 43 actions 43 distinct requests 4cdf41bd815cabfb3398016c7e3aebd4dc16d4ca951fe1b4c5bb3957a53c701c
+pasta 1 cached ok 10077 ms
+pasta 2 cached ok 2370 ms
+pasta 3 cached ok 2370 ms
+pasta 4 cached ok 2414 ms
+pasta 5 cached ok 2393 ms
+pasta 6 cached ok 2386 ms
+pasta 7 cached ok 2421 ms
+pasta 8 cached ok 2408 ms
+pasta 9 cached ok 2374 ms
+pasta 10 cached ok 2384 ms
+pasta 11 cached ok 2370 ms
+eggplant 1 cached ok 2397 ms
+eggplant 2 cached ok 2574 ms
+eggplant 3 cached ok 2419 ms
+eggplant 4 cached ok 2423 ms
+eggplant 5 cached ok 2433 ms
+eggplant 6 cached ok 2440 ms
+eggplant 7 cached ok 2456 ms
+eggplant 8 cached ok 2450 ms
+eggplant 9 cached ok 2444 ms
+eggplant 10 cached ok 2502 ms
+eggplant 11 cached ok 2510 ms
+eggplant 12 cached ok 2469 ms
+eggplant 13 cached ok 2482 ms
+eggplant 14 cached ok 2509 ms
+eggplant 15 cached ok 2427 ms
+noodles 1 cached ok 2460 ms
+noodles 2 cached ok 2473 ms
+noodles 3 cached ok 2501 ms
+noodles 4 cached ok 2497 ms
+noodles 5 cached ok 2455 ms
+noodles 6 cached ok 2495 ms
+noodles 7 cached ok 2563 ms
+noodles 8 cached ok 2515 ms
+noodles 9 cached ok 2499 ms
+noodles 10 cached ok 2506 ms
+noodles 11 cached ok 2497 ms
+noodles 12 cached ok 2568 ms
+noodles 13 cached ok 2550 ms
+noodles 14 cached ok 2498 ms
+noodles 15 cached ok 2530 ms
+noodles 16 cached ok 2451 ms
+noodles 17 cached ok 2482 ms
+wall s 0.138 process CPU s 0.138 peak client KiB 57424
+replay digest dd87b1c2bd07320431b98e8aac412d172a7d0a03f2acf3b874b577dcfabaac36
+direct {'proposed': 43, 'visible': 31, 'hidden': 10, 'extra': 2, 'selected': 33, 'hidden_selected': 2, 'extra_selected': 1, 'failed': 0, 'abstained': 10, 'hidden_abstained': 8, 'visible_abstained': 1, 'exact': 16, 'near': 23, 'relevant': 18, 'joint': 15, 'described': 0, 'supported': 0, 'unsupported': 0, 'useful': 0, 'invalid_reference': 0} eligible False
+clue {'proposed': 43, 'visible': 31, 'hidden': 10, 'extra': 2, 'selected': 33, 'hidden_selected': 2, 'extra_selected': 1, 'failed': 0, 'abstained': 10, 'hidden_abstained': 8, 'visible_abstained': 1, 'exact': 16, 'near': 23, 'relevant': 18, 'joint': 15, 'described': 0, 'supported': 0, 'unsupported': 0, 'useful': 0, 'invalid_reference': 0} eligible False
+confirm {'proposed': 43, 'visible': 31, 'hidden': 10, 'extra': 2, 'selected': 30, 'hidden_selected': 1, 'extra_selected': 1, 'failed': 0, 'abstained': 13, 'hidden_abstained': 9, 'visible_abstained': 3, 'exact': 19, 'near': 24, 'relevant': 19, 'joint': 15, 'described': 0, 'supported': 0, 'unsupported': 0, 'useful': 0, 'invalid_reference': 0} eligible False
+rerank {'proposed': 43, 'visible': 31, 'hidden': 10, 'extra': 2, 'selected': 33, 'hidden_selected': 2, 'extra_selected': 1, 'failed': 0, 'abstained': 10, 'hidden_abstained': 8, 'visible_abstained': 1, 'exact': 18, 'near': 25, 'relevant': 20, 'joint': 16, 'described': 0, 'supported': 0, 'unsupported': 0, 'useful': 0, 'invalid_reference': 0} eligible False
+replay digest 7c7fc0d9c2341625212b4ba8aaa87c2db20f9f1fdf1196fd8d81b33948b7363b

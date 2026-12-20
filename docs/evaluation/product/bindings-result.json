@@ -1,0 +1,949 @@
+{
+ "totals": {
+  "single-en": {
+   "correct": 3,
+   "n": 3
+  },
+  "single-ta": {
+   "correct": 1,
+   "n": 1
+  },
+  "single-ta-en": {
+   "correct": 1,
+   "n": 1
+  },
+  "single-hi": {
+   "correct": 1,
+   "n": 1
+  },
+  "compound-en": {
+   "correct": 17,
+   "n": 17
+  },
+  "compound-ta": {
+   "correct": 2,
+   "n": 2
+  },
+  "compound-hi": {
+   "correct": 2,
+   "n": 2
+  },
+  "compound-ta-en": {
+   "correct": 2,
+   "n": 2
+  },
+  "decline-en": {
+   "correct": 29,
+   "n": 29
+  },
+  "decline-ta": {
+   "correct": 1,
+   "n": 1
+  },
+  "decline-hi": {
+   "correct": 1,
+   "n": 1
+  },
+  "decline-ta-en": {
+   "correct": 1,
+   "n": 1
+  }
+ },
+ "all": {
+  "single-0-0": {
+   "language": "en",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "single-1-0": {
+   "language": "ta",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "single-2-0": {
+   "language": "ta-en",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "single-3-0": {
+   "language": "hi",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "single-4-0": {
+   "language": "en",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "single-5-0": {
+   "language": "en",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "compound-0-0": {
+   "language": "en",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "compound-0-1": {
+   "language": "en",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "compound-1-0": {
+   "language": "en",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "compound-1-1": {
+   "language": "en",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "compound-2-0": {
+   "language": "en",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "compound-2-1": {
+   "language": "en",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "compound-3-0": {
+   "language": "en",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "compound-3-1": {
+   "language": "en",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "compound-4-0": {
+   "language": "en",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "compound-4-1": {
+   "language": "en",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "compound-5-0": {
+   "language": "en",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "compound-5-1": {
+   "language": "en",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "compound-5-2": {
+   "language": "en",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "compound-6-0": {
+   "language": "en",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "compound-6-1": {
+   "language": "en",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "compound-7-0": {
+   "language": "en",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "compound-7-1": {
+   "language": "en",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "compound-8-0": {
+   "language": "ta",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "compound-8-1": {
+   "language": "ta",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "compound-9-0": {
+   "language": "hi",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "compound-9-1": {
+   "language": "hi",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "compound-10-0": {
+   "language": "ta-en",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "compound-10-1": {
+   "language": "ta-en",
+   "expected": "stated",
+   "actual": "stated",
+   "correct": true,
+   "valid": 3,
+   "total": 3,
+   "invalidRole": []
+  },
+  "decline-0-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-1-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-2-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-3-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-4-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-5-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-6-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-7-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-8-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-9-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-10-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-11-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-12-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-13-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-14-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-15-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-16-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-17-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-18-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-19-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-20-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-21-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-22-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-23-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-24-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-25-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-26-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-27-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-28-0": {
+   "language": "en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-29-0": {
+   "language": "ta",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-30-0": {
+   "language": "hi",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  },
+  "decline-31-0": {
+   "language": "ta-en",
+   "expected": "unknown",
+   "actual": "unknown",
+   "correct": true,
+   "valid": 0,
+   "total": 0,
+   "invalidRole": []
+  }
+ },
+ "related": [
+  {
+   "id": 0,
+   "name": "pasta",
+   "expected": [],
+   "actual": [],
+   "correct": 0
+  },
+  {
+   "id": 1,
+   "name": "pasta",
+   "expected": [],
+   "actual": [],
+   "correct": 0
+  },
+  {
+   "id": 2,
+   "name": "pasta",
+   "expected": [
+    3
+   ],
+   "actual": [
+    3
+   ],
+   "correct": 1
+  },
+  {
+   "id": 3,
+   "name": "pasta",
+   "expected": [
+    0
+   ],
+   "actual": [
+    0
+   ],
+   "correct": 1
+  },
+  {
+   "id": 4,
+   "name": "pasta",
+   "expected": [
+    4
+   ],
+   "actual": [
+    4
+   ],
+   "correct": 1
+  },
+  {
+   "id": 5,
+   "name": "pasta",
+   "expected": [
+    3
+   ],
+   "actual": [
+    3
+   ],
+   "correct": 1
+  },
+  {
+   "id": 6,
+   "name": "pasta",
+   "expected": [],
+   "actual": [],
+   "correct": 0
+  },
+  {
+   "id": 7,
+   "name": "pasta",
+   "expected": [],
+   "actual": [],
+   "correct": 0
+  },
+  {
+   "id": 8,
+   "name": "pasta",
+   "expected": [],
+   "actual": [],
+   "correct": 0
+  },
+  {
+   "id": 9,
+   "name": "eggplant",
+   "expected": [],
+   "actual": [],
+   "correct": 0
+  },
+  {
+   "id": 10,
+   "name": "eggplant",
+   "expected": [],
+   "actual": [],
+   "correct": 0
+  },
+  {
+   "id": 11,
+   "name": "eggplant",
+   "expected": [],
+   "actual": [],
+   "correct": 0
+  },
+  {
+   "id": 12,
+   "name": "eggplant",
+   "expected": [],
+   "actual": [],
+   "correct": 0
+  },
+  {
+   "id": 13,
+   "name": "eggplant",
+   "expected": [],
+   "actual": [],
+   "correct": 0
+  },
+  {
+   "id": 14,
+   "name": "eggplant",
+   "expected": [
+    11
+   ],
+   "actual": [
+    11
+   ],
+   "correct": 1
+  },
+  {
+   "id": 15,
+   "name": "eggplant",
+   "expected": [
+    8
+   ],
+   "actual": [
+    8
+   ],
+   "correct": 1
+  },
+  {
+   "id": 16,
+   "name": "eggplant",
+   "expected": [],
+   "actual": [],
+   "correct": 0
+  },
+  {
+   "id": 17,
+   "name": "eggplant",
+   "expected": [],
+   "actual": [],
+   "correct": 0
+  },
+  {
+   "id": 18,
+   "name": "eggplant",
+   "expected": [],
+   "actual": [],
+   "correct": 0
+  },
+  {
+   "id": 19,
+   "name": "eggplant",
+   "expected": [],
+   "actual": [],
+   "correct": 0
+  },
+  {
+   "id": 20,
+   "name": "noodles",
+   "expected": [],
+   "actual": [],
+   "correct": 0
+  },
+  {
+   "id": 21,
+   "name": "noodles",
+   "expected": [],
+   "actual": [],
+   "correct": 0
+  },
+  {
+   "id": 22,
+   "name": "noodles",
+   "expected": [],
+   "actual": [],
+   "correct": 0
+  },
+  {
+   "id": 23,
+   "name": "noodles",
+   "expected": [
+    15,
+    16
+   ],
+   "actual": [
+    15,
+    16
+   ],
+   "correct": 2
+  },
+  {
+   "id": 24,
+   "name": "noodles",
+   "expected": [],
+   "actual": [],
+   "correct": 0
+  },
+  {
+   "id": 25,
+   "name": "noodles",
+   "expected": [],
+   "actual": [],
+   "correct": 0
+  },
+  {
+   "id": 26,
+   "name": "noodles",
+   "expected": [
+    5,
+    6,
+    9,
+    11
+   ],
+   "actual": [
+    5,
+    6,
+    9,
+    11
+   ],
+   "correct": 4
+  },
+  {
+   "id": 27,
+   "name": "noodles",
+   "expected": [],
+   "actual": [],
+   "correct": 0
+  }
+ ],
+ "profile": {
+  "queries": 1830,
+  "p95Ms": 0.05679400000001067,
+  "peakRssKiB": 85952,
+  "node": "v24.24.0"
+ },
+ "hashes": {
+  "binding-probes.mjs": "ea592eb938147e3f05cc8633f5d41329cddf7b1eda37e590183d430d69d01bec",
+  "bindings-protocol.md": "975b9f251a3a77016b5fdbe22823584d22aa34bf724623eafcf7c692d44b81f5",
+  "binding-cases.json": "452c6ba9cca479daee9889b3ec054e31b2a7f367151461ac18d5343f13ffefed",
+  "lookup-boundary.json": "7c3dac309af4d761e7c41ac314395865fd54c8941ef8793501c2541dacd81590",
+  "catalog.ts": "fb46f81c739baf21f9a55ad61c8d2c18652f95c73d9f246c0692c4af7fa1fde9",
+  "frames.ts": "819befc206dcb94db8f9a204bfab111d93ce12e3621b38099b3cde827cea5a3c",
+  "measurements.ts": "52617218c0b1a47669c40a8074ae4474e3149790a280532386ffcf643d1f85c9",
+  "retrieval.ts": "40c0665a64a816c29edd50fcd3b51e88c351f30f4436db6e0c4679178e39296c",
+  "topics.ts": "b81951ffa75fbddc11ac3ec037b2cdfe2078c9aa24164224ff82366115f85c87"
+ },
+ "lookup": {
+  "pasta": {
+   "literal": {
+    "queries": 10,
+    "hits": 6,
+    "positives": 10,
+    "recovered": 6
+   },
+   "concept": {
+    "queries": 10,
+    "hits": 10,
+    "positives": 10,
+    "recovered": 10
+   },
+   "lost": 0,
+   "tasks": 9,
+   "answered": 2,
+   "correct": 8,
+   "refusals": 6,
+   "correctRefusals": 6,
+   "locations": 2,
+   "correctLocations": 2,
+   "stated": 1,
+   "correctMeasures": 0,
+   "citations": 2,
+   "correctCitations": 2,
+   "unsupported": 0,
+   "invalid": 0
+  },
+  "eggplant": {
+   "literal": {
+    "queries": 13,
+    "hits": 4,
+    "positives": 27,
+    "recovered": 8
+   },
+   "concept": {
+    "queries": 13,
+    "hits": 12,
+    "positives": 27,
+    "recovered": 26
+   },
+   "lost": 0,
+   "tasks": 11,
+   "answered": 5,
+   "correct": 11,
+   "refusals": 6,
+   "correctRefusals": 6,
+   "locations": 2,
+   "correctLocations": 2,
+   "stated": 3,
+   "correctMeasures": 3,
+   "citations": 11,
+   "correctCitations": 11,
+   "unsupported": 0,
+   "invalid": 0
+  },
+  "noodles": {
+   "literal": {
+    "queries": 9,
+    "hits": 6,
+    "positives": 19,
+    "recovered": 12
+   },
+   "concept": {
+    "queries": 9,
+    "hits": 9,
+    "positives": 19,
+    "recovered": 19
+   },
+   "lost": 0,
+   "tasks": 8,
+   "answered": 3,
+   "correct": 8,
+   "refusals": 5,
+   "correctRefusals": 5,
+   "locations": 3,
+   "correctLocations": 3,
+   "stated": 0,
+   "correctMeasures": 0,
+   "citations": 3,
+   "correctCitations": 3,
+   "unsupported": 0,
+   "invalid": 0
+  }
+ },
+ "speech": [
+  "3d7490aa590014e08420a60dc8d87b854f28ab2f5931156a4c19cb6811ed743f",
+  "6170aee6e7e98dd129010f140640db039389805e3546c90240b638026bd6ffae",
+  "aa75bc2d680f73db8a65df1fae7d089adc3b3efd68d5a14c821da8fd6441a4a8"
+ ]
+}

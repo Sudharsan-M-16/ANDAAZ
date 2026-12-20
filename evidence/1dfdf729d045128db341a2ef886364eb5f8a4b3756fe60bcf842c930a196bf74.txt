@@ -1,0 +1,18 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 200s .venv/bin/python -m scripts.library development --check
+1350 px 8 unresolved questions with 12 working source jumps.
+1350 px 3 clips, 43 action jumps, 258 checked stills, 3 word jumps. Offline, exports, captions, focus controls, follow, print and automated axe checks passed.
+360 px 8 unresolved questions with 12 working source jumps.
+360 px 3 clips, 6 action jumps, 36 checked stills, 3 word jumps. Offline, exports, captions, focus controls, follow, print and automated axe checks passed.
+Damaged library rejected, no network requests or page errors.
+Library digest 2ca5ca0389319e02e18f6aed1c1a930866eec0b07feae525ac721e009bf41eeb screens [["gallery-1350","7f7db59eb988e295d189cb18b2bd87b9db88caa9c5e0b79553d97ae1649942c5"],["source-1350","66477b646c379eb87dffb8fc660461bfa36dd2d6d5e1df50a45d9ad5973647db"],["gallery-360","c4b40379d551cb14183d9c0f966cb5800d52b0e68a38a722660ce4c0185caabb"],["source-360","f2492393b5ef27f9ee4806cbe70974c207b94621638cfab549b1881e05adf7a6"]]
+Private library · recordings 3 lines 45 actions 43
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 8m .venv/bin/python -B -m scripts.product.card_read_check
+draft 360 5 attributed cues 10 candidate seeks, offline
+draft 1280 5 attributed cues 10 candidate seeks, offline
+isolated 360 4 attributed cues 8 candidate seeks, offline
+isolated 1280 4 attributed cues 8 candidate seeks, offline
+synthetic 360 3 attributed cues 0 candidate seeks, offline
+synthetic 1280 3 attributed cues 0 candidate seeks, offline
+empty 360 0 attributed cues 0 candidate seeks, offline
+empty 1280 0 attributed cues 0 candidate seeks, offline
+Private development checks complete. Temporary outputs retired.

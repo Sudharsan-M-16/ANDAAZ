@@ -1,0 +1,175 @@
+{
+ "version": 1,
+ "origin": "provisional-ai",
+ "titles": [
+  "pasta",
+  "eggplant",
+  "noodles"
+ ],
+ "intentions": [
+  [
+   "pasta",
+   [
+    0
+   ],
+   "warming cloves in the pan",
+   "பூண்டை சூடாக்குவது",
+   "लहसुन को गर्म करना",
+   "poondu heat panrathu"
+  ],
+  [
+   "pasta",
+   [
+    1
+   ],
+   "choosing an unseasoned can",
+   "மசாலா இல்லாத டப்பா",
+   "बिना मसाले का डिब्बा",
+   "masala illatha can"
+  ],
+  [
+   "pasta",
+   [
+    2
+   ],
+   "optional spice for extra heat",
+   "காரத்துக்கு மிளகாய் சேர்ப்பது",
+   "तीखेपन के लिए मिर्च",
+   "kaaram vendumna chilli"
+  ],
+  [
+   "pasta",
+   [
+    3
+   ],
+   "make the sauce less runny",
+   "சாஸ் கெட்டியாக",
+   "सॉस को गाढ़ा करना",
+   "sauce ketti aaganum"
+  ],
+  [
+   "pasta",
+   [
+    4
+   ],
+   "making it creamy",
+   "கிரீமியாக மாற்ற",
+   "मलाईदार बनाने के लिए",
+   "creamy aaga enna"
+  ],
+  [
+   "eggplant",
+   [
+    6
+   ],
+   "wait for a brown colour",
+   "வெங்காயம் நிறம் மாறுவது",
+   "प्याज भूरा होने तक",
+   "vengayam brown aagum"
+  ],
+  [
+   "eggplant",
+   [
+    8
+   ],
+   "optional seafood",
+   "விருப்பப்பட்டால் கருவாடு",
+   "वैकल्पिक सूखी मछली",
+   "venumna dry fish"
+  ],
+  [
+   "eggplant",
+   [
+    10
+   ],
+   "spread the spices evenly",
+   "மசாலா சமமாக கலக்க",
+   "मसाले बराबर मिलाना",
+   "masala evenly kalakka"
+  ],
+  [
+   "eggplant",
+   [
+    12
+   ],
+   "softening under the lid",
+   "மூடி வைத்து மென்மையாக்குவது",
+   "ढककर नरम होने तक पकाना",
+   "moodi vechu soft aaga"
+  ],
+  [
+   "eggplant",
+   [
+    16
+   ],
+   "what to serve alongside",
+   "எதனுடன் பரிமாறலாம்",
+   "साथ में क्या खाएँ",
+   "ethoda serve panrathu"
+  ],
+  [
+   "noodles",
+   [
+    6
+   ],
+   "washing with a sieve",
+   "வடிகட்டியில் தண்ணீர் ஊற்றுவது",
+   "छलनी में पानी से धोना",
+   "vadikatti la wash panna"
+  ],
+  [
+   "noodles",
+   [
+    8
+   ],
+   "a fish like odour",
+   "மீன் வாசனை",
+   "मछली जैसी गंध",
+   "meen smell"
+  ],
+  [
+   "noodles",
+   [
+    13
+   ],
+   "draining a second time",
+   "மீண்டும் வடிகட்டுவது",
+   "फिर से छानना",
+   "again vadikattanum"
+  ],
+  [
+   "noodles",
+   [
+    14
+   ],
+   "heating a dry skillet",
+   "உலர்ந்த வாணலியில் மிதமான சூடு",
+   "सूखी कड़ाही में मध्यम आँच",
+   "dry kadai la medium heat"
+  ],
+  [
+   "noodles",
+   [
+    16
+   ],
+   "listening for crackling",
+   "பொரியும் சத்தம்",
+   "चटचटाने की आवाज",
+   "poriyura sound"
+  ]
+ ],
+ "absent": [
+  "saffron tea",
+  "marinating chicken",
+  "baking bread",
+  "roasting peanuts",
+  "உருளைக்கிழங்கு வறுவல்",
+  "தேநீர்",
+  "தயிர் சாதம்",
+  "கடலை வறுப்பது",
+  "आलू तलना",
+  "चाय बनाना",
+  "रोटी सेंकना",
+  "मूंगफली भूनना"
+ ]
+}

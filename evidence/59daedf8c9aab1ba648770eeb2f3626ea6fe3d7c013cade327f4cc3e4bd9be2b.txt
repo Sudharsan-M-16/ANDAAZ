@@ -1,0 +1,6 @@
+.....primary_full visible / line / from word / bounded / scheduled and possible / exact 31 27 26 21 19 18
+ceiling_full visible / line / from word / bounded / scheduled and possible / exact 31 27 26 21 21 21
+primary_clause visible / line / from word / bounded / scheduled and possible / exact 31 27 26 22 20 18
+ceiling_clause visible / line / from word / bounded / scheduled and possible / exact 31 27 26 22 22 22
+.
+6 passed in 0.43s

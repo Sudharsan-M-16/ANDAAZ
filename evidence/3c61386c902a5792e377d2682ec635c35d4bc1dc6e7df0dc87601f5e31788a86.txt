@@ -1,0 +1,8 @@
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false timeout 2m .venv/bin/python -B -u -m scripts.product.meaning_inputs
+Frozen protocol 3e12f48dba32e69f3bd13fc468ed576e5ad82528127526580396350e3953f389 search probes 104
+en-ta eligible 150 out of 150 ASR 32 /32
+en-hi eligible 126 out of 150 ASR 24 /32
+ta-en eligible 150 out of 150 ASR 32 /32
+ta-hi eligible 126 out of 150 ASR 28 /32
+hi-en eligible 126 out of 126 ASR 32 /32
+hi-ta eligible 126 out of 126 ASR 32 /32

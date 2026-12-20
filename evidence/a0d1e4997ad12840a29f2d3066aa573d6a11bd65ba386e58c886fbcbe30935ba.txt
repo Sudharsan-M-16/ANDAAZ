@@ -1,0 +1,14 @@
+.venv/bin/pytest -q tests/test_dictation.py tests/test_editions.py tests/test_library.py
+............................                                             [100%]
+28 passed in 0.44s
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 10m .venv/bin/python -m scripts.product.draft_smoke run
+Checking recording timeline without model calls.
+Decoding small, auto, 13 voice intervals.
+Fresh slot 1, request 86c83d00b52eddbcd1466768e7b5d21bd9f21734a5e385c0683172d6b3b81629, receipt 6260b327c0c22ccd8551d4e0f4652eafca746e29d411e3f241c50a1b2af8b9ef.
+en · 9 lines · 145 bound word clocks · 146 input tokens · 10 mentions · 6283 ms original decode and setup.
+Review the audio before relying on this draft. No visual inference.
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+ASR 9 lines 150 clocks 11 mentions
+DRAFT 9 lines 145 clocks 10 mentions
+Source 4c1dd7f9563fcea85c3e5d7f05339ef39b3a8880003965a0edadc2391f468e09 proxy e6a9dc594d24ced5fc8ac54264048d0a7cb1158d150e8783854182b2c7c5b6ed audio 09c091631459e3bf9bd4a4e11b6435186f41e0022ecf6b8aa2eb21b8f34d5eff
+Request 86c83d00b52eddbcd1466768e7b5d21bd9f21734a5e385c0683172d6b3b81629 config e2f9d70f9b08e7186e8d562871836e44c8f6bde1a7420178445fb449415ae2c6 receipt 6260b327c0c22ccd8551d4e0f4652eafca746e29d411e3f241c50a1b2af8b9ef RSS KiB 1066888

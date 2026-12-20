@@ -1,0 +1,16 @@
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false timeout 3m prlimit --as=4294967296 --cpu=440 --core=0 -- .venv/bin/python -B -u -m scripts.product.sound_linear
+yamnet.onnx 16093603 1510041dce24a2e9e84ec546807ac408ae496da6d1ed41bc3ccba649623f8e19
+yamnet_class_map.csv 14096 cdf24d193e196d9e95912a2667051ae203e92a2ba09449218ccb40ef787c6df2
+LICENSE-DATASET.md 1599 ebee1f320405cc09abfcc3c77e14fbc3adb9734d53f2ef5274d35eddcbb476f1
+labels/dev.csv 3295716 ce4ab5f01baa5a52b0ec892edaf137a7560743fce3a70155f8bf975c197ded1b
+metadata/collection/collection_dev.csv 1323379 0a210e172dedf8ed4117cb43912c6ec08046c61000ba348d11d216dbe62bd3f9
+metadata/dev_clips_info_FSD50K.json 22494560 b31a2eb130aea6d545d4b48511b24dfd0120420567a8d1066c52d54968bb3735
+WAV clips 156 new model calls 0 reused 156
+replay digest 86b90adf608ef7c2f538b226746989a4ae359f1f38a5771f4e5ce916c9d6aadb
+direct TP/FP/FN 2/1/14 17/4/6 6/0/28 23/4/34
+union TP/FP/FN 6/6/10 18/4/5 21/6/13 39/10/18
+linear TP/FP/FN 3/1/13 12/2/11 18/7/16 30/9/27
+linear_or_direct TP/FP/FN 4/2/12 17/4/6 24/7/10 41/11/16
+square TP/FP/FN 4/2/12 14/3/9 18/8/16 32/11/25
+square_or_direct TP/FP/FN 5/3/11 17/4/6 24/8/10 41/12/16
+Wall, worker and child CPU seconds 8.415 1.049 8.157 peak KiB 150716 150716

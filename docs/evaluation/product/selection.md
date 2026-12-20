@@ -1,0 +1,26 @@
+# Private local selection and replay
+
+[Policy](../../decisions/0023-private-selection.md) · [Commands](../../private.md#inspect-visual-candidates-with-a-local-model) · [Run documents](run-documents.md) · [Earlier visual accuracy](visibility.md)
+
+[215 automated checks](../../../evidence/93d73525041006796ff52001547fdb8de2861ec0c123e6c0f877e6dc31ba4a73.txt) include the existing allowance, withdrawal, run contract and claim regression suites. Separate tests exercise one, four and six ordered images through the installed Strands SDK with the network boundary replaced. They verify one tool-free turn, exact labels and usage, refusal of an unexpected model digest and a single dispatch on denial, throttling and other transport errors.
+
+Malformed JSON, a foreign frame, injected text or an absent candidate can request one clean repair. A second bad proposal keeps an unknown with no image assertion. Only an explicit throttle permits a transport retry. Denial fails fast. Timeouts and cancellation leave their slots charged against the local allowance. A cancelled worker that returned a reply could not settle its obsolete reservation. An approved replacement got its own run. The stale revision could not write over the replacement. Archive, permission, active source and recorded document changes block acceptance.
+
+[One disposable integration test](../../../evidence/5dbd94833b373a767206789739608921f88ac68f8a965cdeb6c3719108c34a11.txt) generated a 30-second test pattern with a tone and two human-format test lines. Preview and noninteractive refusal made zero calls. Three simulated replies across two confirmed runs exercised a schema repair, a valid abstention, duplicate start, replay, explicit rerun and failure after source change. Withdrawal removed the model derivatives, preserved the original and retained the two allowance entries. The test used a temporary directory, separate permission and temporary ledger. No real contributor media, cloud service, live inference or held-out labels were used.
+
+These are acceptance results for the private local workflow. A present or syntactically valid choice can still be wrong. No quality improvement or recommendation to rely on generated selections follows. Elapsed time in the trace covers the selection loop. Preparation and final assembly remain outside that measurement.
+
+
+## Original timing on reopen
+
+The first reports timed selection alone. New reports add preparation and assembly. The command also measures input loading and frame collection. These stages can include cache reads. Preflight precedes human confirmation. The selection time includes each attempt, validation, waits and receipt writes. The per-attempt total overlaps this time. Assembly covers construction and validation of the private run documents. None of the timings include subsequent playback, and their sum excludes operator time and final persistence. Earlier transcription and proxy preparation have separate lifetimes.
+
+The run digest binds the original stage map. Replay validates the measures against the allowed stage sets and original selection duration. It rebuilds the content from the source evidence and attempt history without repeating inference. A digest detects accidental change. It cannot establish authenticity against an attacker who can rewrite every local file and checksum. Counts are unknown per direction if any attempt lacks a count. A run without attempts has zero tokens. A local run incurs no cloud usage. Hardware, electricity and owner time remain outside that figure.
+
+[272 selection checks](../../../evidence/b90d1bfbf57bd55851b99e2d1930bcca09067dc7bb85af5a786e2729f7887f44.txt) and [a generated 30-second command workflow](../../../evidence/05c3574c022d8eb132d485ef232c411bd07e1f38cbb0b0ae0dc99d0c4e17240e.txt) covered old reports, changed durations, stale, missing and misnumbered entries, explicit retries, withdrawal and reopening with zero extra calls. The command test supplied three simulated replies across two runs. [Additional checks](trace-guards.md) cover startup and review history.
+
+## Private recording times
+
+New English jobs save seven active stage durations in the existing checkpoint. The speech interval must contain the recorded decoder time. Other editions bind media preparation to the media receipt and check the proxy and duration against the transcript before reporting ASR time or human provenance. Reopening shows the current reader or frame check separately.
+
+[Interruption and selection tests](../../../evidence/6bf0b4a5242d91dcdbb39046b4b7322b76e20e99ad64942410f9068ce6a89bf1.txt) recovered all 30 original files without new model calls. The earlier job retained four SDK calls and 18,789 ms with missing stages marked unavailable. [The generated clip and owner reader](../../../evidence/b9747e5798994e077e3035c6067f6602fff7f071e0dadc2aff77a49c1dcbd019.txt) exercised a repair and a confirmed rerun with simulated replies. [The recovery and edition suites](../../../evidence/d86db85ca412a6aed1eae6fa716472dd61fddfce5e93a24dbfb2d8190017df31.txt) covered changed receipts and legacy jobs. These checks establish local trace behavior. They do not measure the speed of a new model or include a charge for local hardware.

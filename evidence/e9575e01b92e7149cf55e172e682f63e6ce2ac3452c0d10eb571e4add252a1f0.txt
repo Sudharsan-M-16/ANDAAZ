@@ -1,0 +1,33 @@
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false timeout 5m prlimit --as=6442450944 --cpu=880 --core=0 -- .venv/bin/python -B -u -m scripts.product.dual_trial replay
+pasta 11 eligible 65 distinct pictures
+eggplant 15 eligible 83 distinct pictures
+noodles 17 eligible 98 distinct pictures
+text new/hits/inference µs 0 80 0
+pasta 11 operations 65 views. Wall s 0.01
+eggplant 15 operations 83 views. Wall s 0.011
+noodles 17 operations 98 views. Wall s 0.013
+image new/hits/inference µs 0 246 0
+replay digest 6d063f61f481efc5e09bb6282819311c6439f293d13dc1e68aa315cc9c500dda
+worker wall / CPU / completed child CPU s 4.449 0.368 6.87 peak worker KiB 150176 peak child KiB 126240
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 90s .venv/bin/python -m scripts.product.dual_score
+pasta 11 eligible 65 distinct pictures
+eggplant 15 eligible 83 distinct pictures
+noodles 17 eligible 98 distinct pictures
+arm | exact near relevant joint | selected hidden | supported described useful | accept
+speech 0 0 0 0 0 0 0 0 0 control
+word 16 22 15 13 43 10 0 0 0 control
+line 16 23 16 13 43 10 0 0 0 control
+whole 15 22 15 10 43 10 0 0 0 False
+action 16 23 15 11 43 10 0 0 0 False
+decay 14 22 14 10 43 10 0 0 0 False
+word_pair 18 22 17 15 43 10 0 0 0 control
+line_pair 22 24 18 16 43 10 0 0 0 control
+action_pair 23 27 20 17 43 10 0 0 0 False
+model 20 25 19 15 40 7 13 19 9 control
+hybrid 18 24 19 14 40 7 0 0 0 False
+agree 5 6 5 4 10 3 0 0 0 False
+model_pair 23 26 20 19 43 10 0 0 0 control
+describe 20 25 19 15 40 7 19 40 10 False
+margin 20 25 19 15 40 7 7 10 5 False
+confirm 20 25 19 15 40 7 7 7 3 False
+replay digest 098ec6a2d271c4890ffbf1eb785eeeea42cef84cb6ccf329efc9080847e6a0aa

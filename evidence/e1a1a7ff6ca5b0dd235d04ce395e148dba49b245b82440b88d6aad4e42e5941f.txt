@@ -1,0 +1,24 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 bash scripts/product/profile.sh inventory-4b
+4b 1 ok fresh
+4b 2 ok fresh
+4b 3 ok fresh
+4b 4 ok fresh
+4b 5 ok fresh
+4b 6 ok fresh
+4b 7 ok fresh
+4b 8 ok fresh
+4b 9 ok fresh
+4b 10 ok fresh
+4b 11 ok fresh
+4b 12 ok fresh
+4b 13 ok fresh
+4b 14 ok fresh
+4b 15 ok fresh
+4b 16 ok fresh
+4b 17 ok fresh
+4b 18 ok fresh
+4b 19 ok fresh
+4b 20 ok fresh
+fresh 20 cached 0 wall_ms 25748 python_max_rss_kib 93956
+GPU samples 49 initial MiB 0 peak MiB 4475
+2182e013b81a1f43ca64801be87d1967cc8e5f5d51489e483bf18a1690aa30db  artifacts/product/inventory-4b-gpu-FqB4ue.csv

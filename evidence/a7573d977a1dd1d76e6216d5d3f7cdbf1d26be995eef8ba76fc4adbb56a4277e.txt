@@ -1,0 +1,8 @@
+.venv/bin/python scripts/preview.py --package
+Private product 666c96d530db4402560817bf3df64b0a185123b8 · verified viewer, inputs and recorded Strands proof
+Viewer manifest 7c89320ec3c6affe758fc0e2e093e056eccf75fe7ad6c90dd84469db7bf88c4b
+artifacts/product/ANDAAZ-private-preview.zip · 6f21e83f47e3274b975e51b4e2f3191a091ef20a06b578401d149a3be88e191a
+timeout 60s node scripts/product/player.mjs --check-player
+360 px · search, line stop, water, abstention A+C, archived SDK turns, Jollof and read-only checks passed
+1280 px · search, line stop, water, abstention A+C, archived SDK turns, Jollof and read-only checks passed
+Chromium 141.0.7390.37 · unpacked private viewer 6f21e83f47e3274b975e51b4e2f3191a091ef20a06b578401d149a3be88e191a

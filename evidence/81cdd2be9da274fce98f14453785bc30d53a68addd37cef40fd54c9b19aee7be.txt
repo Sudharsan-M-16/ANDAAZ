@@ -1,0 +1,14 @@
+timeout 150s node scripts/product/navigation.mjs
+marker 1 line 1 requested_ms 740 observed_seek_ms 740 end_minus_one_ms 5319
+marker 2 line 2 requested_ms 5960 observed_seek_ms 5960 end_minus_one_ms 11399
+marker 3 line 2 requested_ms 7640 observed_seek_ms 7640 end_minus_one_ms 11399
+marker 4 line 2 requested_ms 9740 observed_seek_ms 9740 end_minus_one_ms 11399
+marker 5 line 3 requested_ms 14940 observed_seek_ms 14940 end_minus_one_ms 15859
+marker 6 line 4 requested_ms 17500 observed_seek_ms 17500 end_minus_one_ms 23359
+marker 7 line 4 requested_ms 18860 observed_seek_ms 18860 end_minus_one_ms 23359
+marker 8 line 4 requested_ms 20160 observed_seek_ms 20160 end_minus_one_ms 23359
+marker 9 line 6 requested_ms 29140 observed_seek_ms 29140 end_minus_one_ms 37659
+marker 10 line 6 requested_ms 34980 observed_seek_ms 34980 end_minus_one_ms 37659
+marker 11 line 7 requested_ms 41500 observed_seek_ms 41500 end_minus_one_ms 44119
+marker 12 line 9 requested_ms 53860 observed_seek_ms 53860 end_minus_one_ms 58779
+Verified all 12 word shortcuts on the 59.125 s private export. Keyboard, 1x, 360 px, no HTTP requests.

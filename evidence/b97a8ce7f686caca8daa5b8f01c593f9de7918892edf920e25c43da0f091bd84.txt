@@ -1,0 +1,18 @@
+Original output SHA-256 d28e58e1ff062023ff7a289c2f6ef193fb3fff92aaedfc518d356c2654f2f644
+Local checkout path replaced with [checkout].
+
+==================================== ERRORS ====================================
+__________________ ERROR collecting tests/test_navigation.py ___________________
+ImportError while importing test module '[checkout]/tests/test_navigation.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+../../.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_navigation.py:9: in <module>
+    from scripts.product import navigation as nav
+E   ModuleNotFoundError: No module named 'scripts'
+=========================== short test summary info ============================
+ERROR tests/test_navigation.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.12s

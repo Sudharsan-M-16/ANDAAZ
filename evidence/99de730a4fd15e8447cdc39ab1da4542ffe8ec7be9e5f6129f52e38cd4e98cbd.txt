@@ -1,0 +1,52 @@
+env -i PATH=/usr/bin:/bin:/usr/lib/wsl/lib LANG=C.UTF-8 HOME=/nonexistent HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 bash scripts/product/profile.sh visibility
+pasta 11 eligible 65 distinct pictures
+eggplant 15 eligible 83 distinct pictures
+noodles 17 eligible 98 distinct pictures
+Registered 43 actions 43 distinct requests 4cdf41bd815cabfb3398016c7e3aebd4dc16d4ca951fe1b4c5bb3957a53c701c
+pasta 1 new ok 10077 ms
+pasta 2 new ok 2370 ms
+pasta 3 new ok 2370 ms
+pasta 4 new ok 2414 ms
+pasta 5 new ok 2393 ms
+pasta 6 new ok 2386 ms
+pasta 7 new ok 2421 ms
+pasta 8 new ok 2408 ms
+pasta 9 new ok 2374 ms
+pasta 10 new ok 2384 ms
+pasta 11 new ok 2370 ms
+eggplant 1 new ok 2397 ms
+eggplant 2 new ok 2574 ms
+eggplant 3 new ok 2419 ms
+eggplant 4 new ok 2423 ms
+eggplant 5 new ok 2433 ms
+eggplant 6 new ok 2440 ms
+eggplant 7 new ok 2456 ms
+eggplant 8 new ok 2450 ms
+eggplant 9 new ok 2444 ms
+eggplant 10 new ok 2502 ms
+eggplant 11 new ok 2510 ms
+eggplant 12 new ok 2469 ms
+eggplant 13 new ok 2482 ms
+eggplant 14 new ok 2509 ms
+eggplant 15 new ok 2427 ms
+noodles 1 new ok 2460 ms
+noodles 2 new ok 2473 ms
+noodles 3 new ok 2501 ms
+noodles 4 new ok 2497 ms
+noodles 5 new ok 2455 ms
+noodles 6 new ok 2495 ms
+noodles 7 new ok 2563 ms
+noodles 8 new ok 2515 ms
+noodles 9 new ok 2499 ms
+noodles 10 new ok 2506 ms
+noodles 11 new ok 2497 ms
+noodles 12 new ok 2568 ms
+noodles 13 new ok 2550 ms
+noodles 14 new ok 2498 ms
+noodles 15 new ok 2530 ms
+noodles 16 new ok 2451 ms
+noodles 17 new ok 2482 ms
+wall s 115.904 process CPU s 1.623 peak client KiB 100324
+replay digest dd87b1c2bd07320431b98e8aac412d172a7d0a03f2acf3b874b577dcfabaac36
+GPU samples 230 initial MiB 0 peak MiB 4477
+65271bf4fb51ca91dc259be86d78e9f843c06bc32bd830d6d8143991cd485752  artifacts/product/visibility-gpu-aeJVV4.csv

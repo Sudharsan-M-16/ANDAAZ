@@ -1,0 +1,382 @@
+{
+  "review": "provisional-ai",
+  "frozen_inputs_sha256": "2e8bd9c877f385695cbce290f8be9007fa0372492277aeb8e168efbbebe9d1b0",
+  "measures": {
+    "attempted": 17,
+    "selected": 13,
+    "original_correct": 3,
+    "projected": 9,
+    "projection_correct": 6,
+    "checks": 9,
+    "failed_checks": 0,
+    "sdk_wall_ms": 8369,
+    "input_tokens": 10386,
+    "output_tokens": 153,
+    "rendered": 6,
+    "correct": 6,
+    "lost_supported": 0,
+    "relevant_and_supported": 5,
+    "abstain": 4,
+    "withheld": 7
+  },
+  "mugu_vocabulary_only": {
+    "selected": 6,
+    "representable": 2,
+    "new_model_calls": 0
+  },
+  "cases": [
+    {
+      "recording": "pasta",
+      "index": 0,
+      "at_ms": 2625,
+      "selection": "visual",
+      "original_supported": true,
+      "relevant": true,
+      "projection": "contact",
+      "projection_supported": true,
+      "check": {
+        "key": "9864b2840e2bae495595f20cbe3772fc992bafd1ef964808354740cf6c2ad554",
+        "image": "6d08e2794cf65cd6468558c0259d635c44365f1daca505b5ff415afa9eb81122",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "started": "2026-12-18T15:48:14.250+00:00",
+        "elapsed_ms": 1157,
+        "cycles": 1,
+        "tokens_in": 1154,
+        "tokens_out": 17,
+        "stop": "complete",
+        "response_sha256": "a24ff0cf4fb82c411712c9080d05f665c51d010a818a6affb0d582c263fdc513",
+        "marks": {
+          "contact": "yes",
+          "stream": "no"
+        },
+        "private_receipt_sha256": "d74916c86b6e153a0e53dbb23dc6306992025cf8a6c05d8a03f4a654a39466b7"
+      },
+      "rendered": "A utensil touches the food."
+    },
+    {
+      "recording": "pasta",
+      "index": 1,
+      "at_ms": 30000,
+      "selection": "visual",
+      "original_supported": false,
+      "relevant": true,
+      "projection": "contact",
+      "projection_supported": false,
+      "check": {
+        "key": "220bafd5f33a61bb154201d606c836ad4389798985589b80d42451780116b8a0",
+        "image": "86ce446c1d19500c073ebdf9a3440d95a0de17dafab1590bd3ab9a183b894f4d",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "started": "2026-12-18T15:48:15.436+00:00",
+        "elapsed_ms": 820,
+        "cycles": 1,
+        "tokens_in": 1154,
+        "tokens_out": 17,
+        "stop": "complete",
+        "response_sha256": "37a3e646437f91c9894c05d7832da8707c43c0353a9a00452d9a3e2993a732ae",
+        "marks": {
+          "contact": "no",
+          "stream": "no"
+        },
+        "private_receipt_sha256": "6c3fd3c9a1d26091d525ed79c4689356d303838c69317a97a06957325ed8c189"
+      },
+      "rendered": null
+    },
+    {
+      "recording": "pasta",
+      "index": 2,
+      "at_ms": null,
+      "selection": "abstain",
+      "original_supported": null,
+      "relevant": null,
+      "projection": null,
+      "projection_supported": null,
+      "check": null
+    },
+    {
+      "recording": "pasta",
+      "index": 3,
+      "at_ms": null,
+      "selection": "abstain",
+      "original_supported": null,
+      "relevant": null,
+      "projection": null,
+      "projection_supported": null,
+      "check": null
+    },
+    {
+      "recording": "eggplant",
+      "index": 0,
+      "at_ms": 15375,
+      "selection": "visual",
+      "original_supported": false,
+      "relevant": true,
+      "projection": "stream",
+      "projection_supported": true,
+      "check": {
+        "key": "63b516d8bac7220e5135a354f97a5160e44d254c3c1e8a99bd9b5ea365ba87fc",
+        "image": "654f1ecb96fba07db367f586896f761b2fd2c1a4b3c8c80f050819a7d75a37b9",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "started": "2026-12-18T15:48:22.523+00:00",
+        "elapsed_ms": 1022,
+        "cycles": 1,
+        "tokens_in": 1154,
+        "tokens_out": 17,
+        "stop": "complete",
+        "response_sha256": "578a3e17188696dab90ecc7f1388db59dd3ef1f8b8bdacbb9cbb395922e60630",
+        "marks": {
+          "contact": "no",
+          "stream": "yes"
+        },
+        "private_receipt_sha256": "feeb471618b866d44708baf84939dba734272305f7300c7f5ec0f857f9e7d5b0"
+      },
+      "rendered": "A stream of liquid is visible."
+    },
+    {
+      "recording": "eggplant",
+      "index": 1,
+      "at_ms": 25875,
+      "selection": "visual",
+      "original_supported": false,
+      "relevant": true,
+      "projection": null,
+      "projection_supported": null,
+      "check": null,
+      "rendered": null
+    },
+    {
+      "recording": "eggplant",
+      "index": 2,
+      "at_ms": 29000,
+      "selection": "visual",
+      "original_supported": false,
+      "relevant": true,
+      "projection": null,
+      "projection_supported": null,
+      "check": null,
+      "rendered": null
+    },
+    {
+      "recording": "eggplant",
+      "index": 3,
+      "at_ms": 33250,
+      "selection": "visual",
+      "original_supported": false,
+      "relevant": true,
+      "projection": null,
+      "projection_supported": null,
+      "check": null,
+      "rendered": null
+    },
+    {
+      "recording": "eggplant",
+      "index": 4,
+      "at_ms": 47500,
+      "selection": "visual",
+      "original_supported": true,
+      "relevant": true,
+      "projection": "contact",
+      "projection_supported": true,
+      "check": {
+        "key": "c0a9e2718e0deed501b1e3f6023cb07e66aa20f31a0e331b17a8f5769d2d2154",
+        "image": "85b83efca1b5e4da9c80360fc452581e0a19159ce54f9cc967c81e08c6063956",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "started": "2026-12-18T15:48:23.570+00:00",
+        "elapsed_ms": 847,
+        "cycles": 1,
+        "tokens_in": 1154,
+        "tokens_out": 17,
+        "stop": "complete",
+        "response_sha256": "a24ff0cf4fb82c411712c9080d05f665c51d010a818a6affb0d582c263fdc513",
+        "marks": {
+          "contact": "yes",
+          "stream": "no"
+        },
+        "private_receipt_sha256": "844303594ce53e791a34e24bf0700c2ce3d65f441fa8e229d19ac48c94f0a6e4"
+      },
+      "rendered": "A utensil touches the food."
+    },
+    {
+      "recording": "eggplant",
+      "index": 5,
+      "at_ms": 50375,
+      "selection": "visual",
+      "original_supported": false,
+      "relevant": true,
+      "projection": "stream",
+      "projection_supported": true,
+      "check": {
+        "key": "6a45fde55d09cb10276565d757e6eb489e3b384707ecbf3d6b475d474d654f02",
+        "image": "8fb68ecaa592fc945df8e698f0f10be2a04828c3672f83c52dc9427d0fddb3f7",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "started": "2026-12-18T15:48:24.443+00:00",
+        "elapsed_ms": 866,
+        "cycles": 1,
+        "tokens_in": 1154,
+        "tokens_out": 17,
+        "stop": "complete",
+        "response_sha256": "578a3e17188696dab90ecc7f1388db59dd3ef1f8b8bdacbb9cbb395922e60630",
+        "marks": {
+          "contact": "no",
+          "stream": "yes"
+        },
+        "private_receipt_sha256": "7d56aa19ef16dab85039b13c14e132c92cc772870873d084a1d8d1d55298f646"
+      },
+      "rendered": "A stream of liquid is visible."
+    },
+    {
+      "recording": "eggplant",
+      "index": 6,
+      "at_ms": 54625,
+      "selection": "visual",
+      "original_supported": false,
+      "relevant": true,
+      "projection": null,
+      "projection_supported": null,
+      "check": null,
+      "rendered": null
+    },
+    {
+      "recording": "eggplant",
+      "index": 7,
+      "at_ms": 62375,
+      "selection": "visual",
+      "original_supported": false,
+      "relevant": true,
+      "projection": "stream",
+      "projection_supported": true,
+      "check": {
+        "key": "79b541376d7f6536bd4f7810260886be05abd121c46868b126a029f58af0df38",
+        "image": "d1d7cb903599aeaebbe3d5dcebdcbdd337e635c5d51b319d212efdd6d6cd3da8",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "started": "2026-12-18T15:48:25.335+00:00",
+        "elapsed_ms": 884,
+        "cycles": 1,
+        "tokens_in": 1154,
+        "tokens_out": 17,
+        "stop": "complete",
+        "response_sha256": "f6abd24eb72a23a08776fb63e8e70da32f6e93504105a723a50ef7e360eb7afb",
+        "marks": {
+          "contact": "yes",
+          "stream": "yes"
+        },
+        "private_receipt_sha256": "e29c0b91da5ddafa110d18b03e1e88a2a6f63942f189cfd914f89a68ad42cde2"
+      },
+      "rendered": "A stream of liquid is visible."
+    },
+    {
+      "recording": "eggplant",
+      "index": 8,
+      "at_ms": 66500,
+      "selection": "visual",
+      "original_supported": true,
+      "relevant": false,
+      "projection": "contact",
+      "projection_supported": true,
+      "check": {
+        "key": "9ad77cd4ffc750501ef74ae2cc2ea5396586dcb289a13e9fdb160504031dcc0d",
+        "image": "13b6d79229013d989cc4af0c51b6acd77a6cd34a91a08f8062566c65a66fd820",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "started": "2026-12-18T15:48:26.253+00:00",
+        "elapsed_ms": 856,
+        "cycles": 1,
+        "tokens_in": 1154,
+        "tokens_out": 17,
+        "stop": "complete",
+        "response_sha256": "a24ff0cf4fb82c411712c9080d05f665c51d010a818a6affb0d582c263fdc513",
+        "marks": {
+          "contact": "yes",
+          "stream": "no"
+        },
+        "private_receipt_sha256": "c2616ee2c8f80b18fc400ae3d3c2c4061c72b43573b988f357b6c5c607cca2a2"
+      },
+      "rendered": "A utensil touches the food."
+    },
+    {
+      "recording": "noodles",
+      "index": 0,
+      "at_ms": null,
+      "selection": "abstain",
+      "original_supported": null,
+      "relevant": null,
+      "projection": null,
+      "projection_supported": null,
+      "check": null
+    },
+    {
+      "recording": "noodles",
+      "index": 1,
+      "at_ms": null,
+      "selection": "abstain",
+      "original_supported": null,
+      "relevant": null,
+      "projection": null,
+      "projection_supported": null,
+      "check": null
+    },
+    {
+      "recording": "noodles",
+      "index": 2,
+      "at_ms": 67750,
+      "selection": "visual",
+      "original_supported": false,
+      "relevant": false,
+      "projection": "contact",
+      "projection_supported": false,
+      "check": {
+        "key": "7121a1ef9dea4fdd9658e4211716986791741ee7230d0021083e9628963056f5",
+        "image": "9b41faa37300a0fc1b381735f3a8f377e2e96b6bdcb8824b2b496a13147e1712",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "started": "2026-12-18T15:48:30.840+00:00",
+        "elapsed_ms": 1067,
+        "cycles": 1,
+        "tokens_in": 1154,
+        "tokens_out": 17,
+        "stop": "complete",
+        "response_sha256": "37a3e646437f91c9894c05d7832da8707c43c0353a9a00452d9a3e2993a732ae",
+        "marks": {
+          "contact": "no",
+          "stream": "no"
+        },
+        "private_receipt_sha256": "51cd7fae461e7b9c1fe8ae8e68a36eadb6a6ddf955e9e8264ec9b5d13a5b6767"
+      },
+      "rendered": null
+    },
+    {
+      "recording": "noodles",
+      "index": 3,
+      "at_ms": 75875,
+      "selection": "visual",
+      "original_supported": false,
+      "relevant": false,
+      "projection": "contact",
+      "projection_supported": false,
+      "check": {
+        "key": "f8e85a260fb7a25e3502742220c69de2a94818fb500224b9f977f351896f72df",
+        "image": "e1cca6c913b26710293f0975a86e200036cacd29d3d8e2c206223f6eb75b7715",
+        "agent": "strands.agent.agent.Agent",
+        "adapter": "strands.models.ollama.OllamaModel",
+        "started": "2026-12-18T15:48:31.935+00:00",
+        "elapsed_ms": 850,
+        "cycles": 1,
+        "tokens_in": 1154,
+        "tokens_out": 17,
+        "stop": "complete",
+        "response_sha256": "37a3e646437f91c9894c05d7832da8707c43c0353a9a00452d9a3e2993a732ae",
+        "marks": {
+          "contact": "no",
+          "stream": "no"
+        },
+        "private_receipt_sha256": "7f41ffa6f168ff5b1d74e6e81194ad6725288d95ffb241132679e3cdd4553204"
+      },
+      "rendered": null
+    }
+  ]
+}

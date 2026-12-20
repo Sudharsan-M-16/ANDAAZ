@@ -1,0 +1,19 @@
+.venv/bin/pytest -q tests/test_kitchen.py tests/test_acoustic.py tests/test_sound_linear.py tests/test_listening.py
+..................................                                       [100%]
+34 passed in 0.66s
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false timeout 15m prlimit --as=4294967296 --cpu=850 --core=0 -- .venv/bin/python -B -u -m scripts.product.kitchen_trial freeze
+10 training mixtures checked
+20 training mixtures checked
+30 training mixtures checked
+40 training mixtures checked
+50 training mixtures checked
+60 training mixtures checked
+70 training mixtures checked
+80 training mixtures checked
+90 training mixtures checked
+DESED train 92 mixtures 144 event references
+unique foreground sources 151 recordists 98
+replay digest 1706b5b115020d5e090eb88e01d361ca51aa13744c59602540713c6eb9d4c130
+yamnet.onnx 16093603 1510041dce24a2e9e84ec546807ac408ae496da6d1ed41bc3ccba649623f8e19
+yamnet_class_map.csv 14096 cdf24d193e196d9e95912a2667051ae203e92a2ba09449218ccb40ef787c6df2
+replay digest 05453e680c9dd57a143ba02d555122af384ee7dc73e66bacb30af9508c7d014e

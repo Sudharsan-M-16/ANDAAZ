@@ -1,0 +1,27 @@
+Original output SHA-256 85cbcfdb5aa238720e465e46210e621414a8fbf46b295a4f5fbe5a8483b7fd4d
+Local checkout path replaced with [checkout].
+Fast keyboard navigation { returned: false, kept: false }
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  {
++   kept: false,
++   returned: false
+-   kept: true,
+-   returned: true
+  }
+
+    at file://[checkout]/scripts/activity-faults.mjs:30:10 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: { returned: false, kept: false },
+  expected: { returned: true, kept: true },
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.24.0

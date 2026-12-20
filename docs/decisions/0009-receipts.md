@@ -1,0 +1,11 @@
+# Keep private terminal output out of new evidence
+
+The [split-word regression](../evaluation/product/retrieval.md) printed a personal checkout path. The [recorder](../../scripts/record.py) previously saved all output. A pair of simultaneous commands could also use the same parent hash. A pre-existing link at a digest path could redirect a write. [Reproduction in a disposable test folder](../../evidence/203245f27f7dd08ab1ace2ed77d0ff094185dab848349865febe90aea708c9e3.txt) · [Targeted verification](../../evidence/06487eeb096bb1135cff3985a7f0939f7b1d47c49b1d66f6a2ec0f8704f15f5f.txt).
+
+Use `.venv/bin/python scripts/record.py make TARGET` in the Linux checkout only for reviewed, shareable commands. Local home and job paths, common signing parameters, authorization headers and the existing secret patterns cause refusal. A refused command argument prevents execution. If the **output** is unsafe or undecodable, the command has already run and the recorder exits unsuccessfully with the child exit status in its message. Preserve the operation's private evidence and investigate before any retry. No unsafe bytes go into a receipt. Never use this general recorder for private media or signed-in account operations.
+
+Safe output stays byte-exact in stdout then stderr order, including failure evidence. Digest files use exclusive creation or comparison. Appending holds a local file lock while checking the end of the ledger and deriving the next hash. Six concurrent synthetic failing commands produced six valid chain entries. Linked or interrupted ledgers fail closed. The shared writer assumes a trusted checkout. No guarantee against a malicious filesystem owner or power loss across both files. Pattern checks cannot discover every personal identifier. Inspect evidence before committing. Previous Git objects and the verified release remain unchanged.
+
+## Follow-up on the Ultimate branch
+
+[Expanded checks](../evaluation/product/receipt-scope.md) reject known owner commands before execution. The integrity and privacy scan in `make verify` also checks entries added without the command wrapper. For a local disclosure check use `make receipt-check`. An older path match remains an owner review issue.

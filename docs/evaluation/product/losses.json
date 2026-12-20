@@ -1,0 +1,927 @@
+{
+  "scope": "Post hoc, provisional AI-assisted development only",
+  "inputs": {
+    "grades.json": "fb83362bb7165428d9d2f8800317775a1ba5a81c11f6806bf03c863f67421795",
+    "vision-results.json": "769aaee039d49a9400cb079fa3fea0029349d72c3fea0004dbd5d0fd5609eb6d",
+    "trial-results.json": "da465a765f580b6711dec68370e06c8a4990bfff79aa8e0338c1840b2fca10a8"
+  },
+  "totals": {
+    "instructions": 41,
+    "cap": 27,
+    "visible": 31,
+    "detected_visible": 16,
+    "any_exact": 14,
+    "jointly_possible": 12,
+    "outcomes": {
+      "first": {
+        "usable_photo": 9,
+        "hidden_missed": 9,
+        "visible_missed": 15,
+        "selection_miss": 3,
+        "hidden_other": 1,
+        "no_joint_photo": 2,
+        "no_exact_photo": 2
+      },
+      "nearest": {
+        "usable_photo": 8,
+        "hidden_missed": 9,
+        "visible_missed": 15,
+        "selection_miss": 4,
+        "hidden_other": 1,
+        "no_joint_photo": 2,
+        "no_exact_photo": 2
+      },
+      "classic-4b": {
+        "useful_exact": 2,
+        "hidden_missed": 9,
+        "visible_missed": 15,
+        "unsupported_caption": 7,
+        "selection_withheld": 2,
+        "hidden_abstained": 1,
+        "selection_miss": 1,
+        "no_joint_photo": 2,
+        "no_exact_photo": 2
+      },
+      "classic-8b": {
+        "selection_miss": 2,
+        "hidden_missed": 9,
+        "visible_missed": 15,
+        "unsupported_caption": 9,
+        "hidden_abstained": 1,
+        "useful_exact": 1,
+        "no_joint_photo": 2,
+        "no_exact_photo": 2
+      },
+      "property-4b": {
+        "unsupported_caption": 4,
+        "hidden_missed": 9,
+        "visible_missed": 15,
+        "selection_withheld": 1,
+        "hidden_abstained": 1,
+        "useful_exact": 6,
+        "selection_miss": 1,
+        "no_joint_photo": 2,
+        "no_exact_photo": 2
+      },
+      "property-8b": {
+        "selection_miss": 3,
+        "hidden_missed": 9,
+        "visible_missed": 15,
+        "unsupported_caption": 2,
+        "useful_exact": 7,
+        "hidden_abstained": 1,
+        "no_joint_photo": 2,
+        "no_exact_photo": 2
+      },
+      "property-4b-verified": {
+        "unsupported_caption": 2,
+        "hidden_missed": 9,
+        "visible_missed": 15,
+        "selection_withheld": 1,
+        "hidden_abstained": 1,
+        "useful_exact": 6,
+        "selection_miss": 1,
+        "caption_withheld": 2,
+        "no_joint_photo": 2,
+        "no_exact_photo": 2
+      },
+      "property-8b-verified": {
+        "selection_miss": 3,
+        "hidden_missed": 9,
+        "visible_missed": 15,
+        "unsupported_caption": 1,
+        "caption_withheld": 2,
+        "hidden_abstained": 1,
+        "useful_exact": 6,
+        "no_joint_photo": 2,
+        "no_exact_photo": 2
+      }
+    }
+  },
+  "recordings": {
+    "pasta": {
+      "instructions": 10,
+      "cap": 9,
+      "visible": 7,
+      "detected_visible": 3,
+      "any_exact": 3,
+      "jointly_possible": 3,
+      "outcomes": {
+        "first": {
+          "usable_photo": 2,
+          "hidden_missed": 2,
+          "visible_missed": 4,
+          "selection_miss": 1,
+          "hidden_other": 1
+        },
+        "nearest": {
+          "usable_photo": 2,
+          "hidden_missed": 2,
+          "visible_missed": 4,
+          "selection_miss": 1,
+          "hidden_other": 1
+        },
+        "classic-4b": {
+          "useful_exact": 1,
+          "hidden_missed": 2,
+          "visible_missed": 4,
+          "unsupported_caption": 1,
+          "selection_withheld": 1,
+          "hidden_abstained": 1
+        },
+        "classic-8b": {
+          "selection_miss": 1,
+          "hidden_missed": 2,
+          "visible_missed": 4,
+          "unsupported_caption": 2,
+          "hidden_abstained": 1
+        },
+        "property-4b": {
+          "unsupported_caption": 2,
+          "hidden_missed": 2,
+          "visible_missed": 4,
+          "selection_withheld": 1,
+          "hidden_abstained": 1
+        },
+        "property-8b": {
+          "selection_miss": 1,
+          "hidden_missed": 2,
+          "visible_missed": 4,
+          "unsupported_caption": 1,
+          "useful_exact": 1,
+          "hidden_abstained": 1
+        },
+        "property-4b-verified": {
+          "unsupported_caption": 2,
+          "hidden_missed": 2,
+          "visible_missed": 4,
+          "selection_withheld": 1,
+          "hidden_abstained": 1
+        },
+        "property-8b-verified": {
+          "selection_miss": 1,
+          "hidden_missed": 2,
+          "visible_missed": 4,
+          "unsupported_caption": 1,
+          "caption_withheld": 1,
+          "hidden_abstained": 1
+        }
+      }
+    },
+    "eggplant": {
+      "instructions": 15,
+      "cap": 9,
+      "visible": 14,
+      "detected_visible": 9,
+      "any_exact": 9,
+      "jointly_possible": 8,
+      "outcomes": {
+        "first": {
+          "usable_photo": 6,
+          "visible_missed": 5,
+          "selection_miss": 2,
+          "hidden_missed": 1,
+          "no_joint_photo": 1
+        },
+        "nearest": {
+          "usable_photo": 6,
+          "selection_miss": 2,
+          "visible_missed": 5,
+          "hidden_missed": 1,
+          "no_joint_photo": 1
+        },
+        "classic-4b": {
+          "unsupported_caption": 6,
+          "selection_miss": 1,
+          "visible_missed": 5,
+          "useful_exact": 1,
+          "hidden_missed": 1,
+          "no_joint_photo": 1
+        },
+        "classic-8b": {
+          "unsupported_caption": 6,
+          "selection_miss": 1,
+          "visible_missed": 5,
+          "useful_exact": 1,
+          "hidden_missed": 1,
+          "no_joint_photo": 1
+        },
+        "property-4b": {
+          "useful_exact": 6,
+          "selection_miss": 1,
+          "unsupported_caption": 1,
+          "visible_missed": 5,
+          "hidden_missed": 1,
+          "no_joint_photo": 1
+        },
+        "property-8b": {
+          "useful_exact": 6,
+          "selection_miss": 1,
+          "unsupported_caption": 1,
+          "visible_missed": 5,
+          "hidden_missed": 1,
+          "no_joint_photo": 1
+        },
+        "property-4b-verified": {
+          "useful_exact": 6,
+          "selection_miss": 1,
+          "caption_withheld": 1,
+          "visible_missed": 5,
+          "hidden_missed": 1,
+          "no_joint_photo": 1
+        },
+        "property-8b-verified": {
+          "useful_exact": 6,
+          "selection_miss": 1,
+          "caption_withheld": 1,
+          "visible_missed": 5,
+          "hidden_missed": 1,
+          "no_joint_photo": 1
+        }
+      }
+    },
+    "noodles": {
+      "instructions": 16,
+      "cap": 9,
+      "visible": 10,
+      "detected_visible": 4,
+      "any_exact": 2,
+      "jointly_possible": 1,
+      "outcomes": {
+        "first": {
+          "usable_photo": 1,
+          "visible_missed": 6,
+          "hidden_missed": 6,
+          "no_exact_photo": 2,
+          "no_joint_photo": 1
+        },
+        "nearest": {
+          "selection_miss": 1,
+          "visible_missed": 6,
+          "hidden_missed": 6,
+          "no_exact_photo": 2,
+          "no_joint_photo": 1
+        },
+        "classic-4b": {
+          "selection_withheld": 1,
+          "visible_missed": 6,
+          "hidden_missed": 6,
+          "no_exact_photo": 2,
+          "no_joint_photo": 1
+        },
+        "classic-8b": {
+          "unsupported_caption": 1,
+          "visible_missed": 6,
+          "hidden_missed": 6,
+          "no_exact_photo": 2,
+          "no_joint_photo": 1
+        },
+        "property-4b": {
+          "unsupported_caption": 1,
+          "visible_missed": 6,
+          "hidden_missed": 6,
+          "no_exact_photo": 2,
+          "no_joint_photo": 1
+        },
+        "property-8b": {
+          "selection_miss": 1,
+          "visible_missed": 6,
+          "hidden_missed": 6,
+          "no_exact_photo": 2,
+          "no_joint_photo": 1
+        },
+        "property-4b-verified": {
+          "caption_withheld": 1,
+          "visible_missed": 6,
+          "hidden_missed": 6,
+          "no_exact_photo": 2,
+          "no_joint_photo": 1
+        },
+        "property-8b-verified": {
+          "selection_miss": 1,
+          "visible_missed": 6,
+          "hidden_missed": 6,
+          "no_exact_photo": 2,
+          "no_joint_photo": 1
+        }
+      }
+    }
+  },
+  "cases": [
+    {
+      "recording": "pasta",
+      "reference": 0,
+      "visible": true,
+      "outcome": {
+        "first": "usable_photo",
+        "nearest": "usable_photo",
+        "classic-4b": "useful_exact",
+        "classic-8b": "selection_miss",
+        "property-4b": "unsupported_caption",
+        "property-8b": "selection_miss",
+        "property-4b-verified": "unsupported_caption",
+        "property-8b-verified": "selection_miss"
+      }
+    },
+    {
+      "recording": "pasta",
+      "reference": 1,
+      "visible": false,
+      "outcome": {
+        "first": "hidden_missed",
+        "nearest": "hidden_missed",
+        "classic-4b": "hidden_missed",
+        "classic-8b": "hidden_missed",
+        "property-4b": "hidden_missed",
+        "property-8b": "hidden_missed",
+        "property-4b-verified": "hidden_missed",
+        "property-8b-verified": "hidden_missed"
+      }
+    },
+    {
+      "recording": "pasta",
+      "reference": 2,
+      "visible": true,
+      "outcome": {
+        "first": "visible_missed",
+        "nearest": "visible_missed",
+        "classic-4b": "visible_missed",
+        "classic-8b": "visible_missed",
+        "property-4b": "visible_missed",
+        "property-8b": "visible_missed",
+        "property-4b-verified": "visible_missed",
+        "property-8b-verified": "visible_missed"
+      }
+    },
+    {
+      "recording": "pasta",
+      "reference": 3,
+      "visible": true,
+      "outcome": {
+        "first": "visible_missed",
+        "nearest": "visible_missed",
+        "classic-4b": "visible_missed",
+        "classic-8b": "visible_missed",
+        "property-4b": "visible_missed",
+        "property-8b": "visible_missed",
+        "property-4b-verified": "visible_missed",
+        "property-8b-verified": "visible_missed"
+      }
+    },
+    {
+      "recording": "pasta",
+      "reference": 4,
+      "visible": false,
+      "outcome": {
+        "first": "hidden_missed",
+        "nearest": "hidden_missed",
+        "classic-4b": "hidden_missed",
+        "classic-8b": "hidden_missed",
+        "property-4b": "hidden_missed",
+        "property-8b": "hidden_missed",
+        "property-4b-verified": "hidden_missed",
+        "property-8b-verified": "hidden_missed"
+      }
+    },
+    {
+      "recording": "pasta",
+      "reference": 5,
+      "visible": true,
+      "outcome": {
+        "first": "visible_missed",
+        "nearest": "visible_missed",
+        "classic-4b": "visible_missed",
+        "classic-8b": "visible_missed",
+        "property-4b": "visible_missed",
+        "property-8b": "visible_missed",
+        "property-4b-verified": "visible_missed",
+        "property-8b-verified": "visible_missed"
+      }
+    },
+    {
+      "recording": "pasta",
+      "reference": 6,
+      "visible": true,
+      "outcome": {
+        "first": "usable_photo",
+        "nearest": "usable_photo",
+        "classic-4b": "unsupported_caption",
+        "classic-8b": "unsupported_caption",
+        "property-4b": "unsupported_caption",
+        "property-8b": "unsupported_caption",
+        "property-4b-verified": "unsupported_caption",
+        "property-8b-verified": "unsupported_caption"
+      }
+    },
+    {
+      "recording": "pasta",
+      "reference": 7,
+      "visible": true,
+      "outcome": {
+        "first": "selection_miss",
+        "nearest": "selection_miss",
+        "classic-4b": "selection_withheld",
+        "classic-8b": "unsupported_caption",
+        "property-4b": "selection_withheld",
+        "property-8b": "useful_exact",
+        "property-4b-verified": "selection_withheld",
+        "property-8b-verified": "caption_withheld"
+      }
+    },
+    {
+      "recording": "pasta",
+      "reference": 8,
+      "visible": false,
+      "outcome": {
+        "first": "hidden_other",
+        "nearest": "hidden_other",
+        "classic-4b": "hidden_abstained",
+        "classic-8b": "hidden_abstained",
+        "property-4b": "hidden_abstained",
+        "property-8b": "hidden_abstained",
+        "property-4b-verified": "hidden_abstained",
+        "property-8b-verified": "hidden_abstained"
+      }
+    },
+    {
+      "recording": "pasta",
+      "reference": 9,
+      "visible": true,
+      "outcome": {
+        "first": "visible_missed",
+        "nearest": "visible_missed",
+        "classic-4b": "visible_missed",
+        "classic-8b": "visible_missed",
+        "property-4b": "visible_missed",
+        "property-8b": "visible_missed",
+        "property-4b-verified": "visible_missed",
+        "property-8b-verified": "visible_missed"
+      }
+    },
+    {
+      "recording": "eggplant",
+      "reference": 0,
+      "visible": true,
+      "outcome": {
+        "first": "usable_photo",
+        "nearest": "usable_photo",
+        "classic-4b": "unsupported_caption",
+        "classic-8b": "unsupported_caption",
+        "property-4b": "useful_exact",
+        "property-8b": "useful_exact",
+        "property-4b-verified": "useful_exact",
+        "property-8b-verified": "useful_exact"
+      }
+    },
+    {
+      "recording": "eggplant",
+      "reference": 1,
+      "visible": true,
+      "outcome": {
+        "first": "usable_photo",
+        "nearest": "selection_miss",
+        "classic-4b": "selection_miss",
+        "classic-8b": "selection_miss",
+        "property-4b": "selection_miss",
+        "property-8b": "selection_miss",
+        "property-4b-verified": "selection_miss",
+        "property-8b-verified": "selection_miss"
+      }
+    },
+    {
+      "recording": "eggplant",
+      "reference": 2,
+      "visible": true,
+      "outcome": {
+        "first": "usable_photo",
+        "nearest": "usable_photo",
+        "classic-4b": "unsupported_caption",
+        "classic-8b": "unsupported_caption",
+        "property-4b": "useful_exact",
+        "property-8b": "useful_exact",
+        "property-4b-verified": "useful_exact",
+        "property-8b-verified": "useful_exact"
+      }
+    },
+    {
+      "recording": "eggplant",
+      "reference": 3,
+      "visible": true,
+      "outcome": {
+        "first": "usable_photo",
+        "nearest": "usable_photo",
+        "classic-4b": "unsupported_caption",
+        "classic-8b": "unsupported_caption",
+        "property-4b": "unsupported_caption",
+        "property-8b": "unsupported_caption",
+        "property-4b-verified": "caption_withheld",
+        "property-8b-verified": "caption_withheld"
+      }
+    },
+    {
+      "recording": "eggplant",
+      "reference": 4,
+      "visible": true,
+      "outcome": {
+        "first": "visible_missed",
+        "nearest": "visible_missed",
+        "classic-4b": "visible_missed",
+        "classic-8b": "visible_missed",
+        "property-4b": "visible_missed",
+        "property-8b": "visible_missed",
+        "property-4b-verified": "visible_missed",
+        "property-8b-verified": "visible_missed"
+      }
+    },
+    {
+      "recording": "eggplant",
+      "reference": 5,
+      "visible": true,
+      "outcome": {
+        "first": "visible_missed",
+        "nearest": "visible_missed",
+        "classic-4b": "visible_missed",
+        "classic-8b": "visible_missed",
+        "property-4b": "visible_missed",
+        "property-8b": "visible_missed",
+        "property-4b-verified": "visible_missed",
+        "property-8b-verified": "visible_missed"
+      }
+    },
+    {
+      "recording": "eggplant",
+      "reference": 6,
+      "visible": true,
+      "outcome": {
+        "first": "visible_missed",
+        "nearest": "visible_missed",
+        "classic-4b": "visible_missed",
+        "classic-8b": "visible_missed",
+        "property-4b": "visible_missed",
+        "property-8b": "visible_missed",
+        "property-4b-verified": "visible_missed",
+        "property-8b-verified": "visible_missed"
+      }
+    },
+    {
+      "recording": "eggplant",
+      "reference": 7,
+      "visible": true,
+      "outcome": {
+        "first": "usable_photo",
+        "nearest": "usable_photo",
+        "classic-4b": "useful_exact",
+        "classic-8b": "useful_exact",
+        "property-4b": "useful_exact",
+        "property-8b": "useful_exact",
+        "property-4b-verified": "useful_exact",
+        "property-8b-verified": "useful_exact"
+      }
+    },
+    {
+      "recording": "eggplant",
+      "reference": 8,
+      "visible": true,
+      "outcome": {
+        "first": "usable_photo",
+        "nearest": "usable_photo",
+        "classic-4b": "unsupported_caption",
+        "classic-8b": "unsupported_caption",
+        "property-4b": "useful_exact",
+        "property-8b": "useful_exact",
+        "property-4b-verified": "useful_exact",
+        "property-8b-verified": "useful_exact"
+      }
+    },
+    {
+      "recording": "eggplant",
+      "reference": 9,
+      "visible": true,
+      "outcome": {
+        "first": "selection_miss",
+        "nearest": "selection_miss",
+        "classic-4b": "unsupported_caption",
+        "classic-8b": "unsupported_caption",
+        "property-4b": "useful_exact",
+        "property-8b": "useful_exact",
+        "property-4b-verified": "useful_exact",
+        "property-8b-verified": "useful_exact"
+      }
+    },
+    {
+      "recording": "eggplant",
+      "reference": 10,
+      "visible": true,
+      "outcome": {
+        "first": "visible_missed",
+        "nearest": "visible_missed",
+        "classic-4b": "visible_missed",
+        "classic-8b": "visible_missed",
+        "property-4b": "visible_missed",
+        "property-8b": "visible_missed",
+        "property-4b-verified": "visible_missed",
+        "property-8b-verified": "visible_missed"
+      }
+    },
+    {
+      "recording": "eggplant",
+      "reference": 11,
+      "visible": false,
+      "outcome": {
+        "first": "hidden_missed",
+        "nearest": "hidden_missed",
+        "classic-4b": "hidden_missed",
+        "classic-8b": "hidden_missed",
+        "property-4b": "hidden_missed",
+        "property-8b": "hidden_missed",
+        "property-4b-verified": "hidden_missed",
+        "property-8b-verified": "hidden_missed"
+      }
+    },
+    {
+      "recording": "eggplant",
+      "reference": 12,
+      "visible": true,
+      "outcome": {
+        "first": "selection_miss",
+        "nearest": "usable_photo",
+        "classic-4b": "unsupported_caption",
+        "classic-8b": "unsupported_caption",
+        "property-4b": "useful_exact",
+        "property-8b": "useful_exact",
+        "property-4b-verified": "useful_exact",
+        "property-8b-verified": "useful_exact"
+      }
+    },
+    {
+      "recording": "eggplant",
+      "reference": 13,
+      "visible": true,
+      "outcome": {
+        "first": "no_joint_photo",
+        "nearest": "no_joint_photo",
+        "classic-4b": "no_joint_photo",
+        "classic-8b": "no_joint_photo",
+        "property-4b": "no_joint_photo",
+        "property-8b": "no_joint_photo",
+        "property-4b-verified": "no_joint_photo",
+        "property-8b-verified": "no_joint_photo"
+      }
+    },
+    {
+      "recording": "eggplant",
+      "reference": 14,
+      "visible": true,
+      "outcome": {
+        "first": "visible_missed",
+        "nearest": "visible_missed",
+        "classic-4b": "visible_missed",
+        "classic-8b": "visible_missed",
+        "property-4b": "visible_missed",
+        "property-8b": "visible_missed",
+        "property-4b-verified": "visible_missed",
+        "property-8b-verified": "visible_missed"
+      }
+    },
+    {
+      "recording": "noodles",
+      "reference": 0,
+      "visible": true,
+      "outcome": {
+        "first": "usable_photo",
+        "nearest": "selection_miss",
+        "classic-4b": "selection_withheld",
+        "classic-8b": "unsupported_caption",
+        "property-4b": "unsupported_caption",
+        "property-8b": "selection_miss",
+        "property-4b-verified": "caption_withheld",
+        "property-8b-verified": "selection_miss"
+      }
+    },
+    {
+      "recording": "noodles",
+      "reference": 1,
+      "visible": true,
+      "outcome": {
+        "first": "visible_missed",
+        "nearest": "visible_missed",
+        "classic-4b": "visible_missed",
+        "classic-8b": "visible_missed",
+        "property-4b": "visible_missed",
+        "property-8b": "visible_missed",
+        "property-4b-verified": "visible_missed",
+        "property-8b-verified": "visible_missed"
+      }
+    },
+    {
+      "recording": "noodles",
+      "reference": 2,
+      "visible": true,
+      "outcome": {
+        "first": "visible_missed",
+        "nearest": "visible_missed",
+        "classic-4b": "visible_missed",
+        "classic-8b": "visible_missed",
+        "property-4b": "visible_missed",
+        "property-8b": "visible_missed",
+        "property-4b-verified": "visible_missed",
+        "property-8b-verified": "visible_missed"
+      }
+    },
+    {
+      "recording": "noodles",
+      "reference": 3,
+      "visible": true,
+      "outcome": {
+        "first": "visible_missed",
+        "nearest": "visible_missed",
+        "classic-4b": "visible_missed",
+        "classic-8b": "visible_missed",
+        "property-4b": "visible_missed",
+        "property-8b": "visible_missed",
+        "property-4b-verified": "visible_missed",
+        "property-8b-verified": "visible_missed"
+      }
+    },
+    {
+      "recording": "noodles",
+      "reference": 4,
+      "visible": true,
+      "outcome": {
+        "first": "visible_missed",
+        "nearest": "visible_missed",
+        "classic-4b": "visible_missed",
+        "classic-8b": "visible_missed",
+        "property-4b": "visible_missed",
+        "property-8b": "visible_missed",
+        "property-4b-verified": "visible_missed",
+        "property-8b-verified": "visible_missed"
+      }
+    },
+    {
+      "recording": "noodles",
+      "reference": 5,
+      "visible": false,
+      "outcome": {
+        "first": "hidden_missed",
+        "nearest": "hidden_missed",
+        "classic-4b": "hidden_missed",
+        "classic-8b": "hidden_missed",
+        "property-4b": "hidden_missed",
+        "property-8b": "hidden_missed",
+        "property-4b-verified": "hidden_missed",
+        "property-8b-verified": "hidden_missed"
+      }
+    },
+    {
+      "recording": "noodles",
+      "reference": 6,
+      "visible": false,
+      "outcome": {
+        "first": "hidden_missed",
+        "nearest": "hidden_missed",
+        "classic-4b": "hidden_missed",
+        "classic-8b": "hidden_missed",
+        "property-4b": "hidden_missed",
+        "property-8b": "hidden_missed",
+        "property-4b-verified": "hidden_missed",
+        "property-8b-verified": "hidden_missed"
+      }
+    },
+    {
+      "recording": "noodles",
+      "reference": 7,
+      "visible": true,
+      "outcome": {
+        "first": "no_exact_photo",
+        "nearest": "no_exact_photo",
+        "classic-4b": "no_exact_photo",
+        "classic-8b": "no_exact_photo",
+        "property-4b": "no_exact_photo",
+        "property-8b": "no_exact_photo",
+        "property-4b-verified": "no_exact_photo",
+        "property-8b-verified": "no_exact_photo"
+      }
+    },
+    {
+      "recording": "noodles",
+      "reference": 8,
+      "visible": true,
+      "outcome": {
+        "first": "no_exact_photo",
+        "nearest": "no_exact_photo",
+        "classic-4b": "no_exact_photo",
+        "classic-8b": "no_exact_photo",
+        "property-4b": "no_exact_photo",
+        "property-8b": "no_exact_photo",
+        "property-4b-verified": "no_exact_photo",
+        "property-8b-verified": "no_exact_photo"
+      }
+    },
+    {
+      "recording": "noodles",
+      "reference": 9,
+      "visible": false,
+      "outcome": {
+        "first": "hidden_missed",
+        "nearest": "hidden_missed",
+        "classic-4b": "hidden_missed",
+        "classic-8b": "hidden_missed",
+        "property-4b": "hidden_missed",
+        "property-8b": "hidden_missed",
+        "property-4b-verified": "hidden_missed",
+        "property-8b-verified": "hidden_missed"
+      }
+    },
+    {
+      "recording": "noodles",
+      "reference": 10,
+      "visible": true,
+      "outcome": {
+        "first": "no_joint_photo",
+        "nearest": "no_joint_photo",
+        "classic-4b": "no_joint_photo",
+        "classic-8b": "no_joint_photo",
+        "property-4b": "no_joint_photo",
+        "property-8b": "no_joint_photo",
+        "property-4b-verified": "no_joint_photo",
+        "property-8b-verified": "no_joint_photo"
+      }
+    },
+    {
+      "recording": "noodles",
+      "reference": 11,
+      "visible": true,
+      "outcome": {
+        "first": "visible_missed",
+        "nearest": "visible_missed",
+        "classic-4b": "visible_missed",
+        "classic-8b": "visible_missed",
+        "property-4b": "visible_missed",
+        "property-8b": "visible_missed",
+        "property-4b-verified": "visible_missed",
+        "property-8b-verified": "visible_missed"
+      }
+    },
+    {
+      "recording": "noodles",
+      "reference": 12,
+      "visible": true,
+      "outcome": {
+        "first": "visible_missed",
+        "nearest": "visible_missed",
+        "classic-4b": "visible_missed",
+        "classic-8b": "visible_missed",
+        "property-4b": "visible_missed",
+        "property-8b": "visible_missed",
+        "property-4b-verified": "visible_missed",
+        "property-8b-verified": "visible_missed"
+      }
+    },
+    {
+      "recording": "noodles",
+      "reference": 13,
+      "visible": false,
+      "outcome": {
+        "first": "hidden_missed",
+        "nearest": "hidden_missed",
+        "classic-4b": "hidden_missed",
+        "classic-8b": "hidden_missed",
+        "property-4b": "hidden_missed",
+        "property-8b": "hidden_missed",
+        "property-4b-verified": "hidden_missed",
+        "property-8b-verified": "hidden_missed"
+      }
+    },
+    {
+      "recording": "noodles",
+      "reference": 14,
+      "visible": false,
+      "outcome": {
+        "first": "hidden_missed",
+        "nearest": "hidden_missed",
+        "classic-4b": "hidden_missed",
+        "classic-8b": "hidden_missed",
+        "property-4b": "hidden_missed",
+        "property-8b": "hidden_missed",
+        "property-4b-verified": "hidden_missed",
+        "property-8b-verified": "hidden_missed"
+      }
+    },
+    {
+      "recording": "noodles",
+      "reference": 15,
+      "visible": false,
+      "outcome": {
+        "first": "hidden_missed",
+        "nearest": "hidden_missed",
+        "classic-4b": "hidden_missed",
+        "classic-8b": "hidden_missed",
+        "property-4b": "hidden_missed",
+        "property-8b": "hidden_missed",
+        "property-4b-verified": "hidden_missed",
+        "property-8b-verified": "hidden_missed"
+      }
+    }
+  ]
+}

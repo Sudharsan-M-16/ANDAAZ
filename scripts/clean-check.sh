@@ -4,6 +4,12 @@ set -euo pipefail
 export UV_OFFLINE=1 UV_PYTHON_DOWNLOADS=never npm_config_offline=true npm_config_ignore_scripts=true
 export NO_COLOR=1 HF_HUB_OFFLINE=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true
 unset VIRTUAL_ENV FORCE_COLOR
+# Clone commands must run as top-level Make invocations, including data-only CLI tests.
+unset MAKEFLAGS MFLAGS MAKELEVEL MAKEOVERRIDES
+case "${1:-release}" in
+    release|unit) ;;
+    *) echo "Expected release or unit" >&2; exit 2 ;;
+esac
 original=$PWD
 revision=$(git rev-parse --verify HEAD)
 scratch=$(mktemp -d)
@@ -27,6 +33,13 @@ function check_step() {
     fi
     grep -E '([0-9]+ passed|OFFLINE VERIFICATION|Recorded Strands proof|Verified [0-9]+ multimodal|Local candidate|Manifest digest|Total coverage|Successfully built)' "$log" || true
 }
+if [[ ${1:-release} == unit ]]; then
+    # TM21 stops before the separate release and media checks.
+    check_step make test
+    test -z "$(git status --porcelain)"
+    printf 'TM21 passed in a local clone. No hosted CI claim.\n'
+    exit 0
+fi
 check_step make verify
 check_step make smoke
 check_step uv build --offline

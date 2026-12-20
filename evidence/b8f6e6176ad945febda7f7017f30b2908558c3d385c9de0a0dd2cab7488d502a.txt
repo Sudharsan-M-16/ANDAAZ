@@ -1,0 +1,14 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 4m .venv/bin/python -B -u -m scripts.product.listen_check replay
+Pasta development · uncalibrated · 0 new encoder calls
+Runtime 1.32.0 CPU · model 1510041dce24a2e9e84ec546807ac408ae496da6d1ed41bc3ccba649623f8e19
+Binding f41acc7eab6596232dbd914e57d18438ef8f9552b8526ab92687992bbafe91ad · profile fa3447a6b4dcec1a8451fcf4946c0f96419bd382f99ea6598d7b7a73d42b9f96
+PCM 3092fe10a04cc160117a5eecc240cd9d2a1707f202ef12f75c39d7b10a180f0c · 945984 samples
+Recorded CPU analysis 136335 µs · 123 windows · owner revision 0
+1  Chopping?  samples [453120, 468720)  uncalibrated 0.000068  owner: unreviewed
+2  Frying?  samples [453120, 468720)  uncalibrated 0.001334  owner: unreviewed
+3  Boiling?  samples [453120, 468720)  uncalibrated 0.005098  owner: unreviewed
+Private HTML 0a8c8ac1755d154e53ddbff73d020251c98d45a198456a20b5a209a0f9049da1 · bytes 2652165
+Verify + analyze or replay + export 101102 µs · process peak KiB 72904
+360 px offline · 4/4 exact sample tracks · 3/3 keyboard seeks with playback · 1 distinct position · no external requests
+1280 px offline · 4/4 exact sample tracks · 3/3 keyboard seeks with playback · 1 distinct position · no external requests
+Disposable notes · original chapter unchanged · 7/7 managed files withdrawn · reuse refused

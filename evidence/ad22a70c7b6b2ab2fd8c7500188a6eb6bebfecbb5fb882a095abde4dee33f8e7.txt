@@ -1,0 +1,18 @@
+Original output SHA-256 2804365ac07c88a4ba34deb813a14a9a2547dd8675f6833dce312b5c0faaee96
+Local checkout path replaced with [checkout].
+.venv/bin/python -m pytest -q tests/test_grid.py
+...                                                                      [100%]
+3 passed in 0.38s
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 90s .venv/bin/python -m scripts.product.grid_score
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "[checkout]/scripts/product/grid_score.py", line 168, in <module>
+    score()
+  File "[checkout]/scripts/product/grid_score.py", line 148, in score
+    details = {name: evaluate(name) for name in DEV}
+                     ^^^^^^^^^^^^^^
+  File "[checkout]/scripts/product/grid_score.py", line 142, in evaluate
+    raise ValueError("changed control")
+ValueError: changed control
+make: *** [Makefile:7: grid-score] Error 1

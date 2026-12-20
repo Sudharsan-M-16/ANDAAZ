@@ -1,0 +1,11 @@
+timeout 5m .venv/bin/python -u -m scripts.product.acoustic_assets acquire
+zeropointnine/yamnet-onnx ac2ca3bd45d12ec1f19f1144205ea529b4e9dedf Apache-2.0. Registry scan complete with no files flagged.
+Fetching verified source zeropointnine/yamnet-onnx/resolve/ac2ca3bd45d12ec1f19f1144205ea529b4e9dedf/yamnet.onnx
+yamnet.onnx 16093603 1510041dce24a2e9e84ec546807ac408ae496da6d1ed41bc3ccba649623f8e19
+Fetching verified source zeropointnine/yamnet-onnx/resolve/ac2ca3bd45d12ec1f19f1144205ea529b4e9dedf/yamnet_class_map.csv
+yamnet_class_map.csv 14096 cdf24d193e196d9e95912a2667051ae203e92a2ba09449218ccb40ef787c6df2
+Fhrozen/FSD50k ccf1acaff12f3f4a4c10052dddafbb6d22152c9b CC BY 4.0 dataset metadata. Development split only.
+LICENSE-DATASET.md 1599 ebee1f320405cc09abfcc3c77e14fbc3adb9734d53f2ef5274d35eddcbb476f1
+labels/dev.csv 3295716 ce4ab5f01baa5a52b0ec892edaf137a7560743fce3a70155f8bf975c197ded1b
+metadata/collection/collection_dev.csv 1323379 0a210e172dedf8ed4117cb43912c6ec08046c61000ba348d11d216dbe62bd3f9
+metadata/dev_clips_info_FSD50K.json 22494560 b31a2eb130aea6d545d4b48511b24dfd0120420567a8d1066c52d54968bb3735

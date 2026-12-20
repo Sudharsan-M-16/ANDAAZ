@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Blind review · Pumpkin curry soup</title>
+<style>
+*{box-sizing:border-box}body{margin:1.2rem auto;padding:0 1rem;max-width:1060px;background:#fbf7ef;color:#20362c;font:16px/1.45 system-ui}
+h1,h2{font:32px Georgia;margin:.5rem 0}h2{font-size:23px}main{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem}
+video{width:100%;border-radius:10px;background:#171711}fieldset{display:grid;grid-template-columns:1fr 1fr;gap:6px;border:0;padding:0;margin:0;min-width:0}
+button,input,select,textarea{width:100%;font:inherit;padding:.45rem;border:1px solid #826e60;border-radius:6px}
+button{background:#255241;color:#fff;cursor:pointer;min-height:44px}button:disabled{opacity:.55;cursor:auto}
+button[data-for]{background:#8b3f25}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #237}
+form{display:grid;gap:.65rem}input[type=checkbox]{width:auto}output{font-variant-numeric:tabular-nums}
+ol button{padding:3px 9px;margin-left:6px;width:auto}li{margin-bottom:5px;overflow-wrap:anywhere}
+small{display:block;margin:.7rem 0}a{color:#77301a}p{margin:.7em 0}#error{color:#862812;margin:0}
+@media(max-width:740px){main{display:block}section{margin-bottom:1.2rem}h1{font-size:26px}}
+</style>
+<h1>Pumpkin curry soup · Blind review</h1>
+<p>Watch the whole 90 seconds before marking. Give each spoken cooking action or state its own row, including actions off camera. Skip general commentary. Use only this clip. No AI, recipe, names or contact details.</p>
+<main>
+<section>
+<video controls preload="metadata" src="clip.webm" aria-label="Unannotated source video"></video>
+<p>Clip time <output id="time">0.000</output> s · Set buttons pause playback. You can type times in seconds.</p>
+<small>USDA Multimedia, Lance Cheung · <a href="https://www.flickr.com/photos/usdagov/31254019466" rel="noreferrer">Pumpkin Curry Soup</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/" rel="noreferrer">Public Domain Mark</a> · Source 74–164 s, resized and transcoded for local review.</small>
+<h2>Review your rows <span id="count"></span></h2>
+<ol></ol>
+<p>Rows stay in this tab until you save. Check each row before downloading.</p>
+<label><input type="checkbox" id="independent"> I reviewed this clip independently without predictions or AI help and included every spoken instruction.</label>
+<p><button type="button" id="download" disabled>Download private labels</button></p>
+<small>Save as <b>pumpkin-labels.json</b> next to this page. Nothing is uploaded. If the clip has no instructions, report that separately.</small>
+</section>
+<form autocomplete="off">
+<label>Exact words as heard<textarea id="quote" required maxlength="500" rows="2"></textarea></label>
+<fieldset>
+<label>Speech begins<input id="start" type="number" min="0" max="90" step=".001" required></label>
+<label>Speech ends<input id="end" type="number" min="0" max="90" step=".001" required></label>
+<button type="button" data-for="start">Set speech start</button>
+<button type="button" data-for="end">Set speech end</button>
+</fieldset>
+<label>What can you check on screen?<select id="visible" required><option value="">Choose one</option><option value="clear">Visible action or state</option><option value="partial">Partly visible</option><option value="none">Action out of view</option><option value="speech">Speech only</option></select></label>
+<fieldset id="picture" disabled>
+<label>Picture begins<input id="left" type="number" min="0" max="90" step=".001" required></label>
+<label>Picture ends<input id="right" type="number" min="0" max="90" step=".001" required></label>
+<button type="button" data-for="left">Set picture start</button>
+<button type="button" data-for="right">Set picture end</button>
+</fieldset>
+<label>Visible evidence in the best brief interval, if any<textarea id="seen" maxlength="300" rows="2" disabled></textarea></label>
+<label>Spoken measures or times, one exact phrase per line, including qualifiers. Leave blank if absent.<textarea id="measures" maxlength="500" rows="2"></textarea></label>
+<label><input type="checkbox" id="unknown"> A relevant ingredient amount is vague or missing</label>
+<p role="alert" id="error"></p>
+<button>Add instruction</button>
+</form>
+</main>
+<script>
+'use strict';
+const manifest = /*MANIFEST*/;
+const get = id => document.getElementById(id), player = document.querySelector('video'), form = document.querySelector('form'), rows = [];
+const stamp = () => Math.min(90,player.currentTime).toFixed(3);
+player.ontimeupdate = () => get('time').textContent=stamp();
+player.onerror = () => get('error').textContent='Cannot load clip.webm. Open it from the worksheet folder.';
+document.querySelectorAll('[data-for]').forEach(b=>b.onclick=()=>{player.pause();get(b.dataset.for).value=stamp()});
+function toggle(){
+  const seen = ['clear','partial'].includes(get('visible').value);
+  get('picture').disabled=get('seen').disabled=!seen;
+  get('seen').required=seen;
+}
+get('visible').onchange=toggle;
+function ready(){
+  get('download').disabled=!rows.length||!get('independent').checked||Boolean(get('quote').value.trim());
+}
+get('independent').onchange=ready;
+form.oninput=()=>{get('independent').checked=false;ready()};
+function render(){
+  const list=document.querySelector('ol');list.replaceChildren();
+  rows.forEach((r,i)=>{
+    const item=document.createElement('li'),edit=document.createElement('button'),remove=document.createElement('button');
+    item.textContent=r.start/1000+'–'+r.end/1000+' s · '+r.quote+' · '+r.visible;
+    edit.textContent='Edit';edit.onclick=()=>{
+      if(get('quote').value.trim()){get('error').textContent='Finish the current row first.';return}
+      for(const key of ['quote','visible','seen'])get(key).value=r[key];
+      for(const key of ['start','end'])get(key).value=r[key]/1000;
+      if(r.targets.length){get('left').value=r.targets[0][0]/1000;get('right').value=r.targets[0][1]/1000}
+      get('unknown').checked=r.unknown;get('measures').value=r.measures.join('\n');toggle();rows.splice(i,1);render();get('quote').focus();
+    };
+    remove.textContent='Remove';remove.onclick=()=>{rows.splice(i,1);render()};
+    item.append(edit,remove);list.append(item);
+  });
+  get('count').textContent='('+rows.length+')';get('independent').checked=false;ready();
+}
+const ms = id => Math.round(Number(get(id).value)*1000);
+form.onsubmit=e=>{
+  e.preventDefault();
+  const start=ms('start'),end=ms('end'),left=ms('left'),right=ms('right'),visible=get('visible').value;
+  const picture=['clear','partial'].includes(visible),seen=picture?get('seen').value.trim():'';
+  const quote=get('quote').value.trim(),measures=get('measures').value.split('\n').map(s=>s.trim()).filter(Boolean);
+  if(!quote||end<=start||rows.some(r=>r.start===start)||(picture&&(!seen||right<=left))||measures.length>10||measures.some(m=>m.length>160||!quote.includes(m))){
+    get('error').textContent='Check exact wording, visible evidence, length and time ranges. Each start must be distinct.';return;
+  }
+  rows.push({quote,start,end,visible,targets:picture?[[left,right]]:[],seen,measures,unknown:get('unknown').checked});
+  rows.sort((a,b)=>a.start-b.start);get('error').textContent='';form.reset();toggle();render();get('quote').focus();
+};
+get('download').onclick=()=>{
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([JSON.stringify({manifest,origin:'human',independent:true,rows},null,2)],{type:'application/json'}));
+  a.download='pumpkin-labels.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+toggle();ready();
+</script></html>

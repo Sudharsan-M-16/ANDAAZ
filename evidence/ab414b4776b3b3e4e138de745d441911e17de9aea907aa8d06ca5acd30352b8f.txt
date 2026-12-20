@@ -1,0 +1,5 @@
+.venv/bin/python -m scripts.rc2.media
+pumpkin · blind · 90000 ms · 2160 frames · d830cf0e8df3d8681eb8b7d4cd2eb06cd4ce7f68ed058ffd7818d2f80d0f25ae
+pasta · dev · 59000 ms · 1416 frames · 3903e8f7e67483773bd536843be7d658654fe78c03c00b1cb8da7907303bd60e
+eggplant · dev · 84000 ms · 2016 frames · 138ec65a98530451a81b0f9db7af4a308d0d2fd8bedcdfcad407a4a198b86da5
+noodles · dev · 120000 ms · 2880 frames · bfd2ad89d38e780a724d382d8928612e51998083ab1c309ac24407dd73607218

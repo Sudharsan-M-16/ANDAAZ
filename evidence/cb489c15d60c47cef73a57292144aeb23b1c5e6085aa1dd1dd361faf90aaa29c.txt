@@ -1,0 +1,18 @@
+cd frontend && npm run build
+
+> andaaz-ui@0.1.0 build
+> tsc --noEmit && vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 44 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.45 kB │ gzip:  0.30 kB
+dist/assets/index-Z1SATY2T.css   22.08 kB │ gzip:  5.89 kB
+dist/assets/index-YRp8otU3.js   247.51 kB │ gzip: 79.89 kB
+✓ built in 518ms
+.venv/bin/python scripts/candidate.py
+Local candidate · 50 files · 2 verified lessons · exact credits, audio/video, VTT, JPEGs, results and SDK proof.
+Manifest digest d4346418c8f02ad079fd263a08d10e51120d5073cc4197cefa5ba3ed205e0a0b
+Local checks only. No deployment, external CI, registration verification or submission.

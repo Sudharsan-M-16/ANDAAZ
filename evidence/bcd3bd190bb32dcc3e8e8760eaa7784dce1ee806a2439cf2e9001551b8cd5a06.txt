@@ -1,0 +1,13 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 2m .venv/bin/python -m scripts.product.anchors verify
+pasta lexicon eligible 12 prompt bytes 809
+pasta all eligible 149 prompt bytes 1394
+eggplant lexicon eligible 19 prompt bytes 1076
+eggplant all eligible 167 prompt bytes 1718
+noodles lexicon eligible 20 prompt bytes 1767
+noodles all eligible 323 prompt bytes 3177
+all lexical anchors lexicon {'references': 41, 'proposed': 51, 'correct': 39, 'extra': 12, 'missed': 2, 'reachable': 39, 'semantic_and_exact': 39, 'semantic_and_near': 39, 'time_only': 39, 'failures': 0}
+qwen3-vl:4b-instruct lexicon {'references': 41, 'proposed': 48, 'correct': 39, 'extra': 9, 'missed': 2, 'reachable': 39, 'semantic_and_exact': 39, 'semantic_and_near': 39, 'time_only': 39, 'failures': 0}
+qwen3-vl:4b-instruct all {'references': 41, 'proposed': 0, 'correct': 0, 'extra': 0, 'missed': 41, 'reachable': 41, 'semantic_and_exact': 0, 'semantic_and_near': 0, 'time_only': 0, 'failures': 3}
+qwen3-vl:8b-instruct lexicon {'references': 41, 'proposed': 49, 'correct': 39, 'extra': 10, 'missed': 2, 'reachable': 39, 'semantic_and_exact': 39, 'semantic_and_near': 39, 'time_only': 39, 'failures': 0}
+qwen3-vl:8b-instruct all {'references': 41, 'proposed': 38, 'correct': 24, 'extra': 14, 'missed': 17, 'reachable': 41, 'semantic_and_exact': 24, 'semantic_and_near': 24, 'time_only': 30, 'failures': 0}
+fresh 0 cached 12

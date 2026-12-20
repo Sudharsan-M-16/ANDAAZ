@@ -1,0 +1,4 @@
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false HOME=/nonexistent timeout 3m .venv/bin/python -B -u -m scripts.product.activity_probe
+Local model qwen3-vl:4b-instruct gray test panels 6 size (384, 216)
+Context overflow. Required and available tokens ['4495', '4096']
+make: *** [Makefile:24: activity-probe] Error 1

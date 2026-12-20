@@ -1,0 +1,4 @@
+.venv/bin/pytest -q tests/test_allowance.py tests/test_retire.py tests/test_managed_files.py tests/test_media_guards.py tests/test_local.py tests/test_proxy_clock.py tests/test_audio_timeline.py
+........................................................................ [ 53%]
+...............................................................          [100%]
+135 passed in 9.03s

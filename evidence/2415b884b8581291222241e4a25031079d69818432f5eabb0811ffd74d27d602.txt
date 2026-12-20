@@ -1,0 +1,21 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+____________________ test_study_integrity_and_denominators _____________________
+
+    def test_study_integrity_and_denominators() -> None:
+        fixed = Freeze.model_validate_json(MANIFEST.read_bytes())
+        result = Result.model_validate_json((FOLDER / "result.json").read_bytes())
+        run = Run.model_validate_json((FOLDER / "run.json").read_bytes())
+        scores = Scores.model_validate_json((FOLDER / "summary.json").read_bytes())
+        snapshot = digest(FOLDER / "result.json")
+        verify_run(run, result, fixed, digest(MANIFEST), snapshot)
+        assert result.source == held_out_source()
+        assert fixed.origin == "provisional-ai" and truncated(result.transcript) == 0
+>       assert all(digest(Path(p)) == checksum for p, checksum in fixed.files.items())
+E       assert False
+E        +  where False = all(<generator object test_study_integrity_and_denominators.<locals>.<genexpr> at 0x7354e8db05e0>)
+
+tests/test_retained.py:26: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_retained.py::test_study_integrity_and_denominators - assert...
+1 failed in 0.22s

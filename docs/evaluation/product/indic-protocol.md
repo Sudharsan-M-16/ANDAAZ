@@ -1,0 +1,7 @@
+# Indic navigation and measurement contract · before comparison
+
+Goal. Let owners index individual Tamil, Hindi and romanized action mentions, verify exact clocks and ask about directly attested measurements. Measure only software behavior on the [prewritten test matrix](../../../tests/fixtures/indic.json). Every sentence and clock is test data. These are developer probes without audio, model calls or human attestations. Do not claim language accuracy or label them as a new corpus.
+
+On the same lines compare the previous reader with the candidate. Keep all 30 navigation cases and all 40 measurement queries. Grade action mentions by exact ordered Unicode surface term with a valid clock, lookup by return of the correct line and measurement by exact phrase, ingredient, context and citation. A question with no expected phrase requires rejection. A draft or note must never emit a stated amount. A missing or split word clock must never become a fabricated action. Keep the source line available. Treat explicit non-use as quoted speech, never as a positive instruction.
+
+Accept only if more expected actions, complete quantity answers and no lost previous correct cases, no new unsupported measurements, no wrong references, and every prior English development speech and lookup check continues to pass. Report all misses, including difficult scripts or code switching. Native speakers and independent annotated recordings remain necessary before semantic promotion.

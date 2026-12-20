@@ -1,0 +1,577 @@
+{
+  "origin": "provisional-ai",
+  "trace": "ca2f6d008846cf565704bc046f24bc2e8ebec40ec2a7854a17083592e7c10255",
+  "rows": [
+    {
+      "clip": "pasta",
+      "index": 0,
+      "quote_sha256": "d6297a03b880f17c115040dbbca629d1ccad15079c0361a94d9fcaf00592440f",
+      "frames": [
+        {
+          "at": 2625,
+          "sha256": "6d08e2794cf65cd6468558c0259d635c44365f1daca505b5ff415afa9eb81122",
+          "relevant": true,
+          "marks": [
+            "pieces",
+            "contact",
+            "spoon"
+          ]
+        },
+        {
+          "at": 5250,
+          "sha256": "25647ef714d02946a64c864b8a30b9b2f1892646f51832e5881594087ca4627c",
+          "relevant": true,
+          "marks": [
+            "pieces"
+          ]
+        },
+        {
+          "at": 6500,
+          "sha256": "cdf0fa117e2d01dc33f9161cda083788f6ed26ad736a7f6e07f8dfd980766674",
+          "relevant": true,
+          "marks": [
+            "pieces"
+          ]
+        }
+      ],
+      "note": "Utensil over pale bits. Contact clear on A under the previous rubric."
+    },
+    {
+      "clip": "pasta",
+      "index": 1,
+      "quote_sha256": "8cdda8fc6a828bbc8d3c4440a6dda7f5e793790637573c294c7406acc643fa2e",
+      "frames": [
+        {
+          "at": 29375,
+          "sha256": "83861473d852b4dbb65bea498a620e0e3c323ff43797fdbf45fa645b02406a97",
+          "relevant": true,
+          "marks": [
+            "pieces",
+            "trail"
+          ]
+        },
+        {
+          "at": 30000,
+          "sha256": "86ce446c1d19500c073ebdf9a3440d95a0de17dafab1590bd3ab9a183b894f4d",
+          "relevant": true,
+          "marks": [
+            "pieces",
+            "trail"
+          ]
+        },
+        {
+          "at": 30625,
+          "sha256": "59408e21868d89abc8f4685f24273d5e21af644460df0a01b494a15b634aa0e2",
+          "relevant": true,
+          "marks": [
+            "pieces",
+            "trail"
+          ]
+        }
+      ],
+      "note": "Open channel through red pieces. Tool ends cropped or blurred."
+    },
+    {
+      "clip": "pasta",
+      "index": 2,
+      "quote_sha256": "a9e3b3c07881a95c19e373f6d3eb632dd6e3392ceb2c326601ffd29bfbc443a8",
+      "frames": [
+        {
+          "at": 34000,
+          "sha256": "f3867a55711f122720b41daae280b83d921d3d490103ee1167b1537cd651b958",
+          "relevant": false,
+          "marks": [
+            "pieces",
+            "trail"
+          ]
+        },
+        {
+          "at": 37125,
+          "sha256": "0afd8f0b348cf5b25e0621c09f2f2759cd094dcb0e288d8a5c33af261c6937e9",
+          "relevant": false,
+          "marks": [
+            "pieces"
+          ]
+        },
+        {
+          "at": 40375,
+          "sha256": "8feafe07fb7ed93932538204951c51eb39dfb4e314138d2cc707d0ef5ac5312a",
+          "relevant": true,
+          "marks": [
+            "trail",
+            "mound"
+          ]
+        }
+      ],
+      "note": "A distinct dense red mass appears in C. Textures differ without identifying ingredients."
+    },
+    {
+      "clip": "pasta",
+      "index": 3,
+      "quote_sha256": "ace94a2cae078bfa4049aac9fed2d3120a0bccb998f2f74bd91397fb4f84f4cb",
+      "frames": [
+        {
+          "at": 42000,
+          "sha256": "72c9dfa2076c806e4bbd30e1716b1a0d050f0d4d69162bf8c9936cad25b368ef",
+          "relevant": false,
+          "marks": [
+            "contact",
+            "spoon"
+          ]
+        },
+        {
+          "at": 43000,
+          "sha256": "2f1f4598f3a20433d260951c55d329a8f68caedcb65b981785cc664f39c60082",
+          "relevant": false,
+          "marks": [
+            "trail"
+          ]
+        },
+        {
+          "at": 44000,
+          "sha256": "6a350ec12bafc087df97e15ece38caa2e379cfef8d58979dfaa19136cfeb92a3",
+          "relevant": false,
+          "marks": [
+            "trail",
+            "contact",
+            "spoon"
+          ]
+        }
+      ],
+      "note": "Red mixture and spoon. No water addition visible."
+    },
+    {
+      "clip": "eggplant",
+      "index": 0,
+      "quote_sha256": "bbd771fbfc445a989512ee18f3860e9f0fe2aec366f621ef96ce85bc4330e427",
+      "frames": [
+        {
+          "at": 15375,
+          "sha256": "654f1ecb96fba07db367f586896f761b2fd2c1a4b3c8c80f050819a7d75a37b9",
+          "relevant": true,
+          "marks": [
+            "stream",
+            "pool"
+          ]
+        },
+        {
+          "at": 17000,
+          "sha256": "ed3fc2e66a12783e7fe7cc036ecb8420b32dd422761e84251368f0993be872a8",
+          "relevant": true,
+          "marks": [
+            "stream",
+            "pool"
+          ]
+        },
+        {
+          "at": 17875,
+          "sha256": "a7feabfac8268190896fbda04a582696b488cde3f74e3db5885376657fe63bd1",
+          "relevant": true,
+          "marks": [
+            "pool"
+          ]
+        }
+      ],
+      "note": "Thin pour and then a pool. Shallow pan."
+    },
+    {
+      "clip": "eggplant",
+      "index": 1,
+      "quote_sha256": "8c617f4b7a5fa9a9227646fc29546af4edcbb1a4e6bdaba14d5a40f00564ab0a",
+      "frames": [
+        {
+          "at": 22125,
+          "sha256": "bc9e8cb5366c35447a7483e9b3070faf0bf311f485f068d7ec3cdee422ad3d4d",
+          "relevant": true,
+          "marks": [
+            "pieces",
+            "mound"
+          ]
+        },
+        {
+          "at": 24625,
+          "sha256": "bb501f6849235dda15c10cb480fcc4fd9fa1a6397d0e067668440371c4e73b92",
+          "relevant": true,
+          "marks": [
+            "pieces"
+          ]
+        },
+        {
+          "at": 25875,
+          "sha256": "f59178aa4ccb76c91146347432e0dc813233de89457b7155f8e72da9e7d8b5ac",
+          "relevant": true,
+          "marks": [
+            "pieces",
+            "mound"
+          ]
+        }
+      ],
+      "note": "Pale chopped heap, purple pieces and green leaves. No dish identification."
+    },
+    {
+      "clip": "eggplant",
+      "index": 2,
+      "quote_sha256": "8fa95f2614d9e28f5692e32a002041091da55ed37a48b8f2623e523511958c00",
+      "frames": [
+        {
+          "at": 29000,
+          "sha256": "dc27fdf3a43a047f5ba65ed81c1e44ccbcb1d0c93988e5314627a78b4533b4cb",
+          "relevant": true,
+          "marks": [
+            "pieces",
+            "contact",
+            "spoon"
+          ]
+        },
+        {
+          "at": 30000,
+          "sha256": "dae3dc0c87d750d0b3c8b6f6c0a04ea762e16c1325e4362deecd7703ec4d1a30",
+          "relevant": true,
+          "marks": [
+            "pieces",
+            "contact",
+            "spoon"
+          ]
+        },
+        {
+          "at": 31125,
+          "sha256": "046020f2ff5c948084587d94d85b4d18dc63d14df3f2413f70e0d8a69aa5c6dc",
+          "relevant": true,
+          "marks": [
+            "pieces",
+            "contact",
+            "spoon"
+          ]
+        }
+      ],
+      "note": "Utensil among cut pieces. No change in browning can be confirmed."
+    },
+    {
+      "clip": "eggplant",
+      "index": 3,
+      "quote_sha256": "5500cf550d0c79b86e58c16b5861992b109970c18d2f273b009909606b317856",
+      "frames": [
+        {
+          "at": 33250,
+          "sha256": "41bfcf50bea484978d1d610ac3006780943310ce808116156261c9b3130d5bcd",
+          "relevant": true,
+          "marks": [
+            "pieces"
+          ]
+        },
+        {
+          "at": 34000,
+          "sha256": "19c247edfec40423cc698dfac3f2523f73d0600c65217532592a99fe540570ec",
+          "relevant": true,
+          "marks": [
+            "pieces"
+          ]
+        },
+        {
+          "at": 34250,
+          "sha256": "cda71fa19b65bcfc99c7628026a98e64e86542d6dec55956f9022e456ee0f668",
+          "relevant": true,
+          "marks": [
+            "pieces"
+          ]
+        }
+      ],
+      "note": "Larger purple and pale pieces. Blurred object in C."
+    },
+    {
+      "clip": "eggplant",
+      "index": 4,
+      "quote_sha256": "c58674a60340701eb6cdadb94f9d2716a99b753f1cb7ad57294e6881176a07cd",
+      "frames": [
+        {
+          "at": 45250,
+          "sha256": "43c270b29f83d51dad79b82b266f84dc6fb476925ffc88e6416c6eb93cffb3c8",
+          "relevant": true,
+          "marks": [
+            "pieces",
+            "powder"
+          ]
+        },
+        {
+          "at": 46750,
+          "sha256": "f3efffd5db1dd4a57e3236322ac2411ba58b2a605a948566ed7116015994c0da",
+          "relevant": true,
+          "marks": [
+            "pieces",
+            "powder",
+            "contact",
+            "spoon"
+          ]
+        },
+        {
+          "at": 47500,
+          "sha256": "85b83efca1b5e4da9c80360fc452581e0a19159ce54f9cc967c81e08c6063956",
+          "relevant": true,
+          "marks": [
+            "pieces",
+            "powder",
+            "contact",
+            "spoon"
+          ]
+        }
+      ],
+      "note": "Coating over pieces. Utensil above A and contacting in B and C."
+    },
+    {
+      "clip": "eggplant",
+      "index": 5,
+      "quote_sha256": "08bb338777bcfeca789da3462c8f9598020e5f1c6c4476a9bf186bc1fba92426",
+      "frames": [
+        {
+          "at": 49875,
+          "sha256": "233ccc6c820e6d58ed5b21af4bdac1f6444da3cee8bb39dcd833d035b2590c86",
+          "relevant": true,
+          "marks": [
+            "stream",
+            "pieces",
+            "powder"
+          ]
+        },
+        {
+          "at": 50375,
+          "sha256": "8fb68ecaa592fc945df8e698f0f10be2a04828c3672f83c52dc9427d0fddb3f7",
+          "relevant": true,
+          "marks": [
+            "stream",
+            "pieces",
+            "powder"
+          ]
+        },
+        {
+          "at": 50625,
+          "sha256": "6d2d98032fa1e7d3f8e053fbe2bc60405a120f34b869612d8f6000c148c9cfa2",
+          "relevant": true,
+          "marks": [
+            "stream",
+            "pieces",
+            "powder"
+          ]
+        }
+      ],
+      "note": "Liquid falling onto coated chunks. No vessel type inferred."
+    },
+    {
+      "clip": "eggplant",
+      "index": 6,
+      "quote_sha256": "09bb2a815f5358a86217641d47fa47f3f271c65fb64aa68a16908951c4bbaa3d",
+      "frames": [
+        {
+          "at": 53125,
+          "sha256": "62a11764b85c0bf9b99cab260dca1a01deac65c5c4a26147425f91b337e0d1e5",
+          "relevant": false,
+          "marks": [
+            "pieces",
+            "pool"
+          ]
+        },
+        {
+          "at": 54125,
+          "sha256": "b546684d7f83f65ba56bb7d587dbfaf767be188cf3834d9412f96a3894717677",
+          "relevant": false,
+          "marks": [
+            "pieces"
+          ]
+        },
+        {
+          "at": 54625,
+          "sha256": "aefbaa22e68d26cb17fbdd1f257cc9e18d56402407f3ae03edbd8f37a37f3b82",
+          "relevant": true,
+          "marks": [
+            "pieces",
+            "lid"
+          ]
+        }
+      ],
+      "note": "Transparent cover held by the knob in C."
+    },
+    {
+      "clip": "eggplant",
+      "index": 7,
+      "quote_sha256": "ce87564c511e04a9ad3f8df33940cfbb1a0de4d939c6247dfdee80faa781594b",
+      "frames": [
+        {
+          "at": 60875,
+          "sha256": "915d4daeeb77e3743437ffa00365a1bc0e50e43f640959beeea35bf6189b36ae",
+          "relevant": true,
+          "marks": [
+            "stream",
+            "pieces"
+          ]
+        },
+        {
+          "at": 61625,
+          "sha256": "21351d6abea1f2669bbf9ac349e032e5255edcb0ff9638bb14a2bcf3591bc8e5",
+          "relevant": true,
+          "marks": [
+            "stream",
+            "pieces",
+            "pool"
+          ]
+        },
+        {
+          "at": 62375,
+          "sha256": "d1d7cb903599aeaebbe3d5dcebdcbdd337e635c5d51b319d212efdd6d6cd3da8",
+          "relevant": true,
+          "marks": [
+            "stream",
+            "pieces",
+            "pool"
+          ]
+        }
+      ],
+      "note": "White stream enters and pools among pieces."
+    },
+    {
+      "clip": "eggplant",
+      "index": 8,
+      "quote_sha256": "7c2872a5f27621488783688f63a5fee6f56437600fc2e798bb3cdb26ff658159",
+      "frames": [
+        {
+          "at": 64625,
+          "sha256": "ad43f5f11c2f7ec4f810cb41b0c69a25f9ce7ee75723352398d7d538418fe229",
+          "relevant": false,
+          "marks": [
+            "pieces",
+            "streaks"
+          ]
+        },
+        {
+          "at": 65875,
+          "sha256": "59edd72089660f30e599edd2d215601fe05245d6e683e50053c83f22cdb5d034",
+          "relevant": false,
+          "marks": [
+            "pieces",
+            "streaks"
+          ]
+        },
+        {
+          "at": 66500,
+          "sha256": "13b6d79229013d989cc4af0c51b6acd77a6cd34a91a08f8062566c65a66fd820",
+          "relevant": false,
+          "marks": [
+            "pieces",
+            "streaks",
+            "contact",
+            "spoon"
+          ]
+        }
+      ],
+      "note": "Swirls of contrasting color. Heat and simmering unverified."
+    },
+    {
+      "clip": "noodles",
+      "index": 0,
+      "quote_sha256": "9a646b2982371b968624bea2efe51838363cf9ed37cd0701baa42e9d1f7644b2",
+      "frames": [
+        {
+          "at": 28875,
+          "sha256": "5d34366585ec73d8f81fc201b3f99897ee62a5813def5a9063a33b7a0682620c",
+          "relevant": true,
+          "marks": [
+            "packet"
+          ]
+        },
+        {
+          "at": 30875,
+          "sha256": "7b4d209301d5dc9506a9989978aa256f1e2888b311b45b16444a6d3fae3809a5",
+          "relevant": true,
+          "marks": [
+            "packet"
+          ]
+        },
+        {
+          "at": 31875,
+          "sha256": "15d38adc1b824328efa61a901b6c5ea7b76e1481e4cca8d7a0a7bc274dcefa57",
+          "relevant": true,
+          "marks": [
+            "packet"
+          ]
+        }
+      ],
+      "note": "Hand holds a packet. This addresses a second operation in the composite quote. No boiling claim."
+    },
+    {
+      "clip": "noodles",
+      "index": 1,
+      "quote_sha256": "6fb3b7befc2f80c1678ee15ea730f7491f0aa46cda101ccd3cecc4c96470f7a3",
+      "frames": [
+        {
+          "at": 59000,
+          "sha256": "253999c79261b770019951f5e3ae4cddf6fc18a4fe3f95f841c4c4db2c323a00",
+          "relevant": false,
+          "marks": []
+        },
+        {
+          "at": 60125,
+          "sha256": "7dad05d5d5473cc7c227009ed7d505431f0c983441c40e8156e9b923f90e20cd",
+          "relevant": false,
+          "marks": []
+        },
+        {
+          "at": 61375,
+          "sha256": "a145161eb15d6ca8a9cd73eb6795655cdbc7fdefda39f6ea19a568d83a8717bd",
+          "relevant": false,
+          "marks": []
+        }
+      ],
+      "note": "Speaker only."
+    },
+    {
+      "clip": "noodles",
+      "index": 2,
+      "quote_sha256": "d1403b2bee8a3574463c34e7545626074443ba85d8a3a1191188b162bf7b0727",
+      "frames": [
+        {
+          "at": 67750,
+          "sha256": "9b41faa37300a0fc1b381735f3a8f377e2e96b6bdcb8824b2b496a13147e1712",
+          "relevant": false,
+          "marks": []
+        },
+        {
+          "at": 71000,
+          "sha256": "3462cd905be3b5c2bba7c7c35436f113d087968101eb01cc51ba881f27e2c226",
+          "relevant": false,
+          "marks": []
+        },
+        {
+          "at": 72500,
+          "sha256": "1090c22c7ef00b689b9212864a5bdfa8bc3a04f986cbc8711ada72756da6e372",
+          "relevant": false,
+          "marks": []
+        }
+      ],
+      "note": "Utensil above the pot or speaker. No visible strain or food contact."
+    },
+    {
+      "clip": "noodles",
+      "index": 3,
+      "quote_sha256": "e2293b33981f873be7df98163ea3e15aa44bbe8ea45add0d6c5283f0fcddde8e",
+      "frames": [
+        {
+          "at": 75875,
+          "sha256": "e1cca6c913b26710293f0975a86e200036cacd29d3d8e2c206223f6eb75b7715",
+          "relevant": false,
+          "marks": []
+        },
+        {
+          "at": 77625,
+          "sha256": "34fc84f1827a00f177e5def5aeb80d1b12fecfb729a0cd1a09b40cb9d2a34df3",
+          "relevant": false,
+          "marks": []
+        },
+        {
+          "at": 78500,
+          "sha256": "c23ca8970c8427ca0b2489c46aba3cba8ae33eb7fb955da83826606c57a305d4",
+          "relevant": false,
+          "marks": []
+        }
+      ],
+      "note": "Pan and utensil at a distance. Contents, transfer and heat unconfirmed."
+    }
+  ]
+}

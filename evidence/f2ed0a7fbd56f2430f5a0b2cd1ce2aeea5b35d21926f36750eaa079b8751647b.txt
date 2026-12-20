@@ -1,0 +1,18 @@
+PYTHONPATH=scripts .venv/bin/python -m scripts.product.disclosure
+rc1 7104b74c39ff40c3d0e0fee7037dde134d087e90 2534408bcac706f5cac11abee1b6c70fe765fca6 5 commits 0 flags {}
+Private report SHA-256 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570
+product 2534408bcac706f5cac11abee1b6c70fe765fca6 140a0eab0c9f5d4c08df10014f8f3f4e34679475 34 commits 221 flags {'local_inference_digest': 176, 'tokenizer_asset_digest': 2, 'development_request_digest': 43}
+Private report SHA-256 18a1a838f66a4856d14b9c34c388fc594f48bdc8330c1ca00852ab7b15336745
+evidence/05908aa679e4e3283a43a038a87ad9804fb007cd771a9d233db41ace428e1dbd.txt 1 local path occurrences
+evidence/1196d25c8076ca334302dd92ce8cc0cfb11a2ddafa86c5be77272f6312288ec8.txt 4 local path occurrences
+evidence/24f3c4945e0d3126e330b4972a694edb9f4249ec22de1c272c9838fe9892033a.txt 1 local path occurrences
+evidence/4a8b5b79e9377de46569e5760d47eb6021397567d66160b3b7e7b14d816dd0ac.txt 1 local path occurrences
+evidence/680f911b98805fdf34ee66097bb68713b1e9be178ba33fe8fb26772601b3cc00.txt 26 local path occurrences
+evidence/8357d3d93f2f2c717157971b53f58278c729c7c7087ccb5699e2431ee688ef1f.txt 1 local path occurrences
+evidence/90a0edf4885d2d80d311e3d418776f100ad5947861d5e7c7413a008b8bf22362.txt 1 local path occurrences
+evidence/b9946b810587670488057002d97ba25bde3dcc06a60f35482defdc9a61344de2.txt 1 local path occurrences
+evidence/ddf2a775561ef62251bd9433418fb17640bc9db37cd35d5ef2124eba35928f26.txt 1 local path occurrences
+evidence/e19ebefbd66fd9d2c726ae65031355ac6570b38902265a65d630abf8e83e1637.txt 24 local path occurrences
+evidence/f6c5347e40d8f9b1f5edf9f02fa38b77981e91738aa1b7efe48ac0fa4717c2e3.txt 1 local path occurrences
+11 of 80 RC1 receipts contain 62 local path references.
+All mapped to redacted derivatives. Zero matching paths in the source ZIP.

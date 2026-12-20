@@ -51,6 +51,25 @@ def test_tampering_and_extra_files_block_release(
 
     monkeypatch.setattr(candidate, "files", inventory)
     assert candidate.verify(tmp_path) == entries
+    relative = index.read_text().replace('"/assets/', '"./assets/')
+    index.write_text(relative)
+    assert candidate.verify(tmp_path) == entries
+    for damaged in (
+        relative.replace("./assets", "../assets"),
+        relative.replace("./assets", "/assets", 1),
+        relative.replace("./assets", "//external.invalid"),
+        relative.replace("</script>", "document.write('bad')</script>"),
+        relative.replace("<script ", "<script src='other' "),
+        relative + "<base href='https://external.invalid/'>",
+        relative + "<script src='https://external.invalid/'></script>",
+        relative + '<script src="./assets/index-safe.js"></script>',
+        relative + '<meta http-equiv="refresh" content="0;url=/owner">',
+        relative + '<img src="/private/recording">',
+    ):
+        index.write_text(damaged)
+        with pytest.raises(ValueError):
+            candidate.verify(tmp_path)
+    index.write_text(relative)
     index.write_text(index.read_text() + '<script src="https://example.invalid/x"></script>')
     with pytest.raises(ValueError, match="external"):
         candidate.verify(tmp_path)

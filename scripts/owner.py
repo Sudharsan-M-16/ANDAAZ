@@ -81,4 +81,6 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    from andaaz.privacy import owner_command
+
+    raise SystemExit(owner_command(main))

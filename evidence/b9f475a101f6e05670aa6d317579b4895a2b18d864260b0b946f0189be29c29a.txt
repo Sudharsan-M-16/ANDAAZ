@@ -1,0 +1,3 @@
+.venv/bin/python -m scripts.product.reserve --status
+BLOCKED · no eligible label file, conflicting screen, or identity failure. Holdout sealed.
+make: *** [Makefile:27: product-reserve-status] Error 2

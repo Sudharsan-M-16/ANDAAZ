@@ -1,6 +1,8 @@
 import { createRoot } from 'react-dom/client';
 import { Player } from './App';
 import { readPersonal } from './lesson';
+import { readMarkers } from './lookup';
+import { readReview } from './review';
 
 type Payload = { [name: string]: string };
 
@@ -14,6 +16,11 @@ async function open(payload: Payload, checksum: string) {
   }
   const manifest = JSON.parse(new TextDecoder().decode(await verify('index', checksum))) as Payload;
   const lesson = readPersonal(JSON.parse(new TextDecoder().decode(await verify('result.json', manifest['result.json']))));
+  const review = Object.hasOwn(manifest, 'review.json') ?
+    readReview(JSON.parse(new TextDecoder().decode(await verify('review.json', manifest['review.json']))),
+      lesson, manifest['result.json']) : undefined;
+  const markers = Object.hasOwn(manifest, 'words.json') ?
+    await readMarkers(JSON.parse(new TextDecoder().decode(await verify('words.json', manifest['words.json']))), lesson) : [];
   const clip = await verify('clip.webm', lesson.video_sha256);
   const track = await verify('captions.vtt', manifest['captions.vtt']);
   const frames = lesson.moments.flatMap(m => m.candidates);
@@ -21,7 +28,7 @@ async function open(payload: Payload, checksum: string) {
   const video = URL.createObjectURL(new Blob([clip], { type: 'video/webm' }));
   const captions = URL.createObjectURL(new Blob([track], { type: 'text/vtt' }));
   const images = new Map(frames.map((f,i) => [f, URL.createObjectURL(new Blob([pictures[i]], { type: 'image/jpeg' }))]));
-  return <Player lesson={lesson} video={video} captions={captions} image={f => images.get(f) ?? ''} />;
+  return <Player lesson={lesson} video={video} captions={captions} markers={markers} review={review} image={f => images.get(f) ?? ''} />;
 }
 
 async function start() {

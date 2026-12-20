@@ -1,0 +1,48 @@
+test "$(git rev-parse 'winter-hacks-2026-rc1^{tag}')" = 7a49d091026db253177b08ebed5cc5d345441efc
+test "$(git rev-parse 'winter-hacks-2026-rc1^{commit}')" = 2534408bcac706f5cac11abee1b6c70fe765fca6
+git merge-base --is-ancestor e573f43c08611d3489d14953a1501ded4e131055 HEAD
+git diff --quiet e573f43c08611d3489d14953a1501ded4e131055 -- frontend/public data evals schemas docs/submission docs/release docs/evaluation scripts/film scripts/rc2 tests/test_rc2.py uv.lock pyproject.toml ':(exclude)docs/evaluation/product/**'
+git diff --quiet --no-renames --diff-filter=DMRTUXB winter-hacks-2026-rc1 -- evidence
+cd artifacts/submission && printf '%s\n' \
+   '743ca008053af17850104e35dcc67a9668dfab7cec20d5fd3b6a8be127a01877  ANDAAZ-Winter-Hacks-2534408bcac7.zip' \
+   '94873928ee868ee8b55ccd196639a4adf771b0d6bead89de22c667e612c2b670  ANDAAZ.mp4' \
+   'b7e0edbce797d2c61b551158ce2c10b03499c5843b99c5b8909d9d01230675a7  ANDAAZ.en.srt' \
+   '05888c81240379dec711c93e7560af091cc3ed132b41b6cdac30fefe27e55107  thumbnail.jpg' | sha256sum --check
+ANDAAZ-Winter-Hacks-2534408bcac7.zip: OK
+ANDAAZ.mp4: OK
+ANDAAZ.en.srt: OK
+thumbnail.jpg: OK
+.venv/bin/python -m scripts.product.desk
+RC1 and preview inputs verified. 33 decisions, 41 development rows.
+artifacts/product/ANDAAZ-review.html 25dd0a135da0875b9a606a629ab1711b7646d5366b09b3c64cf35aed1953b9b2
+timeout 75s node scripts/product/desk-check.mjs
+1280 Chromium · unsupported media handled, original file link present
+1280 · 33 decisions, four recording views, 54 links, keyboard, no overflow, zero WCAG A/AA axe findings or network requests
+320 Chromium · unsupported media handled, original file link present
+320 · 33 decisions, four recording views, 54 links, keyboard, no overflow, zero WCAG A/AA axe findings or network requests
+timeout 120s node.exe "$(wslpath -w "$PWD/scripts/product/desk-check.mjs")"
+1366 Edge · five chapter seeks, 37 timed English captions, SDK playback
+1366 · 33 decisions, four recording views, 54 links, keyboard, no overflow, zero WCAG A/AA axe findings or network requests
+360 Edge · five chapter seeks, 37 timed English captions, SDK playback
+360 · 33 decisions, four recording views, 54 links, keyboard, no overflow, zero WCAG A/AA axe findings or network requests
+.venv/bin/python scripts/preview.py
+Private product 666c96d530db4402560817bf3df64b0a185123b8 · verified viewer, inputs and recorded Strands proof
+Viewer manifest 7c89320ec3c6affe758fc0e2e093e056eccf75fe7ad6c90dd84469db7bf88c4b
+.venv/bin/python scripts/preview_film.py
+Filmed Strands command verified against both SDK turns, JPEG order and source times.
+1920x1080 · 25 fps · H.264 + AAC stereo · 173.2 s · 4330 frames
+38 timed captions · ≤18 characters/s · 1280x720 thumbnail
+Full audio + picture decode passed · -19.6 LUFS · -2.3 dB true peak
+Recorded SDK start at 99.4 s · mean absolute luma difference 1.797/255
+Recorded SDK first at 107.8 s · mean absolute luma difference 0.687/255
+Recorded SDK reverse at 111.1 s · mean absolute luma difference 1.877/255
+Recorded SDK exit at 115.3 s · mean absolute luma difference 0.988/255
+Player 5.96 s → film 31.8 s · mean absolute luma difference 1.697/255
+Player 11.64 s → film 37.48 s · mean absolute luma difference 1.604/255
+Player 18.16 s → film 44 s · mean absolute luma difference 1.704/255
+Player 21.72 s → film 57.8 s · mean absolute luma difference 1.797/255
+Player 27.52 s → film 63.6 s · mean absolute luma difference 1.776/255
+Player 32.6 s → film 69.2 s · mean absolute luma difference 1.671/255
+Player 36.4 s → film 73 s · mean absolute luma difference 1.818/255
+Player 40.92 s → film 85 s · mean absolute luma difference 1.965/255
+Verified private preview 8dbc15c19493a45ccc1af779817053a134cc5b0f5b99d0cc3667354ba3d41d33

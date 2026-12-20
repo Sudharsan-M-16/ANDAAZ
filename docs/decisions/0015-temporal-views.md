@@ -1,0 +1,9 @@
+# 0015 · Keep spoken clocks, measured image change and learner checks distinct
+
+[Development evidence](../evaluation/product/motion.md) supports two different interactions. Keep the original six positions as the default. Offer the six activity positions for inspection without changing a transcript, model claim or correction. Provide the immediately surrounding views ±375 ms from a selected position if inside the same event window. Expose actual decoder-verified times and whether a view falls outside speech. A discontinuity may reflect an edit or camera motion. Never infer a food transition, safety, motion direction or doneness.
+
+Give the new optional activity section its own format version, proxy binding, feature digest and per-action times. Reject stale, reordered or unrelated indexes. Bind them to the existing chapter and validate against the proxy during creation. Derive every learner view from the embedded verified recording at playback. Never put additional observations into a legacy result, change the nine-request budget or add a model call.
+
+Version 1 shelves and original playback manifests must still parse canonically and restore without running a decoder on supplied archives. When a trusted current video has word-linked operations, version 2 carries the added data. Store compact image measurements on the original 125 ms clock and key the new section to that video, speech and navigation. Keep the reader self-contained. Unavailable neighbors at the boundary and mixed-language supplemental anchors must never be filled by a guessed position.
+
+Acceptance includes a version downgrade and tampering test, exact equality against the published study plan, real keyboard and mobile playback using confirmed frames, offline restoration, printed and electronic exports, and source withdrawal under the changed serialization.

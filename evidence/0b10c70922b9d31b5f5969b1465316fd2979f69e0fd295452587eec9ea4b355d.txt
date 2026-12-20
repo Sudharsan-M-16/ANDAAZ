@@ -1,0 +1,14 @@
+.venv/bin/pytest -q tests/test_activity.py tests/test_local_choice.py tests/test_claims.py tests/test_selection.py tests/test_brackets.py tests/test_grid.py
+........................................................................ [ 61%]
+.............................................                            [100%]
+117 passed in 1.04s
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false HOME=/nonexistent timeout 4m .venv/bin/python -B -u -m scripts.product.activity_trial freeze
+pasta 11 eligible 65 distinct pictures
+eggplant 15 eligible 83 distinct pictures
+noodles 17 eligible 98 distinct pictures
+pasta 11 actions 56 positions
+eggplant 15 actions 75 positions
+noodles 17 actions 91 positions
+Verified 43 earlier failed turns, original images and input digests
+replay digest ffccfa79849e12e6b4409ccc2583ba6dd9246a7b1ddf167b57e1c3e4dc967ca7
+Registered ffccfa79849e12e6b4409ccc2583ba6dd9246a7b1ddf167b57e1c3e4dc967ca7

@@ -1,0 +1,387 @@
+{
+  "edition": "ANDAAZ Complete Project and Agent Execution Bible, 12 December 2026 IST",
+  "dependencies": {
+    "H01": [],
+    "H02": [],
+    "H03": [],
+    "H04": [],
+    "H05": ["H04"],
+    "T01": ["H01"],
+    "T02": ["T01"],
+    "T03": ["T01"],
+    "T04": ["T02", "T03"],
+    "T05": ["T04"],
+    "T06": ["T03"],
+    "T07": ["T06"],
+    "T08": ["T05", "T07"],
+    "T09": ["T04", "T08"],
+    "T10": ["T02", "T09"],
+    "T11": ["T02", "T10"],
+    "T12": ["T11"],
+    "T13": ["T12", "T14"],
+    "T14": ["T03"],
+    "T15": ["T03"],
+    "T16": ["T10", "T12", "T15"],
+    "T17": ["T16", "H03"],
+    "T18": ["T17"],
+    "G1": ["T05", "T06", "T07", "T08", "T09", "T10", "T11", "T14"],
+    "G2": ["G1", "T13"],
+    "T20": ["G2"],
+    "T21": ["T20"],
+    "T22": ["T21"],
+    "T23": ["T12"],
+    "T24": ["T22", "T23"],
+    "T25": ["T13", "T22"],
+    "T26": ["T25"],
+    "T27": ["T26"],
+    "G3": ["T27"],
+    "T29": ["T02", "T12"],
+    "T30": ["T29"],
+    "T31": ["H04", "H05", "T29", "T30"],
+    "T32": ["T31"],
+    "T33": ["T26"],
+    "T34": ["T31"],
+    "T35": ["T34"]
+  },
+  "conditions": {
+    "opening": "§6 and docs/12. H01 checks event opening, check-in and the first fresh commit. H02 covers authorized capture. H03 requires separate approval before deployment. Historical dates cannot be replayed or backdated.",
+    "setup": "D39, docs/14. Compatibility check for the actual machine. Commit both locks and record versions. This branch runs Python 3.12 via uv and a locked frontend with dependency lifecycle scripts disabled.",
+    "intake": "D17, docs/02 and 09. Before processing, check the local permission and original hash. One input, 30–180 s, at most 100,000,000 bytes, probe actual streams, reject invalid containers or extra tracks. No audio or >90% silence below −50 dBFS needs NO_SPEECH and an attributed human transcript. No model calls for invalid input.",
+    "clock": "D09 and D27. Use the common proxy origin, decoded presentation timestamps rounded to integer milliseconds, preserve rotation and audio alignment. Original proxy target H.264/AAC CFR 30 fps ≤720p. ADR 0003 uses 24 fps VP9/Opus. A decoded-time test and a player seek have different tolerances.",
+    "language": "D02–03 and D26. P05 requires unrelated natural speech and native judgments. Record the exact model and compute type. A HUMAN fallback stays attributed and distinct from ASR throughout. Multilingual drafts require review.",
+    "spans": "Docs/04 §2 and 09. Preserve the original Unicode. Use normalized token matching including native and transliterated forms. Keep code-point offsets, source and proxy binding. Preserve decimals and fractions before punctuation cleanup.",
+    "windows": "D10, D24 and docs/04. Clamp the historical −3 s/+5 s window to the excerpt, 12 s cap, optional 15 s flag, twelve priority-sorted cues. Preserve decoded clocks and original speech when using current private navigation.",
+    "image": "Docs/04 and 09. At most six candidate IDs, nearest decoded PTS with earlier tie, midpoint reserved. Reject foreign times, poor visibility and missing evidence. Keep proxy, model and display bytes independently attributable. Blur alone cannot establish relevance.",
+    "provider": "D11, D13, D28 and docs/11. No tools or trusted instructions from transcript, labels or media. Closed JSON, reject duplicates, extra fields, nonfinite values and trailing prose. Use supplied IDs only. Missing or unclear evidence cannot carry visual, gesture, quantity, advice or safety claims.",
+    "route": "§4, docs/09 and ADRs 0003–0004. Direct verified region only on A/B. D34 allows tested local vision plus genuine AWS SDK integration on C. Restrict this run to the local Strands route. No cloud invocation, paid upgrade or additional spend. No automatic pivot.",
+    "meter": "D28, D35 and docs/10. T14 minimum guard before any real inference. Persist reservations before calls, including repair and timeout. No nested retries or replay of ambiguous slots. Historical cloud caps of one active, 5/day in Asia/Kolkata, 25 total, 12 cues, 2 calls per cue, $0.50/job and $10 cumulative pause confer no spending authority.",
+    "run": "D30 and docs/09. Canonical sorted compact UTF-8 input JSON binds owner label, source, pipeline and relevant configuration. A new run uses a new UUID4. Verify manifest checksums, expected state and revision before READY. Resume existing work. A polling timeout cannot release a cloud lock.",
+    "result": "D31, §4 TM33 and docs/11. Validate source, run, span, candidate and proxy hashes. Source corruption stops the run. Record rejections separately for invalid quotes or times. A failed visual claim cannot invalidate an independently supported amount or justify a guessed one.",
+    "amount": "D11, D32, docs/04 §3 and 09. Require explicit positive value, known unit and unambiguous ingredient within four tokens in one clause. Reject negation, ranges, alternatives, conditions, vague or competing references. Exact decimal arithmetic only. Preserve wording, no conversion, timing as a quote, no summed quantities.",
+    "low": "D33, docs/04 and 09. ASR avg_logprob < −1.0 or no_speech_prob > 0.6 flags ASR_UNCLEAR. Block structured amounts pending review. Keep original words, distinct confirmed revisions and attribution for model observations.",
+    "owner": "§3–4, D29 and ADRs 0005, 0008, 0011. Minimum CLI review permitted. Confirm only a named unresolved field with positive value, unit, ingredient, reason, expected revision and idempotency. Append to a separate result-bound ledger. Public viewing stays read-only.",
+    "http": "Docs/10–11, only for an owner HTTP service. Loopback only, exact Host and Origin, 256-bit session secret, CSRF defense, no broad CORS, ≤16 KB bodies, no-store reads. Manifest asset IDs only, deny links and traversal. Use 401/403, 404, 409, 422, 206/416 as specified. Current private readers are offline files.",
+    "privacy": "D21, D38 and docs/10. Verify adult authority and withdrawal, separate local, provider/region, website, competition video, face and voice choices and approved asset hashes. No unapproved uploads. Sanitize identifiers, metadata, paths and URLs. Revocation cannot recall external copies.",
+    "delete": "Docs/10–11. Require explicit destructive confirmation, verify absence even after partial removal. Original DELETE_PARTIAL maps to exit 8. Apply only in disposable tests here. ADR 0014 limits removal to owner-managed local derivatives and preserves originals and unrelated jobs.",
+    "player": "§4 overrides R-UI-03. Use selected frame time or cue fallback with 2 s pre-roll clamped at zero, ≤500 ms error. Retain quote, unknown and source, no audible autoplay. Test narrow layout, visible keyboard focus, captions and recovery.",
+    "static": "D36, docs/11 and 14. Sanitized relative static paths and approved public media only. Signed-out reload at subpath, no private routes or source maps. A tested runnable build and approved video can replace hosting. Actual AWS tool use still required. Publishing requires separate authorization.",
+    "eval": "D18–19, D37 and docs/14. H04 labels before viewing predictions. H05 freezes labels, proxy, configuration, prompts, dependencies, code and candidate manifests. T31 needs actual READY outputs and same-input baselines. No holdout tuning. Keep AI-assisted estimates distinct from independent human judgments.",
+    "counts": "§4 and docs/14. Use counts, undefined ratios for zero denominators, all selected visuals in precision, all ungroundable cues in correct abstention. Report missed, failed and unmatched separately. Never reward a missed cue as abstention.",
+    "logs": "D22 and docs/10–11. Metadata only, no credentials, transcript, media, signed URLs, account IDs or private paths. No invocation logging with real inputs. Cloud retention, if applicable, seven days.",
+    "sam": "D23 and docs/12. T15–18 depend on approval and the selected route. Lambda Python 3.12 x86_64 with bundled schemas and prompts. If packaging fails within the 30-minute window, use jsonschema and plain dataclasses. No deployment implied.",
+    "audit": "Docs/12. T34 README and T35 audits must verify TM24–TM32 and disclose unimplemented P0. Security, recovery, data minimization and consent remain binding on all routes."
+  },
+  "items": {
+    "D26": {
+      "level": "decision",
+      "cited_by": [],
+      "associated_with": ["T05"],
+      "constraints": ["language", "low"]
+    },
+    "D27": {
+      "accepted_by": "make proxy-check",
+      "level": "decision",
+      "cited_by": [],
+      "associated_with": ["T04", "T09", "T21"],
+      "constraints": ["clock", "image", "player"]
+    },
+    "D28": {
+      "accepted_by": "make allowance-test",
+      "level": "decision",
+      "cited_by": [],
+      "associated_with": ["T10", "T14"],
+      "constraints": ["provider", "meter", "run"]
+    },
+    "D29": {
+      "level": "decision",
+      "cited_by": [],
+      "associated_with": ["T04", "T23", "T24", "T25"],
+      "constraints": ["owner", "http", "static"]
+    },
+    "D30": {
+      "accepted_by": "make selection-test",
+      "level": "decision",
+      "cited_by": [],
+      "associated_with": ["T03", "T13", "T15", "T16"],
+      "constraints": ["run", "privacy"]
+    },
+    "D31": {
+      "accepted_by": "make cards-check",
+      "level": "decision",
+      "cited_by": [],
+      "associated_with": ["T11", "T12"],
+      "constraints": ["result", "spans", "image"]
+    },
+    "D32": {
+      "accepted_by": "make statements-test",
+      "level": "decision",
+      "cited_by": [],
+      "associated_with": ["T07", "T08", "T11", "T12"],
+      "constraints": ["spans", "amount", "low"]
+    },
+    "D33": {
+      "accepted_by": "make statements-test",
+      "level": "decision",
+      "cited_by": [],
+      "associated_with": ["T05", "T07", "T11", "T23"],
+      "constraints": ["language", "low", "owner"]
+    },
+    "D34": {
+      "accepted_by": "make vision-check",
+      "level": "decision",
+      "cited_by": [],
+      "associated_with": ["G1", "G2", "T10", "T14"],
+      "constraints": ["route", "meter"]
+    },
+    "D35": {
+      "accepted_by": "make allowance-test",
+      "level": "decision",
+      "cited_by": [],
+      "associated_with": ["T03", "T14", "T15"],
+      "constraints": ["meter", "run"]
+    },
+    "D36": {
+      "level": "decision",
+      "cited_by": [],
+      "associated_with": ["G2", "G3", "T25", "T26", "T33"],
+      "constraints": ["route", "static", "privacy"]
+    },
+    "D37": {
+      "level": "decision",
+      "cited_by": [],
+      "associated_with": ["H04", "H05", "T29", "T30", "T31"],
+      "constraints": ["eval", "counts"]
+    },
+    "D38": {
+      "accepted_by": "make demo-scope-check demo-browser-check receipt-test",
+      "level": "decision",
+      "cited_by": [],
+      "associated_with": ["H02", "T04", "T25", "T35"],
+      "constraints": ["intake", "privacy", "delete"]
+    },
+    "D39": {
+      "level": "decision",
+      "cited_by": [],
+      "associated_with": ["T01", "T02", "T03"],
+      "constraints": ["opening", "setup"]
+    },
+    "TM01": {
+      "accepted_by": "make audibility-test",
+      "level": "unit",
+      "cited_by": ["T04"],
+      "associated_with": [],
+      "constraints": ["intake", "privacy"]
+    },
+    "TM02": {
+      "accepted_by": "make proxy-check",
+      "level": "unit",
+      "cited_by": ["T04"],
+      "associated_with": [],
+      "constraints": ["clock"]
+    },
+    "TM03": {
+      "accepted_by": "make criteria-test",
+      "level": "unit",
+      "cited_by": ["T08"],
+      "associated_with": [],
+      "constraints": ["windows", "clock"]
+    },
+    "TM04": {
+      "accepted_by": "make criteria-test",
+      "level": "unit",
+      "cited_by": ["T06"],
+      "associated_with": [],
+      "constraints": ["spans", "language"]
+    },
+    "TM05": {
+      "accepted_by": "make frames-check",
+      "level": "unit",
+      "cited_by": ["T09"],
+      "associated_with": [],
+      "constraints": ["image", "windows"]
+    },
+    "TM06": {
+      "accepted_by": "make selection-test",
+      "level": "unit",
+      "cited_by": ["T10"],
+      "associated_with": ["T11"],
+      "constraints": ["image", "provider", "meter", "result"]
+    },
+    "TM07": {
+      "accepted_by": "make criteria-test",
+      "level": "unit",
+      "cited_by": ["T07"],
+      "associated_with": [],
+      "constraints": ["amount", "low"]
+    },
+    "TM08": {
+      "accepted_by": "make criteria-test",
+      "level": "unit",
+      "cited_by": ["T07"],
+      "associated_with": [],
+      "constraints": ["amount", "low"]
+    },
+    "TM09": {
+      "accepted_by": "make statements-check",
+      "level": "unit",
+      "cited_by": ["T07"],
+      "associated_with": [],
+      "constraints": ["amount", "spans", "low"]
+    },
+    "TM10": {
+      "accepted_by": "make cards-validation",
+      "level": "unit",
+      "cited_by": ["T10"],
+      "associated_with": ["T11"],
+      "constraints": ["provider", "amount", "result"]
+    },
+    "TM11": {
+      "accepted_by": "make selection-test",
+      "level": "unit",
+      "cited_by": ["T10"],
+      "associated_with": [],
+      "constraints": ["provider", "route", "meter"]
+    },
+    "TM12": {
+      "accepted_by": "make selection-test",
+      "level": "unit",
+      "cited_by": ["T15"],
+      "associated_with": [],
+      "constraints": ["run", "meter"]
+    },
+    "TM13": {
+      "level": "unit",
+      "cited_by": ["T23"],
+      "associated_with": [],
+      "constraints": ["http", "owner"]
+    },
+    "TM14": {
+      "level": "unit",
+      "cited_by": ["T23"],
+      "associated_with": [],
+      "constraints": ["http", "owner", "amount"]
+    },
+    "TM15": {
+      "accepted_by": "make demo-scope-check demo-browser-check receipt-test",
+      "level": "unit",
+      "cited_by": ["T25"],
+      "associated_with": [],
+      "constraints": ["privacy", "static"]
+    },
+    "TM16": {
+      "accepted_by": "make criteria-test",
+      "level": "integration",
+      "cited_by": [],
+      "associated_with": ["T18", "T35"],
+      "constraints": ["delete", "privacy"]
+    },
+    "TM17": {
+      "accepted_by": "make mounted-check",
+      "level": "e2e",
+      "cited_by": [],
+      "associated_with": ["T20", "T22", "T26", "T27"],
+      "constraints": ["player", "static"]
+    },
+    "TM18": {
+      "accepted_by": "make smoke",
+      "level": "e2e",
+      "cited_by": [],
+      "associated_with": ["T21", "T27"],
+      "constraints": ["player", "clock"]
+    },
+    "TM19": {
+      "accepted_by": "make allowance-test",
+      "level": "unit",
+      "cited_by": ["T14"],
+      "associated_with": [],
+      "constraints": ["meter", "run"]
+    },
+    "TM20": {
+      "accepted_by": "make criteria-test",
+      "level": "unit",
+      "cited_by": ["T29"],
+      "associated_with": [],
+      "constraints": ["eval", "counts"]
+    },
+    "TM21": {
+      "accepted_by": "make clean-unit-check",
+      "level": "CI",
+      "cited_by": ["T34"],
+      "associated_with": [],
+      "constraints": ["setup"]
+    },
+    "TM22": {
+      "level": "manual",
+      "cited_by": [],
+      "associated_with": ["T17"],
+      "constraints": ["sam", "route"]
+    },
+    "TM23": {
+      "level": "unit",
+      "cited_by": ["T35"],
+      "associated_with": [],
+      "constraints": ["logs", "privacy"]
+    },
+    "TM24": {
+      "level": "scenario",
+      "cited_by": ["T34", "T35"],
+      "associated_with": ["T23", "T24"],
+      "constraints": ["http", "owner", "audit"]
+    },
+    "TM25": {
+      "accepted_by": "make cards-check",
+      "level": "scenario",
+      "cited_by": ["T34", "T35"],
+      "associated_with": ["T09", "T11", "T12"],
+      "constraints": ["result", "image", "audit"]
+    },
+    "TM26": {
+      "accepted_by": "make selection-test",
+      "level": "scenario",
+      "cited_by": ["T34", "T35"],
+      "associated_with": ["T13", "T14", "T15"],
+      "constraints": ["run", "meter", "audit"]
+    },
+    "TM27": {
+      "accepted_by": "make demo-scope-check demo-browser-check receipt-test",
+      "level": "scenario",
+      "cited_by": ["T34", "T35"],
+      "associated_with": ["T25", "T26"],
+      "constraints": ["privacy", "delete", "static", "audit"]
+    },
+    "TM28": {
+      "accepted_by": "make statements-test",
+      "level": "scenario",
+      "cited_by": ["T34", "T35"],
+      "associated_with": ["T07", "T08", "T11"],
+      "constraints": ["amount", "spans", "low", "audit"]
+    },
+    "TM29": {
+      "accepted_by": "make proxy-check",
+      "level": "scenario",
+      "cited_by": ["T34", "T35"],
+      "associated_with": ["T04", "T09", "T21"],
+      "constraints": ["clock", "image", "player", "audit"]
+    },
+    "TM30": {
+      "accepted_by": "make mounted-check",
+      "level": "scenario",
+      "cited_by": ["T34", "T35"],
+      "associated_with": ["T25", "T26", "T33"],
+      "constraints": ["static", "player", "privacy", "audit"]
+    },
+    "TM31": {
+      "level": "scenario",
+      "cited_by": ["T34", "T35"],
+      "associated_with": ["H04", "H05", "T29", "T30", "T31"],
+      "constraints": ["eval", "counts", "audit"]
+    },
+    "TM32": {
+      "accepted_by": "make demo-scope-check demo-browser-check receipt-test",
+      "level": "scenario",
+      "cited_by": ["T34", "T35"],
+      "associated_with": ["T10", "T25"],
+      "constraints": ["provider", "static", "privacy", "audit"]
+    }
+  }
+}

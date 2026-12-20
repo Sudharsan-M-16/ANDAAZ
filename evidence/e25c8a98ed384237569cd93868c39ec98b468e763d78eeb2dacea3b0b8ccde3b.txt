@@ -1,0 +1,14 @@
+.venv/bin/python -m scripts.product.losses
+total {'instructions': 41, 'cap': 27, 'visible': 31, 'detected_visible': 16, 'any_exact': 14, 'jointly_possible': 12}
+pasta {'instructions': 10, 'cap': 9, 'visible': 7, 'detected_visible': 3, 'any_exact': 3, 'jointly_possible': 3}
+eggplant {'instructions': 15, 'cap': 9, 'visible': 14, 'detected_visible': 9, 'any_exact': 9, 'jointly_possible': 8}
+noodles {'instructions': 16, 'cap': 9, 'visible': 10, 'detected_visible': 4, 'any_exact': 2, 'jointly_possible': 1}
+first {'usable_photo': 9, 'hidden_missed': 9, 'visible_missed': 15, 'selection_miss': 3, 'hidden_other': 1, 'no_joint_photo': 2, 'no_exact_photo': 2}
+nearest {'usable_photo': 8, 'hidden_missed': 9, 'visible_missed': 15, 'selection_miss': 4, 'hidden_other': 1, 'no_joint_photo': 2, 'no_exact_photo': 2}
+classic-4b {'useful_exact': 2, 'hidden_missed': 9, 'visible_missed': 15, 'unsupported_caption': 7, 'selection_withheld': 2, 'hidden_abstained': 1, 'selection_miss': 1, 'no_joint_photo': 2, 'no_exact_photo': 2}
+classic-8b {'selection_miss': 2, 'hidden_missed': 9, 'visible_missed': 15, 'unsupported_caption': 9, 'hidden_abstained': 1, 'useful_exact': 1, 'no_joint_photo': 2, 'no_exact_photo': 2}
+property-4b {'unsupported_caption': 4, 'hidden_missed': 9, 'visible_missed': 15, 'selection_withheld': 1, 'hidden_abstained': 1, 'useful_exact': 6, 'selection_miss': 1, 'no_joint_photo': 2, 'no_exact_photo': 2}
+property-8b {'selection_miss': 3, 'hidden_missed': 9, 'visible_missed': 15, 'unsupported_caption': 2, 'useful_exact': 7, 'hidden_abstained': 1, 'no_joint_photo': 2, 'no_exact_photo': 2}
+property-4b-verified {'unsupported_caption': 2, 'hidden_missed': 9, 'visible_missed': 15, 'selection_withheld': 1, 'hidden_abstained': 1, 'useful_exact': 6, 'selection_miss': 1, 'caption_withheld': 2, 'no_joint_photo': 2, 'no_exact_photo': 2}
+property-8b-verified {'selection_miss': 3, 'hidden_missed': 9, 'visible_missed': 15, 'unsupported_caption': 1, 'caption_withheld': 2, 'hidden_abstained': 1, 'useful_exact': 6, 'no_joint_photo': 2, 'no_exact_photo': 2}
+71752f5c8df1a398eb1aa89298a615e16e68a0049d5fad449702f8fd4ada9af3

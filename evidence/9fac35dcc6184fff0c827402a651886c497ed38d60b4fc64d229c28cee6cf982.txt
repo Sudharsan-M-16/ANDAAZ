@@ -1,0 +1,24 @@
+Original output SHA-256 73a59dfaffc50975cab22066e7e7751eb5b899991a99a2600764ec8c812c6bfb
+Private path prefixes replaced with [checkout] and [fixture-directory].
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 200s .venv/bin/python -m scripts.library development --check
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+'3 / 3' !== '2 / 2'
+
+    at file://[checkout]/scripts/library-check.mjs:187:16 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: '3 / 3',
+  expected: '2 / 2',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.24.0
+Library stopped. Verify authorization, checksums, space and the reader build.
+Private library · recordings 3 lines 45 actions 43
+make: *** [Makefile:170: library-development-check] Error 2

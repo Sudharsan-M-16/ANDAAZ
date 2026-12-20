@@ -1,0 +1,5 @@
+.venv/bin/python -m scripts.product.history
+Immutable RC1 objects 680 inventory SHA-256 ff0b6f56dc631c1aa8cc124cb17c5398ebd378b1de5cc8b73948f5ed069f779b
+Checked {'at_tip': 241, 'blob': 424, 'commit': 32, 'historical_only': 183, 'masked_headers': 65, 'paths': 62, 'receipts': 11, 'tag': 1, 'tree': 223}
+All known home paths reconciled. No additional matches to the two narrow patterns.
+Historical paths remain visible to any reader. Owner privacy review still required.

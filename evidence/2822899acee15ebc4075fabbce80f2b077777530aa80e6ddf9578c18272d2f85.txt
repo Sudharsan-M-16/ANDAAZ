@@ -1,0 +1,7 @@
+.venv/bin/pyright
+0 errors, 0 warnings, 0 informations
+cd frontend && npm run typecheck
+
+> andaaz-ui@0.1.0 typecheck
+> tsc --noEmit
+

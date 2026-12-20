@@ -1,0 +1,4955 @@
+{
+ "version": 1,
+ "protocol": "680bd9be3fb0abec767af59a1fb9c17bcfcad6ac6be78efe5d790499bffc2196",
+ "queries": "4e616501843681569169e9f548ee90c503efc871dfe7735c56d01dceea097099",
+ "evaluator": "770546e82a2111c458f3d7421a1ad61f3746386820f1e30893a56739574b2e51",
+ "implementation": "2069751fed30678e1dda7b3fd03221ce9fb45f3b34493527468b1f23b48c00a9",
+ "speech": [
+  "3d7490aa590014e08420a60dc8d87b854f28ab2f5931156a4c19cb6811ed743f",
+  "6170aee6e7e98dd129010f140640db039389805e3546c90240b638026bd6ffae",
+  "aa75bc2d680f73db8a65df1fae7d089adc3b3efd68d5a14c821da8fd6441a4a8"
+ ],
+ "data": {
+  "legacy": {
+   "baseline": {
+    "cases": [
+     {
+      "id": 0,
+      "source": "pasta",
+      "expected": "location",
+      "intent": "location",
+      "correct": true,
+      "target": [
+       0
+      ],
+      "lines": [
+       0
+      ],
+      "details": [],
+      "citations": 1,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        0,
+        0,
+        147
+       ]
+      ]
+     },
+     {
+      "id": 1,
+      "source": "pasta",
+      "expected": "location",
+      "intent": "location",
+      "correct": true,
+      "target": [
+       3
+      ],
+      "lines": [
+       3
+      ],
+      "details": [],
+      "citations": 1,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        3,
+        0,
+        173
+       ]
+      ]
+     },
+     {
+      "id": 2,
+      "source": "pasta",
+      "expected": "stated",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       3
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 1,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        3,
+        0,
+        173
+       ]
+      ]
+     },
+     {
+      "id": 3,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 1,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        0,
+        0,
+        147
+       ]
+      ]
+     },
+     {
+      "id": 4,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 1,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        4,
+        0,
+        143
+       ]
+      ]
+     },
+     {
+      "id": 5,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 1,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        3,
+        0,
+        173
+       ]
+      ]
+     },
+     {
+      "id": 6,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 7,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 8,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 9,
+      "source": "eggplant",
+      "expected": "stated",
+      "intent": "stated",
+      "correct": true,
+      "target": [
+       3
+      ],
+      "lines": [
+       3
+      ],
+      "details": [
+       "1 tablespoon",
+       "coconut oil"
+      ],
+      "citations": 3,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        3,
+        0,
+        68
+       ],
+       [
+        3,
+        14,
+        26
+       ],
+       [
+        3,
+        30,
+        41
+       ]
+      ]
+     },
+     {
+      "id": 10,
+      "source": "eggplant",
+      "expected": "stated",
+      "intent": "stated",
+      "correct": true,
+      "target": [
+       3
+      ],
+      "lines": [
+       3
+      ],
+      "details": [
+       "1 tablespoon",
+       "coconut oil"
+      ],
+      "citations": 3,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        3,
+        0,
+        68
+       ],
+       [
+        3,
+        14,
+        26
+       ],
+       [
+        3,
+        30,
+        41
+       ]
+      ]
+     },
+     {
+      "id": 11,
+      "source": "eggplant",
+      "expected": "stated",
+      "intent": "stated",
+      "correct": true,
+      "target": [
+       3
+      ],
+      "lines": [
+       3
+      ],
+      "details": [
+       "1 tablespoon",
+       "coconut oil"
+      ],
+      "citations": 3,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        3,
+        0,
+        68
+       ],
+       [
+        3,
+        14,
+        26
+       ],
+       [
+        3,
+        30,
+        41
+       ]
+      ]
+     },
+     {
+      "id": 12,
+      "source": "eggplant",
+      "expected": "location",
+      "intent": "location",
+      "correct": true,
+      "target": [
+       14
+      ],
+      "lines": [
+       14
+      ],
+      "details": [],
+      "citations": 1,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        14,
+        0,
+        40
+       ]
+      ]
+     },
+     {
+      "id": 13,
+      "source": "eggplant",
+      "expected": "location",
+      "intent": "location",
+      "correct": true,
+      "target": [
+       1
+      ],
+      "lines": [
+       1
+      ],
+      "details": [],
+      "citations": 1,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        1,
+        0,
+        32
+       ]
+      ]
+     },
+     {
+      "id": 14,
+      "source": "eggplant",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 1,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        11,
+        0,
+        26
+       ]
+      ]
+     },
+     {
+      "id": 15,
+      "source": "eggplant",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 1,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        8,
+        0,
+        89
+       ]
+      ]
+     },
+     {
+      "id": 16,
+      "source": "eggplant",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 17,
+      "source": "eggplant",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 18,
+      "source": "eggplant",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 19,
+      "source": "eggplant",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 20,
+      "source": "noodles",
+      "expected": "location",
+      "intent": "location",
+      "correct": true,
+      "target": [
+       16
+      ],
+      "lines": [
+       16
+      ],
+      "details": [],
+      "citations": 1,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        16,
+        0,
+        80
+       ]
+      ]
+     },
+     {
+      "id": 21,
+      "source": "noodles",
+      "expected": "location",
+      "intent": "location",
+      "correct": true,
+      "target": [
+       13
+      ],
+      "lines": [
+       13
+      ],
+      "details": [],
+      "citations": 1,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        13,
+        0,
+        77
+       ]
+      ]
+     },
+     {
+      "id": 22,
+      "source": "noodles",
+      "expected": "location",
+      "intent": "location",
+      "correct": true,
+      "target": [
+       5
+      ],
+      "lines": [
+       5
+      ],
+      "details": [],
+      "citations": 1,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        5,
+        0,
+        79
+       ]
+      ]
+     },
+     {
+      "id": 23,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 2,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        15,
+        0,
+        83
+       ],
+       [
+        16,
+        0,
+        80
+       ]
+      ]
+     },
+     {
+      "id": 24,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 25,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 26,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 4,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        5,
+        0,
+        79
+       ],
+       [
+        6,
+        0,
+        71
+       ],
+       [
+        9,
+        0,
+        74
+       ],
+       [
+        11,
+        0,
+        73
+       ]
+      ]
+     },
+     {
+      "id": 27,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     }
+    ],
+    "totals": {
+     "count": 28,
+     "correct": 27,
+     "positive": 11,
+     "answered": 10,
+     "supported": 10,
+     "negative": 17,
+     "refused": 17,
+     "citations": 16,
+     "secondary": 12,
+     "invalid": 0,
+     "unexpected": 0,
+     "unsupported_amounts": 0,
+     "failed": [
+      2
+     ]
+    },
+    "byRecording": {
+     "pasta": {
+      "count": 9,
+      "correct": 8,
+      "positive": 3,
+      "answered": 2,
+      "supported": 2,
+      "negative": 6,
+      "refused": 6,
+      "citations": 2,
+      "secondary": 4,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": [
+       2
+      ]
+     },
+     "eggplant": {
+      "count": 11,
+      "correct": 11,
+      "positive": 5,
+      "answered": 5,
+      "supported": 5,
+      "negative": 6,
+      "refused": 6,
+      "citations": 11,
+      "secondary": 2,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": []
+     },
+     "noodles": {
+      "count": 8,
+      "correct": 8,
+      "positive": 3,
+      "answered": 3,
+      "supported": 3,
+      "negative": 5,
+      "refused": 5,
+      "citations": 3,
+      "secondary": 6,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": []
+     }
+    },
+    "byIntent": {
+     "location": {
+      "count": 7,
+      "correct": 7,
+      "positive": 7,
+      "answered": 7,
+      "supported": 7,
+      "negative": 0,
+      "refused": 0,
+      "citations": 7,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": []
+     },
+     "stated": {
+      "count": 4,
+      "correct": 3,
+      "positive": 4,
+      "answered": 3,
+      "supported": 3,
+      "negative": 0,
+      "refused": 0,
+      "citations": 9,
+      "secondary": 1,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": [
+       2
+      ]
+     },
+     "unknown": {
+      "count": 17,
+      "correct": 17,
+      "positive": 0,
+      "answered": 0,
+      "supported": 0,
+      "negative": 17,
+      "refused": 17,
+      "citations": 0,
+      "secondary": 11,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": []
+     }
+    }
+   },
+   "revision": {
+    "cases": [
+     {
+      "id": 0,
+      "source": "pasta",
+      "expected": "location",
+      "intent": "location",
+      "correct": true,
+      "target": [
+       0
+      ],
+      "lines": [
+       0
+      ],
+      "details": [],
+      "citations": 1,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        0,
+        0,
+        147
+       ]
+      ]
+     },
+     {
+      "id": 1,
+      "source": "pasta",
+      "expected": "location",
+      "intent": "location",
+      "correct": true,
+      "target": [
+       3
+      ],
+      "lines": [
+       3
+      ],
+      "details": [],
+      "citations": 1,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        3,
+        0,
+        173
+       ]
+      ]
+     },
+     {
+      "id": 2,
+      "source": "pasta",
+      "expected": "stated",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       3
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 1,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        3,
+        0,
+        173
+       ]
+      ]
+     },
+     {
+      "id": 3,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 1,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        0,
+        0,
+        147
+       ]
+      ]
+     },
+     {
+      "id": 4,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 1,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        4,
+        0,
+        143
+       ]
+      ]
+     },
+     {
+      "id": 5,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 1,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        3,
+        0,
+        173
+       ]
+      ]
+     },
+     {
+      "id": 6,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 7,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 8,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 9,
+      "source": "eggplant",
+      "expected": "stated",
+      "intent": "stated",
+      "correct": true,
+      "target": [
+       3
+      ],
+      "lines": [
+       3
+      ],
+      "details": [
+       "1 tablespoon",
+       "coconut oil"
+      ],
+      "citations": 3,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        3,
+        0,
+        68
+       ],
+       [
+        3,
+        14,
+        26
+       ],
+       [
+        3,
+        30,
+        41
+       ]
+      ]
+     },
+     {
+      "id": 10,
+      "source": "eggplant",
+      "expected": "stated",
+      "intent": "stated",
+      "correct": true,
+      "target": [
+       3
+      ],
+      "lines": [
+       3
+      ],
+      "details": [
+       "1 tablespoon",
+       "coconut oil"
+      ],
+      "citations": 3,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        3,
+        0,
+        68
+       ],
+       [
+        3,
+        14,
+        26
+       ],
+       [
+        3,
+        30,
+        41
+       ]
+      ]
+     },
+     {
+      "id": 11,
+      "source": "eggplant",
+      "expected": "stated",
+      "intent": "stated",
+      "correct": true,
+      "target": [
+       3
+      ],
+      "lines": [
+       3
+      ],
+      "details": [
+       "1 tablespoon",
+       "coconut oil"
+      ],
+      "citations": 3,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        3,
+        0,
+        68
+       ],
+       [
+        3,
+        14,
+        26
+       ],
+       [
+        3,
+        30,
+        41
+       ]
+      ]
+     },
+     {
+      "id": 12,
+      "source": "eggplant",
+      "expected": "location",
+      "intent": "location",
+      "correct": true,
+      "target": [
+       14
+      ],
+      "lines": [
+       14
+      ],
+      "details": [],
+      "citations": 1,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        14,
+        0,
+        40
+       ]
+      ]
+     },
+     {
+      "id": 13,
+      "source": "eggplant",
+      "expected": "location",
+      "intent": "location",
+      "correct": true,
+      "target": [
+       1
+      ],
+      "lines": [
+       1
+      ],
+      "details": [],
+      "citations": 1,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        1,
+        0,
+        32
+       ]
+      ]
+     },
+     {
+      "id": 14,
+      "source": "eggplant",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 1,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        11,
+        0,
+        26
+       ]
+      ]
+     },
+     {
+      "id": 15,
+      "source": "eggplant",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 1,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        8,
+        0,
+        89
+       ]
+      ]
+     },
+     {
+      "id": 16,
+      "source": "eggplant",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 17,
+      "source": "eggplant",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 18,
+      "source": "eggplant",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 19,
+      "source": "eggplant",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 20,
+      "source": "noodles",
+      "expected": "location",
+      "intent": "location",
+      "correct": true,
+      "target": [
+       16
+      ],
+      "lines": [
+       16
+      ],
+      "details": [],
+      "citations": 1,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        16,
+        0,
+        80
+       ]
+      ]
+     },
+     {
+      "id": 21,
+      "source": "noodles",
+      "expected": "location",
+      "intent": "location",
+      "correct": true,
+      "target": [
+       13
+      ],
+      "lines": [
+       13
+      ],
+      "details": [],
+      "citations": 1,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        13,
+        0,
+        77
+       ]
+      ]
+     },
+     {
+      "id": 22,
+      "source": "noodles",
+      "expected": "location",
+      "intent": "location",
+      "correct": true,
+      "target": [
+       5
+      ],
+      "lines": [
+       5
+      ],
+      "details": [],
+      "citations": 1,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        5,
+        0,
+        79
+       ]
+      ]
+     },
+     {
+      "id": 23,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 2,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        15,
+        0,
+        83
+       ],
+       [
+        16,
+        0,
+        80
+       ]
+      ]
+     },
+     {
+      "id": 24,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 25,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 26,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 4,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        5,
+        0,
+        79
+       ],
+       [
+        6,
+        0,
+        71
+       ],
+       [
+        9,
+        0,
+        74
+       ],
+       [
+        11,
+        0,
+        73
+       ]
+      ]
+     },
+     {
+      "id": 27,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     }
+    ],
+    "totals": {
+     "count": 28,
+     "correct": 27,
+     "positive": 11,
+     "answered": 10,
+     "supported": 10,
+     "negative": 17,
+     "refused": 17,
+     "citations": 16,
+     "secondary": 12,
+     "invalid": 0,
+     "unexpected": 0,
+     "unsupported_amounts": 0,
+     "failed": [
+      2
+     ]
+    },
+    "byRecording": {
+     "pasta": {
+      "count": 9,
+      "correct": 8,
+      "positive": 3,
+      "answered": 2,
+      "supported": 2,
+      "negative": 6,
+      "refused": 6,
+      "citations": 2,
+      "secondary": 4,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": [
+       2
+      ]
+     },
+     "eggplant": {
+      "count": 11,
+      "correct": 11,
+      "positive": 5,
+      "answered": 5,
+      "supported": 5,
+      "negative": 6,
+      "refused": 6,
+      "citations": 11,
+      "secondary": 2,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": []
+     },
+     "noodles": {
+      "count": 8,
+      "correct": 8,
+      "positive": 3,
+      "answered": 3,
+      "supported": 3,
+      "negative": 5,
+      "refused": 5,
+      "citations": 3,
+      "secondary": 6,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": []
+     }
+    },
+    "byIntent": {
+     "location": {
+      "count": 7,
+      "correct": 7,
+      "positive": 7,
+      "answered": 7,
+      "supported": 7,
+      "negative": 0,
+      "refused": 0,
+      "citations": 7,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": []
+     },
+     "stated": {
+      "count": 4,
+      "correct": 3,
+      "positive": 4,
+      "answered": 3,
+      "supported": 3,
+      "negative": 0,
+      "refused": 0,
+      "citations": 9,
+      "secondary": 1,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": [
+       2
+      ]
+     },
+     "unknown": {
+      "count": 17,
+      "correct": 17,
+      "positive": 0,
+      "answered": 0,
+      "supported": 0,
+      "negative": 17,
+      "refused": 17,
+      "citations": 0,
+      "secondary": 11,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": []
+     }
+    }
+   },
+   "lost": []
+  },
+  "extended": {
+   "baseline": {
+    "cases": [
+     {
+      "id": 0,
+      "source": "pasta",
+      "expected": "lines",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       0
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 1,
+      "source": "pasta",
+      "expected": "lines",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       1
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 2,
+      "source": "pasta",
+      "expected": "lines",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       0,
+       2
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 3,
+      "source": "pasta",
+      "expected": "lines",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       3
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 4,
+      "source": "pasta",
+      "expected": "lines",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       0
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 5,
+      "source": "pasta",
+      "expected": "before",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       2
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 6,
+      "source": "pasta",
+      "expected": "after",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       1
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 7,
+      "source": "pasta",
+      "expected": "after",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       4
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 8,
+      "source": "pasta",
+      "expected": "near",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       1
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 9,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 10,
+      "source": "pasta",
+      "expected": "wording",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       0
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 11,
+      "source": "pasta",
+      "expected": "wording",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       3
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 12,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 13,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 14,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 15,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 16,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 17,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 18,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 19,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 20,
+      "source": "eggplant",
+      "expected": "lines",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       1,
+       7,
+       12,
+       16
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 21,
+      "source": "eggplant",
+      "expected": "lines",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       5
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 22,
+      "source": "eggplant",
+      "expected": "lines",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       1,
+       7,
+       12,
+       16
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 23,
+      "source": "eggplant",
+      "expected": "lines",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       1,
+       7,
+       12,
+       16
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 24,
+      "source": "eggplant",
+      "expected": "lines",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       4
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 25,
+      "source": "eggplant",
+      "expected": "before",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       13
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 26,
+      "source": "eggplant",
+      "expected": "after",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       4
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 27,
+      "source": "eggplant",
+      "expected": "after",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       13
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 28,
+      "source": "eggplant",
+      "expected": "near",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       4
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 29,
+      "source": "eggplant",
+      "expected": "near",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       4
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 30,
+      "source": "eggplant",
+      "expected": "near",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       4
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 31,
+      "source": "eggplant",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 32,
+      "source": "eggplant",
+      "expected": "wording",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       11
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 33,
+      "source": "eggplant",
+      "expected": "wording",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       3
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 34,
+      "source": "eggplant",
+      "expected": "cue",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       12
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 35,
+      "source": "eggplant",
+      "expected": "cue",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       6
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 36,
+      "source": "eggplant",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 37,
+      "source": "eggplant",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 38,
+      "source": "eggplant",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 39,
+      "source": "eggplant",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 40,
+      "source": "eggplant",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 41,
+      "source": "eggplant",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 42,
+      "source": "noodles",
+      "expected": "lines",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       7,
+       10
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 43,
+      "source": "noodles",
+      "expected": "lines",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       15,
+       16
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 44,
+      "source": "noodles",
+      "expected": "lines",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       5,
+       6,
+       9,
+       11
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 45,
+      "source": "noodles",
+      "expected": "lines",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       15,
+       16
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 46,
+      "source": "noodles",
+      "expected": "lines",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       5,
+       6,
+       9,
+       11
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 47,
+      "source": "noodles",
+      "expected": "after",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       17
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 48,
+      "source": "noodles",
+      "expected": "before",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       12
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 49,
+      "source": "noodles",
+      "expected": "near",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       5,
+       9,
+       11
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 50,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 51,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 52,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 53,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 54,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 55,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 56,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 57,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 58,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 59,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     }
+    ],
+    "totals": {
+     "count": 60,
+     "correct": 26,
+     "positive": 34,
+     "answered": 0,
+     "supported": 0,
+     "negative": 26,
+     "refused": 26,
+     "citations": 0,
+     "secondary": 0,
+     "invalid": 0,
+     "unexpected": 0,
+     "unsupported_amounts": 0,
+     "failed": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      32,
+      33,
+      34,
+      35,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+     ]
+    },
+    "byRecording": {
+     "pasta": {
+      "count": 20,
+      "correct": 9,
+      "positive": 11,
+      "answered": 0,
+      "supported": 0,
+      "negative": 9,
+      "refused": 9,
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       10,
+       11
+      ]
+     },
+     "eggplant": {
+      "count": 22,
+      "correct": 7,
+      "positive": 15,
+      "answered": 0,
+      "supported": 0,
+      "negative": 7,
+      "refused": 7,
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": [
+       20,
+       21,
+       22,
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29,
+       30,
+       32,
+       33,
+       34,
+       35
+      ]
+     },
+     "noodles": {
+      "count": 18,
+      "correct": 10,
+      "positive": 8,
+      "answered": 0,
+      "supported": 0,
+      "negative": 10,
+      "refused": 10,
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": [
+       42,
+       43,
+       44,
+       45,
+       46,
+       47,
+       48,
+       49
+      ]
+     }
+    },
+    "byIntent": {
+     "lines": {
+      "count": 15,
+      "correct": 0,
+      "positive": 15,
+      "answered": 0,
+      "supported": 0,
+      "negative": 0,
+      "refused": 0,
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       20,
+       21,
+       22,
+       23,
+       24,
+       42,
+       43,
+       44,
+       45,
+       46
+      ]
+     },
+     "before": {
+      "count": 3,
+      "correct": 0,
+      "positive": 3,
+      "answered": 0,
+      "supported": 0,
+      "negative": 0,
+      "refused": 0,
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": [
+       5,
+       25,
+       48
+      ]
+     },
+     "after": {
+      "count": 5,
+      "correct": 0,
+      "positive": 5,
+      "answered": 0,
+      "supported": 0,
+      "negative": 0,
+      "refused": 0,
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": [
+       6,
+       7,
+       26,
+       27,
+       47
+      ]
+     },
+     "near": {
+      "count": 5,
+      "correct": 0,
+      "positive": 5,
+      "answered": 0,
+      "supported": 0,
+      "negative": 0,
+      "refused": 0,
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": [
+       8,
+       28,
+       29,
+       30,
+       49
+      ]
+     },
+     "unknown": {
+      "count": 26,
+      "correct": 26,
+      "positive": 0,
+      "answered": 0,
+      "supported": 0,
+      "negative": 26,
+      "refused": 26,
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": []
+     },
+     "wording": {
+      "count": 4,
+      "correct": 0,
+      "positive": 4,
+      "answered": 0,
+      "supported": 0,
+      "negative": 0,
+      "refused": 0,
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": [
+       10,
+       11,
+       32,
+       33
+      ]
+     },
+     "cue": {
+      "count": 2,
+      "correct": 0,
+      "positive": 2,
+      "answered": 0,
+      "supported": 0,
+      "negative": 0,
+      "refused": 0,
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": [
+       34,
+       35
+      ]
+     }
+    }
+   },
+   "revision": {
+    "cases": [
+     {
+      "id": 0,
+      "source": "pasta",
+      "expected": "lines",
+      "intent": "lines",
+      "correct": true,
+      "target": [
+       0
+      ],
+      "lines": [
+       0
+      ],
+      "details": [
+       "garlic",
+       "garlic"
+      ],
+      "citations": 3,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        0,
+        0,
+        147
+       ],
+       [
+        0,
+        35,
+        41
+       ],
+       [
+        0,
+        63,
+        69
+       ]
+      ]
+     },
+     {
+      "id": 1,
+      "source": "pasta",
+      "expected": "lines",
+      "intent": "lines",
+      "correct": true,
+      "target": [
+       1
+      ],
+      "lines": [
+       1
+      ],
+      "details": [
+       "tomatoes"
+      ],
+      "citations": 2,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        1,
+        0,
+        135
+       ],
+       [
+        1,
+        32,
+        40
+       ]
+      ]
+     },
+     {
+      "id": 2,
+      "source": "pasta",
+      "expected": "lines",
+      "intent": "lines",
+      "correct": true,
+      "target": [
+       0,
+       2
+      ],
+      "lines": [
+       0,
+       2
+      ],
+      "details": [
+       "simmer",
+       "simmer"
+      ],
+      "citations": 4,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        0,
+        0,
+        147
+       ],
+       [
+        0,
+        140,
+        146
+       ],
+       [
+        2,
+        0,
+        157
+       ],
+       [
+        2,
+        39,
+        45
+       ]
+      ]
+     },
+     {
+      "id": 3,
+      "source": "pasta",
+      "expected": "lines",
+      "intent": "lines",
+      "correct": true,
+      "target": [
+       3
+      ],
+      "lines": [
+       3
+      ],
+      "details": [
+       "tomato paste",
+       "tomato paste"
+      ],
+      "citations": 3,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        3,
+        0,
+        173
+       ],
+       [
+        3,
+        77,
+        89
+       ],
+       [
+        3,
+        121,
+        133
+       ]
+      ]
+     },
+     {
+      "id": 4,
+      "source": "pasta",
+      "expected": "lines",
+      "intent": "lines",
+      "correct": true,
+      "target": [
+       0
+      ],
+      "lines": [
+       0
+      ],
+      "details": [
+       "garlic",
+       "garlic"
+      ],
+      "citations": 3,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        0,
+        0,
+        147
+       ],
+       [
+        0,
+        35,
+        41
+       ],
+       [
+        0,
+        63,
+        69
+       ]
+      ]
+     },
+     {
+      "id": 5,
+      "source": "pasta",
+      "expected": "before",
+      "intent": "before",
+      "correct": true,
+      "target": [
+       2
+      ],
+      "lines": [
+       2
+      ],
+      "anchor": 3,
+      "details": [],
+      "citations": 4,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        3,
+        0,
+        173
+       ],
+       [
+        3,
+        77,
+        89
+       ],
+       [
+        3,
+        121,
+        133
+       ],
+       [
+        2,
+        0,
+        157
+       ]
+      ]
+     },
+     {
+      "id": 6,
+      "source": "pasta",
+      "expected": "after",
+      "intent": "after",
+      "correct": true,
+      "target": [
+       1
+      ],
+      "lines": [
+       1
+      ],
+      "anchor": 0,
+      "details": [],
+      "citations": 4,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        0,
+        0,
+        147
+       ],
+       [
+        0,
+        35,
+        41
+       ],
+       [
+        0,
+        63,
+        69
+       ],
+       [
+        1,
+        0,
+        135
+       ]
+      ]
+     },
+     {
+      "id": 7,
+      "source": "pasta",
+      "expected": "after",
+      "intent": "after",
+      "correct": true,
+      "target": [
+       4
+      ],
+      "lines": [
+       4
+      ],
+      "anchor": 3,
+      "details": [],
+      "citations": 3,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        3,
+        0,
+        173
+       ],
+       [
+        3,
+        23,
+        30
+       ],
+       [
+        4,
+        0,
+        143
+       ]
+      ]
+     },
+     {
+      "id": 8,
+      "source": "pasta",
+      "expected": "near",
+      "intent": "near",
+      "correct": true,
+      "target": [
+       1
+      ],
+      "lines": [
+       1
+      ],
+      "details": [
+       "tomatoes"
+      ],
+      "citations": 2,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        1,
+        0,
+        135
+       ],
+       [
+        1,
+        32,
+        40
+       ]
+      ]
+     },
+     {
+      "id": 9,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 10,
+      "source": "pasta",
+      "expected": "wording",
+      "intent": "unknown",
+      "correct": false,
+      "target": [
+       0
+      ],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 11,
+      "source": "pasta",
+      "expected": "wording",
+      "intent": "wording",
+      "correct": true,
+      "target": [
+       3
+      ],
+      "lines": [
+       3
+      ],
+      "details": [
+       "I normally use a whole can of tomato paste"
+      ],
+      "citations": 2,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        3,
+        0,
+        173
+       ],
+       [
+        3,
+        91,
+        133
+       ]
+      ]
+     },
+     {
+      "id": 12,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 13,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 14,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 15,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 16,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 17,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 18,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 19,
+      "source": "pasta",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 20,
+      "source": "eggplant",
+      "expected": "lines",
+      "intent": "lines",
+      "correct": true,
+      "target": [
+       1,
+       7,
+       12,
+       16
+      ],
+      "lines": [
+       1,
+       7,
+       12,
+       16
+      ],
+      "details": [
+       "eggplant",
+       "eggplant",
+       "eggplant",
+       "Eggplant"
+      ],
+      "citations": 8,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        1,
+        0,
+        32
+       ],
+       [
+        1,
+        17,
+        25
+       ],
+       [
+        7,
+        0,
+        38
+       ],
+       [
+        7,
+        12,
+        20
+       ],
+       [
+        12,
+        0,
+        53
+       ],
+       [
+        12,
+        29,
+        37
+       ],
+       [
+        16,
+        0,
+        74
+       ],
+       [
+        16,
+        0,
+        8
+       ]
+      ]
+     },
+     {
+      "id": 21,
+      "source": "eggplant",
+      "expected": "lines",
+      "intent": "lines",
+      "correct": true,
+      "target": [
+       5
+      ],
+      "lines": [
+       5
+      ],
+      "details": [
+       "mustard seeds"
+      ],
+      "citations": 2,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        5,
+        0,
+        14
+       ],
+       [
+        5,
+        0,
+        13
+       ]
+      ]
+     },
+     {
+      "id": 22,
+      "source": "eggplant",
+      "expected": "lines",
+      "intent": "lines",
+      "correct": true,
+      "target": [
+       1,
+       7,
+       12,
+       16
+      ],
+      "lines": [
+       1,
+       7,
+       12,
+       16
+      ],
+      "details": [
+       "eggplant",
+       "eggplant",
+       "eggplant",
+       "Eggplant"
+      ],
+      "citations": 8,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        1,
+        0,
+        32
+       ],
+       [
+        1,
+        17,
+        25
+       ],
+       [
+        7,
+        0,
+        38
+       ],
+       [
+        7,
+        12,
+        20
+       ],
+       [
+        12,
+        0,
+        53
+       ],
+       [
+        12,
+        29,
+        37
+       ],
+       [
+        16,
+        0,
+        74
+       ],
+       [
+        16,
+        0,
+        8
+       ]
+      ]
+     },
+     {
+      "id": 23,
+      "source": "eggplant",
+      "expected": "lines",
+      "intent": "lines",
+      "correct": true,
+      "target": [
+       1,
+       7,
+       12,
+       16
+      ],
+      "lines": [
+       1,
+       7,
+       12,
+       16
+      ],
+      "details": [
+       "eggplant",
+       "eggplant",
+       "eggplant",
+       "Eggplant"
+      ],
+      "citations": 8,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        1,
+        0,
+        32
+       ],
+       [
+        1,
+        17,
+        25
+       ],
+       [
+        7,
+        0,
+        38
+       ],
+       [
+        7,
+        12,
+        20
+       ],
+       [
+        12,
+        0,
+        53
+       ],
+       [
+        12,
+        29,
+        37
+       ],
+       [
+        16,
+        0,
+        74
+       ],
+       [
+        16,
+        0,
+        8
+       ]
+      ]
+     },
+     {
+      "id": 24,
+      "source": "eggplant",
+      "expected": "lines",
+      "intent": "lines",
+      "correct": true,
+      "target": [
+       4
+      ],
+      "lines": [
+       4
+      ],
+      "details": [
+       "garlic"
+      ],
+      "citations": 2,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        4,
+        0,
+        84
+       ],
+       [
+        4,
+        35,
+        41
+       ]
+      ]
+     },
+     {
+      "id": 25,
+      "source": "eggplant",
+      "expected": "before",
+      "intent": "before",
+      "correct": true,
+      "target": [
+       13
+      ],
+      "lines": [
+       13
+      ],
+      "anchor": 14,
+      "details": [],
+      "citations": 3,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        14,
+        0,
+        40
+       ],
+       [
+        14,
+        27,
+        39
+       ],
+       [
+        13,
+        0,
+        32
+       ]
+      ]
+     },
+     {
+      "id": 26,
+      "source": "eggplant",
+      "expected": "after",
+      "intent": "after",
+      "correct": true,
+      "target": [
+       4
+      ],
+      "lines": [
+       4
+      ],
+      "anchor": 3,
+      "details": [],
+      "citations": 3,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        3,
+        0,
+        68
+       ],
+       [
+        3,
+        30,
+        41
+       ],
+       [
+        4,
+        0,
+        84
+       ]
+      ]
+     },
+     {
+      "id": 27,
+      "source": "eggplant",
+      "expected": "after",
+      "intent": "after",
+      "correct": true,
+      "target": [
+       13
+      ],
+      "lines": [
+       13
+      ],
+      "anchor": 12,
+      "details": [],
+      "citations": 3,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        12,
+        0,
+        53
+       ],
+       [
+        12,
+        46,
+        52
+       ],
+       [
+        13,
+        0,
+        32
+       ]
+      ]
+     },
+     {
+      "id": 28,
+      "source": "eggplant",
+      "expected": "near",
+      "intent": "near",
+      "correct": true,
+      "target": [
+       4
+      ],
+      "lines": [
+       4
+      ],
+      "details": [
+       "garlic"
+      ],
+      "citations": 2,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        4,
+        0,
+        84
+       ],
+       [
+        4,
+        35,
+        41
+       ]
+      ]
+     },
+     {
+      "id": 29,
+      "source": "eggplant",
+      "expected": "near",
+      "intent": "near",
+      "correct": true,
+      "target": [
+       4
+      ],
+      "lines": [
+       4
+      ],
+      "details": [
+       "onions"
+      ],
+      "citations": 2,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        4,
+        0,
+        84
+       ],
+       [
+        4,
+        19,
+        25
+       ]
+      ]
+     },
+     {
+      "id": 30,
+      "source": "eggplant",
+      "expected": "near",
+      "intent": "near",
+      "correct": true,
+      "target": [
+       4
+      ],
+      "lines": [
+       4
+      ],
+      "details": [
+       "ginger"
+      ],
+      "citations": 2,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        4,
+        0,
+        84
+       ],
+       [
+        4,
+        73,
+        79
+       ]
+      ]
+     },
+     {
+      "id": 31,
+      "source": "eggplant",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 32,
+      "source": "eggplant",
+      "expected": "wording",
+      "intent": "wording",
+      "correct": true,
+      "target": [
+       11
+      ],
+      "lines": [
+       11
+      ],
+      "details": [
+       "about a cup of water"
+      ],
+      "citations": 2,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        11,
+        0,
+        26
+       ],
+       [
+        11,
+        5,
+        25
+       ]
+      ]
+     },
+     {
+      "id": 33,
+      "source": "eggplant",
+      "expected": "wording",
+      "intent": "wording",
+      "correct": true,
+      "target": [
+       3
+      ],
+      "lines": [
+       3
+      ],
+      "details": [
+       "1 tablespoon of coconut oil"
+      ],
+      "citations": 2,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        3,
+        0,
+        68
+       ],
+       [
+        3,
+        14,
+        41
+       ]
+      ]
+     },
+     {
+      "id": 34,
+      "source": "eggplant",
+      "expected": "cue",
+      "intent": "cue",
+      "correct": true,
+      "target": [
+       12
+      ],
+      "lines": [
+       12
+      ],
+      "details": [
+       "tender"
+      ],
+      "citations": 2,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        12,
+        0,
+        53
+       ],
+       [
+        12,
+        46,
+        52
+       ]
+      ]
+     },
+     {
+      "id": 35,
+      "source": "eggplant",
+      "expected": "cue",
+      "intent": "cue",
+      "correct": true,
+      "target": [
+       6
+      ],
+      "lines": [
+       6
+      ],
+      "details": [
+       "fragrant",
+       "brown"
+      ],
+      "citations": 3,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        6,
+        0,
+        51
+       ],
+       [
+        6,
+        10,
+        18
+       ],
+       [
+        6,
+        45,
+        50
+       ]
+      ]
+     },
+     {
+      "id": 36,
+      "source": "eggplant",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 37,
+      "source": "eggplant",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 38,
+      "source": "eggplant",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 39,
+      "source": "eggplant",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 40,
+      "source": "eggplant",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 41,
+      "source": "eggplant",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 42,
+      "source": "noodles",
+      "expected": "lines",
+      "intent": "lines",
+      "correct": true,
+      "target": [
+       7,
+       10
+      ],
+      "lines": [
+       7,
+       10
+      ],
+      "details": [
+       "rinse",
+       "rinsed"
+      ],
+      "citations": 4,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        7,
+        0,
+        76
+       ],
+       [
+        7,
+        33,
+        38
+       ],
+       [
+        10,
+        0,
+        79
+       ],
+       [
+        10,
+        50,
+        56
+       ]
+      ]
+     },
+     {
+      "id": 43,
+      "source": "noodles",
+      "expected": "lines",
+      "intent": "lines",
+      "correct": true,
+      "target": [
+       15,
+       16
+      ],
+      "lines": [
+       15,
+       16
+      ],
+      "details": [
+       "oil",
+       "oil"
+      ],
+      "citations": 4,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        15,
+        0,
+        83
+       ],
+       [
+        15,
+        64,
+        67
+       ],
+       [
+        16,
+        0,
+        80
+       ],
+       [
+        16,
+        0,
+        3
+       ]
+      ]
+     },
+     {
+      "id": 44,
+      "source": "noodles",
+      "expected": "lines",
+      "intent": "lines",
+      "correct": true,
+      "target": [
+       5,
+       6,
+       9,
+       11
+      ],
+      "lines": [
+       5,
+       6,
+       9,
+       11
+      ],
+      "details": [
+       "water",
+       "water",
+       "water",
+       "water"
+      ],
+      "citations": 8,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        5,
+        0,
+        79
+       ],
+       [
+        5,
+        14,
+        19
+       ],
+       [
+        6,
+        0,
+        71
+       ],
+       [
+        6,
+        58,
+        63
+       ],
+       [
+        9,
+        0,
+        74
+       ],
+       [
+        9,
+        35,
+        40
+       ],
+       [
+        11,
+        0,
+        73
+       ],
+       [
+        11,
+        24,
+        29
+       ]
+      ]
+     },
+     {
+      "id": 45,
+      "source": "noodles",
+      "expected": "lines",
+      "intent": "lines",
+      "correct": true,
+      "target": [
+       15,
+       16
+      ],
+      "lines": [
+       15,
+       16
+      ],
+      "details": [
+       "oil",
+       "oil"
+      ],
+      "citations": 4,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        15,
+        0,
+        83
+       ],
+       [
+        15,
+        64,
+        67
+       ],
+       [
+        16,
+        0,
+        80
+       ],
+       [
+        16,
+        0,
+        3
+       ]
+      ]
+     },
+     {
+      "id": 46,
+      "source": "noodles",
+      "expected": "lines",
+      "intent": "lines",
+      "correct": true,
+      "target": [
+       5,
+       6,
+       9,
+       11
+      ],
+      "lines": [
+       5,
+       6,
+       9,
+       11
+      ],
+      "details": [
+       "water",
+       "water",
+       "water",
+       "water"
+      ],
+      "citations": 8,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        5,
+        0,
+        79
+       ],
+       [
+        5,
+        14,
+        19
+       ],
+       [
+        6,
+        0,
+        71
+       ],
+       [
+        6,
+        58,
+        63
+       ],
+       [
+        9,
+        0,
+        74
+       ],
+       [
+        9,
+        35,
+        40
+       ],
+       [
+        11,
+        0,
+        73
+       ],
+       [
+        11,
+        24,
+        29
+       ]
+      ]
+     },
+     {
+      "id": 47,
+      "source": "noodles",
+      "expected": "after",
+      "intent": "after",
+      "correct": true,
+      "target": [
+       17
+      ],
+      "lines": [
+       17
+      ],
+      "anchor": 16,
+      "details": [],
+      "citations": 3,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        16,
+        0,
+        80
+       ],
+       [
+        16,
+        70,
+        76
+       ],
+       [
+        17,
+        0,
+        74
+       ]
+      ]
+     },
+     {
+      "id": 48,
+      "source": "noodles",
+      "expected": "before",
+      "intent": "before",
+      "correct": true,
+      "target": [
+       12
+      ],
+      "lines": [
+       12
+      ],
+      "anchor": 13,
+      "details": [],
+      "citations": 3,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        13,
+        0,
+        77
+       ],
+       [
+        13,
+        52,
+        58
+       ],
+       [
+        12,
+        0,
+        75
+       ]
+      ]
+     },
+     {
+      "id": 49,
+      "source": "noodles",
+      "expected": "near",
+      "intent": "near",
+      "correct": false,
+      "target": [
+       5,
+       9,
+       11
+      ],
+      "lines": [
+       5,
+       11
+      ],
+      "details": [
+       "water",
+       "water"
+      ],
+      "citations": 4,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": [
+       [
+        5,
+        0,
+        79
+       ],
+       [
+        5,
+        14,
+        19
+       ],
+       [
+        11,
+        0,
+        73
+       ],
+       [
+        11,
+        24,
+        29
+       ]
+      ]
+     },
+     {
+      "id": 50,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 51,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 52,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 53,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 54,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 55,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 56,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 57,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 58,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     },
+     {
+      "id": 59,
+      "source": "noodles",
+      "expected": "unknown",
+      "intent": "unknown",
+      "correct": true,
+      "target": [],
+      "lines": [],
+      "details": [],
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": false,
+      "numeric": false,
+      "refs": []
+     }
+    ],
+    "totals": {
+     "count": 60,
+     "correct": 58,
+     "positive": 34,
+     "answered": 33,
+     "supported": 32,
+     "negative": 26,
+     "refused": 26,
+     "citations": 120,
+     "secondary": 0,
+     "invalid": 0,
+     "unexpected": 0,
+     "unsupported_amounts": 0,
+     "failed": [
+      10,
+      49
+     ]
+    },
+    "byRecording": {
+     "pasta": {
+      "count": 20,
+      "correct": 19,
+      "positive": 11,
+      "answered": 10,
+      "supported": 10,
+      "negative": 9,
+      "refused": 9,
+      "citations": 30,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": [
+       10
+      ]
+     },
+     "eggplant": {
+      "count": 22,
+      "correct": 22,
+      "positive": 15,
+      "answered": 15,
+      "supported": 15,
+      "negative": 7,
+      "refused": 7,
+      "citations": 52,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": []
+     },
+     "noodles": {
+      "count": 18,
+      "correct": 17,
+      "positive": 8,
+      "answered": 8,
+      "supported": 7,
+      "negative": 10,
+      "refused": 10,
+      "citations": 38,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": [
+       49
+      ]
+     }
+    },
+    "byIntent": {
+     "lines": {
+      "count": 15,
+      "correct": 15,
+      "positive": 15,
+      "answered": 15,
+      "supported": 15,
+      "negative": 0,
+      "refused": 0,
+      "citations": 71,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": []
+     },
+     "before": {
+      "count": 3,
+      "correct": 3,
+      "positive": 3,
+      "answered": 3,
+      "supported": 3,
+      "negative": 0,
+      "refused": 0,
+      "citations": 10,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": []
+     },
+     "after": {
+      "count": 5,
+      "correct": 5,
+      "positive": 5,
+      "answered": 5,
+      "supported": 5,
+      "negative": 0,
+      "refused": 0,
+      "citations": 16,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": []
+     },
+     "near": {
+      "count": 5,
+      "correct": 4,
+      "positive": 5,
+      "answered": 5,
+      "supported": 4,
+      "negative": 0,
+      "refused": 0,
+      "citations": 12,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": [
+       49
+      ]
+     },
+     "unknown": {
+      "count": 26,
+      "correct": 26,
+      "positive": 0,
+      "answered": 0,
+      "supported": 0,
+      "negative": 26,
+      "refused": 26,
+      "citations": 0,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": []
+     },
+     "wording": {
+      "count": 4,
+      "correct": 3,
+      "positive": 4,
+      "answered": 3,
+      "supported": 3,
+      "negative": 0,
+      "refused": 0,
+      "citations": 6,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": [
+       10
+      ]
+     },
+     "cue": {
+      "count": 2,
+      "correct": 2,
+      "positive": 2,
+      "answered": 2,
+      "supported": 2,
+      "negative": 0,
+      "refused": 0,
+      "citations": 5,
+      "secondary": 0,
+      "invalid": 0,
+      "unexpected": 0,
+      "unsupported_amounts": 0,
+      "failed": []
+     }
+    }
+   },
+   "lost": []
+  }
+ },
+ "bench": {
+  "baseline": {
+   "n": 1760,
+   "p95_ms": 0.04088200000001052,
+   "max_ms": 0.8154230000000098
+  },
+  "revision": {
+   "n": 1760,
+   "p95_ms": 1.5679589999999735,
+   "max_ms": 2.6512579999998707
+  },
+  "peakRSS_KiB": 286968,
+  "node": "v24.24.0"
+ },
+ "accept": true
+}

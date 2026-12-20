@@ -1,0 +1,6 @@
+.venv/bin/pytest -q tests/test_motion.py tests/test_subprocesses.py tests/test_windows.py tests/test_local.py
+.......................                                                  [100%]
+23 passed in 3.72s
+timeout 5m .venv/bin/pytest -q tests/edition_flow.py
+...                                                                      [100%]
+3 passed in 9.85s

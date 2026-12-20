@@ -1,0 +1,31 @@
+.venv/bin/python -m scripts.product.events
+pasta discovery_us 561 pages [9, 2]
+pasta first_page TP/FP/FN 8 1 2
+pasta first_page reachable/exact/near/visible 3 3 6 7 positions 27 us 74
+pasta complete TP/FP/FN 10 1 0
+pasta local3 reachable/exact/near/visible 3 3 6 7 positions 33 us 59
+pasta local6 reachable/exact/near/visible 3 3 6 7 positions 66 us 102
+pasta fixed6 reachable/exact/near/visible 7 5 7 7 positions 66 us 189
+pasta adaptive6 reachable/exact/near/visible 7 6 7 7 positions 66 us 101
+pasta lexical TP/FP/FN 10 2 0
+eggplant discovery_us 716 pages [9, 8]
+eggplant first_page TP/FP/FN 8 1 7
+eggplant first_page reachable/exact/near/visible 8 8 8 14 positions 27 us 64
+eggplant complete TP/FP/FN 15 2 0
+eggplant local3 reachable/exact/near/visible 11 11 14 14 positions 51 us 86
+eggplant local6 reachable/exact/near/visible 11 11 14 14 positions 93 us 164
+eggplant fixed6 reachable/exact/near/visible 14 13 14 14 positions 102 us 135
+eggplant adaptive6 reachable/exact/near/visible 14 13 14 14 positions 102 us 138
+eggplant lexical TP/FP/FN 15 4 0
+noodles discovery_us 1073 pages [9, 7]
+noodles first_page TP/FP/FN 8 1 8
+noodles first_page reachable/exact/near/visible 5 5 5 10 positions 26 us 62
+noodles complete TP/FP/FN 14 2 2
+noodles local3 reachable/exact/near/visible 8 8 8 10 positions 47 us 78
+noodles local6 reachable/exact/near/visible 8 8 8 10 positions 90 us 126
+noodles fixed6 reachable/exact/near/visible 8 8 9 10 positions 96 us 154
+noodles adaptive6 reachable/exact/near/visible 10 9 10 10 positions 96 us 243
+noodles lexical TP/FP/FN 14 6 2
+{"navigation": {"adaptive6": {"compared_with_local3": {"exact_gained": [["pasta", 3], ["pasta", 5], ["pasta", 7], ["eggplant", 9], ["eggplant", 10], ["noodles", 3]], "near_gained": [["pasta", 9], ["noodles", 2], ["noodles", 3]]}, "counts": {"distinct": 253, "exact": 28, "hidden": 10, "invalid": 0, "matched_hidden": 8, "near": 31, "outside": 78, "positions": 264, "reachable": 31, "reused": 11, "visible": 31}}, "first_page": {"compared_with_local3": {"exact_lost": [["eggplant", 8], ["eggplant", 12], ["eggplant", 13], ["noodles", 10], ["noodles", 11], ["noodles", 12]], "near_lost": [["eggplant", 8], ["eggplant", 9], ["eggplant", 10], ["eggplant", 12], ["eggplant", 13], ["eggplant", 14], ["noodles", 10], ["noodles", 11], ["noodles", 12]]}, "counts": {"distinct": 80, "exact": 16, "hidden": 10, "invalid": 0, "matched_hidden": 3, "near": 19, "outside": 0, "positions": 80, "reachable": 16, "reused": 0, "visible": 31}}, "fixed6": {"compared_with_local3": {"exact_gained": [["pasta", 5], ["pasta", 7], ["eggplant", 10], ["eggplant", 14]], "near_gained": [["pasta", 9], ["noodles", 3]]}, "counts": {"distinct": 253, "exact": 26, "hidden": 10, "invalid": 0, "matched_hidden": 8, "near": 30, "outside": 77, "positions": 264, "reachable": 29, "reused": 11, "visible": 31}}, "local3": {"compared_with_local3": {}, "counts": {"distinct": 131, "exact": 22, "hidden": 10, "invalid": 0, "matched_hidden": 8, "near": 28, "outside": 0, "positions": 131, "reachable": 22, "reused": 0, "visible": 31}}, "local6": {"compared_with_local3": {}, "counts": {"distinct": 249, "exact": 22, "hidden": 10, "invalid": 0, "matched_hidden": 8, "near": 28, "outside": 0, "positions": 249, "reachable": 22, "reused": 0, "visible": 31}}}, "speech": {"complete": {"f1": [78, 85], "fn": 2, "fp": 5, "precision": [39, 44], "recall": [39, 41], "tp": 39}, "first_page": {"f1": [48, 68], "fn": 17, "fp": 3, "precision": [24, 27], "recall": [24, 41], "tp": 24}, "lexical": {"f1": [78, 92], "fn": 2, "fp": 12, "precision": [39, 51], "recall": [39, 41], "tp": 39}}}
+peak process RSS KiB 49772 model calls 0, cached English development data, provisional grading only
+replay digest ca50c4eb984e420c076e0d0fcdce1401d3b19aa4a42765a2eadbc3cbb11f8bec

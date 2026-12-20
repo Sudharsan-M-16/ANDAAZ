@@ -1,0 +1,7 @@
+.venv/bin/python -m pytest -q tests/test_dual.py
+.......                                                                  [100%]
+7 passed in 0.29s
+timeout 8m .venv/bin/python -u -m scripts.product.dual_assets verify
+onnx/vision_model_int8.onnx 94553333 0dd31785a2713f1113ef2272472165c69d580473dae38d7b47568ac587795e70
+onnx/text_model_int8.onnx 283438275 3a0603d3a00c05a80a6ded4743c16aaac7b1e62cdcc7e362e7ce418659b96400
+tokenizer.json 34363039 cb9140fae3ac5122c972d37adf83e1248471a38147ad76f8215c8872c6fd8322

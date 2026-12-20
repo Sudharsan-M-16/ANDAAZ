@@ -1,0 +1,71 @@
+.venv/bin/pytest -q --cov=andaaz --cov-report=term-missing --cov-fail-under=90
+........................................................................ [  5%]
+........................................................................ [ 11%]
+........................................................................ [ 16%]
+........................................................................ [ 22%]
+........................................................................ [ 27%]
+........................................................................ [ 33%]
+........................................................................ [ 38%]
+........................................................................ [ 44%]
+........................................................................ [ 49%]
+........................................................................ [ 55%]
+........................................................................ [ 60%]
+........................................................................ [ 66%]
+........................................................................ [ 71%]
+........................................................................ [ 77%]
+........................................................................ [ 82%]
+........................................................................ [ 88%]
+........................................................................ [ 93%]
+........................................................................ [ 99%]
+...........                                                              [100%]
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.16-final-0 _______________
+
+Name                            Stmts   Miss Branch BrPart  Cover   Missing
+---------------------------------------------------------------------------
+src/andaaz/action_terms.py         47      3     24      3    92%   26, 46, 69
+src/andaaz/audibility.py           94      2     28      2    97%   107, 148
+src/andaaz/card_file.py           114      1     44      1    99%   104
+src/andaaz/card_review.py          54      1     14      1    97%   78
+src/andaaz/comparison.py          210      5     66      6    96%   100, 102->101, 118, 130, 154, 157
+src/andaaz/dictation.py           224      7     74      6    96%   150, 207, 238, 279, 288, 300, 319
+src/andaaz/discovery.py            75      1     20      1    98%   39
+src/andaaz/editions.py            204      7     74      8    95%   57, 118, 175, 188, 197, 217, 249, 305->297
+src/andaaz/evidence.py             72      1     32      1    98%   116
+src/andaaz/frame_bundle.py         90      4     24      4    93%   88, 115, 155, 178
+src/andaaz/frame_grid.py           80      2     28      2    96%   60, 90
+src/andaaz/inspection.py          126      8     32      8    90%   85, 131, 142, 148, 162, 180, 201, 292
+src/andaaz/library.py             131     10     48      6    89%   38, 82, 125-132, 151, 154-156, 165
+src/andaaz/listening.py           173      3     48      4    97%   130, 179, 186->195, 192
+src/andaaz/local.py               245      5    100      2    98%   193-213, 438-464, 479->491
+src/andaaz/locate.py               59      5     26      5    88%   27, 149, 151, 153, 155
+src/andaaz/meaning.py              81     18     24      2    75%   84-112, 115-118, 138
+src/andaaz/metered.py              64      3      6      0    96%   23, 29, 67
+src/andaaz/motion.py               99      2     32      2    97%   141, 179
+src/andaaz/operations.py          149      5     68      9    94%   76, 84, 132, 201, 207->210, 292, 293->281, 297->296, 300->299
+src/andaaz/privacy.py              48      1     12      1    97%   41
+src/andaaz/proof.py                78      2     26      2    96%   87, 92
+src/andaaz/quantities.py          112      5     62      5    94%   122, 124, 135, 171, 229
+src/andaaz/selection.py           135      6     42      7    93%   98, 106, 112, 117, 125, 155, 171->225
+src/andaaz/selection_store.py     150      9     50      9    91%   82, 108, 118, 126, 137, 162, 171, 184, 210
+src/andaaz/sequence.py             32      1      8      1    95%   44
+src/andaaz/sound.py                72     11     18      2    83%   47, 69-88
+src/andaaz/speech.py               60      1     16      1    97%   103
+src/andaaz/statements.py          149      7     64      8    93%   68->70, 83, 105->110, 117, 155-156, 224, 231, 234
+src/andaaz/strands_local.py       106      4     14      2    95%   63->62, 165-166, 172-173
+src/andaaz/subprocesses.py         35      1     18      1    96%   34
+src/andaaz/v1.py                  229      4     62      4    97%   133, 192, 272, 279
+src/andaaz/v1_review.py            83      1     28      1    98%   106
+src/andaaz/v1_run.py              222      4     58      4    97%   260, 326, 337, 339
+src/andaaz/vault.py                74      2     26      2    96%   34, 77
+src/andaaz/voice.py                42      4     12      1    87%   47-49, 67
+src/andaaz/windows.py              76      1     30      1    98%   94
+---------------------------------------------------------------------------
+TOTAL                            6279    157   1986    125    96%
+
+24 files skipped due to complete coverage.
+Required test coverage of 90% reached. Total coverage: 96.42%
+1307 passed in 39.48s
+make --no-print-directory coverage-totals
+.venv/bin/coverage json -o - | .venv/bin/python -c 'import json, sys; print(json.dumps(json.load(sys.stdin)["totals"], sort_keys=True))'
+{"covered_branches": 1847, "covered_lines": 6122, "excluded_lines": 12, "missing_branches": 139, "missing_lines": 157, "num_branches": 1986, "num_partial_branches": 125, "num_statements": 6279, "percent_branches_covered": 93.00100704934542, "percent_branches_covered_display": "93", "percent_covered": 96.41863278886872, "percent_covered_display": "96", "percent_statements_covered": 97.49960184742794, "percent_statements_covered_display": "97"}

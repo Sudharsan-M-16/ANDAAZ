@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "baseline": "0215117",
-  "next_task": "p5-owner",
+  "next_task": "up-qa-language",
   "tasks": [
     {
       "id": "harness",
@@ -227,8 +227,1271 @@
       ],
       "requirement": "Owner checks personal eligibility, history and public visibility and submits once.",
       "acceptance": "Private student and registration evidence, public repository at the intended SHA, signed-out YouTube playback and actual form confirmation.",
-      "evidence": "docs/submission/README.md, docs/submission/writeup.md, docs/submission/youtube.txt",
-      "blockers": "Account checks, publication and submission are owner actions. Earlier hosted CI is recorded in ccaeddf. Public repository and run links returned 404 while signed out. No final hosted run or submission confirmed."
+      "evidence": "docs/evaluation/product/publication.md, docs/evaluation/product/disclosure.md, docs/submission/README.md, evidence/937ac2006b0555e8f63cc225b7280fec7b1c74621909e4a9077ec9724745c34a.txt",
+      "blockers": "Owner review of exposed local paths, student eligibility, event check-in, original film and credits. YouTube upload, signed-out playback and single submission receipt outstanding.",
+      "result": "Signed-out GitHub main, release tag and commit were accessible at RC1 on 19 December at 09:24 UTC. Run 50310212995 was successful. No push needed. Retain RC1. No YouTube URL supplied or publication performed by this check."
+    },
+    {
+      "id": "r2-blind",
+      "status": "verified",
+      "depends_on": [
+        "p5-review"
+      ],
+      "requirement": "Separate development sources from a new, blind independent review.",
+      "acceptance": "Authentic identified excerpt with no model output, local mark controls and a stable timeline.",
+      "evidence": "docs/evaluation/rc2/blind.json, docs/evaluation/rc2/development.json, scripts/rc2/worksheet.html, evidence/ab414b4776b3b3e4e138de745d441911e17de9aea907aa8d06ca5acd30352b8f.txt, evidence/ada6409846199ab2016dbcd8370f63c604cdf871a263b814bcc6eec0fea2a40a.txt",
+      "result": "USDA source identity verified. 2,160 decoded video frames. Offline Chromium timestamp button captured 10.000 s at 360 and 1366 px. No HTTP requests. Requested independent review once."
+    },
+    {
+      "id": "r2-profile",
+      "status": "verified",
+      "depends_on": [
+        "r2-blind"
+      ],
+      "requirement": "Count development failures and profile RC1 before trying changes.",
+      "acceptance": "Lock provisional references and compare RC1 on licensed development material.",
+      "evidence": "docs/evaluation/rc2/rc1-results.json, docs/evaluation/rc2/rc1-review.json, evidence/574421e6846a5963899a4d07ea7b83420529082c1b3843a8d4e3186b0f04eabb.txt, evidence/099ac5e2bcd7d71181de553a3b32e89162af677fdcd7906ec9570023338f95e1.txt, evidence/925c9f6bd44300ec8003888e2ec0c7ce6b271c2a7beef0b04709c2ddd25ea71c.txt",
+      "result": "645 words, 11/41 temporal matches, 10/11 candidate hits, 7/11 selected vs 5/11 nearest. All 33 reconstructed JPEGs verified. Twenty-two fresh turns. 3/10 descriptions supported under provisional strict review."
+    },
+    {
+      "id": "r2-experiment",
+      "status": "verified",
+      "depends_on": [
+        "r2-profile"
+      ],
+      "requirement": "Bounded word, timing and observation ablations on development only.",
+      "acceptance": "Retain every case, failure, count and before/after decision.",
+      "evidence": "docs/evaluation/rc2/report.md, docs/evaluation/rc2/comparison.json, docs/evaluation/rc2/reach.json, docs/evaluation/rc2/sdk-trace.json, docs/evaluation/rc2/count-results.json, docs/evaluation/rc2/observations.md, evidence/9e89d187423c58906837b1b45c7f7df27f8688e05ae649626e54ce597eca7082.txt, evidence/fb42c75450cceb6473f0d2f6413ffaf1563da926537e0f88e2eb77dcbf0ff577.txt",
+      "result": "Development trials complete. Provisional temporal matches increased from 11/41 to 17/41. Full observation support fell from 3/10 to 3/13. The second check retained only 6/13 descriptions. No research change accepted for release."
+    },
+    {
+      "id": "r2-independent",
+      "status": "blocked",
+      "depends_on": [
+        "r2-blind",
+        "r2-experiment"
+      ],
+      "requirement": "New independent acceptance evaluation.",
+      "acceptance": "Approved independent labels, blind frozen code and thresholds, a single run and independent semantic review.",
+      "blockers": "Trial failed development promotion. No independent worksheet or owner dataset approval received at the check. Keep the blind clip sealed, even if a worksheet arrives, until an eligible candidate and explicit approval. No automatic inference.",
+      "evidence": "docs/evaluation/product/pumpkin-intake.json, docs/evaluation/product/reserve.md, docs/evaluation/product/inventory.md",
+      "result": "No development variant passed promotion. No independent label file for either reserved recording. Owner reported no spoken instructions in pumpkin, recorded as a non-scoring screen only. No reserved predictions."
+    },
+    {
+      "id": "r2-decision",
+      "status": "verified",
+      "depends_on": [
+        "r2-experiment"
+      ],
+      "requirement": "Assess overall quality and justify keeping RC1 or advancing.",
+      "acceptance": "Decide based on measured improvements, engineering and independent review gates. RC1 remains immutable.",
+      "evidence": "docs/evaluation/rc2/report.md, evidence/6425bf0cf82cd1c55ea84d16e31eff463dcd8fc7f4e3a57f03875c5624cd6906.txt",
+      "result": "Keep winter-hacks-2026-rc1 at 2534408bcac706f5cac11abee1b6c70fe765fca6. Decline RC2. Verified the tag object, commit and original kit, film, captions and thumbnail. No release approval, public action or new service spend."
+    },
+    {
+      "id": "r2-private",
+      "status": "verified",
+      "depends_on": [
+        "r2-profile"
+      ],
+      "requirement": "Test a licensed full new intake, refusal, recovery and private viewing on current RC1.",
+      "acceptance": "Document each outcome, confirm input immutability, actual bounded execution, zero-call retry, and keyboard evidence on desktop and mobile.",
+      "evidence": "docs/evaluation/rc2/private-intake.md, evidence/64ae5158c71581d4890691033e26a743e3e598598935c83b3cf8895f47dd4f3e.txt, evidence/ceed6c80e305070514c4521a6356b506ebaf32a42f58d509e7f147fa4114b1bb.txt, evidence/8b0e35d8ff94cfc9348aa98a06ef93dc33fe4b6d2b296967013dd691568594b6.txt",
+      "result": "First file refused during normalization. Common-stream prefix succeeded with 3 turns and no repeats. 18 keyboard seeks, actual picture bytes, captions and private credits verified."
+    },
+    {
+      "id": "up-screen",
+      "status": "verified",
+      "depends_on": [
+        "r2-blind"
+      ],
+      "requirement": "Screen the reported absence of speech without unsealing the study.",
+      "acceptance": "Record the owner report separately from the worksheet. Assert rejection as a human annotation.",
+      "evidence": "docs/evaluation/product/pumpkin-intake.json, evidence/27dc1cdd699282e437f5dcd6019d4c0529a1bd70e821f17551cb9930ac3e3138.txt",
+      "result": "Audio signal present. Owner reports no stage instructions. No ASR, predictions, labels or independent acceptance."
+    },
+    {
+      "id": "up-vision",
+      "status": "verified",
+      "depends_on": [
+        "r2-experiment"
+      ],
+      "requirement": "Test factorized visual selection and alternative weights.",
+      "acceptance": "Pregrade frames and score every arm on the same requests.",
+      "evidence": "docs/evaluation/product/vision.md, docs/evaluation/product/vision-results.json, evidence/e2445f3a50bcbbe2fd1a99829d5c7383f1fb7ca751efc809f9ae384b44692e8c.txt",
+      "result": "17 paired requests, 51 pregraded images and 77 new bounded SDK calls replayed. No release promotion."
+    },
+    {
+      "id": "up-speech",
+      "status": "verified",
+      "depends_on": [
+        "r2-profile"
+      ],
+      "requirement": "Measure speech and extraction limits.",
+      "acceptance": "All cases counted with matched controls and source checks.",
+      "evidence": "docs/evaluation/product/language.md, docs/evaluation/product/retrieval.md, docs/evaluation/product/window-results.json",
+      "result": "Measured speech, indexing and model capacity. Reject replacement. No Tamil capability claim."
+    },
+    {
+      "id": "up-intake",
+      "status": "verified",
+      "depends_on": [
+        "r2-private"
+      ],
+      "requirement": "Harden private jobs and media recovery.",
+      "acceptance": "Private source, lock, failure, cache and recovery checks.",
+      "result": "Original Ogg processed, checked pause, resumed with four bounded SDK turns and zero repeated calls on completion. Initial interrupted shell exit unknown.",
+      "evidence": "docs/decisions/0007-private-recovery.md, docs/evaluation/product/private-intake.txt, evidence/b8c47088e63230feddd77303c3fa450127d5b33b73002d0163ad5a40cf573a02.txt"
+    },
+    {
+      "id": "up-player",
+      "status": "verified",
+      "depends_on": [
+        "p2-player"
+      ],
+      "requirement": "Retrieve and inspect actual source moments.",
+      "acceptance": "Search, provenance, direct unselected evidence, browser flows, access checks.",
+      "result": "17 browser tests, 12 private word markers and offline checks. Prior quotes and frames cleared on uncued lines.",
+      "evidence": "docs/evaluation/product/player.md, evidence/fa70222fbbcab95025ee08966947ee1a0b1ce4bf49d44fc1d6790b5189db3c29.txt, evidence/d1aab8140dae04bdf6e76e7e421c688db9fe48e78f26470551a8daf934ea16cc.txt"
+    },
+    {
+      "id": "up-review",
+      "status": "verified",
+      "depends_on": [
+        "up-screen",
+        "up-vision",
+        "up-speech",
+        "up-intake",
+        "up-player",
+        "up-index",
+        "up-quiet",
+        "up-owner",
+        "up-phrases",
+        "up-audit",
+        "up-order",
+        "up-boundary",
+        "up-receipts",
+        "up-language-screen",
+        "up-film",
+        "up-reserve",
+        "up-inventory",
+        "up-loss",
+        "up-desk",
+        "up-disclosure",
+        "up-portable"
+      ],
+      "requirement": "Produce evidence matrix, independent gate decision and local demonstration.",
+      "acceptance": "Release only with actual gate evidence.",
+      "result": "Review and non-promotion decision complete. Keep RC1. Linked 33 quality dimensions, all five judging criteria, measured losses, private preview, original and separate films. No new independent performance claim.",
+      "evidence": "docs/evaluation/product/report.md, docs/evaluation/product/quality.md, docs/evaluation/product/film.md, docs/evaluation/product/disclosure.md, evidence/0a7f837e2094a5024628e54ca01c50654a79d0c68f68355092a0a66a8bc5d771.txt"
+    },
+    {
+      "id": "up-index",
+      "status": "verified",
+      "depends_on": [
+        "up-speech",
+        "up-player"
+      ],
+      "requirement": "Check whether context disambiguates words without suppressing genuine operations.",
+      "acceptance": "Registered score against all 41 operations, failure counts and replay.",
+      "evidence": "docs/evaluation/product/anchors.md, docs/evaluation/product/anchor-results.json, docs/evaluation/product/grouping.json",
+      "result": "Rejected filters. Grouping 39/44 vs 39/51, 39/41 recall, three development clips."
+    },
+    {
+      "id": "up-quiet",
+      "status": "verified",
+      "depends_on": [
+        "up-intake"
+      ],
+      "requirement": "Distinguish clips without narration from spoken instructions without shifting the source clock.",
+      "acceptance": "Compare two additional screened negatives and 35 development speech cases. Keep held-out data sealed.",
+      "result": "2/2 screened negatives rejected, 35/35 speech controls admitted. Fixed untagged WebM duration detection.",
+      "evidence": "docs/evaluation/product/quiet.md, docs/evaluation/product/quiet-results.json, evidence/b007670b59eb8f5db75b97ec10040b36296b82d2425292ec364950c693a48349.txt"
+    },
+    {
+      "id": "up-owner",
+      "status": "verified",
+      "depends_on": [
+        "up-intake",
+        "up-player"
+      ],
+      "requirement": "Keep local owner corrections bound to the source and prevent redirection.",
+      "acceptance": "Reject unsafe paths and stale edits. Verify private review rendering, provenance, withdrawal and no public exposure.",
+      "evidence": "docs/evaluation/product/review.md, docs/decisions/0008-owner-boundary.md, evidence/7bfede24a501145d78552906f8cd42b8f2be1a00b082e41a28124bd7f4911dd8.txt",
+      "result": "Private projection, redirection rejection, keyboard and tamper checks passed at 320 and 1366 px. No real edits."
+    },
+    {
+      "id": "up-phrases",
+      "status": "verified",
+      "depends_on": [
+        "up-index",
+        "up-owner"
+      ],
+      "requirement": "Locate whole spoken measures with context while keeping exact source facts and unknowns independent.",
+      "acceptance": "Improve verified development phrase coverage over same-line controls without losing precision. Test negative cases and actual playback.",
+      "result": "9/9 vs 4/9 with digit equivalence. Full original lines only, no attributed ingredient claims.",
+      "evidence": "docs/evaluation/product/measures.md, docs/evaluation/product/measures.json, evidence/ffbc0813ccea059374cacf333872a2064ad2d745a5925104a28670050b6366ee.txt"
+    },
+    {
+      "id": "up-audit",
+      "status": "verified",
+      "depends_on": [
+        "up-phrases",
+        "up-vision"
+      ],
+      "requirement": "Reconcile research claims, protect AWS and fallback artifacts, and verify security and reproduction.",
+      "acceptance": "All gates or visible blockers. Preserve independent review boundary and the separate unmodified competition handoff.",
+      "result": "Private player verified at 666c96d. Clean offline clone rendered 50 identical files. New preview ZIP tested at two widths. RC1 protected. Hosted verification limited to private RC1.",
+      "evidence": "docs/evaluation/product/build.md, docs/evaluation/product/build.json"
+    },
+    {
+      "id": "up-order",
+      "status": "verified",
+      "depends_on": [
+        "up-vision"
+      ],
+      "requirement": "Test if the same photo receives the same interpretation when every candidate changes position.",
+      "acceptance": "One fixed permutation per case, replayable receipts. Reject consistency gating on lost correct evidence, failed calls or no error reduction.",
+      "result": "Reject the consistency filter. Five supported captions lost, four repeated errors. No application changes.",
+      "evidence": "docs/evaluation/product/order.md, docs/evaluation/product/order-results.json, evidence/32a13cc9a491564c9f13ffba1169f8eaf12981a87c4ee93ff5a9f08bdabbe117.txt"
+    },
+    {
+      "id": "up-boundary",
+      "status": "verified",
+      "depends_on": [
+        "up-index"
+      ],
+      "requirement": "Check the producer and the private viewer agree on ASR word boundaries.",
+      "acceptance": "No marker on fragments or whole-lesson rejection for a split word. Preserve original timed hits and evidence on the development corpus.",
+      "result": "No split-prefix markers in seven regressions. 12 real markers preserved on two browser widths.",
+      "evidence": "docs/evaluation/product/retrieval.md, evidence/d5e0f0b07aa45ed260d639aa7122b8294dcd93eedec3695436ed654d230483b2.txt"
+    },
+    {
+      "id": "up-receipts",
+      "status": "verified",
+      "depends_on": [
+        "up-boundary"
+      ],
+      "requirement": "Keep local paths and sensitive command output out of new shareable receipts.",
+      "acceptance": "Test a path-bearing failure and command rejection. Keep safe receipts byte-exact, ordered and replayable.",
+      "result": "42 targeted checks including six concurrent receipt writers, path refusals and safe failure status.",
+      "evidence": "docs/decisions/0009-receipts.md, evidence/06487eeb096bb1135cff3985a7f0939f7b1d47c49b1d66f6a2ec0f8704f15f5f.txt"
+    },
+    {
+      "id": "up-language-screen",
+      "status": "verified",
+      "depends_on": [
+        "up-quiet",
+        "up-speech",
+        "up-receipts"
+      ],
+      "requirement": "Separate English language suitability from voice detection and cooking intent, using reviewed new controls.",
+      "acceptance": "Register before inference, preserve previous cohorts and failed cases. Report all attempts. Verify the separate offline counts.",
+      "result": "39 records reconciled, 4/4 English recordings and 0/32 Tamil read sentences labelled English. Background voices missed. Keep advisory research separate.",
+      "evidence": "docs/evaluation/product/speech-screen.md, docs/evaluation/product/speech-screen.json, evidence/af91d2f6b8e61c1aa938389130ac5a6912c053ec117f402dcad3db29760ab3cf.txt"
+    },
+    {
+      "id": "up-film",
+      "status": "verified",
+      "depends_on": [
+        "up-audit"
+      ],
+      "requirement": "Show the separate read-only preview in a locally rendered film, preserving the RC1 submission kit.",
+      "acceptance": "Playwright captures from the extracted ZIP, credited source, identifiable recorded Strands execution, limitations, captions, duration under 180 s, decode and real player verification.",
+      "result": "Private product cut. Full decode, 12 screen matches, 20 Edge seeks, complete offline playback and explicit separate AWS recordings. No publication.",
+      "evidence": "docs/evaluation/product/film.md, docs/evaluation/product/film.json"
+    },
+    {
+      "id": "up-reserve",
+      "status": "verified",
+      "depends_on": [
+        "up-screen",
+        "up-film"
+      ],
+      "requirement": "Keep a distinct attributed, metadata-selected recording available for future independent review if the original lacks instruction speech.",
+      "acceptance": "Register before access. Verify source digests, timing and blind UI, including an explicit non-scoring path for no audible instructions. No inference, independent claims or release change.",
+      "result": "Source hash and 2,016 presentation times verified. Unscored screening and conflict handling tested offline. Independent review absent, no predictions.",
+      "evidence": "docs/evaluation/product/reserve.md, docs/evaluation/product/reserve.json"
+    },
+    {
+      "id": "up-inventory",
+      "status": "verified",
+      "depends_on": [
+        "up-order",
+        "up-vision",
+        "up-film"
+      ],
+      "requirement": "Isolate the effect of proposing a description during verification. Two local models only, development receipts only.",
+      "acceptance": "Fix image identities, test and record a protocol before new turns. Recount whole-property losses, errors and resource use with zero calls on replay. No release changes.",
+      "result": "40 fresh single-photo turns and 40 cached. Recount identical. Rejected four two-turn policies because each retained errors or lost supported descriptions. No promotion.",
+      "evidence": "docs/evaluation/product/inventory.md, docs/evaluation/product/inventory-results.json"
+    },
+    {
+      "id": "up-loss",
+      "status": "verified",
+      "depends_on": [
+        "up-inventory",
+        "up-index",
+        "up-vision"
+      ],
+      "requirement": "Explain what a stronger selector could recover on the fixed photos, and where processing loses visible and hidden instructions.",
+      "acceptance": "Recount every frozen development reference offline. Require the same photo for time and relevance. Separate coverage, caption accuracy and hidden-action abstention with per-recording counts. No new predictions, threshold changes or claims.",
+      "result": "Reconciled 41 actions across eight policies. 15 missed visible, two without an exact picture, two without a jointly relevant and exact picture. No new inference.",
+      "evidence": "docs/evaluation/product/losses.md, docs/evaluation/product/losses.json"
+    },
+    {
+      "id": "up-desk",
+      "status": "verified",
+      "depends_on": [
+        "up-loss",
+        "up-film"
+      ],
+      "requirement": "Allow the owner to review the protected film, research losses and all quality decisions from one offline page, without mixing the two builds.",
+      "acceptance": "Bind local files to the inventories and link each decision to its evidence. Verify chapter seeking, denominators, keyboard and narrow layouts in an offline browser. Keep this page out of the competition kit.",
+      "result": "Offline page showing RC1 and its judges’ chapters, 4 views of 41 provisional rows and 33 linked quality decisions. 53 local links. Checked Edge playback and Chromium fallback across 4 widths.",
+      "evidence": "docs/evaluation/product/report.md, docs/evaluation/product/quality.md, evidence/a03c3059a5d45312dbefbd40f4a05ca6bf61fe31e1a499ccf109980df53463e6.txt"
+    },
+    {
+      "id": "up-disclosure",
+      "status": "verified",
+      "depends_on": [
+        "up-desk",
+        "up-receipts"
+      ],
+      "requirement": "Close the gap between the recorded 27-commit history review and the immutable 32-commit submission. Keep later branch evidence separate.",
+      "acceptance": "Run the installed local scanner over the uncovered ranges without any finding suppression. Review categorized findings and check exposure of local paths at the RC1 tag and in the sanitized source ZIP. Do not copy raw console content or personal paths into the ledger, alter history or grant public access.",
+      "result": "Five additional RC1 commits scanned with zero flags. Across 34 subsequent commits all 221 flags reconciled with attempt identifiers or tokenizer file digests. Separate privacy gate for 11 original receipts stays with owner. Sanitized ZIP mappings checked.",
+      "evidence": "docs/evaluation/product/disclosure.md, evidence/f2ed0a7fbd56f2430f5a0b2cd1ce2aeea5b35d21926f36750eaa079b8751647b.txt"
+    },
+    {
+      "id": "up-portable",
+      "status": "verified",
+      "depends_on": [
+        "up-desk",
+        "up-inventory",
+        "up-order",
+        "up-loss"
+      ],
+      "requirement": "Demonstrate that the published research summaries can be calculated without access to local raw captures.",
+      "acceptance": "Start from the tracked analysis code and inputs with four result files omitted. Reconstruct all four without models, private media, owner data or hidden reference files. Require byte identity and pair the two speech summaries separately.",
+      "result": "Four omitted study summaries reconstructed byte-identically from a clean archive at ea78af9. Paired 32 Tamil utterances independently of local audio and weights. No new model calls.",
+      "evidence": "scripts/product/recount.sh, evidence/19893a7787c1372f1493168aaf69ff07631f50aea77b715109150974966c8970.txt"
+    },
+    {
+      "id": "up-navigation",
+      "status": "verified",
+      "depends_on": [
+        "up-review"
+      ],
+      "requirement": "Measure how the distribution of timestamp slots across original word markers affects reachable source moments and what guided playback omits.",
+      "acceptance": "Respect the fixed budget and speech clocks. Preserve every reference and unscheduled marker. Report paired lost cases and all timings without a semantic performance claim. Check all twelve private development shortcuts and recorded end behavior in a real browser.",
+      "result": "All 12 allocations and 41 references recorded. Primary timing yield 12/31 to 18/31 with one paired loss. Reject redistribution and word-only replay. Original controls passed all 21 keyboard starts and stops. Boundary frames observed. No product change.",
+      "evidence": "docs/evaluation/product/navigation.md, evidence/05a41b38ddea7aeae64a446e58cabe2f592f5d7b47f4cfea302e5a24332a576d.txt, evidence/59daedf8c9aab1ba648770eeb2f3626ea6fe3d7c013cade327f4cc3e4bd9be2b.txt"
+    },
+    {
+      "id": "up-navigation-recount",
+      "status": "verified",
+      "depends_on": [
+        "up-navigation"
+      ],
+      "requirement": "Check that the navigation comparison can be reconstructed with the earlier summary tables in a tracked clean snapshot.",
+      "acceptance": "Omit five generated summaries. Require byte-identical recovery using tracked numeric inputs, no media, inference or owner data, passing offline gates and unchanged competition fingerprints.",
+      "result": "Five SHA-256 matches at c3fb6bb with all summaries absent. Competition artifacts, tag and original studies matched. Canonical pytest import fixed after collection failure.",
+      "evidence": "scripts/product/recount.sh, evidence/3928341191d8c53dbb1cf525de955bdddbcaf53c6c152d010da37322bccd0323.txt, evidence/b97a8ce7f686caca8daa5b8f01c593f9de7918892edf920e25c43da0f091bd84.txt"
+    },
+    {
+      "id": "up-history",
+      "status": "verified",
+      "depends_on": [
+        "up-navigation-recount"
+      ],
+      "requirement": "Check disclosures in older file versions and commit metadata that a release-tip or ZIP scan would miss.",
+      "acceptance": "Traverse only the immutable RC1 tag locally. Inspect all reachable historical blobs and identity headers without printing values. Reconcile path matches to the known receipt set. Avoid remote queries, publishing or re-writing history.",
+      "result": "680 reachable objects including 183 previous file contents. All 65 Git identity addresses matched GitHub noreply syntax. Same 62 home path occurrences, 11 receipts. Owner signoff still required.",
+      "evidence": "docs/evaluation/product/disclosure.md, evidence/aba39baa3e11be37c67f6722b8469eb4185379f265d47c742edbbd90366a9732.txt"
+    },
+    {
+      "id": "up-transport",
+      "status": "verified",
+      "depends_on": [
+        "up-navigation-recount"
+      ],
+      "requirement": "Check the final local HTTP message after Strands and Ollama client serialization against the genuine retained film inputs. Separate offline contract evidence from recorded live execution.",
+      "acceptance": "Both genuine three-JPEG orders and quote match filmed turn hashes after serialization. Enforce the only local destination, tool-free closed schema, call and token bounds, and transport failure recorded without an answer or retry. Block network and any new inference.",
+      "result": "Local SDK function start events and unauthenticated serialized loopback POST checked across eight input orders. Twenty-four image positions matched. Two swapped-order probes rejected. Eight induced failures stopped on the first attempt with no cached answer. Separate from retained live proof.",
+      "evidence": "docs/evaluation/product/transport.md, tests/product_transport.py, evidence/2446a1fcfb419621dd2d98d3a9977b1a3cdb3a4b8b0fd5a5e7d062641483f8f8.txt"
+    },
+    {
+      "id": "up-audit-close",
+      "status": "verified",
+      "depends_on": [
+        "up-history",
+        "up-transport"
+      ],
+      "requirement": "Complete offline and local evidence checks on the combined analysis and handoff.",
+      "acceptance": "Run the full offline engineering gate, check amended links and current local publication boundary. Keep the existing film and both protected checkpoints. Retain measured limitations.",
+      "evidence": "docs/evaluation/product/publication.md, docs/evaluation/product/report.md, evidence/e64e0ebd6876b626f5f94acf38d94a12629e4f305dbc13781fa1e8e9de8a3ecb.txt, evidence/1e47cfbaed8d1a445070dfbc61f2f86a9312d1d531eee570aa7f8a869f5bb940.txt",
+      "result": "364 Python tests, 29 UI tests, five judging criteria, filmed SDK calls and RC1 hashes passed. Chromium and Edge checked all four frozen submission fields, 62 local links and 33 decisions. Anonymous GitHub tree and source ZIP checks matched all 241 RC1 files. The two credited sources passed partial remote checks. No model, media, tag or account changes."
+    },
+    {
+      "id": "up-film-legibility",
+      "status": "verified",
+      "depends_on": [
+        "up-audit-close"
+      ],
+      "requirement": "Paused native captions overlapped the filmed answer in the offline review. Keep every RC1 asset immutable.",
+      "acceptance": "Offer synchronized captions below the local video. Verify every caption at phone and desktop widths. Bind readable request results to their exact filmed turns and direct playback positions, including keyboard and no-codec cases. Never imply that this tests YouTube.",
+      "result": "On the workstation, 37/37 original captions matched below the player at each Edge width. Both response jumps paused at the recorded checkpoints. Two original captures opened by keyboard at four widths even with the media fallback. 64 links, zero observed network requests or tested axe violations. Paused native controls can still overlap small video. YouTube and physical devices unverified. No release asset changes.",
+      "evidence": "docs/evaluation/product/report.md, evidence/a133c862488ea71e76a59724acf78814d5872973084a160e749c15a6edd454d5.txt, evidence/74970a6d80a09e5a4356df5b2f1c6962e8023f2b0d6e38c541f8e7c4a84cab56.txt, evidence/8ee2b4e4be2eb21582c5b81b5c23b8567bf7e197a372429c58c15f75e5020272.txt"
+    },
+    {
+      "id": "up-discovery",
+      "status": "verified",
+      "depends_on": [
+        "up-navigation-recount"
+      ],
+      "requirement": "Separate speech discovery from the number of displayed and aligned cards.",
+      "acceptance": "All valid operation anchors accessible in order across pages, exact source spans and zero new vision calls. Compare identical grouping at and beyond nine.",
+      "result": "39/41 matched mentions in 44 proposals versus 24/41 in 27. Nine is a page limit. Two additional extra pointers. No inference or claims.",
+      "evidence": "docs/evaluation/product/events.md, evidence/31f73bfedd595f522236c32038450c2f0dfcae9ae315a8246e32cd6d77a07530.txt, evidence/1d88a2ca0e1f1789612cd524cbb5ea192fb57d59abb7bef6b5e829e24deb406b.txt"
+    },
+    {
+      "id": "up-events",
+      "status": "verified",
+      "depends_on": [
+        "up-discovery"
+      ],
+      "requirement": "Find adjacent visual events while preserving the clock of the quote.",
+      "acceptance": "Verify decoded tick membership, exact and tolerant coverage on the three development sets. Separate image relevance from timing.",
+      "result": "Local3 to adaptive6 on development only. Exact 22 to 28 of 31. Reviewed relevant and exact 17 to 20 of 31 with zero earlier successes lost. 131 to 264 positions. No semantic promotion.",
+      "evidence": "docs/evaluation/product/event-scores.json, evidence/c25e045ca64344cf717f0b0e23895106fdd6f2b60b2347f843f231a7a1b904fa.txt, evidence/80b47a8dc59e4d379303115a1cd8b7bd3cc94f1011cd203e882145c0d6cfa63f.txt, evidence/1d88a2ca0e1f1789612cd524cbb5ea192fb57d59abb7bef6b5e829e24deb406b.txt"
+    },
+    {
+      "id": "up-cue-errors",
+      "status": "verified",
+      "depends_on": [
+        "up-events"
+      ],
+      "requirement": "Address qualified, ambiguous and missed operation classes.",
+      "acceptance": "Predeclare changes. No loss of earlier true positives or unsupported new claims.",
+      "result": "Combined rule matched 41/41 development mentions in 43 proposals versus 39 in 44. F1 82/84. Zero changed earlier matched clocks or exact candidate positions. Future plans and a repeated explanation remain additional pointers. No factual or model claim.",
+      "evidence": "docs/evaluation/product/operation-scores.json, evidence/cccc3db6c188037ae773edf3adfbe4f1025b7caed106c967889c1b6db6c5475f.txt, evidence/9c1b20c67dd16fb0ba0a0fc048488fedec59abad14101d54bc6537844de8ec65.txt"
+    },
+    {
+      "id": "up-coverage-map",
+      "status": "verified",
+      "depends_on": [
+        "up-audit-close"
+      ],
+      "requirement": "Map the supplied specification to measured engineering and product work.",
+      "acceptance": "Reject missing items, unbound evidence, cycles, unknown statuses and invalid paths. Leave unavailable text explicit.",
+      "result": "269 mapped rows. Missing decision and scenario text explicitly blocked. Deterministic checks for coverage, valid files, cycles and ledger receipts. A verified experiment can still have a failed feature.",
+      "evidence": "docs/requirements.jsonl, evidence/0f6b52f2f807a18a30977a7aeafee1542328816572e9ea8f9b9a19e94eea3d58.txt, evidence/49d6b854871093d27d29ab9582200004f1657b2fc87c6e88f9bf4342d292af48.txt"
+    },
+    {
+      "id": "up-sequence",
+      "status": "verified",
+      "depends_on": [
+        "up-cue-errors"
+      ],
+      "requirement": "Test six chronological views and focused speech under the existing local Strands model.",
+      "acceptance": "Freeze 43 proposals and 258 cell grades before inference. Compare both nearest policies, hidden abstentions, temporal and semantic support. No reruns after failed turns. Record rejection on prior lost cases.",
+      "result": "Trial complete. Reject both selector and captions. 15/31 joint versus 13/31, four word losses and three line losses. 13/19 supported. Wrapper 143 after all 43 turns. Offline scoring passed. Partial GPU trace only.",
+      "evidence": "docs/evaluation/product/sequence.md, docs/evaluation/product/sequence-scores.json, evidence/7805862e0482906229f2d895fbc6b6870e700d43c8f98f232b6c08f4e6df97ba.txt"
+    },
+    {
+      "id": "up-library",
+      "status": "verified",
+      "depends_on": [
+        "up-books",
+        "up-lookup"
+      ],
+      "requirement": "Offer private reusable learning, timestamped search and spoken evidence beyond the first nine cards.",
+      "acceptance": "Use authorized recording and offline evidence. Reject damaged bindings. Test source seeking, multiple recordings, quantities, qualified wording, comparison, mobile, exports and offline replay.",
+      "result": "Offline Chromium exercised 43 actions over 45 lines with 258 nearby views. Also checked the private pasta job. Phone-width and desktop checks only. No independent feedback or semantic verification.",
+      "evidence": "scripts/library-check.mjs, evidence/12085a4d67bb9b27870cd8a8b79914a292e9849e014f6da09308e858038d23ee.txt, evidence/9630f40677a2de2a00957b639b65aad3c15a3ec982ea07a005aef298e0103e3e.txt, evidence/450a9c9a5313f54c20179dbbc6df0ecf558947e966d44afa2b03707e4c3b41f4.txt"
+    },
+    {
+      "id": "up-books",
+      "status": "verified",
+      "depends_on": [
+        "up-cue-errors"
+      ],
+      "requirement": "Bind offline reader to private permits, decoded proxy clocks, original speech and navigation.",
+      "acceptance": "Validate each recording and every claim. Fail closed on changed bytes, stale anchors or unauthorized sources.",
+      "evidence": "docs/library.md, evidence/1a601837662221b75d0b08f9312ec873c244b8e4078073b9c2e86ba3d7144458.txt, evidence/9630f40677a2de2a00957b639b65aad3c15a3ec982ea07a005aef298e0103e3e.txt",
+      "result": "Bound current job, explicit collections and approved development inputs to portable playback. SHA-256 checks in authoring and reading. Malformed input and linked destination rejected."
+    },
+    {
+      "id": "up-lookup",
+      "status": "verified",
+      "depends_on": [
+        "up-cue-errors"
+      ],
+      "requirement": "Investigate cross-language speech retrieval and extractive QA.",
+      "acceptance": "Use the registered retrieval probes and answer cases. No unsupported numeric answer or invalid citation. Include every rejection and failed query.",
+      "result": "Development-only boundary ablation. 55/56 target lines vs 54 before and 26 literal. 27/28 answer probes. No lost previous target. Human evaluation required.",
+      "evidence": "docs/evaluation/product/lookup-boundary.json, evidence/d3f570cebe2e0ee1d9934071ccc0ea32011e328646c372ac9672e68c0a316334.txt, evidence/0e9febc2bbc29b5fb6b6a97aec1277eaf65d679413ec2b47b65816c849865b6d.txt"
+    },
+    {
+      "id": "up-speech-revisions",
+      "status": "verified",
+      "depends_on": [
+        "up-books"
+      ],
+      "requirement": "Add explicit private human transcripts and time correction, bound to an authorized normalized clip. Preserve the original speech.",
+      "acceptance": "Refuse changed sources, malformed clocks, stale edits and withdrawals without a prior entry. Prove append-only history, fallback on silent media and private reader attribution.",
+      "result": "Implemented owner editions, append-only history, explicit time pointers and rollback. Three isolated FFmpeg workflows passed. 41 Python, 26 reader tests and 60 prior retrieval and QA probes reran without loss. No human data claim.",
+      "evidence": "docs/editions.md, evidence/e8253394f2ed02265b69c79dab536320043b623da5ce213722707ed2e2fe5e1c.txt, evidence/0cde7b5afbfddfeed04e2b914b5ae995d13ac0f7d176367cba1bbb9e75bfd94b.txt"
+    },
+    {
+      "id": "up-languages",
+      "status": "verified",
+      "depends_on": [
+        "up-books"
+      ],
+      "requirement": "Support additional speech languages via authorized local model and separate human import. Distinguish indexing from transcription.",
+      "acceptance": "Use verified locked assets. Attribute all machine runs. Preserve failed turns. Test four languages or record coverage limits.",
+      "result": "Experimental private dictation and human overlay. One English kitchen check with 145/146 clocks. Fixed development speech across 3 languages. No native multilingual kitchen or mixed-speech performance claim.",
+      "evidence": "docs/dictation.md, evidence/a0d1e4997ad12840a29f2d3066aa573d6a11bd65ba386e58c886fbcbe30935ba.txt, evidence/9845d2f2a73f1b90fafab33c00747867127d4d76802780cf4657ee06ec871c6a.txt, evidence/8857e94b4776f9c10c20cde24a44b7107ddcdeb3f0d19c4c684b3333c4c52f9c.txt"
+    },
+    {
+      "id": "up-vault",
+      "status": "verified",
+      "depends_on": [
+        "up-library"
+      ],
+      "requirement": "Local library backup and integrity-checked restore. Scoped removal has its own acceptance gate.",
+      "acceptance": "Fail closed on stale checksum, unknown destinations or links. Never delete source or user files during development.",
+      "result": "15 contract checks. Exact restore from a 9,450,714 byte backup with a separate receipt and unchanged permissions, desktop and 360px offline replay, corrupt copy refused.",
+      "evidence": "docs/vault.md, evidence/b561971006e082cfae2574d02c3127f63861c82c62eb06bc3e71556b320b96a0.txt"
+    },
+    {
+      "id": "up-transfer",
+      "status": "verified",
+      "depends_on": [
+        "up-speech"
+      ],
+      "requirement": "Benchmark pinned English and Hindi read speech on identical words within each language.",
+      "acceptance": "No training or test partition, all 32 files per language, 5 CPU arms with word edits, runtime, RSS, interval estimates and losses. Compare archived Tamil separately.",
+      "evidence": "docs/evaluation/product/transfer.md, evidence/e98fc469bf1bf333d184a2053d0dabde6e62015456f9cf484590f2d99bdaf853.txt, evidence/17548c73e31da1050096c5cfc41e88aa974c18ffb26c0cccec58076fc23b9638.txt",
+      "result": "160 fresh turns and 160 exact replays. Hindi large-v3 gained on 32/32 but missed target. English large-v3 lost one case and consumed more CPU. Reject automatic default change."
+    },
+    {
+      "id": "up-indic",
+      "status": "verified",
+      "depends_on": [
+        "up-languages"
+      ],
+      "requirement": "Link Tamil, Hindi and romanized culinary actions and literal owner-attested measures. Keep all source clocks and uncertainty.",
+      "acceptance": "Prove exact Unicode references and whole-token matches. Evaluate development probes, protect negatives, previously retrieved quotes, previous action clocks and existing study outcomes.",
+      "result": "On the fixed synthetic contract probes, 8 to 30 of 30 action lists, 21 to 25 of 25 searches, 1 to 15 of 15 exact quantities, 23 to 25 of 25 refusals. Existing real development results retained. No natural language accuracy claim.",
+      "evidence": "docs/evaluation/product/indic.md, evidence/b51452b2174374fd629dc06aaa49de7f94bfc64ee607646bc8bd274780e9fdb2.txt, evidence/5cf993b9f5f11873dc613aca979b97800940d9195af58af13f838158243d41e2.txt"
+    },
+    {
+      "id": "up-erase",
+      "status": "verified",
+      "depends_on": [
+        "up-vault"
+      ],
+      "requirement": "Explicitly scoped removal with source-specific proof, unchanged originals and withdrawal enforcement.",
+      "acceptance": "Fail closed on changed permissions, unexpected paths or shared files. Verify absence, preserve unrelated recordings, test only in disposable sandboxes.",
+      "result": "Owner preview and digest-specific confirmation. Verified absence of 42 files in the disposable licensed job, including a synthetic journal and replay. Unrelated copies retained in tests. Reuse refused. No operator data removed.",
+      "evidence": "docs/decisions/0014-withdrawal.md, evidence/afccc3103296d56d91e4a2600c741aa657e54117e8f1803d0353aa3ea920bc20.txt"
+    },
+    {
+      "id": "up-motion",
+      "status": "verified",
+      "depends_on": [
+        "up-sequence"
+      ],
+      "requirement": "Measure shot-aware retrieval with bounded pixel change and visibility signals, then evaluate temporal evidence independently of a generated description.",
+      "acceptance": "Same 43 proposals and 31 visible references. Register rules before measuring. Retain every earlier relevant hit for promotion. Preserve failures on all policies. Development only.",
+      "result": "Activity raised provisionally relevant availability from 20/31 to 22/31 across 258 positions without losing prior successes. Reject detail and replacement replay. Original brackets reached 23/31 at 747 positions. No new inference.",
+      "evidence": "docs/evaluation/product/motion.md, evidence/663b96e1736f9a2abb1de3c78c3d70e3d2e1ae5c9b4e54beecde2e1db010fbad.txt, evidence/b63094842defd5289fbe1a3137a29c6f7f0e637b78495052949aea7c99156d1c.txt, evidence/32479e29658a1c7bf6037973457e43b510fdb161ae1d2b29aa3287a5a6580418.txt"
+    },
+    {
+      "id": "up-progressions",
+      "status": "verified",
+      "depends_on": [
+        "up-motion",
+        "up-books",
+        "up-vault",
+        "up-erase"
+      ],
+      "requirement": "Private reader step-through with measured activity and precise neighboring view inspection. Preserve prior positions, exports and playback snapshots.",
+      "acceptance": "Verify all 43 development mentions and 258 activity positions against the schedule. Exercise optional bracket navigation and outside-line labels by keyboard, conceal unverified times, check small screen and preserve binary snapshot support.",
+      "result": "All 43 desktop mentions verified at the registered 258 time and 258 activity positions. Checked 6 boundary mentions on mobile. Verified 200 keyboard seeks. Resolved two reproducible decoder and focus defects. No transition inference.",
+      "evidence": "docs/decisions/0015-temporal-views.md, evidence/96114f25abdb9f21b6a7913a9e33246c0be8deb31f3d7a4d4668c362a1073822.txt, evidence/0942c1f27ae534fe84a4c637a41f6d2ac1868d6981b8577d4a83eb9ddd7d71de.txt, evidence/6e52e6adfba93cc9402edb91ac92b0558d63d8d64783e08626b9239ba32d2033.txt"
+    },
+    {
+      "id": "up-bindings",
+      "status": "verified",
+      "depends_on": [
+        "up-progressions",
+        "up-indic",
+        "up-lookup"
+      ],
+      "requirement": "Bind measurements to specific ingredients in distinct complete clauses and preserve source wording, qualifications and reliable unknowns.",
+      "acceptance": "Predeclare development cases and ablations. Improve exact ingredient attribution with no regressions on existing tests, zero unsupported accepted measures, and check source links, role separation, replay and exports.",
+      "result": "Matched 23/23 synthetic compound prompts from 0/23 and corrected 1 conflicting prompt. 87/87 emitted references. No change to 27/28 real development replies. All 12 secondary source jumps checked on desktop and mobile.",
+      "evidence": "docs/evaluation/product/bindings.md, evidence/1c8fd9965ad2e377bc080fa6fbce1c1b92e732a818338048d88c5a342797b495.txt, evidence/5e88bfd24f9d1f4f43650a1aeac8f832937cc88d915e28d4b635d8213759c9b2.txt, evidence/400182e553564d74067f47152fe7e14a8c94fbc3ad94edc0d9e9adbffaaf57dc.txt"
+    },
+    {
+      "id": "up-mixed",
+      "status": "verified",
+      "depends_on": [
+        "up-bindings",
+        "up-vault",
+        "up-transfer",
+        "up-erase"
+      ],
+      "requirement": "Verify private collections across distinct permitted sources. Prevent ambiguous selectors or permission drift during assembly and restore.",
+      "acceptance": "Separate licensed pasta original and reviewed eggplant development derivative, one budgeted Whisper draft, replay without model calls, verified cross-recording search, exact restored HTML, refusal on duplicate selectors and changed consent.",
+      "result": "Reproduced late grant changes and blocked file creation. 2 licensed jobs with 27 lines, 26 mentions. Verified exact two-clip restore, 2 sizes and private draft refusal.",
+      "evidence": "docs/vault.md, evidence/a49deaf0ef5040db26ea8b453440e5bbccfbe2232a3f1c1bbdca0df4246a3384.txt, evidence/2ee19df98d56ae7925e038fe187e6ac30007ad06307dffa019051c9e15185a23.txt, evidence/9818b58d428b81e7a07927e949a0f21082ee9183b74679717628f26800a08df8.txt"
+    },
+    {
+      "id": "up-retrieval-study",
+      "status": "verified",
+      "depends_on": [
+        "up-motion",
+        "up-sequence",
+        "up-mixed"
+      ],
+      "requirement": "Test a separate discriminative image/text encoder against the graded six-view cases and retained nearest controls. Never replace an accepted clock or visual assertion without no-loss evidence.",
+      "acceptance": "Review provenance, model terms and safe local execution before acquisition. Freeze selection policies and all denominators. Measure all 43 cases, every per-source loss, nearest, existing picker, hidden proposals, references and cost. Reject a regression.",
+      "result": "Study complete. Reject automatic promotion. Action cosine 11/31 vs Qwen 15/31 joint. Agreement left only 3/31 useful descriptions. Replayed 326 private vectors exactly.",
+      "evidence": "docs/evaluation/product/dual.md, evidence/025eaba2bcdadc7db3f3dbb08ec74926a614b0b8b9b12aa313c16e659f48c4df.txt, evidence/e9575e01b92e7149cf55e172e682f63e6ce2ac3452c0d10eb571e4add252a1f0.txt"
+    },
+    {
+      "id": "up-grid",
+      "status": "verified",
+      "depends_on": [
+        "up-retrieval-study",
+        "up-motion"
+      ],
+      "requirement": "Separate source visibility limits from sampling misses on the entire verified development grid.",
+      "acceptance": "All 31 visible targets at 125 ms spacing. Retain all earlier grades. Report per-source limits, workload and failures with all 43 operations before proposing new selection.",
+      "result": "730/730 reference-time pairs, prior 309 preserved. 24/31 targets have a relevant image on the grid. Both existing replay modes together reach those 24, with additional inspection. All 43 proposals retained.",
+      "evidence": "docs/evaluation/product/grid.md, evidence/440058d50bd67cc43f4c99e7f33034df6120679442066a14d777327525124af2.txt, evidence/ee7ca816667704a23be359efdfacab7c46b4f7f8d6cec9a866eabc64f20acf87.txt"
+    },
+    {
+      "id": "up-interrupt",
+      "status": "verified",
+      "depends_on": [
+        "up-intake",
+        "up-mixed"
+      ],
+      "requirement": "Allow an owner to stop local processing and safely inspect or finish interrupted work without repeating inference.",
+      "acceptance": "Exercise process interruption, fresh consent checks and late finalization crashes. Refuse ambiguous attempts and changed bytes. Validate existing jobs with no new model calls.",
+      "result": "Five failing boundary cases fixed. Both CLI signals paused before inference. Both partial publication states resumed to 30/30 matching files. Uncertain in-flight work stays locked.",
+      "evidence": "evidence/a5fdac414807ccdd96b53f85f7a6d540b24b384477f92e9ee45fdd7541add699.txt, evidence/3bdc6e38c26e420991a35b776b8477e88398d54bc1593de7730bc9e88148ca71.txt, evidence/a9ad3159c474ddac0cc41a4bc3c4d727f2b84548d0a05bc7ed9f67c437ae2cda.txt"
+    },
+    {
+      "id": "up-intake-language",
+      "status": "verified",
+      "depends_on": [
+        "up-interrupt",
+        "up-mixed"
+      ],
+      "requirement": "Accept an authorized local recording, exact title and explicit language choice in one safe private workflow with a usable offline result.",
+      "acceptance": "Show a real original recording passing through intake, private transcription and learner export. Refuse mismatched input, permission, language or active workspace. Preserve verified completed jobs and avoid redundant inference.",
+      "result": "Private add-clip checks four hints, file authority and active intake before producing an offline draft. English auto and forced both located 9/10 provisional anchors with identical clocks. No default change.",
+      "evidence": "evidence/81c512c33421c7fe7284d76b8d6cf64fbc607293721e64b74c923ebbaf81871f.txt, evidence/56b01ad7109a786474858f2d521151bbcd0f3720cb23bf26aa96c05f5efae793.txt, evidence/8502eeb38989ee8e3048548ccaf21f52e7bc0dee6e111d7c86f27604deb25903.txt"
+    },
+    {
+      "id": "up-anchor-transfer",
+      "status": "verified",
+      "depends_on": [
+        "up-intake-language",
+        "up-grid"
+      ],
+      "requirement": "Test action and visual retrieval sensitivity to different ASR tokenizations on the three identical development waveforms.",
+      "acceptance": "Reuse six optional model receipts and three original ones. Freeze match and comparison rules before scoring. Include all failures, changes and timing costs. No new vision or holdout calls.",
+      "result": "Reproduced all 41 control matches. Rejected decoder switches at 40/41 and 36/41 with matched term evidence for every miss. Nine archived decodes, zero new calls.",
+      "evidence": "evidence/8de41309a4bccaefca5a254982e4a310501b6a7ad6b4bb03cb74d63f7d7ca5b5.txt, evidence/670cd422f64a006c83e068b47d3a77af3124736e9a3049822e67d83bb5eef7c8.txt, docs/evaluation/product/anchor-transfer.json"
+    },
+    {
+      "id": "up-cross-line",
+      "status": "verified",
+      "depends_on": [
+        "up-anchor-transfer"
+      ],
+      "requirement": "Recover action mentions split across sentences or adjacent timed ASR lines without converting negative or qualified mentions into commands.",
+      "acceptance": "Compare clause and adjacent-context ablations on all nine outputs. Preserve every previous reference match and time-based candidate, report any losses in activity and replay. Verify exact quote and preceding line access, injection refusals and line gaps.",
+      "result": "All nine baselines reproduced. Six recovered across correlated decodes, no lost matches or displaced candidates. Both lines replayed at two sizes. No ASR switch.",
+      "evidence": "evidence/6b2b7d9b584884bc2b7dc1ee0b753f78d3ec9b9a5062eadc482b830bdf646e7f.txt, evidence/f332f09539a6212653643d6cac9cd3741be890ddf915de7f820c1de17c6ed446.txt, evidence/b177b83f8fd1f6e7881562afb176f22c3fc162833e0c4f2c7259bdc8fac54b6d.txt, docs/evaluation/product/link-scores.json"
+    },
+    {
+      "id": "up-states",
+      "status": "verified",
+      "depends_on": [
+        "up-cross-line"
+      ],
+      "requirement": "Let an owner associate an ordered, strictly sourced visual comparison or explicit absence with a spoken line in the private archive.",
+      "acceptance": "Preserve prior edits and archive compatibility. Verify exact source, line, revision and ordered proxy times. Refuse invalid, ungrounded and stale edits. Exercise withdrawal, private browser replay, timestamps, offline use and export. Separate test edits from any real human judgements.",
+      "result": "36 Python and four frontend checks. Temporary licensed footage with test choices only. Precise playback, owner QA, print and JSON at 360/1280 px, absence and decoder failure handling, identical restored file. No model change.",
+      "evidence": "evidence/a3a1e33bbf4a33d2abdcba06e87cf239126e438ff42331f28079cabfc0ae3c43.txt, evidence/ad54747925327edbc7e3abf387723d101bed0eaf599189c3a9dcbaf7b782d305.txt, docs/decisions/0016-owner-views.md"
+    },
+    {
+      "id": "up-acoustic",
+      "status": "verified",
+      "depends_on": [
+        "up-acoustic-inputs"
+      ],
+      "requirement": "Investigate genuine local acoustic recognition with a vetted model and legitimate source labels. Distinguish sounds and spoken mentions.",
+      "acceptance": "Review model and audio provenance, lock inputs, thresholds, scoring and comparison before inference. Keep all failures and defer recognition claims without supporting evidence.",
+      "result": "CPU study and exact replay verified. All seven recognition policies rejected for automatic tags. 23/57 direct positives and 39/57 union on two published classes, six extra false positives.",
+      "evidence": "evidence/605a22b9aecfab1cdd6df2bcc380b121525930657c294e0d88c82d50f27a87c1.txt, evidence/c90d8ee50af5583b7d5257183d5eb24d999ceef1c8d88bb7105efa3de499b140.txt, docs/evaluation/product/acoustic-scores.json"
+    },
+    {
+      "id": "up-acoustic-inputs",
+      "status": "verified",
+      "depends_on": [
+        "up-states"
+      ],
+      "requirement": "Identify eligible development sounds and a verifiable zero-cost model. Freeze protocols, code and inputs before running inference.",
+      "acceptance": "Authoritative source, public registry scans and hash-locked weights. Only attributed CC0 sounds from FSD50K development. Explicit comparable policies, split controls and negative tests.",
+      "result": "156 clips from 132 providers. 10 synthetic tests. Timing and data boundary checks only. No inference or model performance claim.",
+      "evidence": "evidence/2f5a7c7a76738c376d2e2f88731d93e38f0c2c50c85069b6b1fbf3cc18b1c9d6.txt, evidence/bafd066f242f4e2cb2aa1734d1d6df988df443c34cc86232d7bb35919fe6d671.txt, evidence/1fcb3360ab5f9d8bd9223b0d41782a2ce6d41b0583263092bee0ceeddd7c2575.txt, evidence/23a495fff73a607942f993869ad83aa0c29808c684066c5e83f5c585bcbc6015.txt, evidence/01f9dc67c7547d2672bf539ddf5970810d910d8a74356ecce85a777d16e822e3.txt, docs/evaluation/product/acoustic-lock.json"
+    },
+    {
+      "id": "up-sound-linear",
+      "status": "verified",
+      "depends_on": [
+        "up-acoustic"
+      ],
+      "requirement": "Test whether recordist-balanced decision rules separate acoustic classes without new encoder calls.",
+      "acceptance": "Lock two scores, two unions and the original criteria. Omit the query provider from fitting. Preserve failures, report all 156. Stop fitting the development pool after this comparison.",
+      "result": "Four fixed ridge policies evaluated with exact control counts. All rejected. 41/57 with 11 false positives at the best F1. End adaptation on FSD development.",
+      "evidence": "evidence/bace10309dfb5a607114af4723966d5b9b076d42cc84a5eb0cc4ac6038932b24.txt, evidence/7899b004aeb458745987de72cf1ce929764c18f5bef3b2dc93344844070d391d.txt, docs/evaluation/product/sound-linear-scores.json"
+    },
+    {
+      "id": "up-listen",
+      "status": "verified",
+      "depends_on": [
+        "up-acoustic",
+        "up-sound-linear"
+      ],
+      "requirement": "Provide a separate owner listening tool for experimental acoustic retrieval and recording-bound human sound notes.",
+      "acceptance": "Prove verified PCM bounds, playback, cached reuse, role separation, refusals and withdrawal using only development footage. No automatic sound claims.",
+      "result": "Offline listening tool verified. One development call, three weak searches at a single interval. Owner notes remain private. Automatic event classification rejected.",
+      "evidence": "evidence/20e26fff7e54a899ab3a85c7da0d80b39775f29328a758c75ce6aa7262f856af.txt, evidence/ddf496b2d950cb3434a0374e5dcf6be3d71fc701134f05d6611687335e3ba51c.txt, evidence/b8f6e6176ad945febda7f7017f30b2908558c3d385c9de0a0dd2cab7488d502a.txt"
+    },
+    {
+      "id": "up-cross-inputs",
+      "status": "verified",
+      "depends_on": [
+        "up-listen"
+      ],
+      "requirement": "Measure genuine cross-language retrieval before exposing any learned matches.",
+      "acceptance": "Check model rights and provenance, available language references and separation. Freeze development populations, query and corpus policies, metrics, latency and safety boundaries before scoring.",
+      "result": "Reviewed upstream E5 float32 assets and 192 existing ASR receipts. Fixed 104 kitchen prompts and six parallel directions, 804 eligible clean pairs and 180 matched queries per decoder. Repaired and replayed the original reader import with no lost target.",
+      "evidence": "evidence/01dfbdc9909d2bef99290607cc99e0379768ba82cec5ba2357b295f3f4706553.txt, evidence/df9d21a4adac6a302d77fb5b70321cfaf08f51805f4456b2ebbc1dff3382e1dc.txt, evidence/adcd6dddf87a375f3047aaf283d9a660867e4cf01e22b4e25f3bb82684a0441b.txt, evidence/3c61386c902a5792e377d2682ec635c35d4bc1dc6e7df0dc87601f5e31788a86.txt"
+    },
+    {
+      "id": "up-cross-score",
+      "status": "verified",
+      "depends_on": [
+        "up-cross-inputs"
+      ],
+      "requirement": "Compare optional local semantic retrieval with reference and recognized prompts, keeping recipe answers separate.",
+      "acceptance": "Score six directions, all 104 queries, and all absent returns. Reproduce the frozen rankings without loading model weights. Report gains, losses, thresholds and full target distances.",
+      "result": "Ordered fill gained 46/60 and 28/60 single and archive paraphrase targets. No lost prior positives. 12/12 absent false returns. Explicit exploration only. Replay exact.",
+      "evidence": "evidence/3f9d61a258dac4105a4280273506c663acdd34fc937a03b4d7bb5445adc8d53c.txt, evidence/871fbe8520c8d53d7011e619b492c35017c3eab7286da137aa1517f73331a26a.txt, evidence/69072daa3766348df7c3e84ec155658757a8fb216abd0afb434b0b9c09a38467.txt"
+    },
+    {
+      "id": "up-related-reader",
+      "status": "verified",
+      "depends_on": [
+        "up-cross-score"
+      ],
+      "requirement": "Allow opt-in cross-language navigation on source-bound private books without promoting search results to answers.",
+      "acceptance": "Real language queries, private input and in-memory ranking with checked source lines. Reject stale or corrupt links. Mobile and desktop keyboard jumps, permission and absent controls.",
+      "evidence": "evidence/a1b16d065f14ab518410c0a50aef3906fd3a509e911512a862601da706c94ab5.txt, evidence/356d935c035fad628d95636c803cff736107214ccf2efcbeb460105ad401dc69.txt, evidence/92e3be80a2bd4974ec625a9cb67210519e078b4ecb674fc2cceff0975f40069e.txt",
+      "result": "Five real owner-command queries matched 5/5 registered lists. Each width replayed 5/5 first positions and 25/25 cited rows, rejected damaged code, kept queries private. Exploratory only."
+    },
+    {
+      "id": "up-knowledge",
+      "status": "verified",
+      "depends_on": [
+        "up-related-reader"
+      ],
+      "requirement": "Make culinary relationships directly navigable across recordings and their source spans.",
+      "acceptance": "Retain every indexed occurrence, roles, qualifiers and source clocks. Distinguish ingredients, techniques and sensory references. Avoid cross-clause claims, preserve unknowns, verify portable export and browser return paths.",
+      "result": "45/45 lines, 100/100 spans, 52/52 terms on both widths. 23 narrower pairings, 68 broad. Co-mention only.",
+      "evidence": "docs/decisions/0019-culinary-connections.md, evidence/a2977f74758d16bbd86700c198c458a88b42128238e0fd28620508b44ecdf03b.txt, evidence/00104247e8a1df4b3afc9b65dcb005d39652e5a69d56af6456ed5da8764c6463.txt"
+    },
+    {
+      "id": "up-assembly",
+      "status": "verified",
+      "depends_on": [
+        "up-knowledge"
+      ],
+      "requirement": "Assemble a complete, printable, recording-scoped guide from every indexed source line and ingredient, with exact replay.",
+      "acceptance": "Retain 45 lines, 43 actions and all ingredient occurrences across three development excerpts. Preserve qualifiers, owner and unknown provenance. Reject unbound evidence. Verify JSON, print, keyboard and offline replay.",
+      "evidence": "docs/decisions/0020-recording-guide.md, evidence/747c25e5fbedae2a99e6912fd644914de9a803c253a6254b4b9a8323dc85dd14.txt, evidence/5b1073a1b0232c3bb537385a3a1dde77b2608f80cf4b503161bac55a61ae74e2.txt, evidence/f91f40b3075fe95b8988b15980526cac57d3d426f9671e1fdb4b5b0fd9cdaada.txt",
+      "result": "Full private guides for 3 sources. 45/45 lines, 43/43 action words, 46/46 indexed ingredient mentions retained. 1 unambiguous amount and 33 unresolved terms across sources. No model calls."
+    },
+    {
+      "id": "up-advanced-qa",
+      "status": "verified",
+      "depends_on": [
+        "up-assembly"
+      ],
+      "requirement": "Expand grounded local questions to ordered, qualified, sensory and relational references with exact source context.",
+      "acceptance": "Register supported and refusal probes before implementation. Preserve every prior correct response and refusal on the original 28. Reject automatic amounts from conditional or customary usage. Verify every new citation, cross-language controls and desktop/mobile jumps.",
+      "protocol": "docs/evaluation/product/questions-protocol.md",
+      "inputs": "docs/evaluation/product/questions.json",
+      "result": "27/28 retained. 26 to 58 of 60 additional, all 26 refusals. 120/120 primary references bound. Replayed 88 answers with 83 source jumps on each layout. Three misses kept.",
+      "evidence": "docs/evaluation/product/questions.md, evidence/19b117be0c0a6f352f1c87e563965478556d33d67bf778c260244827c08b8910.txt, evidence/f2a59f0c33f66969283e5c9394117f8728eabda48fe8078d64d02c38c768c3b6.txt, evidence/09eb85cdeb55cb2a325129d6a090f5ec7888d08c8a545b1c623f20690c001024.txt, evidence/513e7b414a27fe70fd37053cca521c133494e980e2b32903a1a90cf4282cb34b.txt"
+    },
+    {
+      "id": "up-recovered",
+      "status": "verified",
+      "depends_on": [
+        "up-coverage-map"
+      ],
+      "requirement": "Restore missing D26–D39 and matrix definitions from the original 51-file specification within the existing 269 entries. Preserve later decisions.",
+      "acceptance": "All 40 missing definitions and six indirect summaries reconciled to wording, acceptance, historical dependencies and current evidence. Guard source drift and the distinction between verification and recovery. Report all 35 distances.",
+      "result": "Recovered D26–39 and TM01–32, including 40 absent definitions and 6 indirect summaries. Initial review of the 40 found 7 scoped passes, 29 partial, 1 historical failure and 3 HTTP-specific exclusions. No holdout access or publication. TM16 now checks remaining and unchecked local targets separately.",
+      "evidence": "docs/criteria.json, docs/evaluation/product/recovery.md, evidence/70cd71e9ec2ccb5517a84a356f40b029898181e6dfbfcd7db1be362a55b5b0ca.txt, evidence/db33bf4da5a91a9675b060af164d7c0edb54f3641f81f3ab52553cc48e75e4fd.txt, evidence/a3aee3e31f87290bb2177f62c552a77d549893808bea0735fc2dc66c09da2633.txt, evidence/2822899acee15ebc4075fabbce80f2b077777530aa80e6ddf9578c18272d2f85.txt"
+    },
+    {
+      "id": "up-contracts",
+      "depends_on": [
+        "up-recovered"
+      ],
+      "status": "verified",
+      "requirement": "Validate supplied legacy label and translation formats without editing frozen schema exports or using private labels.",
+      "acceptance": "Strict offline shape and reference checks with synthetic controls. No inference, no translator or independent evidence claim. Retain current runtime contracts.",
+      "evidence": "docs/evaluation/product/interchange.md, evidence/9938270ddfd858dad694348bf96f52fd412834efbfc2a34dbe90b489d50b3f42.txt",
+      "result": "30 synthetic tests. Strict labels and machine translation, private error output, source binding. No sealed or live records."
+    },
+    {
+      "id": "up-passages",
+      "status": "verified",
+      "depends_on": [
+        "up-cross-score",
+        "up-related-reader"
+      ],
+      "requirement": "Improve multilingual retrieval of short actions within long transcript lines without adding any unsupported answers.",
+      "acceptance": "All recorded lists reproduced, all subsequent policies and failures recorded, at least four additional archive hits without aggregate local or legacy losses before considering integration. Retain lexical jumps.",
+      "protocol": "docs/evaluation/product/passages-protocol.md",
+      "result": "Measured 45/60 vs 28/60 archive, 53/60 vs 46/60 single. All legacy concept prefixes retained. 12/12 absent controls returned neighbors, explicit exploration only.",
+      "evidence": "docs/evaluation/product/passages.md, evidence/d20d9b160423e40257f7e03f963364bc17b6455fb63d7a0657670cb832226dcb.txt, evidence/980d8ae53c6240195d4e32c7a143777df13a43accd4e30bf718b8753211a0bf2.txt, evidence/7aa582ab08821755d6a00316bd951e0c60deae9ea983581cac468b64c683a333.txt"
+    },
+    {
+      "id": "up-amount-evidence",
+      "status": "verified",
+      "depends_on": [
+        "up-passages"
+      ],
+      "requirement": "Accept only source-bound measurements from explicit speech with reliable attribution and known unit, value and ingredient.",
+      "acceptance": "Preserve current guide and private receipts. Positive multilingual examples and exact offsets, no unsupported claims from range, ambiguity, missing fields or weak ASR. Prove expected refusals with real processing commands and synthetic substitutions.",
+      "result": "v1 statement and transcript receipts plus source-linked private guide and excerpt amounts. 174 Python and 7 reader checks passed. Cached pasta reproduced all 145 word anchors and no structured draft amounts. Both widths passed. No new model calls.",
+      "evidence": "docs/evaluation/product/statements.md, evidence/69d893a90a2b07afac552b2c8ecb75be10bdc7dbc2c4e6be37210e2f6153bf16.txt, evidence/c1997ed851c8354473c21c4e8ba4aac76583a6c89b5099adc7a6802e2aba47b7.txt, evidence/747c25e5fbedae2a99e6912fd644914de9a803c253a6254b4b9a8323dc85dd14.txt"
+    },
+    {
+      "id": "up-frame-binding",
+      "status": "verified",
+      "depends_on": [
+        "up-amount-evidence"
+      ],
+      "requirement": "Attach timestamped display and model JPEGs to private speech candidates and preserve uncertainty.",
+      "acceptance": "Recompute candidate times and hashes from the proxy. Cap six, abstain on poor or ambiguous input, reject changed assets and verify replay on authorized development evidence without holdouts.",
+      "result": "163 targeted tests. Thirty display/model pairs on five licensed draft cues reproduced byte-identically. Dark fixture correctly ineligible. Managed withdrawal verified. No model calls or new accuracy claim.",
+      "evidence": "docs/evaluation/product/frames.md, evidence/3435a12dea02698f798ed903fcaad20336d19e5807282ed4124e114b746d8a1a.txt, evidence/9ec0931141220e5526c9bbc205d493280ead9ef4244d4602615ef13a51c6d6f7.txt"
+    },
+    {
+      "id": "up-claim-validation",
+      "status": "verified",
+      "depends_on": [
+        "up-frame-binding"
+      ],
+      "requirement": "Validate each private claim against independently regenerated speech, frame, time and amount references. Quarantine bad spans individually.",
+      "acceptance": "Exercise all deterministic checks including false measurements, unsafe provider text, duplicate outputs and unsupported frames. Never issue cards after a source digest failure.",
+      "result": "Offline card validation covered V01–V15. 237 targeted and 111 focused tests overlap. Five draft cards reproduced. Invalid quote withheld with the other measurement preserved. No provider invocation.",
+      "evidence": "docs/evaluation/product/cards.md, evidence/5a0957eb7fa6a839469da2dbda00e948a1a35f9837d2b33605c16737ee361f1b.txt, evidence/ef17c41c18b4a51b3ec132e772edcc323b60df9a47a7c92e24ea61def26ffa2d.txt, evidence/48b485cf2adea7428eb5364cf684603974cd3d939999837928e04f02ba7e9b76.txt, evidence/37655a4b9cd5ccd082fc06f42d228b0b7f70fc2b20dff64c84a81fc098addc88.txt"
+    },
+    {
+      "id": "up-temporal-study",
+      "status": "verified",
+      "depends_on": [
+        "up-claim-validation"
+      ],
+      "requirement": "Test a materially different way to locate visible actions and withhold unsupported selections using only the authorized development data.",
+      "acceptance": "Register a protocol before scoring. Compare every result and abstention against unchanged controls with stable evidence and no hidden-case access.",
+      "result": "43 local turns and 258 per-view ratings. Reranking gained one joint hit and five hidden abstentions. All four variants failed the registered promotion rule. No automatic labeling.",
+      "evidence": "docs/evaluation/product/visibility.md, evidence/8f77177fa6f1d5c25663a33047819eb08c712829ea20ed7039726a6c05abf4ec.txt, evidence/99de730a4fd15e8447cdc39ab1da4542ffe8ec7be9e5f6129f52e38cd4e98cbd.txt, evidence/110d82d5dd3c395c219de246393acce15a08ff8ce98617870f01d6aa150dfcb9.txt"
+    },
+    {
+      "id": "up-portable-reader",
+      "status": "verified",
+      "depends_on": [
+        "up-temporal-study"
+      ],
+      "requirement": "Verify the reader under a static subpath and delayed or empty inputs at phone width.",
+      "acceptance": "TM17 and TM30. Signed-out reload and byte ranges with development material only, no excluded routes or maps. Synthetic empty-cue and slow responses at 360 px.",
+      "result": "TM17 and TM30 both passed. Fixed site-root requests on nested deployments. Retained signed archive validation. Zero-cue synthetic viewer still plays transcript lines.",
+      "evidence": "docs/evaluation/product/mounted.md, evidence/bc63327213c2417a2fceeade952cbc4e898a6f9c165b9e2a3a4109fdc7ded7e5.txt, evidence/cb489c15d60c47cef73a57292144aeb23b1c5e6085aa1dd1dd361faf90aaa29c.txt"
+    },
+    {
+      "id": "up-query-evidence",
+      "status": "verified",
+      "depends_on": [
+        "up-portable-reader",
+        "up-passages"
+      ],
+      "requirement": "Compare materially different support and multilingual ranking methods without altering the approved archive or answer path.",
+      "acceptance": "Use the 196 retained controls. Register before scoring. Count lost locations and unsupported suggestions. Preserve grounded QA and require source replay before product changes.",
+      "result": "Reproduced all 196 current rankings. 129 local responses. Primary first hits 36/60 but top five 42/60 and p95 749 ms. All policies rejected under the preregistered gate.",
+      "evidence": "docs/evaluation/product/pointers.md, evidence/bc97178b4ced752e494dcd0f8419ba49320e01f6ebb4de5c4d3001f8a6fc2613.txt, evidence/6d3e4424e19be5f9a434b464dd88700ae20f6a60b64d4136d898afa1e062229d.txt, evidence/410b0888c7dcc6726da42fabb640d241b516189bb15b18c805de500d40c50984.txt"
+    },
+    {
+      "id": "up-indic-ctc",
+      "status": "verified",
+      "depends_on": [
+        "up-query-evidence"
+      ],
+      "requirement": "Assess a language-specific speech path on the licensed Tamil and Hindi read-speech development partitions.",
+      "acceptance": "Review licenses, model and runtime handling before use. Lock all 64 paired examples and controls, report all error counts and misses, replay from cache. No model switch on read-speech evidence.",
+      "result": "64 paired read-speech cases. Greedy Tamil 149/489, Hindi 88/746 word edits. Both targets remain missed. Cache replay matches. No default change.",
+      "evidence": "docs/evaluation/product/ctc.md, evidence/163c23e03e00fe81d1bf0518765def21a1f0985f4d54b55e2241d10bcb78aec6.txt, evidence/1df3ff75ed75ca6399f13352435bb3244c6697aa6f2d44f1291b92b4dfa70eb2.txt, evidence/1531736bd22abd4c74ae18d72359ee0c106361e9a26d841b6200ddcb1ab11428.txt, evidence/620add01353470fc17b34e3f94d2b8b33c1a9e70271107437b26c99fb6899602.txt"
+    },
+    {
+      "id": "up-indic-draft",
+      "status": "verified",
+      "depends_on": [
+        "up-indic-ctc"
+      ],
+      "requirement": "Offer a local review-only way to inspect language-specific speech alternatives with source timing.",
+      "acceptance": "Verify explicit language and model, owner permission and source identity, isolation, silent spans, immutable replay and withdrawal. Keep draft measurements blocked and default speech unchanged.",
+      "result": "161 targeted tests and previous Whisper draft replay. Six speech regions and twelve line seeks across two widths. Draft amounts refused. Two distinct CPU recognizers on explicit opt-in.",
+      "evidence": "docs/evaluation/product/indic-draft.md, evidence/cd139f872f1c53a2ac002e2e2574a74df10fff57ee8420d1cbcdb207ce35aed4.txt, evidence/69d47902897afd4aa4e6b2c4ee84b06ebf1c883afb91555043ff111947f646f1.txt, evidence/ae782865ecf433c529afdeb1a91d226fc0b84c1a6db303aad13ef653b43e3d6f.txt"
+    },
+    {
+      "id": "up-interval-speech",
+      "status": "verified",
+      "depends_on": [
+        "up-indic-draft"
+      ],
+      "requirement": "Bind per-interval silence and speech rejection evidence to normalized audio and transcript identity.",
+      "acceptance": "Preserve the original. Keep quiet or ambiguous words for review, prevent ungrounded deletion, test silent clips, inserted gaps and exact source links, replay and retire disposable copies.",
+      "result": "119 tests, four stop and retirement paths, unchanged 45 English segments, no new volume exclusions on 64 read sentences. Both older line draft readers replayed.",
+      "evidence": "docs/evaluation/product/audibility.md, evidence/cb98c01da8a9fc8a5af2020970f1c5104e20240d319287ed4af3f7cd03223c18.txt, evidence/f76679819c8846b5ad24ae88817a8bc815b96a84ffaf5dd532d059bdbccac1e5.txt, evidence/69d47902897afd4aa4e6b2c4ee84b06ebf1c883afb91555043ff111947f646f1.txt"
+    },
+    {
+      "id": "up-acoustic-time",
+      "status": "verified",
+      "depends_on": [
+        "up-interval-speech"
+      ],
+      "requirement": "Find a materially different test of kitchen sound timing with usable development rights and explicit time evidence.",
+      "acceptance": "No fitting on the earlier 156 recordings. Record rights and label limits before scoring. Compare matched events and false alarms, retain all outcomes. No new public or automatic audio claims.",
+      "result": "All 92 cached calls reproduced. Event F1 direct 16/199, learned 24/419 and union 28/446. Reject promotion. Earlier whole-clip study preserved.",
+      "evidence": "docs/evaluation/product/kitchen.md, evidence/3ac643e058f9891baa4696bfa7506b76d6429b3021c5cb882b0cd0e2080d1639.txt, evidence/cec074d848e077b6f1e62ba6af93f282eec16efe62a3e6c44c60a9d5e83f9c82.txt, evidence/9cee5c79f686543f0d810b6e54f7fba88f59eb95816f31d4a9ca6a7932a9b1af.txt"
+    },
+    {
+      "id": "up-temporal-context",
+      "status": "verified",
+      "depends_on": [
+        "up-acoustic-time",
+        "up-states"
+      ],
+      "requirement": "Test a separate source of temporal evidence on the original development actions.",
+      "acceptance": "Preregister before scoring. Preserve all original grade and time references. Compare joint precision, recall, missed controls and hidden refusals. No automatic label without passing gates.",
+      "result": "43 responses reproduced with zero new calls. Primary 13/31 and context 15/31 below 16/31 joint. No promotion. Original process log incomplete, durable turns checked.",
+      "evidence": "docs/evaluation/product/brackets.md, evidence/d8a87d320d9d14e040601c679028679ba5413d79a1e044467bf3b3f18436d370.txt, evidence/8e6b1d509f493a967db78652421222b06e9c89620a7f67b367dc20d58baeddd1.txt"
+    },
+    {
+      "id": "up-card-reader",
+      "status": "verified",
+      "depends_on": [
+        "up-claim-validation"
+      ],
+      "requirement": "Show validated claims independently in a private offline reader. Retain authorization and withdrawal boundaries.",
+      "acceptance": "Keyboard, word and frame positions, mixed script, document corruption versus row failure, cold replay and removal on disposable files.",
+      "result": "Checked 24 displayed cue positions across two widths, 36 candidate seeks, 120 Python and 39 frontend tests. Withdrew the controlled copies and preserved the original.",
+      "evidence": "docs/evaluation/product/card-reader.md, evidence/8e6b1d509f493a967db78652421222b06e9c89620a7f67b367dc20d58baeddd1.txt, evidence/90c5b05f4c968345fa780bf76e5bdd3fad271d923e11d60d3ed7cc709159c72d.txt, evidence/4c749cdd7d37020ac63a539b27289afc625cd429b4ac2fa022d6456b2a91709d.txt"
+    },
+    {
+      "id": "up-event-decoding",
+      "status": "verified",
+      "depends_on": [
+        "up-acoustic-time"
+      ],
+      "requirement": "Investigate new temporal evidence from fragmentation in 92 synthetic mixtures without more inference.",
+      "acceptance": "Predeclare sequence decoding, group separation and baselines. Retain all 144 events, including misses, all false alarms and prior failure decisions.",
+      "result": "Registered at 8c924b9. 42/144 timed matches and 157 false predictions. F1 24.49%, 75/258 absent alarms. Both offline runs reproduced all controls and the same score digest. Reject all new policies.",
+      "evidence": "docs/evaluation/product/continuity.md, evidence/8bcf3bd64bddcb095c787bba75ee65474b7ec5a99f052b23e8dea2efa6373811.txt, evidence/363a37d8267ecfd9f450e1ffbdf5fa26f14d0ac8bc958879a2d346386d360204.txt, evidence/5fa8ce5b8fecb18495ace0e86fd0899e5be780b4fc0bb0ee73216ac87f4f88fd.txt"
+    },
+    {
+      "id": "up-search-expansion",
+      "status": "verified",
+      "depends_on": [
+        "up-event-decoding"
+      ],
+      "requirement": "Test multilingual indexing of source actions to improve search without a model turn for each lookup.",
+      "acceptance": "Predeclare and replay the 196 controls. Preserve concept matches, clicks and the earlier QA boundary. Report all displacements, absent suggestions, latency and exclusions.",
+      "result": "91 bounded source-only turns including one failure. Archive blend 42/60, protected 45/60 with two displacements. Selective suppressed 55 supported queries. No promotion. Replayed without calls.",
+      "evidence": "docs/evaluation/product/expansion.md, evidence/323721eaace86d1736b607021d2afba2c527f4e6205d4279c76aa2ebd3a55908.txt, evidence/3b38b74760da82cee409c0d3cefca7cdedd12de10a3c585724391a9c561e4e1d.txt, evidence/fc26a09b6c37f50ba6699dac0389f60106f27d5795830a45ecf94e52e8c8ef72.txt"
+    },
+    {
+      "id": "up-local-runs",
+      "status": "verified",
+      "depends_on": [
+        "up-claim-validation"
+      ],
+      "requirement": "Reserve local processing runs and each individual visual call durably. Reject stale writers and count interrupted or failed slots.",
+      "acceptance": "Verify duplicate starts, new run identity, India-time 5/day and 25 total, interruption, timeout and stale completion on disposable owner directories. No cloud or charged operation.",
+      "result": "98 local checks. Slot reservations precede dispatch, timeout counts, one of six starters and one of six competing slot writers admitted. Both over-limit owner paths stopped before inference.",
+      "evidence": "docs/evaluation/product/allowance.md, evidence/4ddb21da8830ec2d7e48d273f2513bd8068d4ab8cf3be2a2218c63d3077535da.txt"
+    },
+    {
+      "id": "up-private-selection",
+      "status": "verified",
+      "depends_on": [
+        "up-local-runs",
+        "up-claim-validation",
+        "up-run-documents"
+      ],
+      "requirement": "Bind the private six-frame selection path to explicit scope, local attempts, validation and run-specific outputs.",
+      "acceptance": "Exercise one repair or transient retry, terminal unknowns, late writes, isolation, changed source, consent and offline replay. Do not promote a failed selector.",
+      "result": "215 offline checks and one disposable owner command test. Two runs with three simulated turns. Replay, interruption, stale completion, denial, source changes and withdrawal verified.",
+      "evidence": "docs/evaluation/product/selection.md, evidence/93d73525041006796ff52001547fdb8de2861ec0c123e6c0f877e6dc31ba4a73.txt, evidence/5dbd94833b373a767206789739608921f88ac68f8a965cdeb6c3719108c34a11.txt"
+    },
+    {
+      "id": "up-run-documents",
+      "status": "verified",
+      "depends_on": [
+        "up-local-runs"
+      ],
+      "requirement": "Validate v1 consent, job, manifest, trace and result envelopes and asset joins offline.",
+      "acceptance": "Exercise closed fields, scope, stale runs, header and tally changes, denial, timeout, attempt order and actual bytes.",
+      "result": "93 tests across the run document and existing interchange suites. No private or cloud input.",
+      "evidence": "docs/evaluation/product/run-documents.md, evidence/c023465f715517884cd2f2146c9aa7cd654aa96343ed03215d2797dbcc3e5cd0.txt"
+    },
+    {
+      "id": "up-activity-selection",
+      "status": "verified",
+      "depends_on": [
+        "up-private-selection"
+      ],
+      "requirement": "Test individual labeled activity images on the fixed development action set using the new local transport.",
+      "acceptance": "Register before inference. Retain hidden and unmatched controls, paired losses and the prior visual baseline. Never promote on coverage alone.",
+      "evidence": "docs/evaluation/product/activity.md, evidence/7114fa5c5af8529a8eba585e3f7eea9692a47e69bf90cf84919c1a874cd51f3f.txt, evidence/4fc89be09ab1a313c6c2db62363723825aa75bad98744a9e65389eb95371f754.txt",
+      "result": "43 valid local turns reproduced offline. All three strategies failed promotion. Direct refused 10/10 hidden and selected two unmatched proposals, with 12/31 joint hits."
+    },
+    {
+      "id": "up-exchange",
+      "status": "verified",
+      "depends_on": [
+        "up-run-documents"
+      ],
+      "requirement": "Validate the remaining v1 public, baseline, evaluation, review and proposal files locally.",
+      "acceptance": "Reject private keys, unsafe paths, changed source associations, invalid references, counts and review bodies. Prove with synthetic examples only.",
+      "result": "210 offline cases passed for labels, run records, private review, proposals, text baseline, metrics and public files. No records published.",
+      "evidence": "docs/evaluation/product/interchange.md, evidence/ef6ba96d0ecaf876609187fcd0618dc3b975aac035a8bfc9d38e5131b95d4b72.txt"
+    },
+    {
+      "id": "up-proxy-clock",
+      "status": "verified",
+      "depends_on": [
+        "up-run-documents"
+      ],
+      "requirement": "Verify a 30 fps H.264 and AAC proxy path with a common media clock for rotated VFR footage.",
+      "acceptance": "Use only generated media. Check actual decoded presentation times, orientation, nonzero audio start and drift. Verify selected and speech fallback seeks in a browser. Preserve existing evidence and playback.",
+      "result": "Two rotated VFR inputs, both offset signs. Maximum canonical error 17 ms and eight on-target browser seeks. Fixed the print regression. 57 combined passing checks.",
+      "evidence": "docs/evaluation/product/proxy-clock.md, evidence/07320d147faaae49bd6d80532f467b9d0b8c26b789a10ccdd504bbb8da014897.txt, evidence/2a544425952deaca5725e8830d94d58cea1dc3714ddbb209d076c42cf36b0343.txt"
+    },
+    {
+      "id": "up-eval-detail",
+      "status": "verified",
+      "depends_on": [
+        "up-exchange"
+      ],
+      "requirement": "Add a repeatable offline v1 comparison with counts, paired controls, misses and separate ungroundable abstentions.",
+      "acceptance": "Test deterministic results, failed arms, tie cases and digest or scope refusals. Do not open sealed sets.",
+      "result": "66 offline cases. Counts, no-data handling, missing and extra rows, text and nearest controls and exact serialized replay passed on generated inputs.",
+      "evidence": "docs/evaluation/product/comparison.md, evidence/aff0b5f1d006f5281dcc19e670123262541a95896f43e144fc65d406ed45693d.txt"
+    },
+    {
+      "id": "up-speech-agreement",
+      "status": "verified",
+      "depends_on": [
+        "up-eval-detail"
+      ],
+      "requirement": "Test whether independent recognizer hypotheses can resolve uncertainty in cached Tamil and Hindi CTC paths.",
+      "acceptance": "Lock a distinct decoding method before scoring. Reproduce prior baselines and all 64 development cases, include paired failures, no human reference in decoding.",
+      "result": "Reproduced 3 controls across all 64 samples. Agreement increased word edits against an equal-width control by four in Tamil and one in Hindi. Rejected. Exact replay without new model calls.",
+      "evidence": "docs/evaluation/product/agreement.md, evidence/531b9cfe722a16acbf43a6635c185640d480f3160306bc4f8929526e3f792c8e.txt, evidence/840ebcc380a7b32b7d04fe4cfae70fea1c912369e58ebb027d2e6dc196da1af9.txt"
+    },
+    {
+      "id": "up-acoustic-presence",
+      "status": "verified",
+      "depends_on": [
+        "up-event-decoding"
+      ],
+      "requirement": "Test clip-level sound presence independently from the timing of acoustic events.",
+      "acceptance": "Lock a separate classifier with source exclusions. Score every cached training mixture, including 258 absent recording-class pairs. Measure gated intervals, gains and losses with exact replay.",
+      "result": "All 92 inputs and 258 absent controls replayed. Both gates rejected. Primary removed 30 absent alarms and lost 5 hits. Fixed removed 50 and lost 9.",
+      "evidence": "docs/evaluation/product/presence.md, evidence/ee9b0c3556a7ad6d596221fc9ab64378618d2d94f955497ea6c09b4a8477a13a.txt, evidence/fb4027c0d8c55e469cd98022165537f55ee5ec9ac0abae6300b9731d77c6fc9e.txt"
+    },
+    {
+      "id": "up-reader-navigation",
+      "status": "verified",
+      "depends_on": [
+        "up-eval-detail"
+      ],
+      "requirement": "Verify keyboard access to every accepted word time and every action and transcript page on the offline development shelf.",
+      "acceptance": "Verify exact source text, player clock, no autoplay or network and page focus at phone and desktop widths. Preserve missing-clock fallback.",
+      "result": "Fixed page focus and added word timestamps to accessible names. 642/642 timed words, 45/45 lines and 43/43 actions at each of 360 and 1280 px. Additional reader regression passed.",
+      "evidence": "docs/evaluation/product/word-links.md, evidence/4349694ad6111ba3117cd14751dbc6bfddbe63dca4b3d2b5b4b47a6ede897620.txt, evidence/9ff54ba17932506ca0ac8a9d9d9590d9d7e4a42ba4008842a17259983479807e.txt"
+    },
+    {
+      "id": "up-guards",
+      "status": "verified",
+      "depends_on": [
+        "up-reader-navigation"
+      ],
+      "requirement": "Exercise untested fail-closed paths in private operations, file handling, allowances, reports and media preparation. Fix any defects discovered.",
+      "acceptance": "Use generated inputs only and focused regression tests. Measure actual Python package branch coverage and preserve release, study and sealed-data boundaries.",
+      "result": "Fixed acceptance of repeated slot two and unbound embedded movie bytes. 135 targeted plus 60 intake and review tests. Branch coverage 1847/1986 with no new exclusions.",
+      "evidence": "docs/evaluation/product/guards.md, evidence/bd54d9b7d87bf796bd441c8680b7e5d61d4ba0f871a44a2eb5be53a177487d6c.txt, evidence/85bde654a15edb127ce21e810997b6c3a48b29b6e507ca0a6289f9f13bfe7d4e.txt, evidence/c64dd23fe39d5d39ff5e2c1c5615c1456918bc719e603e90a90fd6ad09b45545.txt"
+    },
+    {
+      "id": "up-trace-guards",
+      "status": "verified",
+      "depends_on": [
+        "up-guards"
+      ],
+      "requirement": "Bind stage timings to the private selection and preserve prior sealed reports. Test corrupt history, provider startup and revision failures.",
+      "acceptance": "Reopen must verify the same stages and counts without inference. Exercise failed and withdrawn runs on disposable data. Continue targeting 95% branch coverage.",
+      "result": "Bound up to five intervals, token availability and original latency on reopen. Older selection-only reports still validate. Closed five conflicting chapter edit cases. 144 Python, 6 reader and 272 selection checks, a disposable selector and both private readers passed. Coverage 1915/1996 Python package branches.",
+      "evidence": "docs/evaluation/product/trace-guards.md, evidence/b90d1bfbf57bd55851b99e2d1930bcca09067dc7bb85af5a786e2729f7887f44.txt, evidence/05c3574c022d8eb132d485ef232c411bd07e1f38cbb0b0ae0dc99d0c4e17240e.txt, evidence/07b9c074621f9eb6c7a225fa1b8508102781c6acef8d4d2a23289bedceb90b6c.txt, evidence/1dfdf729d045128db341a2ef886364eb5f8a4b3756fe60bcf842c930a196bf74.txt, evidence/aae31d6d84f860035c5350075d72822d5977134f2b61da9f94375a1ecae7932b.txt"
+    },
+    {
+      "id": "up-clean-product",
+      "status": "verified",
+      "depends_on": [
+        "up-trace-guards"
+      ],
+      "requirement": "Rebuild the local product in a fresh clone using offline dependency caches and generated media only. Keep the submission build separate.",
+      "acceptance": "Verify the exact revision and clean status, run offline gates and a synthetic owner workflow, compare repeatable artifacts by hash and check the 95% package branch threshold.",
+      "result": "Two independent offline clones at 801bbf7. Nine product outputs and one uv metadata file matched by hash. 1388 Python and 94 frontend tests, four disposable workflow checks and 1915/1996 Python package branches. Both clone statuses clean.",
+      "evidence": "docs/evaluation/product/rebuild.md, evidence/c2276cb10294ffac867e03939b06bf79874f098a81f3a14ff2ea5bf3d1950172.txt"
+    },
+    {
+      "id": "up-background",
+      "status": "verified",
+      "depends_on": [
+        "up-trace-guards"
+      ],
+      "requirement": "Evaluate a language-specific reference background for passage retrieval without fitting to the kitchen queries.",
+      "acceptance": "Freeze policy and inputs, compare all 196 prior lists and retain all absences and displacements. No new inference.",
+      "result": "All 196 previous lists matched. Cached reference centering, standardization and gating reached 41, 40 and 35 of 60 archive top-five targets against 45. Eight of twelve unsupported requests declined but thirteen real questions lost every suggestion. No promotion.",
+      "evidence": "docs/evaluation/product/background.md, evidence/c0750b4d6ffe800a7b81d0f30285cd6949ec5d7539fbf536ab145e6abeb4d153.txt, evidence/f8b88bcaa2768815806a35deb3842516a9c41edd3ecb1fc0457d19cbabd56c23.txt"
+    },
+    {
+      "id": "up-fusion",
+      "status": "verified",
+      "depends_on": [
+        "up-background",
+        "up-clean-product"
+      ],
+      "requirement": "Test whether sound and timing improve visual ranking using only the other two development recordings for fitting.",
+      "acceptance": "Enroll the model signals, recompute the previous 43 choices, then score all three omitted-recording folds against the same time and relevance grades. Preserve every failure and abstention.",
+      "result": "53 focused tests. 43 prior choices and all three omitted-recording folds reproduced. Fusion improved timing from 25 to 27 of 31, lost three joint hits and gained two, selected both extras and declined five of ten hidden. Rejected.",
+      "evidence": "docs/evaluation/product/fusion.md, evidence/0b120ca30d9d78e15044d8ebcd43c9072c5c7622079550c1f32981c04c11901c.txt, evidence/8ef63dd75a3e9c269619082585ff40eeaad2e468ac4a8c2107e9c17fab0357cd.txt"
+    },
+    {
+      "id": "up-receipt-scope",
+      "status": "verified",
+      "depends_on": [
+        "up-receipts"
+      ],
+      "requirement": "Prevent private owner details from entering shareable command records.",
+      "acceptance": "Test account identifiers, speech and signed URLs in commands and output. Check the unchanged historical ledger using counts only. Retain known limitations.",
+      "result": "66 focused tests. Complete scan of 516 linked entries, 493 distinct outputs. No markers in entries 166–516. Owner entry points refused before capture. 17 earlier pattern matches retained. Free-form speech outside known owner commands and external runtime logs are not covered.",
+      "evidence": "docs/evaluation/product/receipt-scope.md, evidence/0291a8d7e33a90e776c02e43d505ede8e20d9a95f98db2cd07696efd591dcc4c.txt"
+    },
+    {
+      "id": "up-release-scope",
+      "status": "verified",
+      "depends_on": [
+        "up-receipt-scope"
+      ],
+      "requirement": "Enforce separate owner approval for each exact public derivative and refuse simulated provider proof.",
+      "acceptance": "Verify missing permissions, withdrawal, source and derivative changes, simulated turns and unapproved output fail closed on disposable copies. No publication or change to the private route.",
+      "result": "188 focused tests, 14 temporary flows, four browser layouts, 112 timed jumps and 71 receipt checks. 27/27 links returned 404 on local withdrawal. No publication.",
+      "evidence": "docs/evaluation/product/demo-scope.md, evidence/2127f25c4d09693e47f5c03c4c487a8f93b43675b83deb43ffe0fda2a5b7827d.txt"
+    },
+    {
+      "id": "up-entry-check",
+      "status": "verified",
+      "depends_on": [
+        "up-receipt-scope"
+      ],
+      "requirement": "Check the competition handoff against protected RC1 and public GitHub without changing either.",
+      "acceptance": "Compare main and annotated tag with all local blobs, verify hosted and local checks, and retain publication boundaries.",
+      "result": "RC1 matched all 241 files and hosted CI. Local check passed 1436 Python, 94 frontend, all four protected hashes. No upload or submission.",
+      "evidence": "docs/evaluation/product/entry-check.md, evidence/3544c110f3d6d296917830c0759dcbf248cc8192aa0cd3adb687d6efd2b96b4a.txt, evidence/4867cd7273ac3d5ad2826bbf4ff49bd572fc1cda89523a6b70583db5015e8947.txt"
+    },
+    {
+      "id": "up-private-process",
+      "status": "verified",
+      "depends_on": [
+        "up-intake"
+      ],
+      "requirement": "Bound private media decoder output, child process lifetime and temporary derivatives.",
+      "acceptance": "Check both output streams, timeout with a helper, malformed inputs, staged output cleanup and complete clock playback.",
+      "result": "101 targeted, three edition flows and three proxy flows passed. Unrelated files preserved.",
+      "evidence": "docs/evaluation/product/process-limits.md, evidence/c2d4bf344a15e67c7d623d68e45dab80d50b0eec6d83baadf6949d6a10248884.txt"
+    },
+    {
+      "id": "up-proposal-comparison",
+      "status": "verified",
+      "depends_on": [
+        "up-events"
+      ],
+      "requirement": "Compare cached action proposals as optional v1 review pointers without displacing deterministic cues.",
+      "acceptance": "Reproduce each control, preserve 41 reference groups and count all lost, rejected and ungrounded additions.",
+      "result": "Replayed all 15 controls, retaining every rule. Lexical coverage 24/41 and both filtered models 25/41. Two false additions each ruled out promotion.",
+      "evidence": "docs/evaluation/product/proposals.md, evidence/834d094f33750ddd6d00977d2dbea59e909b151dd9788eb65d101182c3417074.txt"
+    },
+    {
+      "id": "up-reader-process",
+      "status": "verified",
+      "depends_on": [
+        "up-private-process"
+      ],
+      "requirement": "Bound remaining reader and local media helper execution without changing the frozen catalog or rerunning models.",
+      "acceptance": "Reject oversized or malformed bundles and verify local reader playback, preserving prior release hashes.",
+      "result": "Reader, viewer, query and revision commands use bounded helpers. 1533 package tests passed. 196/196 cached lists matched, withdrawal removed the disposable derivatives.",
+      "evidence": "docs/evaluation/product/process-limits.md, evidence/bab5b0c902f32de5c599f97ca1dc0ae2829e482b2d7d101e38a50acffd22f0b9.txt, evidence/0a057d0231a1ee02cadf24fef29042f3d07628d7a162fade0c32c6bf53036264.txt"
+    },
+    {
+      "id": "up-run-times",
+      "status": "verified",
+      "depends_on": [
+        "up-reader-process",
+        "up-trace-guards"
+      ],
+      "requirement": "Show the owner original stage timings and validation, usage and cost information for a recording, and separate later playback from the original work.",
+      "acceptance": "Reopen validated records with no new inference, preserve unknown durations, reject mismatched timing evidence and exercise recovery on disposable recordings.",
+      "result": "Seven active intervals for new English jobs. The inspector shows preparation and speech provenance plus original selection, with no replay charges. Verified earlier and changed records.",
+      "evidence": "docs/evaluation/product/selection.md, evidence/6bf0b4a5242d91dcdbb39046b4b7322b76e20e99ad64942410f9068ce6a89bf1.txt, evidence/b9747e5798994e077e3035c6067f6602fff7f071e0dadc2aff77a49c1dcbd019.txt, evidence/d86db85ca412a6aed1eae6fa716472dd61fddfce5e93a24dbfb2d8190017df31.txt"
+    },
+    {
+      "id": "up-qa-language",
+      "status": "in_progress",
+      "depends_on": [
+        "up-run-times"
+      ],
+      "requirement": "Recover safely attributable wording and complete action references while retaining the frozen reader baseline.",
+      "acceptance": "Reproduce the 88 registered questions, preserve previous successes and refusal controls, and verify cited time jumps at both widths."
     }
   ]
 }

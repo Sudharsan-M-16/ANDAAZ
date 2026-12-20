@@ -1,0 +1,2254 @@
+{
+  "pregrades": "4168bc3690efbc85b8b49807c5e4eb62d83438ab3322de293198444b74feccc1",
+  "records": [
+    {
+      "clip": "pasta",
+      "index": 0,
+      "selection": {
+        "key": "55bc4b524b15d7819cb012eb4241734550d7d419a5fdea16c8a8a6311bc4cb4a",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "property",
+        "config": "3eda539babf9c8a416f583c110ca601edf9584c0ec697553a0a5d4c83634b4c9",
+        "turn": {
+          "started": "2026-12-18T16:54:10.952+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "d6297a03b880f17c115040dbbca629d1ccad15079c0361a94d9fcaf00592440f",
+          "image_sha256": [
+            "3204c6379ee5faa752cc25481a45586c3e6c311e6fc7378cade90dda13d21230",
+            "b173745469a4272a89fd1e9cf7a14698e3be1b1ff4c472d1bc79986b9dddd4ae",
+            "4808dfb87ad7ae3456053bc97352e65a5b9f3f772e1f0e617ae77394f651665f"
+          ],
+          "raw_sha256": "9a90ddf3b024e882d49236d3b50c2211c0bc37705fb95e9380f8a7969778d7d4",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3475,
+          "output_tokens": 17,
+          "elapsed_ms": 9912
+        },
+        "status": "ok",
+        "receipt_sha256": "2bea352937f4540369e51e8ef018d7b063be4f32da2df2c79343a7081d9133ff"
+      },
+      "answer": "A",
+      "feature": "contact",
+      "review": {
+        "key": "a5f6607d18241f15caaaa8abf20ff303d0ea18af88240ee152c3f3bedda44765",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "verify",
+        "config": "ef125bee9785ece05a01886ee20da93229b441f438bc2d863c8ba0b52fc76a99",
+        "turn": {
+          "started": "2026-12-18T16:54:20.895+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "142c807604e69034bb0ca5bb3a6640a8e330e2e17f5f8f3861c6418e4393e553",
+          "image_sha256": [
+            "3204c6379ee5faa752cc25481a45586c3e6c311e6fc7378cade90dda13d21230"
+          ],
+          "raw_sha256": "cf3c43ef46b7fd538ed90aa9e12dc22a0bcbb88270ed8281499d6f0446590ac9",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1154,
+          "output_tokens": 10,
+          "elapsed_ms": 811
+        },
+        "status": "ok",
+        "receipt_sha256": "4315846b05c50d8e17f3fd39d13d06f30c441790c1f59c867a0da1aaae59fc70"
+      },
+      "visible": "yes"
+    },
+    {
+      "clip": "pasta",
+      "index": 1,
+      "selection": {
+        "key": "84f799684fcc6c9dd89e7d1ea99e5ac85ced52e35bb2528a1dac734e67862056",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "property",
+        "config": "3eda539babf9c8a416f583c110ca601edf9584c0ec697553a0a5d4c83634b4c9",
+        "turn": {
+          "started": "2026-12-18T16:54:21.736+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "8cdda8fc6a828bbc8d3c4440a6dda7f5e793790637573c294c7406acc643fa2e",
+          "image_sha256": [
+            "64937c83b60312878cf95ca28999bf38830f0596829ad4ca1789ed3e7935bf57",
+            "2ae1c8f1c7c55ec53aad4d7950867a6a7eaace6958e430b0e734915a5d7470f6",
+            "0ca1e6a210e8da7cfef995ffd0f1fc1fd71e6f0ef8dd1d37e65a7168fb2f4dab"
+          ],
+          "raw_sha256": "8223063fab7615f3caacc1d4dcf4d9d3f1266234bba50c013c1d18305cd2e464",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3446,
+          "output_tokens": 17,
+          "elapsed_ms": 2020
+        },
+        "status": "ok",
+        "receipt_sha256": "d3402eb69c7fb34e99103fe32a604d8a8d9aabede7c52351dea69f8bdf8793cc"
+      },
+      "answer": "C",
+      "feature": "contact",
+      "review": {
+        "key": "836fe4d4127950e8cb2ba57b1b7e88e82a7a28c38be3b10d024d5ecf8f2d2b63",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "verify",
+        "config": "ef125bee9785ece05a01886ee20da93229b441f438bc2d863c8ba0b52fc76a99",
+        "turn": {
+          "started": "2026-12-18T16:54:23.815+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "142c807604e69034bb0ca5bb3a6640a8e330e2e17f5f8f3861c6418e4393e553",
+          "image_sha256": [
+            "0ca1e6a210e8da7cfef995ffd0f1fc1fd71e6f0ef8dd1d37e65a7168fb2f4dab"
+          ],
+          "raw_sha256": "cf3c43ef46b7fd538ed90aa9e12dc22a0bcbb88270ed8281499d6f0446590ac9",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1154,
+          "output_tokens": 10,
+          "elapsed_ms": 851
+        },
+        "status": "ok",
+        "receipt_sha256": "41bfb682d8560ef64e4fb2c13f5af92e5195f36e26fd793319bd0f2dd7050b03"
+      },
+      "visible": "yes"
+    },
+    {
+      "clip": "pasta",
+      "index": 2,
+      "selection": {
+        "key": "679f7e882726ff791e778fdc4ee8dca044761fecf0744367dcde7f111f4a1023",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "property",
+        "config": "3eda539babf9c8a416f583c110ca601edf9584c0ec697553a0a5d4c83634b4c9",
+        "turn": {
+          "started": "2026-12-18T16:54:24.697+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "a9e3b3c07881a95c19e373f6d3eb632dd6e3392ceb2c326601ffd29bfbc443a8",
+          "image_sha256": [
+            "79b64465f0c4ae9f88f1979d50dd9b3c101da5c3368696360e95235d42dc9d0e",
+            "cf7ef87dc68edd91b961ca93df682e8b454f46d28dd05acdd41d66fa5a389b92",
+            "8d1536b701312682638f8b8799b927a3258617c1d1c125a0fb51b9b375284b04"
+          ],
+          "raw_sha256": "f058dec245f66228383d12f4b37f40d2d7ee1897a5469b8c1862c5c5aa9a6504",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3469,
+          "output_tokens": 18,
+          "elapsed_ms": 2071
+        },
+        "status": "ok",
+        "receipt_sha256": "9d0fb8d97e1ce8da988856174bf1bcb0075f3b45220ccb536710d372b697a264"
+      },
+      "answer": "none",
+      "feature": "uncertain",
+      "review": null,
+      "visible": null
+    },
+    {
+      "clip": "pasta",
+      "index": 3,
+      "selection": {
+        "key": "fa147a16954e2f3d4a563d71893f5f09fe9ebcb7be4297d5941b538e17893bce",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "property",
+        "config": "3eda539babf9c8a416f583c110ca601edf9584c0ec697553a0a5d4c83634b4c9",
+        "turn": {
+          "started": "2026-12-18T16:54:26.800+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "ace94a2cae078bfa4049aac9fed2d3120a0bccb998f2f74bd91397fb4f84f4cb",
+          "image_sha256": [
+            "05f3dd73a3b215b4fd911daac05a17b7c86918bba4282563c94b075b3506a4be",
+            "2f1f4598f3a20433d260951c55d329a8f68caedcb65b981785cc664f39c60082",
+            "6ba0b042544106e8ac6971b4160561997e2e7f7a28db02269bfd6950a9e7dadb"
+          ],
+          "raw_sha256": "f058dec245f66228383d12f4b37f40d2d7ee1897a5469b8c1862c5c5aa9a6504",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3449,
+          "output_tokens": 18,
+          "elapsed_ms": 2090
+        },
+        "status": "ok",
+        "receipt_sha256": "856652f60105202087b24415f142c4dc29051618e3f50e83444b700781033655"
+      },
+      "answer": "none",
+      "feature": "uncertain",
+      "review": null,
+      "visible": null
+    },
+    {
+      "clip": "eggplant",
+      "index": 0,
+      "selection": {
+        "key": "14b3b433e3beae53ca15fbb193ccf0bcdb2f1de2dab2518b24cdf6455233dca4",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "property",
+        "config": "3eda539babf9c8a416f583c110ca601edf9584c0ec697553a0a5d4c83634b4c9",
+        "turn": {
+          "started": "2026-12-18T16:54:28.922+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "bbd771fbfc445a989512ee18f3860e9f0fe2aec366f621ef96ce85bc4330e427",
+          "image_sha256": [
+            "375d2d26b6d41ceffb4082421ef43eb09bdba1867fecff1b7f8c7935edc25732",
+            "58e6f08a3061ced86ab8a589c25ad2a7deeb95c63507e808c1fd46070a1458c6",
+            "1e7ccca115e6fa9d8c0e30c3f535dd16016c90086bfa573d6b5f1fd95888aef0"
+          ],
+          "raw_sha256": "666f7eb21f30beb99f5217c8f30d7f0883ee5ef8a2f82e2d8e4619da161ad008",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3458,
+          "output_tokens": 17,
+          "elapsed_ms": 2039
+        },
+        "status": "ok",
+        "receipt_sha256": "b457a771e6e50aebf3defb4bf18fb1acd757eaf535aafdab81757df7a76a64f0"
+      },
+      "answer": "B",
+      "feature": "stream",
+      "review": {
+        "key": "8712dd44f50655d070a5814f3dba4e604d534b73253e5d978a1386d442c9b96c",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "verify",
+        "config": "ef125bee9785ece05a01886ee20da93229b441f438bc2d863c8ba0b52fc76a99",
+        "turn": {
+          "started": "2026-12-18T16:54:30.991+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "fcf23ed9f4fe5f40c423421e08cef9a1faa04163a43178ed51042c1b154bb239",
+          "image_sha256": [
+            "58e6f08a3061ced86ab8a589c25ad2a7deeb95c63507e808c1fd46070a1458c6"
+          ],
+          "raw_sha256": "cf3c43ef46b7fd538ed90aa9e12dc22a0bcbb88270ed8281499d6f0446590ac9",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1154,
+          "output_tokens": 10,
+          "elapsed_ms": 821
+        },
+        "status": "ok",
+        "receipt_sha256": "875dc51bfefcc67cd47087ef5be1f2cc4a01d6ea3c40b9f624c0f92386120e77"
+      },
+      "visible": "yes"
+    },
+    {
+      "clip": "eggplant",
+      "index": 1,
+      "selection": {
+        "key": "4a6fb99dda95555b422abc9e02fe2e28838e9918bdf6983b1ac860c001d1f417",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "property",
+        "config": "3eda539babf9c8a416f583c110ca601edf9584c0ec697553a0a5d4c83634b4c9",
+        "turn": {
+          "started": "2026-12-18T16:54:31.843+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "8c617f4b7a5fa9a9227646fc29546af4edcbb1a4e6bdaba14d5a40f00564ab0a",
+          "image_sha256": [
+            "8372ea6224c91099ba5f9e611c20434d1d5557d9fb21041611a6ee365204e32c",
+            "7f18dc5b735f88b145ccad01a6157ce163b4a00c4e38ce73a2e01435f01a81b1",
+            "69011b6bc49c3a16b0cf6dc58144aef2ef19dbd2e4b995d80f90439e2f275dd6"
+          ],
+          "raw_sha256": "391c16ebf678295e236dd0b5b7f42c7ef2711f49532d4bc507a19b00c35faba4",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3463,
+          "output_tokens": 17,
+          "elapsed_ms": 2007
+        },
+        "status": "ok",
+        "receipt_sha256": "2efa4e230bbd6e66c59ed950f43b026f14b6e6ea0aa553c4b50b6429d5502878"
+      },
+      "answer": "C",
+      "feature": "pieces",
+      "review": {
+        "key": "68dba6e85e682110c1ae691164ae83fdf3f0e68e4352f91b577d773702ebb9c6",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "verify",
+        "config": "ef125bee9785ece05a01886ee20da93229b441f438bc2d863c8ba0b52fc76a99",
+        "turn": {
+          "started": "2026-12-18T16:54:33.886+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "88895b934a746d8143333348bc17a0aa70412e273d64bbee6888584a19bd55b2",
+          "image_sha256": [
+            "69011b6bc49c3a16b0cf6dc58144aef2ef19dbd2e4b995d80f90439e2f275dd6"
+          ],
+          "raw_sha256": "cf3c43ef46b7fd538ed90aa9e12dc22a0bcbb88270ed8281499d6f0446590ac9",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1154,
+          "output_tokens": 10,
+          "elapsed_ms": 809
+        },
+        "status": "ok",
+        "receipt_sha256": "914608e19e9b34353672fd2ee8e9347c133b9766d4ae665f4475577042dfeb22"
+      },
+      "visible": "yes"
+    },
+    {
+      "clip": "eggplant",
+      "index": 2,
+      "selection": {
+        "key": "0813d0aa0cb490ac076173a27037c74cb96e33565c7874c369ea5b78ed41e3f7",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "property",
+        "config": "3eda539babf9c8a416f583c110ca601edf9584c0ec697553a0a5d4c83634b4c9",
+        "turn": {
+          "started": "2026-12-18T16:54:34.725+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "8fa95f2614d9e28f5692e32a002041091da55ed37a48b8f2623e523511958c00",
+          "image_sha256": [
+            "5a84efcc7a3c5a9a58bffe9e94112f002e837fae25df53dc2a55f685f616187a",
+            "dae3dc0c87d750d0b3c8b6f6c0a04ea762e16c1325e4362deecd7703ec4d1a30",
+            "92bfd4760289736a637c6f20923620715cee1f2fdbc37939df74261a09c13f05"
+          ],
+          "raw_sha256": "773dfd7773b49e766a64ba35cede363b62bce78e38394a6b493d6c3636adbab9",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3453,
+          "output_tokens": 17,
+          "elapsed_ms": 2048
+        },
+        "status": "ok",
+        "receipt_sha256": "935e5eda438116f053feb11e31f2d693e691d50a4b930ea8d29926fafd8b0c34"
+      },
+      "answer": "B",
+      "feature": "contact",
+      "review": {
+        "key": "635b2fb49eb7541516cc4ab3bc4d1cdc9ee16e0a95a045614f996f8e6ba78ad3",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "verify",
+        "config": "ef125bee9785ece05a01886ee20da93229b441f438bc2d863c8ba0b52fc76a99",
+        "turn": {
+          "started": "2026-12-18T16:54:36.809+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "142c807604e69034bb0ca5bb3a6640a8e330e2e17f5f8f3861c6418e4393e553",
+          "image_sha256": [
+            "dae3dc0c87d750d0b3c8b6f6c0a04ea762e16c1325e4362deecd7703ec4d1a30"
+          ],
+          "raw_sha256": "cf3c43ef46b7fd538ed90aa9e12dc22a0bcbb88270ed8281499d6f0446590ac9",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1154,
+          "output_tokens": 10,
+          "elapsed_ms": 821
+        },
+        "status": "ok",
+        "receipt_sha256": "7852123ebf558a3b1f0cd099b21bfcefba58c0324a374e46aa2bd34084a778bd"
+      },
+      "visible": "yes"
+    },
+    {
+      "clip": "eggplant",
+      "index": 3,
+      "selection": {
+        "key": "eb93b5cf14af6c2146445f840aacc8c2e6fda3c09381e81e09182bff3b7992b3",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "property",
+        "config": "3eda539babf9c8a416f583c110ca601edf9584c0ec697553a0a5d4c83634b4c9",
+        "turn": {
+          "started": "2026-12-18T16:54:37.667+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "5500cf550d0c79b86e58c16b5861992b109970c18d2f273b009909606b317856",
+          "image_sha256": [
+            "239b84e99d5ac7965a6d512f297cb436cb56cda14881ab56e65f306e6b45b8d5",
+            "65af65dfeaed233b7652c52cf55bbec0cde6c3779a9422b0bec102ebb046571c",
+            "d9faa22dfa595f360fbd41e9fd9324b3f0233b84cd0dc2b72f20ef139d375a70"
+          ],
+          "raw_sha256": "391c16ebf678295e236dd0b5b7f42c7ef2711f49532d4bc507a19b00c35faba4",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3450,
+          "output_tokens": 17,
+          "elapsed_ms": 2089
+        },
+        "status": "ok",
+        "receipt_sha256": "1d04b83e1e1b95daccf07fc492c623a7d6fb2c2db281a05fa4cd561c84186dec"
+      },
+      "answer": "C",
+      "feature": "pieces",
+      "review": {
+        "key": "689cde4d8f04594a48c8a0fa16de4893e9c24528b22187f12020950c20d225d7",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "verify",
+        "config": "ef125bee9785ece05a01886ee20da93229b441f438bc2d863c8ba0b52fc76a99",
+        "turn": {
+          "started": "2026-12-18T16:54:39.822+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "88895b934a746d8143333348bc17a0aa70412e273d64bbee6888584a19bd55b2",
+          "image_sha256": [
+            "d9faa22dfa595f360fbd41e9fd9324b3f0233b84cd0dc2b72f20ef139d375a70"
+          ],
+          "raw_sha256": "cf3c43ef46b7fd538ed90aa9e12dc22a0bcbb88270ed8281499d6f0446590ac9",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1154,
+          "output_tokens": 10,
+          "elapsed_ms": 822
+        },
+        "status": "ok",
+        "receipt_sha256": "5ef5a38669a14fce66cf5b17b81e96a1a19b96c33d0bdc10016f54328e553005"
+      },
+      "visible": "yes"
+    },
+    {
+      "clip": "eggplant",
+      "index": 4,
+      "selection": {
+        "key": "ed8fdf238ac41c0df6e867a6eb257267bd990aa09b9c6dcc32db167985d5efed",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "property",
+        "config": "3eda539babf9c8a416f583c110ca601edf9584c0ec697553a0a5d4c83634b4c9",
+        "turn": {
+          "started": "2026-12-18T16:54:40.675+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "c58674a60340701eb6cdadb94f9d2716a99b753f1cb7ad57294e6881176a07cd",
+          "image_sha256": [
+            "59632243fff71a8fedb3651e8d60e279b6b505d1aafbe6dccf07f714b2779ef6",
+            "a3e0fe8d74100e3ffdb72585c442247aa1f5c1095ebe773cfa9b14d5cad7b62e",
+            "78fb6a9d28969227ec9ca6ff0b007db6b1282721ff60a846c180572f0fbcb64e"
+          ],
+          "raw_sha256": "9a90ddf3b024e882d49236d3b50c2211c0bc37705fb95e9380f8a7969778d7d4",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3456,
+          "output_tokens": 17,
+          "elapsed_ms": 2042
+        },
+        "status": "ok",
+        "receipt_sha256": "ec7dc64f9ca96dab0a600c0da56cf43501e28d15c737ff9af7445f246962ba19"
+      },
+      "answer": "A",
+      "feature": "contact",
+      "review": {
+        "key": "dd827b653a6ce1c9ff8fa40ebeae2b3427d8084f9eeefe374a03346ee0657967",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "verify",
+        "config": "ef125bee9785ece05a01886ee20da93229b441f438bc2d863c8ba0b52fc76a99",
+        "turn": {
+          "started": "2026-12-18T16:54:42.748+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "142c807604e69034bb0ca5bb3a6640a8e330e2e17f5f8f3861c6418e4393e553",
+          "image_sha256": [
+            "59632243fff71a8fedb3651e8d60e279b6b505d1aafbe6dccf07f714b2779ef6"
+          ],
+          "raw_sha256": "cf3c43ef46b7fd538ed90aa9e12dc22a0bcbb88270ed8281499d6f0446590ac9",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1154,
+          "output_tokens": 10,
+          "elapsed_ms": 819
+        },
+        "status": "ok",
+        "receipt_sha256": "5bd909ff231e4bf816d7a04c3ad955f7533269523d5188998983ba8c57e9ea9c"
+      },
+      "visible": "yes"
+    },
+    {
+      "clip": "eggplant",
+      "index": 5,
+      "selection": {
+        "key": "964d71188ec8f537bb145a5d7cc51daa68251242c24994ed6b73ed634440cc99",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "property",
+        "config": "3eda539babf9c8a416f583c110ca601edf9584c0ec697553a0a5d4c83634b4c9",
+        "turn": {
+          "started": "2026-12-18T16:54:43.601+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "08bb338777bcfeca789da3462c8f9598020e5f1c6c4476a9bf186bc1fba92426",
+          "image_sha256": [
+            "c02718fef5d6ce5988c8932a9c0a8ef7e47a6ef45cb8a8fa99e7e337b65192ec",
+            "6d2d98032fa1e7d3f8e053fbe2bc60405a120f34b869612d8f6000c148c9cfa2",
+            "b0ac0a31b4cc7302c4b4d87b42020b2223f20f1e0465c0092b8d2e66db2c5de3"
+          ],
+          "raw_sha256": "fbf3e68e9fa2c6179a78de1734a0a7cb949a73e0c37ed7c1994a6b882605c9c8",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3448,
+          "output_tokens": 17,
+          "elapsed_ms": 2003
+        },
+        "status": "ok",
+        "receipt_sha256": "f05f713a86260c0ef72c249fe4f54bf2f7654009147892cf295ca3b9b9327545"
+      },
+      "answer": "C",
+      "feature": "stream",
+      "review": {
+        "key": "39a194ffd6a46aa7f206e7bd4146c8ad8790c64598274f2bdad5d5eef1199dc2",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "verify",
+        "config": "ef125bee9785ece05a01886ee20da93229b441f438bc2d863c8ba0b52fc76a99",
+        "turn": {
+          "started": "2026-12-18T16:54:45.635+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "fcf23ed9f4fe5f40c423421e08cef9a1faa04163a43178ed51042c1b154bb239",
+          "image_sha256": [
+            "b0ac0a31b4cc7302c4b4d87b42020b2223f20f1e0465c0092b8d2e66db2c5de3"
+          ],
+          "raw_sha256": "cf3c43ef46b7fd538ed90aa9e12dc22a0bcbb88270ed8281499d6f0446590ac9",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1154,
+          "output_tokens": 10,
+          "elapsed_ms": 799
+        },
+        "status": "ok",
+        "receipt_sha256": "8840a3f2ce0d9b18f9285e557c8e37baa72b7b3239347b31bc800bf13787c538"
+      },
+      "visible": "yes"
+    },
+    {
+      "clip": "eggplant",
+      "index": 6,
+      "selection": {
+        "key": "03dc9b100758b4b4cb80c772714ca3fe5ef8591b530ecd5b33d6747c39334df0",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "property",
+        "config": "3eda539babf9c8a416f583c110ca601edf9584c0ec697553a0a5d4c83634b4c9",
+        "turn": {
+          "started": "2026-12-18T16:54:46.466+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "09bb2a815f5358a86217641d47fa47f3f271c65fb64aa68a16908951c4bbaa3d",
+          "image_sha256": [
+            "0579071fbebf69014461a9fe7b9cd7ea0ac03b8ac19ca7e7d0256813b7c9bb31",
+            "b546684d7f83f65ba56bb7d587dbfaf767be188cf3834d9412f96a3894717677",
+            "e68c83a54eff20276ac1c69a2ee9190b6662b3dcb4946faeb0550ede85f58a7f"
+          ],
+          "raw_sha256": "2cd77fd7abb5ff80810a11b5fd298cd48f18b88332f5f477993469668f8e374a",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3452,
+          "output_tokens": 17,
+          "elapsed_ms": 1975
+        },
+        "status": "ok",
+        "receipt_sha256": "bd7b3a79a998f9ea12b50db5afc0f1ad3bb07614401e12be92be8617d7c50f70"
+      },
+      "answer": "C",
+      "feature": "lid",
+      "review": {
+        "key": "5917ee0c98c3be7c4324ec74faa988a43e9536e441517d176c38cfa315da230a",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "verify",
+        "config": "ef125bee9785ece05a01886ee20da93229b441f438bc2d863c8ba0b52fc76a99",
+        "turn": {
+          "started": "2026-12-18T16:54:48.473+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "576fc239f0d23a2cea0c25e3d1039be3b377675a8d7a0da21c2c89352b5b2290",
+          "image_sha256": [
+            "e68c83a54eff20276ac1c69a2ee9190b6662b3dcb4946faeb0550ede85f58a7f"
+          ],
+          "raw_sha256": "3581f4fa44e35351102c321ccf288942cc8a2e69e171b964f47bbdf4fd577a3c",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1156,
+          "output_tokens": 7,
+          "elapsed_ms": 749
+        },
+        "status": "ok",
+        "receipt_sha256": "673372b0f7d9784f485d6ea36f8336adfb71975dcc9ac873db363012c5690e28"
+      },
+      "visible": "no"
+    },
+    {
+      "clip": "eggplant",
+      "index": 7,
+      "selection": {
+        "key": "cbe8bca4af07aa54ca12f10a7b9d8de907823b9d1730b2f0bb71a9f095eaa54b",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "property",
+        "config": "3eda539babf9c8a416f583c110ca601edf9584c0ec697553a0a5d4c83634b4c9",
+        "turn": {
+          "started": "2026-12-18T16:54:49.252+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "ce87564c511e04a9ad3f8df33940cfbb1a0de4d939c6247dfdee80faa781594b",
+          "image_sha256": [
+            "86cfb18de93b49b8bbabb07f5c000520056512602920cc88aa24ed60edbb0243",
+            "4bfe545a97930bd2aa345ed7cca970f9b01065ec4ea361a4b829269d505167fc",
+            "a928e7d824dbf9812dd293ac041b118fb2419c1381f3c7d1dcfb48b8deff4e58"
+          ],
+          "raw_sha256": "666f7eb21f30beb99f5217c8f30d7f0883ee5ef8a2f82e2d8e4619da161ad008",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3451,
+          "output_tokens": 17,
+          "elapsed_ms": 1969
+        },
+        "status": "ok",
+        "receipt_sha256": "ab4ba4bfb81f171082b3cb594f47d2eb7d6319ba4bccb171ca12bef43b811da7"
+      },
+      "answer": "B",
+      "feature": "stream",
+      "review": {
+        "key": "84d6bbfc17ce2a7e18469e5ae4fca510602bcef1962aac6137b9599f02645494",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "verify",
+        "config": "ef125bee9785ece05a01886ee20da93229b441f438bc2d863c8ba0b52fc76a99",
+        "turn": {
+          "started": "2026-12-18T16:54:51.253+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "fcf23ed9f4fe5f40c423421e08cef9a1faa04163a43178ed51042c1b154bb239",
+          "image_sha256": [
+            "4bfe545a97930bd2aa345ed7cca970f9b01065ec4ea361a4b829269d505167fc"
+          ],
+          "raw_sha256": "cf3c43ef46b7fd538ed90aa9e12dc22a0bcbb88270ed8281499d6f0446590ac9",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1154,
+          "output_tokens": 10,
+          "elapsed_ms": 796
+        },
+        "status": "ok",
+        "receipt_sha256": "f220ab7968f882cdf40257bf125e892cfd9978832ee2fcce79ace98758fca5aa"
+      },
+      "visible": "yes"
+    },
+    {
+      "clip": "eggplant",
+      "index": 8,
+      "selection": {
+        "key": "1c3ce0449a60083ec836bc2be98b1975680d94a8ebd0bdc3403b343342fdd4f0",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "property",
+        "config": "3eda539babf9c8a416f583c110ca601edf9584c0ec697553a0a5d4c83634b4c9",
+        "turn": {
+          "started": "2026-12-18T16:54:52.083+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "7c2872a5f27621488783688f63a5fee6f56437600fc2e798bb3cdb26ff658159",
+          "image_sha256": [
+            "a928e7d824dbf9812dd293ac041b118fb2419c1381f3c7d1dcfb48b8deff4e58",
+            "81a90bacab3baff0bae2845b72a08c5f4f1688012291d3567960608bdebb1681",
+            "78f745156b51a322ff5a5259551c487e113a57badd12da07aaca29e84e48454a"
+          ],
+          "raw_sha256": "40d504c60054ca15f22667f66e9c02eda4f3bf596c198ddcf33a1d8e62e7d01e",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3456,
+          "output_tokens": 17,
+          "elapsed_ms": 2018
+        },
+        "status": "ok",
+        "receipt_sha256": "4bcb63b26de52362e15b7c4da20f4e49c84748ed8b7a20e618eb6ab07be9b20d"
+      },
+      "answer": "A",
+      "feature": "lid",
+      "review": {
+        "key": "8fbcce79c606c65a11b604ef527c19e3f3974853093096056defa07e0c9589a2",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "verify",
+        "config": "ef125bee9785ece05a01886ee20da93229b441f438bc2d863c8ba0b52fc76a99",
+        "turn": {
+          "started": "2026-12-18T16:54:54.134+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "576fc239f0d23a2cea0c25e3d1039be3b377675a8d7a0da21c2c89352b5b2290",
+          "image_sha256": [
+            "a928e7d824dbf9812dd293ac041b118fb2419c1381f3c7d1dcfb48b8deff4e58"
+          ],
+          "raw_sha256": "ce7ebf34b91070474f77657e404591c360eb6de1fe25e77a453e77dcda3a23b9",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1156,
+          "output_tokens": 10,
+          "elapsed_ms": 800
+        },
+        "status": "ok",
+        "receipt_sha256": "4ec141689577f495419e4bc0b026bf1a4f0b8f71defeec0d8a7d955d40747180"
+      },
+      "visible": "no"
+    },
+    {
+      "clip": "noodles",
+      "index": 0,
+      "selection": {
+        "key": "c187390d530e4863056a2cb9f9539d8b7b105feed0270faec85d7188fed63069",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "property",
+        "config": "3eda539babf9c8a416f583c110ca601edf9584c0ec697553a0a5d4c83634b4c9",
+        "turn": {
+          "started": "2026-12-18T16:54:54.996+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "9a646b2982371b968624bea2efe51838363cf9ed37cd0701baa42e9d1f7644b2",
+          "image_sha256": [
+            "e75f7a12d375ab3834fb8dc4397c86994fdc8518af66929ef97dbf01cec494bd",
+            "4bcf036865522d1981b2423fbd67062bddc1c41514e513dc87d290e57392bae6",
+            "091471cc8c7d8d25ddb6447deba24b49bb2fc1f5c4ac1b903a7def25ee4951ac"
+          ],
+          "raw_sha256": "27ab68ab3b8809b4c76fe162ea88af5032e0699817c4ef3ed3d70d91c676fa7b",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3460,
+          "output_tokens": 17,
+          "elapsed_ms": 2011
+        },
+        "status": "ok",
+        "receipt_sha256": "abbb036659b70a13a7cb0e805fbee8e0bde1269c4637fd39a0d349811d4fb8ab"
+      },
+      "answer": "A",
+      "feature": "pool",
+      "review": {
+        "key": "eeabf2e5b6b1f6b944931d9b709a5f14e49c03baddfae26554ea80638f8d8ca5",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "verify",
+        "config": "ef125bee9785ece05a01886ee20da93229b441f438bc2d863c8ba0b52fc76a99",
+        "turn": {
+          "started": "2026-12-18T16:54:57.040+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "8bb8d4bd51d4c2fccd7f54e4386706c6a5e1e1695e99d4a9b240b68a3c4e507f",
+          "image_sha256": [
+            "e75f7a12d375ab3834fb8dc4397c86994fdc8518af66929ef97dbf01cec494bd"
+          ],
+          "raw_sha256": "ce7ebf34b91070474f77657e404591c360eb6de1fe25e77a453e77dcda3a23b9",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1153,
+          "output_tokens": 10,
+          "elapsed_ms": 812
+        },
+        "status": "ok",
+        "receipt_sha256": "fc9aecb5021bea8097581e019f9338615ff370908f8a785f843c6b840541dd3e"
+      },
+      "visible": "no"
+    },
+    {
+      "clip": "noodles",
+      "index": 1,
+      "selection": {
+        "key": "f7dc2126b98ba46dff2871af3a0f6659ca6d02c25f1201f2da6c83b2315f8d75",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "property",
+        "config": "3eda539babf9c8a416f583c110ca601edf9584c0ec697553a0a5d4c83634b4c9",
+        "turn": {
+          "started": "2026-12-18T16:54:57.885+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "6fb3b7befc2f80c1678ee15ea730f7491f0aa46cda101ccd3cecc4c96470f7a3",
+          "image_sha256": [
+            "d451f442b06941f6f39ee494be4e8a19a6c178265d9a416814048e924a89e11b",
+            "87e05e704f78a2014f397a84a3199235ede516adc8261b68cf4b4380c768d5de",
+            "816996dc118d684a655c7ccee5479cfd625f2cb155afa4950393679fe7e66931"
+          ],
+          "raw_sha256": "fbf3e68e9fa2c6179a78de1734a0a7cb949a73e0c37ed7c1994a6b882605c9c8",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3454,
+          "output_tokens": 17,
+          "elapsed_ms": 1988
+        },
+        "status": "ok",
+        "receipt_sha256": "98fca41c7d3b032a3dbb67d35a218050b3c68f28ab740be063e903536d6b8676"
+      },
+      "answer": "C",
+      "feature": "stream",
+      "review": {
+        "key": "66c088a6982218bd15b4abf615ed13f264e7bd009a0a771fb2a8066d9ee966c3",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "verify",
+        "config": "ef125bee9785ece05a01886ee20da93229b441f438bc2d863c8ba0b52fc76a99",
+        "turn": {
+          "started": "2026-12-18T16:54:59.907+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "fcf23ed9f4fe5f40c423421e08cef9a1faa04163a43178ed51042c1b154bb239",
+          "image_sha256": [
+            "816996dc118d684a655c7ccee5479cfd625f2cb155afa4950393679fe7e66931"
+          ],
+          "raw_sha256": "ce7ebf34b91070474f77657e404591c360eb6de1fe25e77a453e77dcda3a23b9",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1154,
+          "output_tokens": 10,
+          "elapsed_ms": 811
+        },
+        "status": "ok",
+        "receipt_sha256": "f9814bd2ef705727bfc73629357f150ea334d3d27b14b32ce4fc64c8b2e2acf4"
+      },
+      "visible": "no"
+    },
+    {
+      "clip": "noodles",
+      "index": 2,
+      "selection": {
+        "key": "47386049217b780219a1c2c181fe18ce24f8e8b497e10b64c35cccf665ff8774",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "property",
+        "config": "3eda539babf9c8a416f583c110ca601edf9584c0ec697553a0a5d4c83634b4c9",
+        "turn": {
+          "started": "2026-12-18T16:55:00.765+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "d1403b2bee8a3574463c34e7545626074443ba85d8a3a1191188b162bf7b0727",
+          "image_sha256": [
+            "7a272df596eed9d48bceb3e1e77e2d595b5655bad4d64549c9860098e0c455f0",
+            "598c00f7ea9f806479c6c60d0bff02f5a3ff694e526ace47986e2bb6ee8e6e82",
+            "95b2053085af674fe8ef3775768338414a85f6aade91df2f4abf9c972be75c13"
+          ],
+          "raw_sha256": "9a90ddf3b024e882d49236d3b50c2211c0bc37705fb95e9380f8a7969778d7d4",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3477,
+          "output_tokens": 17,
+          "elapsed_ms": 1989
+        },
+        "status": "ok",
+        "receipt_sha256": "47dcd114907e51c7bc3b5bdd6ebcf1e150cc6bf5d2a9695ad3e199aa37d66cd4"
+      },
+      "answer": "A",
+      "feature": "contact",
+      "review": {
+        "key": "3abe2585149159e48359accef904b6d3b4f3dc557de315843552137b78007717",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "verify",
+        "config": "ef125bee9785ece05a01886ee20da93229b441f438bc2d863c8ba0b52fc76a99",
+        "turn": {
+          "started": "2026-12-18T16:55:02.789+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "142c807604e69034bb0ca5bb3a6640a8e330e2e17f5f8f3861c6418e4393e553",
+          "image_sha256": [
+            "7a272df596eed9d48bceb3e1e77e2d595b5655bad4d64549c9860098e0c455f0"
+          ],
+          "raw_sha256": "cf3c43ef46b7fd538ed90aa9e12dc22a0bcbb88270ed8281499d6f0446590ac9",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1154,
+          "output_tokens": 10,
+          "elapsed_ms": 822
+        },
+        "status": "ok",
+        "receipt_sha256": "5b6d57b5eba892f95c3c4260ae0d5fb86a2898930d143f4e019e9898a8553847"
+      },
+      "visible": "yes"
+    },
+    {
+      "clip": "noodles",
+      "index": 3,
+      "selection": {
+        "key": "491a9f7951628ad6486ab095398d91bb42b2dc0645a188c5fb21ecdd04f728a4",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "property",
+        "config": "3eda539babf9c8a416f583c110ca601edf9584c0ec697553a0a5d4c83634b4c9",
+        "turn": {
+          "started": "2026-12-18T16:55:03.649+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "e2293b33981f873be7df98163ea3e15aa44bbe8ea45add0d6c5283f0fcddde8e",
+          "image_sha256": [
+            "e311a1801561d2b94c812594bd27cea3d7e4c4179ea26a6a260df609d8dc1965",
+            "655379ac7560c51e0bd8e51edc573536533640a2a6b4465d026d1b3e69dc1fa9",
+            "f0527039e24e5f6a2f2180ad56a75c95c5661a8495fe672046bb2ced0f791965"
+          ],
+          "raw_sha256": "773dfd7773b49e766a64ba35cede363b62bce78e38394a6b493d6c3636adbab9",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 3460,
+          "output_tokens": 17,
+          "elapsed_ms": 1986
+        },
+        "status": "ok",
+        "receipt_sha256": "239479f3f7602f62b6a983378be9c2a2ccac21c5fd2e207e83877c6ba9872f2b"
+      },
+      "answer": "B",
+      "feature": "contact",
+      "review": {
+        "key": "bbf60f5360daa3ce57d051ea39224038d5bd8072d755f6c9674bced1b2582114",
+        "model": "qwen3-vl:4b-instruct",
+        "weights": "84f7ed8042fa7cdbd902f7dcb7d0370e032095047cc3244179f263b77b5bc318",
+        "stage": "verify",
+        "config": "ef125bee9785ece05a01886ee20da93229b441f438bc2d863c8ba0b52fc76a99",
+        "turn": {
+          "started": "2026-12-18T16:55:05.675+00:00",
+          "agent": "strands.agent.agent.Agent",
+          "adapter": "strands.models.ollama.OllamaModel",
+          "quote_sha256": "142c807604e69034bb0ca5bb3a6640a8e330e2e17f5f8f3861c6418e4393e553",
+          "image_sha256": [
+            "655379ac7560c51e0bd8e51edc573536533640a2a6b4465d026d1b3e69dc1fa9"
+          ],
+          "raw_sha256": "ce7ebf34b91070474f77657e404591c360eb6de1fe25e77a453e77dcda3a23b9",
+          "stop": "end_turn",
+          "cycles": 1,
+          "input_tokens": 1154,
+          "output_tokens": 10,
+          "elapsed_ms": 827
+        },
+        "status": "ok",
+        "receipt_sha256": "f5c3d3da4f4b08a28465ae304340e4e055e26c95173cf41ba70cfb2131070a3b"
+      },
+      "visible": "no"
+    }
+  ],
+  "nearest": {
+    "totals": {
+      "attempted": 17,
+      "matched_visible": 16,
+      "selected": 17,
+      "exact": 10,
+      "within_2s": 14,
+      "relevant": 10,
+      "displayed": 0,
+      "supported": 0,
+      "unsupported": 0,
+      "withheld_on_pick": 17,
+      "useful": 0,
+      "useful_exact": 0,
+      "abstained": 0,
+      "abstained_hidden": 0,
+      "abstained_no_relevant_candidate": 0,
+      "no_relevant_candidate": 3,
+      "selection_failure": 0
+    },
+    "per_recording": {
+      "pasta": {
+        "attempted": 4,
+        "matched_visible": 3,
+        "selected": 4,
+        "exact": 2,
+        "within_2s": 2,
+        "relevant": 2,
+        "displayed": 0,
+        "supported": 0,
+        "unsupported": 0,
+        "withheld_on_pick": 4,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 1,
+        "selection_failure": 0
+      },
+      "eggplant": {
+        "attempted": 9,
+        "matched_visible": 9,
+        "selected": 9,
+        "exact": 7,
+        "within_2s": 9,
+        "relevant": 7,
+        "displayed": 0,
+        "supported": 0,
+        "unsupported": 0,
+        "withheld_on_pick": 9,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 0,
+        "selection_failure": 0
+      },
+      "noodles": {
+        "attempted": 4,
+        "matched_visible": 4,
+        "selected": 4,
+        "exact": 1,
+        "within_2s": 3,
+        "relevant": 1,
+        "displayed": 0,
+        "supported": 0,
+        "unsupported": 0,
+        "withheld_on_pick": 4,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 2,
+        "selection_failure": 0
+      }
+    },
+    "omit_one_recording": {
+      "pasta": {
+        "attempted": 13,
+        "matched_visible": 13,
+        "selected": 13,
+        "exact": 8,
+        "within_2s": 12,
+        "relevant": 8,
+        "displayed": 0,
+        "supported": 0,
+        "unsupported": 0,
+        "withheld_on_pick": 13,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 2,
+        "selection_failure": 0
+      },
+      "eggplant": {
+        "attempted": 8,
+        "matched_visible": 7,
+        "selected": 8,
+        "exact": 3,
+        "within_2s": 5,
+        "relevant": 3,
+        "displayed": 0,
+        "supported": 0,
+        "unsupported": 0,
+        "withheld_on_pick": 8,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 3,
+        "selection_failure": 0
+      },
+      "noodles": {
+        "attempted": 13,
+        "matched_visible": 12,
+        "selected": 13,
+        "exact": 9,
+        "within_2s": 11,
+        "relevant": 9,
+        "displayed": 0,
+        "supported": 0,
+        "unsupported": 0,
+        "withheld_on_pick": 13,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 1,
+        "selection_failure": 0
+      }
+    },
+    "cases": [
+      {
+        "recording": "pasta",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            1500,
+            5500
+          ]
+        ],
+        "choice": "B",
+        "at": 4875,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 1,
+        "reference": 6,
+        "targets": [
+          [
+            29000,
+            33000
+          ]
+        ],
+        "choice": "B",
+        "at": 30250,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 2,
+        "reference": 7,
+        "targets": [
+          [
+            39000,
+            41500
+          ]
+        ],
+        "choice": "B",
+        "at": 36125,
+        "distance_ms": 2875,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 3,
+        "reference": 8,
+        "targets": [],
+        "choice": "B",
+        "at": 43000,
+        "distance_ms": null,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "eggplant",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            15000,
+            17500
+          ]
+        ],
+        "choice": "B",
+        "at": 16625,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 1,
+        "reference": 1,
+        "targets": [
+          [
+            19000,
+            24500
+          ]
+        ],
+        "choice": "B",
+        "at": 23750,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 2,
+        "reference": 2,
+        "targets": [
+          [
+            28500,
+            32500
+          ]
+        ],
+        "choice": "B",
+        "at": 30000,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 3,
+        "reference": 3,
+        "targets": [
+          [
+            32500,
+            34500
+          ]
+        ],
+        "choice": "B",
+        "at": 34125,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 4,
+        "reference": 7,
+        "targets": [
+          [
+            44000,
+            49000
+          ]
+        ],
+        "choice": "B",
+        "at": 46500,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 5,
+        "reference": 8,
+        "targets": [
+          [
+            49500,
+            52500
+          ]
+        ],
+        "choice": "B",
+        "at": 50625,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 6,
+        "reference": 9,
+        "targets": [
+          [
+            54500,
+            56500
+          ]
+        ],
+        "choice": "B",
+        "at": 54125,
+        "distance_ms": 375,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 7,
+        "reference": 12,
+        "targets": [
+          [
+            61000,
+            63500
+          ]
+        ],
+        "choice": "B",
+        "at": 61750,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 8,
+        "reference": 13,
+        "targets": [
+          [
+            63500,
+            65000
+          ]
+        ],
+        "choice": "B",
+        "at": 65750,
+        "distance_ms": 751,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "noodles",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            26000,
+            29000
+          ]
+        ],
+        "choice": "B",
+        "at": 30375,
+        "distance_ms": 1376,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "noodles",
+        "index": 1,
+        "reference": 7,
+        "targets": [
+          [
+            62000,
+            64750
+          ]
+        ],
+        "choice": "B",
+        "at": 60000,
+        "distance_ms": 2000,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 2,
+        "reference": 8,
+        "targets": [
+          [
+            62000,
+            64750
+          ]
+        ],
+        "choice": "B",
+        "at": 69875,
+        "distance_ms": 5126,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 3,
+        "reference": 10,
+        "targets": [
+          [
+            75500,
+            77500
+          ]
+        ],
+        "choice": "B",
+        "at": 77250,
+        "distance_ms": 0,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      }
+    ]
+  },
+  "proposed": {
+    "totals": {
+      "attempted": 17,
+      "matched_visible": 16,
+      "selected": 15,
+      "exact": 12,
+      "within_2s": 14,
+      "relevant": 11,
+      "displayed": 15,
+      "supported": 8,
+      "unsupported": 7,
+      "withheld_on_pick": 0,
+      "useful": 7,
+      "useful_exact": 5,
+      "abstained": 2,
+      "abstained_hidden": 1,
+      "abstained_no_relevant_candidate": 1,
+      "no_relevant_candidate": 3,
+      "selection_failure": 0
+    },
+    "per_recording": {
+      "pasta": {
+        "attempted": 4,
+        "matched_visible": 3,
+        "selected": 2,
+        "exact": 2,
+        "within_2s": 2,
+        "relevant": 2,
+        "displayed": 2,
+        "supported": 0,
+        "unsupported": 2,
+        "withheld_on_pick": 0,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 2,
+        "abstained_hidden": 1,
+        "abstained_no_relevant_candidate": 1,
+        "no_relevant_candidate": 1,
+        "selection_failure": 0
+      },
+      "eggplant": {
+        "attempted": 9,
+        "matched_visible": 9,
+        "selected": 9,
+        "exact": 7,
+        "within_2s": 8,
+        "relevant": 9,
+        "displayed": 9,
+        "supported": 7,
+        "unsupported": 2,
+        "withheld_on_pick": 0,
+        "useful": 7,
+        "useful_exact": 5,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 0,
+        "selection_failure": 0
+      },
+      "noodles": {
+        "attempted": 4,
+        "matched_visible": 4,
+        "selected": 4,
+        "exact": 3,
+        "within_2s": 4,
+        "relevant": 0,
+        "displayed": 4,
+        "supported": 1,
+        "unsupported": 3,
+        "withheld_on_pick": 0,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 2,
+        "selection_failure": 0
+      }
+    },
+    "omit_one_recording": {
+      "pasta": {
+        "attempted": 13,
+        "matched_visible": 13,
+        "selected": 13,
+        "exact": 10,
+        "within_2s": 12,
+        "relevant": 9,
+        "displayed": 13,
+        "supported": 8,
+        "unsupported": 5,
+        "withheld_on_pick": 0,
+        "useful": 7,
+        "useful_exact": 5,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 2,
+        "selection_failure": 0
+      },
+      "eggplant": {
+        "attempted": 8,
+        "matched_visible": 7,
+        "selected": 6,
+        "exact": 5,
+        "within_2s": 6,
+        "relevant": 2,
+        "displayed": 6,
+        "supported": 1,
+        "unsupported": 5,
+        "withheld_on_pick": 0,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 2,
+        "abstained_hidden": 1,
+        "abstained_no_relevant_candidate": 1,
+        "no_relevant_candidate": 3,
+        "selection_failure": 0
+      },
+      "noodles": {
+        "attempted": 13,
+        "matched_visible": 12,
+        "selected": 11,
+        "exact": 9,
+        "within_2s": 10,
+        "relevant": 11,
+        "displayed": 11,
+        "supported": 7,
+        "unsupported": 4,
+        "withheld_on_pick": 0,
+        "useful": 7,
+        "useful_exact": 5,
+        "abstained": 2,
+        "abstained_hidden": 1,
+        "abstained_no_relevant_candidate": 1,
+        "no_relevant_candidate": 1,
+        "selection_failure": 0
+      }
+    },
+    "cases": [
+      {
+        "recording": "pasta",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            1500,
+            5500
+          ]
+        ],
+        "choice": "A",
+        "at": 1500,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "contact",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 1,
+        "reference": 6,
+        "targets": [
+          [
+            29000,
+            33000
+          ]
+        ],
+        "choice": "C",
+        "at": 31875,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "contact",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 2,
+        "reference": 7,
+        "targets": [
+          [
+            39000,
+            41500
+          ]
+        ],
+        "choice": "none",
+        "at": null,
+        "distance_ms": null,
+        "relevant": null,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 3,
+        "reference": 8,
+        "targets": [],
+        "choice": "none",
+        "at": null,
+        "distance_ms": null,
+        "relevant": null,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "eggplant",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            15000,
+            17500
+          ]
+        ],
+        "choice": "B",
+        "at": 16625,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "stream",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 1,
+        "reference": 1,
+        "targets": [
+          [
+            19000,
+            24500
+          ]
+        ],
+        "choice": "C",
+        "at": 27250,
+        "distance_ms": 2751,
+        "relevant": true,
+        "shown": "pieces",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 2,
+        "reference": 2,
+        "targets": [
+          [
+            28500,
+            32500
+          ]
+        ],
+        "choice": "B",
+        "at": 30000,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "contact",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 3,
+        "reference": 3,
+        "targets": [
+          [
+            32500,
+            34500
+          ]
+        ],
+        "choice": "C",
+        "at": 35750,
+        "distance_ms": 1251,
+        "relevant": true,
+        "shown": "pieces",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 4,
+        "reference": 7,
+        "targets": [
+          [
+            44000,
+            49000
+          ]
+        ],
+        "choice": "A",
+        "at": 44000,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "contact",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 5,
+        "reference": 8,
+        "targets": [
+          [
+            49500,
+            52500
+          ]
+        ],
+        "choice": "C",
+        "at": 52125,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "stream",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 6,
+        "reference": 9,
+        "targets": [
+          [
+            54500,
+            56500
+          ]
+        ],
+        "choice": "C",
+        "at": 56250,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "lid",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 7,
+        "reference": 12,
+        "targets": [
+          [
+            61000,
+            63500
+          ]
+        ],
+        "choice": "B",
+        "at": 61750,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "stream",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 8,
+        "reference": 13,
+        "targets": [
+          [
+            63500,
+            65000
+          ]
+        ],
+        "choice": "A",
+        "at": 63500,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "lid",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "noodles",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            26000,
+            29000
+          ]
+        ],
+        "choice": "A",
+        "at": 27250,
+        "distance_ms": 0,
+        "relevant": false,
+        "shown": "pool",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "noodles",
+        "index": 1,
+        "reference": 7,
+        "targets": [
+          [
+            62000,
+            64750
+          ]
+        ],
+        "choice": "C",
+        "at": 62250,
+        "distance_ms": 0,
+        "relevant": false,
+        "shown": "stream",
+        "phrase_supported": false,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 2,
+        "reference": 8,
+        "targets": [
+          [
+            62000,
+            64750
+          ]
+        ],
+        "choice": "A",
+        "at": 65750,
+        "distance_ms": 1001,
+        "relevant": false,
+        "shown": "contact",
+        "phrase_supported": false,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 3,
+        "reference": 10,
+        "targets": [
+          [
+            75500,
+            77500
+          ]
+        ],
+        "choice": "B",
+        "at": 77250,
+        "distance_ms": 0,
+        "relevant": false,
+        "shown": "contact",
+        "phrase_supported": false,
+        "visible_option": true
+      }
+    ]
+  },
+  "checked": {
+    "totals": {
+      "attempted": 17,
+      "matched_visible": 16,
+      "selected": 15,
+      "exact": 12,
+      "within_2s": 14,
+      "relevant": 11,
+      "displayed": 10,
+      "supported": 7,
+      "unsupported": 3,
+      "withheld_on_pick": 5,
+      "useful": 7,
+      "useful_exact": 5,
+      "abstained": 2,
+      "abstained_hidden": 1,
+      "abstained_no_relevant_candidate": 1,
+      "no_relevant_candidate": 3,
+      "selection_failure": 0
+    },
+    "per_recording": {
+      "pasta": {
+        "attempted": 4,
+        "matched_visible": 3,
+        "selected": 2,
+        "exact": 2,
+        "within_2s": 2,
+        "relevant": 2,
+        "displayed": 2,
+        "supported": 0,
+        "unsupported": 2,
+        "withheld_on_pick": 0,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 2,
+        "abstained_hidden": 1,
+        "abstained_no_relevant_candidate": 1,
+        "no_relevant_candidate": 1,
+        "selection_failure": 0
+      },
+      "eggplant": {
+        "attempted": 9,
+        "matched_visible": 9,
+        "selected": 9,
+        "exact": 7,
+        "within_2s": 8,
+        "relevant": 9,
+        "displayed": 7,
+        "supported": 7,
+        "unsupported": 0,
+        "withheld_on_pick": 2,
+        "useful": 7,
+        "useful_exact": 5,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 0,
+        "selection_failure": 0
+      },
+      "noodles": {
+        "attempted": 4,
+        "matched_visible": 4,
+        "selected": 4,
+        "exact": 3,
+        "within_2s": 4,
+        "relevant": 0,
+        "displayed": 1,
+        "supported": 0,
+        "unsupported": 1,
+        "withheld_on_pick": 3,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 2,
+        "selection_failure": 0
+      }
+    },
+    "omit_one_recording": {
+      "pasta": {
+        "attempted": 13,
+        "matched_visible": 13,
+        "selected": 13,
+        "exact": 10,
+        "within_2s": 12,
+        "relevant": 9,
+        "displayed": 8,
+        "supported": 7,
+        "unsupported": 1,
+        "withheld_on_pick": 5,
+        "useful": 7,
+        "useful_exact": 5,
+        "abstained": 0,
+        "abstained_hidden": 0,
+        "abstained_no_relevant_candidate": 0,
+        "no_relevant_candidate": 2,
+        "selection_failure": 0
+      },
+      "eggplant": {
+        "attempted": 8,
+        "matched_visible": 7,
+        "selected": 6,
+        "exact": 5,
+        "within_2s": 6,
+        "relevant": 2,
+        "displayed": 3,
+        "supported": 0,
+        "unsupported": 3,
+        "withheld_on_pick": 3,
+        "useful": 0,
+        "useful_exact": 0,
+        "abstained": 2,
+        "abstained_hidden": 1,
+        "abstained_no_relevant_candidate": 1,
+        "no_relevant_candidate": 3,
+        "selection_failure": 0
+      },
+      "noodles": {
+        "attempted": 13,
+        "matched_visible": 12,
+        "selected": 11,
+        "exact": 9,
+        "within_2s": 10,
+        "relevant": 11,
+        "displayed": 9,
+        "supported": 7,
+        "unsupported": 2,
+        "withheld_on_pick": 2,
+        "useful": 7,
+        "useful_exact": 5,
+        "abstained": 2,
+        "abstained_hidden": 1,
+        "abstained_no_relevant_candidate": 1,
+        "no_relevant_candidate": 1,
+        "selection_failure": 0
+      }
+    },
+    "cases": [
+      {
+        "recording": "pasta",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            1500,
+            5500
+          ]
+        ],
+        "choice": "A",
+        "at": 1500,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "contact",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 1,
+        "reference": 6,
+        "targets": [
+          [
+            29000,
+            33000
+          ]
+        ],
+        "choice": "C",
+        "at": 31875,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "contact",
+        "phrase_supported": false,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 2,
+        "reference": 7,
+        "targets": [
+          [
+            39000,
+            41500
+          ]
+        ],
+        "choice": "none",
+        "at": null,
+        "distance_ms": null,
+        "relevant": null,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "pasta",
+        "index": 3,
+        "reference": 8,
+        "targets": [],
+        "choice": "none",
+        "at": null,
+        "distance_ms": null,
+        "relevant": null,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "eggplant",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            15000,
+            17500
+          ]
+        ],
+        "choice": "B",
+        "at": 16625,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "stream",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 1,
+        "reference": 1,
+        "targets": [
+          [
+            19000,
+            24500
+          ]
+        ],
+        "choice": "C",
+        "at": 27250,
+        "distance_ms": 2751,
+        "relevant": true,
+        "shown": "pieces",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 2,
+        "reference": 2,
+        "targets": [
+          [
+            28500,
+            32500
+          ]
+        ],
+        "choice": "B",
+        "at": 30000,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "contact",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 3,
+        "reference": 3,
+        "targets": [
+          [
+            32500,
+            34500
+          ]
+        ],
+        "choice": "C",
+        "at": 35750,
+        "distance_ms": 1251,
+        "relevant": true,
+        "shown": "pieces",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 4,
+        "reference": 7,
+        "targets": [
+          [
+            44000,
+            49000
+          ]
+        ],
+        "choice": "A",
+        "at": 44000,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "contact",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 5,
+        "reference": 8,
+        "targets": [
+          [
+            49500,
+            52500
+          ]
+        ],
+        "choice": "C",
+        "at": 52125,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "stream",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 6,
+        "reference": 9,
+        "targets": [
+          [
+            54500,
+            56500
+          ]
+        ],
+        "choice": "C",
+        "at": 56250,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 7,
+        "reference": 12,
+        "targets": [
+          [
+            61000,
+            63500
+          ]
+        ],
+        "choice": "B",
+        "at": 61750,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": "stream",
+        "phrase_supported": true,
+        "visible_option": true
+      },
+      {
+        "recording": "eggplant",
+        "index": 8,
+        "reference": 13,
+        "targets": [
+          [
+            63500,
+            65000
+          ]
+        ],
+        "choice": "A",
+        "at": 63500,
+        "distance_ms": 0,
+        "relevant": true,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "noodles",
+        "index": 0,
+        "reference": 0,
+        "targets": [
+          [
+            26000,
+            29000
+          ]
+        ],
+        "choice": "A",
+        "at": 27250,
+        "distance_ms": 0,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      },
+      {
+        "recording": "noodles",
+        "index": 1,
+        "reference": 7,
+        "targets": [
+          [
+            62000,
+            64750
+          ]
+        ],
+        "choice": "C",
+        "at": 62250,
+        "distance_ms": 0,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 2,
+        "reference": 8,
+        "targets": [
+          [
+            62000,
+            64750
+          ]
+        ],
+        "choice": "A",
+        "at": 65750,
+        "distance_ms": 1001,
+        "relevant": false,
+        "shown": "contact",
+        "phrase_supported": false,
+        "visible_option": false
+      },
+      {
+        "recording": "noodles",
+        "index": 3,
+        "reference": 10,
+        "targets": [
+          [
+            75500,
+            77500
+          ]
+        ],
+        "choice": "B",
+        "at": 77250,
+        "distance_ms": 0,
+        "relevant": false,
+        "shown": null,
+        "phrase_supported": null,
+        "visible_option": true
+      }
+    ]
+  }
+}

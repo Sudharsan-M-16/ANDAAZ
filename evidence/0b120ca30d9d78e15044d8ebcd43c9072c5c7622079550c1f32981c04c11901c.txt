@@ -1,0 +1,10 @@
+.venv/bin/pytest -q tests/test_fusion.py tests/test_visibility.py tests/test_brackets.py tests/test_sequence.py tests/test_activity.py tests/test_dual.py
+.....................................................                    [100%]
+53 passed in 0.53s
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false HOME=/nonexistent timeout 3m .venv/bin/python -B -u -m scripts.product.fusion_trial freeze
+pasta 11 eligible 65 distinct pictures
+eggplant 15 eligible 83 distinct pictures
+noodles 17 eligible 98 distinct pictures
+replay digest e77c559acafa56cc6a4b3ed37d48299e6d711b72071357e4e1010495184b80bf
+43 reranked choices and counts reproduced · 258 source views · no new inference
+elapsed ms 130 maximum RSS KiB 67556

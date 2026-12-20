@@ -1,0 +1,7 @@
+.venv/bin/pytest -q tests/test_proposal_trial.py tests/test_v1_arrays.py
+.................................                                        [100%]
+33 passed in 0.32s
+env -i PATH=/usr/bin:/bin LANG=C.UTF-8 HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false HOME=/nonexistent timeout 2m .venv/bin/python -B -u -m scripts.product.proposal_trial freeze
+replay digest 212f858529085abe5d52df06cbbb6c93b3787e6aa6ab95841ced23ae2c59e527
+All 15 previous cases reproduced across 41 development references. Twelve cached calls. No new inference.
+local validation and computation ms 110

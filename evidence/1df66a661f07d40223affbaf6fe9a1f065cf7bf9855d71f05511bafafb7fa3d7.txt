@@ -1,0 +1,11 @@
+b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828 config.json
+Fetching verified source model.bin
+3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671 model.bin
+Fetching verified source tokenizer.json
+fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab tokenizer.json
+Fetching verified source vocabulary.txt
+34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913 vocabulary.txt
+Fetching verified source data/ta_in/dev.tsv
+0a5ad9f10d3284f48c268e947efba178ec41c368dce191f652a09a6697a54a8b data/ta_in/dev.tsv
+Fetching verified source data/ta_in/audio/dev.tar.gz
+63faa53c804949dae73c9a953927fb50d59540830261cff374588ba4c901f09e data/ta_in/audio/dev.tar.gz

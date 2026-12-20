@@ -1,0 +1,20 @@
+Original output SHA-256 fa8d9964aa37b42e19d15dd4e7aa75ed3c65840a0ef3d35d4ed13bced1a253ea
+Local paths redacted in this copy.
+.venv/bin/pytest -q tests/test_v1.py
+
+==================================== ERRORS ====================================
+______________________ ERROR collecting tests/test_v1.py _______________________
+ImportError while importing test module '[checkout]/tests/test_v1.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+../../.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_v1.py:10: in <module>
+    from andaaz.v1 import Labels, Translation, parse
+E   ModuleNotFoundError: No module named 'andaaz.v1'
+=========================== short test summary info ============================
+ERROR tests/test_v1.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.13s
+make: *** [Makefile:5: contract-test] Error 2

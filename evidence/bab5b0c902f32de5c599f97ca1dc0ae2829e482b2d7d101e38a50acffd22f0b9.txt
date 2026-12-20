@@ -1,0 +1,49 @@
+.venv/bin/pytest -q tests/test_reader_process.py tests/test_subprocesses.py tests/test_library.py tests/test_related.py tests/test_inspection.py tests/test_ingest_product.py tests/test_vault.py
+........................................................................ [ 71%]
+.............................                                            [100%]
+101 passed in 9.26s
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 4m .venv/bin/python tests/owner_viewer.py
+320 px · 3 complete measurement lines, including an uncued line · keyboard playback and filter reset
+320 px · original, confirmed test edit and withdrawal · no serious or critical axe findings on confirmation
+1366 px · 3 complete measurement lines, including an uncued line · keyboard playback and filter reset
+1366 px · original, confirmed test edit and withdrawal · no serious or critical axe findings on confirmation
+Damaged review blocked · no HTTP requests in workflow
+Test-only journal. Missing review refused. Plain export and source unchanged.
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 200s .venv/bin/python -m scripts.library development --check
+Private library · recordings 3 lines 45 actions 43
+1350 px 8 unresolved questions with 12 working source jumps.
+1350 px 3 clips, 43 action jumps, 258 checked stills, 3 word jumps. Offline, exports, captions, focus controls, follow, print and automated axe checks passed.
+360 px 8 unresolved questions with 12 working source jumps.
+360 px 3 clips, 6 action jumps, 36 checked stills, 3 word jumps. Offline, exports, captions, focus controls, follow, print and automated axe checks passed.
+Damaged library rejected, no network requests or page errors.
+Library digest 2ca5ca0389319e02e18f6aed1c1a930866eec0b07feae525ac721e009bf41eeb screens [["gallery-1350","7f7db59eb988e295d189cb18b2bd87b9db88caa9c5e0b79553d97ae1649942c5"],["source-1350","66477b646c379eb87dffb8fc660461bfa36dd2d6d5e1df50a45d9ad5973647db"],["gallery-360","c4b40379d551cb14183d9c0f966cb5800d52b0e68a38a722660ce4c0185caabb"],["source-360","3ab8c7d4dd3a725e1076951cc5699ff74afddeabb4f1d2fba22fa90bee7dce32"]]
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 8m .venv/bin/python -B -m scripts.product.card_read_check
+draft 360 5 attributed cues 10 candidate seeks, offline
+draft 1280 5 attributed cues 10 candidate seeks, offline
+isolated 360 4 attributed cues 8 candidate seeks, offline
+isolated 1280 4 attributed cues 8 candidate seeks, offline
+synthetic 360 3 attributed cues 0 candidate seeks, offline
+synthetic 1280 3 attributed cues 0 candidate seeks, offline
+empty 360 0 attributed cues 0 candidate seeks, offline
+empty 1280 0 attributed cues 0 candidate seeks, offline
+Private development checks complete. Temporary outputs retired.
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=4 TOKENIZERS_PARALLELISM=false timeout 5m .venv/bin/python -B -u -m scripts.product.related_check passages replay
+Confirmed all 196 original rankings on 45 rows using cache only.
+New batches 0 · distinct phrases 242 · encode µs 842081
+196/196 short-passage lists reproduced using the product index and cached vectors
+Private library · recordings 3 lines 45 actions 43
+5 cached query lists and no stored codes
+360 px offline · 25/25 bound quotes · 5/5 exact first jumps · focus returned · bad link refused · axe clean
+1280 px offline · 25/25 bound quotes · 5/5 exact first jumps · focus returned · bad link refused · axe clean
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 5m .venv/bin/python -m scripts.product.retire_smoke
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Private library · recordings 1 lines 9 actions 11
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Recorded · strands-agents 1.70.0 / Ollama · qwen3-vl:4b-instruct · 9 lines · 4 cues · 4 invocations · 18789 ms in SDK
+Disposable copy only. Removed and verified absent 42 files in 4 working directories and managed playback locations.
+Includes ASR, model receipts, draft, test review and replay, private viewer, offline library and backup. Reuse refused.
+Original development job retained. Source SHA-256 4c1dd7f9563fcea85c3e5d7f05339ef39b3a8880003965a0edadc2391f468e09

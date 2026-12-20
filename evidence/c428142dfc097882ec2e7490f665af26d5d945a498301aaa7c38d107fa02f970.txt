@@ -1,0 +1,20 @@
+timeout 150s node scripts/product/navigation.mjs --lines
+row 1 line 1 requested_ms 0 observed_seek_ms 0 end_minus_one_ms 5319
+presented_in_line 128 first_ms 0 last_ms 5292 outside_line 1
+row 2 line 2 requested_ms 5320 observed_seek_ms 5320 end_minus_one_ms 11399
+presented_in_line 146 first_ms 5333 last_ms 11375 outside_line 2
+row 3 line 3 requested_ms 11860 observed_seek_ms 11860 end_minus_one_ms 15859
+presented_in_line 96 first_ms 11875 last_ms 15833 outside_line 2
+row 4 line 4 requested_ms 16880 observed_seek_ms 16880 end_minus_one_ms 23359
+presented_in_line 155 first_ms 16917 last_ms 23333 outside_line 1
+row 5 line 5 requested_ms 23980 observed_seek_ms 23980 end_minus_one_ms 27479
+presented_in_line 84 first_ms 24000 last_ms 27458 outside_line 0
+row 6 line 6 requested_ms 29140 observed_seek_ms 29140 end_minus_one_ms 37659
+presented_in_line 204 first_ms 29167 last_ms 37625 outside_line 2
+row 7 line 7 requested_ms 38080 observed_seek_ms 38080 end_minus_one_ms 44119
+presented_in_line 145 first_ms 38083 last_ms 44083 outside_line 2
+row 8 line 8 requested_ms 47820 observed_seek_ms 47820 end_minus_one_ms 51139
+presented_in_line 80 first_ms 47833 last_ms 51125 outside_line 1
+row 9 line 9 requested_ms 52000 observed_seek_ms 52000 end_minus_one_ms 58779
+presented_in_line 163 first_ms 52000 last_ms 58750 outside_line 1
+Verified all 9 transcript lines on the 59.125 s private export. Keyboard, 1x, 360 px, no HTTP requests.

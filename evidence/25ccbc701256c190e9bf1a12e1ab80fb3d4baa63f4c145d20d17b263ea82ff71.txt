@@ -1,0 +1,10 @@
+.venv/bin/python -m scripts.product.paired
+536b0662 ta {'word_edits': 358, 'words': 489, 'codepoint_edits': 1169, 'codepoints': 3959, 'exact': 0, 'empty': 0, 'samples': 32, 'elapsed_ms': 117900, 'duration_ms': 396020, 'errors': 0, 'language_ta': 32}
+536b0662 auto {'word_edits': 359, 'words': 489, 'codepoint_edits': 1346, 'codepoints': 3959, 'exact': 0, 'empty': 0, 'samples': 32, 'elapsed_ms': 197193, 'duration_ms': 396020, 'errors': 0, 'language_ta': 30}
+edaa852e ta {'word_edits': 249, 'words': 489, 'codepoint_edits': 545, 'codepoints': 3959, 'exact': 1, 'empty': 0, 'samples': 32, 'elapsed_ms': 530903, 'duration_ms': 396020, 'errors': 0, 'language_ta': 32}
+edaa852e auto {'word_edits': 252, 'words': 489, 'codepoint_edits': 753, 'codepoints': 3959, 'exact': 1, 'empty': 0, 'samples': 32, 'elapsed_ms': 728072, 'duration_ms': 396020, 'errors': 0, 'language_ta': 30}
+small.en {'lines': 45, 'words': 645, 'unusable_words': 3, 'long_segments': 1, 'hits': 51, 'hits_long': 3, 'quote_tokens': 408, 'overlap': 402, 'full_match': 34, 'measures': 9, 'literal': 6, 'digit_equivalent': 9}
+small {'lines': 62, 'words': 645, 'unusable_words': 3, 'long_segments': 0, 'hits': 51, 'hits_long': 0, 'quote_tokens': 408, 'overlap': 401, 'full_match': 34, 'measures': 9, 'literal': 6, 'digit_equivalent': 9}
+large-v3 {'lines': 51, 'words': 657, 'unusable_words': 19, 'long_segments': 0, 'hits': 51, 'hits_long': 0, 'quote_tokens': 408, 'overlap': 400, 'full_match': 33, 'measures': 9, 'literal': 6, 'digit_equivalent': 9}
+ta {'samples': 32, 'words': 489, 'edits_saved': 109, 'improved': 27, 'tied': 4, 'worse': 1, 'min_pp': 19.33, 'max_pp': 23.72}
+auto {'samples': 32, 'words': 489, 'edits_saved': 107, 'improved': 27, 'tied': 3, 'worse': 2, 'min_pp': 18.91, 'max_pp': 23.29}

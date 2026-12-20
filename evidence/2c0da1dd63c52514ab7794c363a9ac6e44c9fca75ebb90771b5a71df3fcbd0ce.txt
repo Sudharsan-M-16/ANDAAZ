@@ -1,0 +1,16 @@
+Original output SHA-256 c474dc630a59f33942ff0874125eeae5c89a898c6492e629e1b2989329653a0c
+Local paths redacted in this copy.
+cd frontend && npm test -- src/books/
+
+> andaaz-ui@0.1.0 test
+> vitest run src/books/
+
+
+ RUN  v4.1.12 [checkout]/frontend
+
+
+ Test Files  5 passed (5)
+      Tests  53 passed (53)
+   Start at  18:18:46
+   Duration  329ms (transform 677ms, setup 0ms, import 886ms, tests 118ms, environment 0ms)
+

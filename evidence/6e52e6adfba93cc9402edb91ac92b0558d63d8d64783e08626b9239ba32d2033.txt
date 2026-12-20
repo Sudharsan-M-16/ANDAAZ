@@ -1,0 +1,2 @@
+.venv/bin/coverage json -o - | .venv/bin/python -c 'import json, sys; print(json.dumps(json.load(sys.stdin)["totals"], sort_keys=True))'
+{"covered_branches": 761, "covered_lines": 2720, "excluded_lines": 6, "missing_branches": 93, "missing_lines": 109, "num_branches": 854, "num_partial_branches": 73, "num_statements": 2829, "percent_branches_covered": 89.11007025761124, "percent_branches_covered_display": "89", "percent_covered": 94.51534075481943, "percent_covered_display": "95", "percent_statements_covered": 96.14704842700601, "percent_statements_covered_display": "96"}

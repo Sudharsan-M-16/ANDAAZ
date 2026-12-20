@@ -1,0 +1,127 @@
+Original output SHA-256 7781c656788e57491d6f697de82b0d82dbc915f8d7f4a908f512f0e20f554332
+Local paths redacted in this copy.
+.venv/bin/pytest -q tests/test_windows.py tests/test_scoring.py tests/test_alignment.py tests/test_review.py tests/test_retire.py tests/test_local.py tests/test_ingest_product.py tests/test_audio_timeline.py tests/test_record.py tests/test_study.py tests/test_voice.py tests/test_interrupt.py tests/test_media.py tests/test_requirements.py
+..................................................................F..... [ 45%]
+........................................................................ [ 91%]
+........FFFFF                                                            [100%]
+=================================== FAILURES ===================================
+______________ test_tm16_failed_object_reports_verified_remainder ______________
+
+workspace = (Permit(authority='owner', local_processing=True, public_use=False, permission_ref='fixture consent', sha256='b111cd29...consent', sha256='d9298a10d1b0735837dc4bd85dac641b0f3cef27a47e5d53a54f2f3f5b2fcffa', dish='Other', credit='Test only'))
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7cd8492b5e20>
+capsys = <_pytest.capture.CaptureFixture object at 0x7cd8492b5b20>
+
+    def test_tm16_failed_object_reports_verified_remainder(
+        workspace: tuple[Permit, Permit],
+        monkeypatch: pytest.MonkeyPatch,
+        capsys: pytest.CaptureFixture[str],
+    ) -> None:
+        files = copies(workspace[:1])
+        unrelated = copies(workspace[1:])
+        plan = retire.preview()
+        remove = retire._remove
+        calls = []
+    
+        def fail_second(item: retire.File) -> None:
+            calls.append(item.path)
+            if len(calls) == 2:
+                raise OSError("private diagnostic")
+            remove(item)
+    
+        monkeypatch.setattr(retire, "_remove", fail_second)
+        monkeypatch.setattr(sys, "argv", ["retire", "apply"])
+        monkeypatch.setattr("builtins.input", lambda _: plan.confirmation)
+        assert retire.main() == 3
+        log = capsys.readouterr().err
+>       assert "DELETE_PARTIAL" in log and "1 remaining" in log and "0 unchecked" in log
+E       AssertionError: assert ('DELETE_PARTIAL' in 'Partial withdrawal. Stop and check local files and marker before further action.\n')
+
+[checkout]/tests/test_retire.py:266: AssertionError
+______________ test_reject_rewritten_definition[D26-description] _______________
+
+identifier = 'D26', key = 'description'
+
+    @pytest.mark.parametrize(
+        ("identifier", "key"),
+        [("D26", "description"), ("TM09", "target"), ("TM24", "description"), ("TM31", "target")],
+    )
+    def test_reject_rewritten_definition(identifier: str, key: str) -> None:
+        rows = inventory(ROOT)
+        pos = next(i for i, r in enumerate(rows) if r.id == identifier)
+        rows[pos] = rows[pos].model_copy(update={key: "Referenced matrix scenario"})
+>       with pytest.raises(ValueError, match="source definition"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests/test_requirements.py:62: Failed
+________________ test_reject_rewritten_definition[TM09-target] _________________
+
+identifier = 'TM09', key = 'target'
+
+    @pytest.mark.parametrize(
+        ("identifier", "key"),
+        [("D26", "description"), ("TM09", "target"), ("TM24", "description"), ("TM31", "target")],
+    )
+    def test_reject_rewritten_definition(identifier: str, key: str) -> None:
+        rows = inventory(ROOT)
+        pos = next(i for i, r in enumerate(rows) if r.id == identifier)
+        rows[pos] = rows[pos].model_copy(update={key: "Referenced matrix scenario"})
+>       with pytest.raises(ValueError, match="source definition"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests/test_requirements.py:62: Failed
+______________ test_reject_rewritten_definition[TM24-description] ______________
+
+identifier = 'TM24', key = 'description'
+
+    @pytest.mark.parametrize(
+        ("identifier", "key"),
+        [("D26", "description"), ("TM09", "target"), ("TM24", "description"), ("TM31", "target")],
+    )
+    def test_reject_rewritten_definition(identifier: str, key: str) -> None:
+        rows = inventory(ROOT)
+        pos = next(i for i, r in enumerate(rows) if r.id == identifier)
+        rows[pos] = rows[pos].model_copy(update={key: "Referenced matrix scenario"})
+>       with pytest.raises(ValueError, match="source definition"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests/test_requirements.py:62: Failed
+________________ test_reject_rewritten_definition[TM31-target] _________________
+
+identifier = 'TM31', key = 'target'
+
+    @pytest.mark.parametrize(
+        ("identifier", "key"),
+        [("D26", "description"), ("TM09", "target"), ("TM24", "description"), ("TM31", "target")],
+    )
+    def test_reject_rewritten_definition(identifier: str, key: str) -> None:
+        rows = inventory(ROOT)
+        pos = next(i for i, r in enumerate(rows) if r.id == identifier)
+        rows[pos] = rows[pos].model_copy(update={key: "Referenced matrix scenario"})
+>       with pytest.raises(ValueError, match="source definition"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+tests/test_requirements.py:62: Failed
+____________________ test_recovered_dependencies_and_level _____________________
+
+    def test_recovered_dependencies_and_level() -> None:
+        import json
+    
+        with pytest.MonkeyPatch.context() as imports:
+            imports.setattr(sys, "path", [str(ROOT), *sys.path])
+>           from scripts.requirements import check_source
+E           ImportError: cannot import name 'check_source' from 'scripts.requirements' ([checkout]/scripts/requirements.py)
+
+tests/test_requirements.py:71: ImportError
+=========================== short test summary info ============================
+FAILED tests/test_retire.py::test_tm16_failed_object_reports_verified_remainder
+FAILED tests/test_requirements.py::test_reject_rewritten_definition[D26-description]
+FAILED tests/test_requirements.py::test_reject_rewritten_definition[TM09-target]
+FAILED tests/test_requirements.py::test_reject_rewritten_definition[TM24-description]
+FAILED tests/test_requirements.py::test_reject_rewritten_definition[TM31-target]
+FAILED tests/test_requirements.py::test_recovered_dependencies_and_level - Im...
+6 failed, 151 passed in 10.44s
+make: *** [Makefile:11: criteria-test] Error 1

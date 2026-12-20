@@ -1,0 +1,33 @@
+.venv/bin/pytest -q tests/test_traceability.py tests/test_requirements.py
+....................................                                     [100%]
+36 passed in 0.66s
+.venv/bin/python scripts/requirements.py
+269 mapped entries. D26-39 and TM01-32 source cells and dependencies verified.
+{'BLOCKED': 13, 'NOT_APPLICABLE': 19, 'PARTIAL': 71, 'VERIFIED_FAIL': 13, 'VERIFIED_PASS': 153}
+.venv/bin/python scripts/receipt_check.py
+520 linked entries · 497 distinct outputs · 17 historical pattern matches in first 165 entries · zero matches in 355 subsequent entries.
+.venv/bin/python scripts/submission.py
+All five judging criteria match the film timeline, verified tasks and local evidence.
+Local documents and source credits checked. Owner eligibility and public links are separate.
+.venv/bin/python -m scripts.product.traceability --strict
+Original groups 12/12 · original requirements 68
+Applicable original rows with no external block · linked 59/59
+MED · rows 7 · linked 7 · verified 6 · blocked 0 · inapplicable 0
+ASR · rows 6 · linked 6 · verified 5 · blocked 0 · inapplicable 1
+CUE · rows 6 · linked 6 · verified 5 · blocked 0 · inapplicable 0
+FRM · rows 5 · linked 5 · verified 5 · blocked 0 · inapplicable 0
+ALN · rows 6 · linked 5 · verified 4 · blocked 0 · inapplicable 1
+VAL · rows 3 · linked 3 · verified 3 · blocked 0 · inapplicable 0
+ASM · rows 5 · linked 5 · verified 4 · blocked 0 · inapplicable 0
+CLD · rows 7 · linked 3 · verified 3 · blocked 0 · inapplicable 4
+UI · rows 10 · linked 10 · verified 9 · blocked 0 · inapplicable 0
+EVL · rows 5 · linked 4 · verified 1 · blocked 1 · inapplicable 0
+PUB · rows 3 · linked 3 · verified 2 · blocked 0 · inapplicable 0
+SEC · rows 5 · linked 3 · verified 1 · blocked 0 · inapplicable 2
+Original · verified 48/68 · partial 10 · failed 1 · blocked 1 · inapplicable 8
+All R rows · verified 49/71 · partial 12 · failed 1 · blocked 1 · inapplicable 8
+Ultimate features · verified 12/28 · partial 9 · failed 2 · blocked 5 · inapplicable 0
+Tasks 124 · direct 93 · dependency only 31 · unmapped 0
+Verified tasks 120 · direct success 113 · report only 7 · unmapped verified 0
+Pending tasks 4 · open dependencies 0
+Unmapped IDs none

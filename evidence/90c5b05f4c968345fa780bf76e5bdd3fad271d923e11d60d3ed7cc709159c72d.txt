@@ -1,0 +1,10 @@
+HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 OTEL_SDK_DISABLED=true AWS_EC2_METADATA_DISABLED=true NO_PROXY=localhost,127.0.0.1 timeout 8m .venv/bin/python -B -m scripts.product.card_read_check
+draft 360 5 attributed cues 10 candidate seeks, offline
+draft 1280 5 attributed cues 10 candidate seeks, offline
+isolated 360 4 attributed cues 8 candidate seeks, offline
+isolated 1280 4 attributed cues 8 candidate seeks, offline
+synthetic 360 3 attributed cues 0 candidate seeks, offline
+synthetic 1280 3 attributed cues 0 candidate seeks, offline
+empty 360 0 attributed cues 0 candidate seeks, offline
+empty 1280 0 attributed cues 0 candidate seeks, offline
+Private development checks complete. Temporary outputs retired.

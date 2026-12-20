@@ -1,0 +1,33 @@
+Original output SHA-256 270086970a35184b618bc4318043490bbdbea73f4e46fbe8c9ca3158c0195ae6
+Local paths redacted in this copy.
+cd frontend && npm test -- src/books/
+
+> andaaz-ui@0.1.0 test
+> vitest run src/books/
+
+
+ RUN  v4.1.12 [checkout]/frontend
+
+ ❯ src/books/inquiry.test.tsx (0 test)
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/books/inquiry.test.tsx [ src/books/inquiry.test.tsx ]
+Error: Cannot find module './inquiry' imported from [checkout]/frontend/src/books/inquiry.test.tsx
+ ❯ src/books/inquiry.test.tsx:4:1
+      2| import {bound,type Chapter} from './catalog';
+      3| import {indexBooks} from './retrieval';
+      4| import {inquire} from './inquiry';
+       | ^
+      5|
+      6| function testBook(...lines:string[]):Chapter{
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 4 passed (5)
+      Tests  46 passed (46)
+   Start at  18:01:13
+   Duration  244ms (transform 431ms, setup 0ms, import 445ms, tests 91ms, environment 0ms)
+
+make: *** [Makefile:183: library-language-test] Error 1

@@ -1,0 +1,41 @@
+.venv/bin/pytest -q tests/test_passages.py tests/test_meaning.py tests/test_related.py
+..........F                                                              [100%]
+=================================== FAILURES ===================================
+_________ test_short_passages_rank_original_lines_once_and_keep_scope __________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x77d260bc6450>
+
+    def test_short_passages_rank_original_lines_once_and_keep_scope(
+        monkeypatch: pytest.MonkeyPatch,
+    ) -> None:
+        from andaaz.passages import PassageIndex, pieces
+    
+        class PieceModel(Synthetic):
+            def encode(self, texts: Sequence[str], role: Role) -> Matrix:
+                assert role == "query"
+                if len(texts) > 1:
+                    assert len(set(texts)) == len(texts)
+                out = super().encode(texts, role)
+                for i, text in enumerate(texts):
+                    if text in ("water", "mix water"):
+                        out[i, :2] = [0, 1]
+                return out
+    
+        model = PieceModel()
+        phrases = ["Add salt.", "Add milk, mix water, add salt."]
+        groups = [model.encode(pieces(t), "query") for t in phrases]
+        expected = PassageIndex(np.vstack([g[0] for g in groups]),groups)
+        assert expected.search(model.encode(["water"],"query"))["short"] == [1, 0]
+        ch = shelf().chapters[0]
+        revised = assemble(ch.origin, tuple(q.line.model_copy(update={"text":s}) for s,q in zip(phrases,ch.quotes,strict=True)), ((),()),tuple(range(0,30000,125)))
+        doc = Shelf(chapters=(shelf().chapters[1],revised))
+        monkeypatch.setattr(related,"concepts", lambda *_: [])
+>       search = related.Navigator(doc,1,lambda:None,lambda:model,short=True)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: Navigator.__init__() got an unexpected keyword argument 'short'
+
+tests/test_related.py:138: TypeError
+=========================== short test summary info ============================
+FAILED tests/test_related.py::test_short_passages_rank_original_lines_once_and_keep_scope
+1 failed, 10 passed in 0.40s
+make: *** [Makefile:5: passages-test] Error 1

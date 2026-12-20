@@ -1,0 +1,11 @@
+# Language-specific private review
+
+[Owner commands](../../dictation.md) · [Speech comparison](ctc.md) · [Materials and credits](ctc-protocol.md)
+
+The integration test used the first three registered Google FLEURS development sentences in each language. It inserted two seconds of digital silence before, between and after the excerpts, padded the end to a whole second and paired the audio with a blank slate for the video input. The clips are diagnostic compositions. Neither contains a recorded cooking demonstration. The source permit covers local testing only.
+
+* [Two first attempts](../../../evidence/cd139f872f1c53a2ac002e2e2574a74df10fff57ee8420d1cbcdb207ce35aed4.txt) passed through the normal intake, timeline, voice detector and CPU worker. Each yielded three lines. Each line overlapped exactly one inserted speech region. Every region had a line. Neither draft had a word clock or cooking cue. Recognition and setup elapsed times were 2,963 ms and 2,832 ms. The old console label “input tokens” in this receipt counts supplied word records, zero for both passes. The command now labels that count explicitly.
+* [Offline browser replay](../../../evidence/69d47902897afd4aa4e6b2c4ee84b06ebf1c883afb91555043ff111947f646f1.txt) verified both saved responses with recognition disabled, exported transcript identity, absent confidence, and all 12 keyboard seeks across 360 and 1280 px. No HTTP requests, word links or structured amounts appeared. Both readers refused the measurement question. The private archives carry attribution and the recording.
+* [161 checks and the older draft replay](../../../evidence/ae782865ecf433c529afdeb1a91d226fc0b84c1a6db303aad13ef653b43e3d6f.txt) include synthetic explicit ingredient amounts, corruption, incorrect provenance, crossing a gap, segment limits, changed permissions, bad configuration and removal on disposable files. The older Whisper draft retained 145 word links.
+
+`make indic-development` creates the two isolated clips and records a new draft only on a cache miss. `make indic-check` requires existing drafts. Both use the locked development inputs. No recording is read from the owner's active intake. These checks establish source navigation and draft handling. Region overlap cannot establish precise speech onset, general transcription accuracy or reliable silence detection on real kitchen recordings.

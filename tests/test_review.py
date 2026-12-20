@@ -136,8 +136,88 @@ def test_review_permissions_and_links(diary: Journal, tmp_path: Path) -> None:
 
 
 def test_current_owner_contract() -> None:
-    from andaaz.review import Entry
+    from andaaz.review import Entry, ReviewSnapshot
 
     assert (
         json.loads(Path("schemas/owner-entry.schema.json").read_text()) == Entry.model_json_schema()
     )
+    path = Path("docs/evaluation/product/owner-view.schema.json")
+    assert json.loads(path.read_bytes()) == ReviewSnapshot.model_json_schema()
+
+
+def test_journal_cannot_follow_an_ancestor_or_read_shared_entries(
+    tmp_path: Path, diary: Journal
+) -> None:
+    target = tmp_path / "redirect"
+    target.mkdir()
+    through = tmp_path / "data"
+    through.symlink_to(target, target_is_directory=True)
+    misplaced = Journal(diary.result, through / "nested" / "reviews")
+    with pytest.raises(OSError):
+        misplaced.apply(change())
+    assert not list(target.iterdir())
+    with pytest.raises(OSError):
+        misplaced.history()
+    diary.apply(change())
+    diary.path.chmod(0o644)
+    with pytest.raises(ValueError, match="permissions"):
+        diary.describe()
+
+
+def test_review_area_refuses_existing_shared_writable_directory(
+    tmp_path: Path, diary: Journal
+) -> None:
+    unsafe = tmp_path / "public"
+    unsafe.mkdir()
+    unsafe.chmod(0o777)
+    destination = Journal(diary.result, unsafe)
+    with pytest.raises(ValueError, match="directory"):
+        destination.apply(change())
+    assert not destination.path.exists()
+
+
+def test_private_snapshot_preserves_source_and_minimizes_personal_metadata(
+    diary: Journal, tmp_path: Path
+) -> None:
+    from andaaz.local import LocalLesson
+
+    with pytest.raises(ValueError, match="private"):
+        diary.snapshot()
+    raw = json.loads(SNAPSHOT.read_bytes())
+    raw["source"] = dict(
+        role="private",
+        description="Private recording",
+        dish="Test",
+        credit="Example only",
+        sha256=raw["source"]["sha256"],
+        start_ms=0,
+        end_ms=64000,
+    )
+    local = LocalLesson.model_validate_json(json.dumps(raw))
+    journal = Journal(local, tmp_path / "reviews")
+    with pytest.raises(ValueError, match="no owner decisions"):
+        journal.snapshot()
+    edit = change().model_copy(update={"reviewer": "private name", "reason": "keep out of HTML"})
+    entry = journal.apply(edit)
+    assert entry.checksum[:12] in journal.describe()
+    snap = journal.snapshot()
+    assert snap.result_sha256 == journal.identity and snap.source_sha256 == local.source.sha256
+    assert snap.revision == 1 and len(snap.decisions) == 1
+    assert snap.decisions[0].amount == edit.amount
+    assert snap.decisions[0].checksum == entry.checksum
+    assert all(
+        x not in snap.model_dump_json() for x in (edit.reviewer, edit.reason, edit.request_id)
+    )
+    next_edit = edit.model_copy(
+        update={
+            "expected_revision": 1,
+            "request_id": "11111111-1111-4000-8000-000000000000",
+            "amount": None,
+        }
+    )
+    withdrawn = journal.apply(next_edit)
+    new = journal.snapshot()
+    assert new.revision == 2 and new.decisions[0].checksum == withdrawn.checksum
+    assert len(new.decisions) == 1 and new.decisions[0].amount is None
+    assert "0.5" not in new.model_dump_json()
+    assert snap.decisions[0].amount == edit.amount and journal.result == local

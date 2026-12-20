@@ -1,0 +1,18 @@
+.venv/bin/python -m scripts.product.event_score
+pasta first_page joint/exact/visible 3 3 7
+pasta local3 joint/exact/visible 3 3 7
+pasta local6 joint/exact/visible 3 3 7
+pasta fixed6 joint/exact/visible 5 5 7
+pasta adaptive6 joint/exact/visible 4 6 7
+eggplant first_page joint/exact/visible 8 8 14
+eggplant local3 joint/exact/visible 11 11 14
+eggplant local6 joint/exact/visible 11 11 14
+eggplant fixed6 joint/exact/visible 12 13 14
+eggplant adaptive6 joint/exact/visible 12 13 14
+noodles first_page joint/exact/visible 2 5 10
+noodles local3 joint/exact/visible 3 8 10
+noodles local6 joint/exact/visible 3 8 10
+noodles fixed6 joint/exact/visible 3 8 10
+noodles adaptive6 joint/exact/visible 4 9 10
+Provisional AI-assisted grades. Development only. {'first_page': {'exact_and_relevant': 13, 'visible': 31, 'exact': 16, 'visible_without_tick': 15, 'hidden': 10, 'without_support': 3}, 'local3': {'exact_and_relevant': 17, 'visible': 31, 'exact': 22, 'visible_without_tick': 9, 'hidden': 10, 'without_support': 5}, 'local6': {'exact_and_relevant': 17, 'visible': 31, 'exact': 22, 'visible_without_tick': 9, 'hidden': 10, 'without_support': 5}, 'fixed6': {'exact_and_relevant': 20, 'visible': 31, 'exact': 26, 'visible_without_tick': 5, 'hidden': 10, 'without_support': 6}, 'adaptive6': {'exact_and_relevant': 20, 'visible': 31, 'exact': 28, 'visible_without_tick': 3, 'hidden': 10, 'without_support': 8}}
+replay digest c9e2df10c0bdc4be9a1dfd87c295b7411a2a17c58ce849d0801b1586abde2a76

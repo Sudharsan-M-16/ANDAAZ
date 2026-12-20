@@ -1,0 +1,9 @@
+.venv/bin/python -m scripts.product.grouping
+clause pasta {'references': 10, 'proposed': 11, 'correct': 10, 'extra': 1, 'missed': 0, 'reachable': 10, 'semantic_and_exact': 10, 'semantic_and_near': 10, 'time_only': 10}
+clause eggplant {'references': 15, 'proposed': 17, 'correct': 15, 'extra': 2, 'missed': 0, 'reachable': 15, 'semantic_and_exact': 15, 'semantic_and_near': 15, 'time_only': 15}
+clause noodles {'references': 16, 'proposed': 16, 'correct': 14, 'extra': 2, 'missed': 2, 'reachable': 14, 'semantic_and_exact': 14, 'semantic_and_near': 14, 'time_only': 14}
+clause all {'references': 41, 'proposed': 44, 'correct': 39, 'extra': 5, 'missed': 2, 'reachable': 39, 'semantic_and_exact': 39, 'semantic_and_near': 39, 'time_only': 39}
+modifiers pasta {'references': 10, 'proposed': 11, 'correct': 10, 'extra': 1, 'missed': 0, 'reachable': 10, 'semantic_and_exact': 10, 'semantic_and_near': 10, 'time_only': 10}
+modifiers eggplant {'references': 15, 'proposed': 18, 'correct': 15, 'extra': 3, 'missed': 0, 'reachable': 15, 'semantic_and_exact': 15, 'semantic_and_near': 15, 'time_only': 15}
+modifiers noodles {'references': 16, 'proposed': 18, 'correct': 14, 'extra': 4, 'missed': 2, 'reachable': 14, 'semantic_and_exact': 14, 'semantic_and_near': 14, 'time_only': 14}
+modifiers all {'references': 41, 'proposed': 47, 'correct': 39, 'extra': 8, 'missed': 2, 'reachable': 39, 'semantic_and_exact': 39, 'semantic_and_near': 39, 'time_only': 39}
