@@ -1,159 +1,178 @@
+<div align="center">
+
 # ANDAAZ
 
 **Learn the moment, not just the recipe.**
 
-A first-time cook preparing a winter gathering hears “stir in the sugar.”
-What did that look like? How much sugar? ANDAAZ lets the learner replay the
-pour and see why that spoken line leaves the amount unknown.
+Evidence-grounded multimodal AI that links spoken cooking instructions to the exact moments in the original video, and says so when the evidence is not enough.
 
-This local, read-only cookbook contains two licensed teaching excerpts.
-Mugu Bondibai is the featured lesson. Jollof rice is the held-out field test.
-The winter story is the learner's gathering. The recordings are credited
-works by independent creators and the excerpts omit parts of the recipes.
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-frontend-3178C6?logo=typescript&logoColor=white)
+![AWS Strands Agents](https://img.shields.io/badge/AWS-Strands%20Agents-FF9900?logo=amazonaws&logoColor=white)
+![AWS Amplify](https://img.shields.io/badge/AWS-Amplify-FF9900?logo=awsamplify&logoColor=white)
+![License](https://img.shields.io/badge/License-Apache%202.0-blue)
 
-**Winter Hacks review** · [What the judges see](docs/submission/README.md) · [2:53 film and capture evidence](docs/release/film.md) · [Strands run](docs/evaluation/aws-execution.md) · [Evaluation](docs/evaluation/report.md)
+[**Live demo (AWS Amplify)**](https://andaaz-rc1.amplify.app) · [**Watch the 3-minute video**](https://youtu.be/HV5sNY6ogG8) · [GitHub Pages mirror](https://sudharsan-m-16.github.io/ANDAAZ/)
 
-The local film shows a fresh Strands command at **1:36**. Reversing the three
-inputs changed the answer from C to A while preserving the same water pour.
-[Inspect the original command output](evidence/52676bc575f23df3e340cff4a941af677b4b68287d78ec15341e479f03bb1625.txt)
-or run `make film-receipts` after setup. The site replays an earlier run.
-The code repository contains the scripts and hashes. The full film and
-playable archive are separate local artifacts.
+<img src="docs/assets/interface-illustration.svg" alt="Illustration of the ANDAAZ lesson view: a source video, a list of cooking moments and a source-linked instruction" width="760">
 
-## Try it
+<sub>Interface illustration. See the live demo for the real application.</sub>
 
-With the **playable archive**, extract the zip, run `node play.mjs` from
-the extracted folder and open **http://127.0.0.1:5174/**. Node 24 is
-sufficient. No accounts, models, credentials or network downloads are
-needed for this route. With the **source**, follow the setup section below.
+</div>
 
-1. Open Mugu Bondibai. Select **Add lentils and water**. A card pauses
-   two seconds before the selected picture. **Play cue** starts at the words.
-2. Choose **View frame** to pause at 30.750 s. Compare the three candidates.
-   **Earlier and selected** puts the lentils beside the water pour.
-3. Choose **Stir in the sugar**. A visible pour supplies no measurement.
-   On **Mix for a minute**, the model abstained. The words remain available.
-4. Open **Evidence**. Inspect the two actual Strands responses, then replay
-   the water pour. Compare the field test with both baselines and inspect
-   the tomato paste error in the Jollof footage.
+---
 
-Cards, transcript, numbered markers and dialogs work with the keyboard.
-The browser verifies short clips, captions and stills in full before use.
-Source times in the result are absolute. The player subtracts 119 seconds
-for Jollof. The words are a fallible English ASR transcript. A still can
-show a stream of liquid but cannot establish taste, doneness or safe handling.
+## The problem
 
-## Build both lessons from source
+Experienced cooks teach by what they see, hear and feel: "cook until it looks like this", "add water until it feels right", "wait until the oil separates". A recipe reduces that to a line of text, and an ordinary cooking video leaves the learner to guess which moment the cook meant.
 
-Tested in Ubuntu 24.04 on WSL2 with Python 3.12.16, uv 0.13.17, Node
-24.24.0, npm, Git, Make, curl and FFmpeg/FFprobe 6.1.1-3ubuntu5. The build
-needs libvpx-vp9, libopus and libx264. Use the repository root.
+A beginner hears "stir in the sugar" and is left asking what it looked like and how much was added.
 
-```sh
+## What ANDAAZ does
+
+ANDAAZ turns a cooking video into an interactive lesson in which every instruction is tied to its source:
+
+- **Timed transcript.** Speech is transcribed with timestamps.
+- **Candidate moments.** Frames around each spoken instruction are extracted as visual evidence candidates.
+- **Grounded selection.** An AWS Strands agent looks at the quote and three candidate images and picks the one that best shows the action, or abstains.
+- **Validation.** The application checks the agent's answer, resolves the timestamp itself and accepts only a valid candidate and a bounded visible description.
+- **Honest unknowns.** If a pour shows no measurement, the lesson says the amount is unknown. If the evidence is weak, the model abstains and the words remain available.
+- **Replayable.** Learners can jump to the original moment and compare earlier and selected frames side by side.
+
+**Who it is for:** beginner and home cooks, culinary students, food educators, and families preserving recipes that were never written down.
+
+## Try it in 60–90 seconds
+
+Open the [live demo](https://andaaz-rc1.amplify.app) and:
+
+1. Open **Mugu Bondibai** and select **Add lentils and water**. Press **Play cue** to start at the spoken words.
+2. Choose **View frame**. The video pauses at 30.750 s. Compare the three candidates, then try **Earlier and selected** to see the lentils beside the water pour.
+3. Choose **Stir in the sugar**. A visible pour does not establish an amount, so the lesson says so.
+4. Open **Mix for a minute**. The model abstained here.
+5. Open **Evidence** to read the two recorded Strands responses, replay the water pour and see the Jollof rice field test, including the tomato paste error.
+
+Cards, transcript, numbered markers and dialogs all work with the keyboard.
+
+> **What the hosted site is.** The public site replays preprocessed results for two licensed teaching excerpts. It does not run inference and cannot process an arbitrary video. The video-processing pipeline described below runs locally.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    A[Cooking video] --> B[FFmpeg: audio extraction and media normalisation]
+    B --> C[faster-whisper: timed transcript]
+    C --> D[Instruction detection]
+    D --> E[Candidate frame generation: three frames per instruction]
+    E --> F[AWS Strands Agents SDK]
+    F <--> G[Ollama + Qwen3-VL]
+    F --> H[Evidence validation: candidate, description, abstention]
+    H --> I[Lesson data with source timestamps]
+    I --> J[Interactive player, TypeScript]
+    J --> K[AWS Amplify hosting]
+```
+
+The Strands [adapter](src/andaaz/strands_local.py) creates a new tool-free agent for each turn and sends the text and three images through `OllamaModel`. [Validation](src/andaaz/alignment.py) admits only a candidate letter with a bounded visible description, or an abstention.
+
+## Technology stack
+
+| Layer | Tools |
+|---|---|
+| Video and audio | FFmpeg, FFprobe |
+| Speech recognition | faster-whisper (`small.en`) |
+| Agent framework | AWS Strands Agents SDK |
+| Model runtime | Ollama, `qwen3-vl:4b-instruct` |
+| Pipeline | Python 3.12, uv |
+| Frontend | TypeScript, React |
+| Testing | pytest, Playwright, strict type checks, lint |
+| Hosting | AWS Amplify (replay site), GitHub Pages (mirror) |
+
+## How AWS is used
+
+| Component | Status |
+|---|---|
+| **AWS Strands Agents SDK** | Used. It orchestrates visual evidence selection through `OllamaModel`. |
+| **Local multimodal inference** | Used. Strands calls Qwen3-VL served by a local Ollama instance. No paid API is called. |
+| **AWS Amplify** | Used for hosting the public replay site (`ap-southeast-2`, Sydney). |
+| **AWS CLI** | Used in the development and deployment workflow. |
+| **Amazon Bedrock** | Explored only. **There is no live Bedrock inference in this release.** |
+
+**Strands evidence.** The film shows a fresh Strands command at 1:36. Reversing the order of the three input images changed the selected answer from C to A while the same water pour was identified. This indicates the selection depends on the images and not on a fixed answer. [Original command output](evidence/52676bc575f23df3e340cff4a941af677b4b68287d78ec15341e479f03bb1625.txt) · [SDK role and raw receipts](docs/evaluation/aws-execution.md)
+
+## Evaluation
+
+The evaluation is small and provisional. We report it as measured, including where ANDAAZ did not beat the baseline.
+
+**Held-out test:** one 120-second excerpt of Jollof rice, not used during development.
+
+| Measure | Result |
+|---|---|
+| Instructions found | 6 of 14 provisional reference instructions |
+| Target frame present among the three candidates | 3 of those 6 |
+| Nearest-time baseline, exact target | 3 / 6 |
+| ANDAAZ selection, exact target | 2 / 6 |
+| Both methods with 2 s tolerance | 4 / 6 |
+| Text-only control | Received no frames, so it cannot select visual evidence |
+
+**What this does and does not show**
+
+- ANDAAZ did **not** outperform the nearest-time baseline on this sample. Model superiority is not established.
+- A valid reference does not guarantee a correct description. The model described grains in a picture of tomato paste.
+- The reference annotations are AI-assisted, were frozen before inference and have no independent human review.
+- This is a single excerpt, so the numbers are indicative and not statistically meaningful.
+
+Details: [Report](docs/evaluation/report.md) · [Protocol](docs/evaluation/protocol.md) · [Per-case data](evals/results/per_case.csv) · [Run](evals/results/run.json). Do not rerun the held-out trial.
+
+## Quick start
+
+**Option A: playable archive (no accounts, models or downloads).** Extract the zip, then:
+
+```bash
+node play.mjs
+```
+
+Open http://127.0.0.1:5174/ (Node 24 is sufficient).
+
+**Option B: build from source.**
+
+```bash
 make setup
 make sources
 make archive
 make view
 ```
 
-Open **http://127.0.0.1:5173/**. In Windows Edge on WSL use
-`make view-windows` instead of the last command and open port 5174.
-[Windows troubleshooting](docs/windows.md). Ctrl+C stops the local viewer.
+Open http://127.0.0.1:5173/. This needs about 343 MB for the source recordings and the tools listed in the stack. Windows users: see [docs/windows.md](docs/windows.md). Live inference with a local Ollama instance and processing your own authorized recording are described in the [setup notes](docs/private.md).
 
-- Setup installs the locked dependencies with npm lifecycle scripts disabled.
-  `make sources` downloads the two originals from Commons if missing and
-  checks size, SHA-256 and Commons SHA-1. Allow about 343 MB for these files.
-- `make archive` uses the [recorded development result](docs/evaluation/phase1-result.json)
-  and [held-out result](evals/results/result.json). FFmpeg regenerates media.
-  No inference runs. Other encoder builds can produce different bytes.
-  On mismatch use the recorded FFmpeg build or the verified playable archive.
-  Never replace checksums to make a changed lesson pass.
-- A checkout without playback media displays setup instructions.
-  `make aws-check` and `make study-check` work without those media after setup.
+## Engineering and verification
 
-## Where AWS runs
-
-![A quote and three stills go to a local Strands agent. Ollama serves Qwen3-VL. ANDAAZ checks the decision, then the learner can replay the source.](docs/submission/architecture.svg)
-
-**AWS Strands Agents** is the AWS open-source component. The
-[adapter](src/andaaz/strands_local.py) creates a new tool-free agent for
-each turn. Strands dispatches the text and three images through
-`OllamaModel`, streams the response, limits execution and returns usage.
-[Validation](src/andaaz/alignment.py) admits a candidate letter and bounded
-visible description or abstention. The application resolves the timestamp.
-No AWS cloud services, credit consumption or paid APIs are required.
-[SDK role, raw receipts and reproducible proof](docs/evaluation/aws-execution.md).
-
-### Explicit live inference
-
-Use an unauthenticated local Ollama instance on `http://localhost:11434`
-with [qwen3-vl:4b-instruct](https://ollama.com/library/qwen3-vl:4b-instruct),
-digest beginning `84f7ed8042fa`. The recording environment used Ollama
-0.40.23 and an RTX 4070. The exact [provider contract](docs/evaluation/strands-proof.json)
-must match. Keep credentials out of this environment.
-
-- `make acquire` downloads and verifies the pinned small.en weights and
-  development source. `make process` runs or reuses the development pipeline.
-  It writes local playback assets. Restore the pinned version with
-  `make archive` before packaging. New model choices can vary.
-- `make vision-check` on the restored archive deliberately sends two
-  fresh local turns with reversed frame order and writes a new private
-  trace. The offline gate verifies the preserved calls without rerunning them.
-- [Process another authorized recording](docs/private.md) into a private,
-  self-contained HTML lesson. No public upload interface exists.
-  [Record a correction](docs/decisions/0005-owner-review.md) with a named
-  reviewer and a revision check. History is separate from speech and the site.
-
-## Where it failed
-
-On a single 120-second held-out excerpt, ANDAAZ found **6 of 14** provisional
-instructions. One of the three candidate images was inside the target for
-3 of those 6. The nearest-time baseline hit 3/6, ANDAAZ 2/6. Both hit 4/6
-with two seconds of tolerance. The text-only control received no frames.
-The model described grains in a picture of tomato paste. A valid reference
-does not guarantee a correct description.
-
-The references are AI-assisted, frozen before inference and lack independent
-human review. The report covers all misses, controls, timing, quantities and
-resource limits. [Report](docs/evaluation/report.md) · [Protocol](docs/evaluation/protocol.md)
-· [Per-case data](evals/results/per_case.csv) · [Run](evals/results/run.json).
-Do not rerun the held-out trial. `make score` needs the original private
-labels. `make worksheet` can prepare an unmarked worksheet for a new reviewer.
-
-## Verification
-
-```sh
-make verify
+```bash
+make verify          # lint, formatting, strict types, tests, architecture, secret scan, Strands proof, build
 make coverage
-(cd frontend && npx --no-install playwright install chromium)
-make candidate
-make security-audit
-uv build --offline
+make candidate       # real lessons, browser flows, coverage, asset inventory
+make security-audit  # current advisory databases
 ```
 
-The browser installation is only needed when missing. `make verify` runs
-lint, formatting, strict types, tests, architecture, a secret pattern scan,
-the mandatory Strands proof, saved study check and production build.
-`make candidate` also requires the two real lessons, browser flows, coverage
-and the exact approved asset inventory. `make screenshots` captures both
-desktop and phone layouts. `make edge-check` uses local Windows Node and Edge.
-`make security-audit` queries current advisory databases separately.
+Checksums are verified for both source recordings. Playback media is verified in the browser before use. Never replace a checksum to make a changed lesson pass.
 
-On a Git checkout with warm dependency caches, verified originals and a
-built candidate, `make clean-check` makes a temporary local clone and
-compares every regenerated file. No model cache is copied. The original
-`make eval` and `make release` gates remain blocked without an independently
-approved acceptance set. The provisional study and local candidate are
-separate. The [release log](docs/release/README.md) records a previous hosted workflow.
-Check the exact revision before relying on it. [Packaging](docs/submission/packaging.md)
-describes the offline handoff, signed-out checks and remaining owner steps.
+## Privacy and limits
 
-## Credits and provenance
+- No public upload interface exists. Private recordings are processed locally into self-contained lessons ([guide](docs/private.md)).
+- The words are a fallible English ASR transcript.
+- A still can show a stream of liquid but cannot establish taste, doneness or safe handling.
+- The public lessons are excerpts and omit parts of the recipes.
 
-[Third-party notices](THIRD_PARTY_NOTICES.md) include both source recordings
-and the organizer's *Andaaz Se* prompt. ChatGPT helped with pre-event planning.
-OpenAI Codex assisted implementation, testing, provisional annotation, review,
-documentation and demo production. The runtime uses local open models.
-The [checkpoint](docs/checkpoint.md) links to exact local execution receipts.
-The [competition overview](https://www.wemakedevs.org/aws/winter) and
-[rules](https://www.wemakedevs.org/aws/winter/rules) govern participation.
+## Roadmap (not implemented in this release)
+
+- Larger held-out evaluation with independent human annotation.
+- Better candidate generation and temporal reasoning.
+- Multilingual speech, including Tamil.
+- Optional managed cloud inference, for example Amazon Bedrock, with strict cost controls.
+- Owner correction workflow and shareable private lessons.
+
+## Credits, licence and provenance
+
+Both lessons use credited recordings by independent creators. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), which also credits the organizer's *Andaaz Se* prompt. Released under the [Apache-2.0 licence](LICENSE).
+
+**AI-assisted development.** ChatGPT helped with pre-event planning. OpenAI Codex assisted implementation, testing, provisional annotation, review, documentation and demo production. The runtime uses local open models. [Checkpoint](docs/checkpoint.md)
+
+Built for [Winter Hacks 2026](https://www.wemakedevs.org/aws/winter) ([rules](https://www.wemakedevs.org/aws/winter/rules)).
